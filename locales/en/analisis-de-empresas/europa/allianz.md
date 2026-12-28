@@ -16,6 +16,8 @@ video_takeaways:
 
 # Allianz · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/europa/allianz/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **Our interpretation.** When a customer submits a claim, the insurer must check the information and decide how to handle the file. For some straightforward cases, automation can shorten the process. Uncertain cases require specialist attention. Economic value depends on cost through to correct closure, including subsequent reviews. A fast first response can coexist with an expensive reopening. Outcome quality and access to a person are part of the assessment.
@@ -29,6 +31,8 @@ One claim leaving the automated queue for specialist review may take more work t
 ## The economics of processing a claim
 
 Allianz recorded €186.938 billion in total business volume in 2025 and €17.374 billion in operating profit, against €16.023 billion in 2024. Total business volume is a group-defined indicator. It combines components of property and casualty insurance, life and health, and asset management. Its definition reflects each segment's activity. Operating profit covers very different businesses. Comparing it with processing savings requires identifying the relevant segment, portfolio and period. [Allianz, 2025 annual report](https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/investor-relations/en/results-reports/annual-report/ar-2025/en-allianz-group-annual-report-2025.pdf#page=148)
+
+{{ include_html("snippets/analisis-de-empresas/europa/allianz/capital-publicado.html", anim_shell="on") }}
 
 <figure>
   <img src="/assets/images/allianz/munich.jpg" width="1440" height="960" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Allianz entrance on Königinstraße, Munich">

@@ -16,6 +16,8 @@ video_takeaways:
 
 # Enel · What an hour of wind is worth
 
+{{ include_html("snippets/analisis-de-empresas/europa/enel/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Two wind turbines of the same rated capacity have been out of service for an hour. At the first farm the wind is barely blowing. At the second, neighbouring machines are producing close to their rated output. The incident log assigns sixty minutes of downtime to each turbine. A meter recording the energy they could have delivered would tell a different story.
@@ -45,6 +47,8 @@ Enel Green Power reported €11.649 billion of segment revenue in 2025. Of that 
 {{ include_html("snippets/analisis-de-empresas/europa/enel/segmentos.html", anim_shell="on") }}
 
 Adding up all divisions gives €99.771 billion. Eliminating €19.425 billion of internal transactions brings us back to consolidated revenue of €80.346 billion. The same principle applies to assessing an operational improvement. If one unit sells an extra megawatt-hour to another, revenue for the first can be a cost for the second. For the group, the question is which external purchase it avoided or which extra sale to a third party it secured.
+
+{{ include_html("snippets/analisis-de-empresas/europa/enel/capital-publicado.html", anim_shell="on") }}
 
 Suppose the retailer has promised to deliver energy and will have to buy it outside the group if the farm stays down. The value of bringing the machine back depends on the terms of that alternative purchase, existing sales commitments and the cost of the intervention. Applying the tariff a household pays would include items the wind farm could never have earned by producing one more unit.
 

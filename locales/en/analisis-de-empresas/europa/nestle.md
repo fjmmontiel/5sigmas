@@ -16,6 +16,8 @@ video_takeaways:
 
 # Nestlé · Preparing reports and reusing package imagery
 
+{{ include_html("snippets/analisis-de-empresas/europa/nestle/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **Editorial interpretation.** A brand needs to present the same product in twelve markets. Each team must check that the image matches the packaging sold there. A shared three-dimensional representation allows part of the work to be reused. The economic decision is how much to invest in the common asset and how much local work remains necessary. If a generative tool speeds up preparation of variants, its cost is justified when approved assets cost less or it enables additional work of demonstrable value.
@@ -27,6 +29,8 @@ Finance faces a different decision. A team prepares the close and must explain w
 ## Which costs can change
 
 Nestlé recorded sales of CHF 89,490 million in 2025, compared with CHF 91,354 million in 2024. Underlying trading operating profit, or UTOP, moved from CHF 15,704 million to CHF 14,389 million. The 2025 UTOP margin was 16.1 percent. The group reported organic growth of 3.5 percent, comprising real internal growth of 0.8 percent and pricing of 2.8 percent, with rounding differences. Currency movements reduced reported sales growth by 5.7 percent. Changes in scope contributed 0.1 percent. The financial comparison combines commercial and currency translation effects that a team must distinguish when explaining the result. [Nestlé, 2025 results](https://www.nestle.com/media/pressreleases/allpressreleases/full-year-results-2025).
+
+{{ include_html("snippets/analisis-de-empresas/europa/nestle/capital-publicado.html", anim_shell="on") }}
 
 <figure>
   <img src="/assets/images/nestle/vevey.jpg" width="1440" height="960" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Nestlé headquarters in Vevey, Switzerland">

@@ -17,6 +17,8 @@ video_takeaways:
 
 # UniCredit · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/europa/unicredit/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 A family business wants to buy a distributor in another region. It knows roughly what size and type of business it wants, but has few contacts among owners who might consider selling. Its relationship manager can start a conversation with the bank’s specialists. This scene is hypothetical. The work it illustrates does feature in UniCredit’s service. A broad intention has to become a list of potential counterparties, followed by checks on whether an approach makes sense and whether both parties want to talk. The economic value depends on everything that happens after the list is delivered.
@@ -39,6 +41,8 @@ UniCredit earns income from net interest, fees and other financial results. In 2
 The distinction between stated and adjusted profit matters when comparing headlines. The adjustment concerns deferred tax assets arising from tax losses and a recoverability test. Its nature differs from the fees earned for advising on a sale. An improvement in group profit can combine changes in revenue, costs, provisions and taxation. Evaluating a particular tool requires following the line item where it could have an effect and finding a comparison that keeps the other factors reasonably constant.
 
 The November 2026 update provides further context. In the third quarter UniCredit reported total revenues of €6.902 billion, operating costs of €2.261 billion and net profit of €3.261 billion. For the first nine months the respective figures were €20.296 billion, €6.856 billion and €9.384 billion. The bank linked cost performance to simplification, automation and AI-enabled process redesign among other factors. Its explanation covers the operating model as a whole. It provides no reconciliation assigning a specific share of the change to the two workflows examined here. [3Q and 9M 2026 results, pp. 3 and 7–8][q3]
+
+{{ include_html("snippets/analisis-de-empresas/europa/unicredit/capital-publicado.html", anim_shell="on") }}
 
 The cost of serving a small business can absorb a substantial share of an advisory fee. A complex transaction still requires specialist work even when its value is modest. Finding candidates, organising information and preparing materials all consume resources before anyone knows whether a deal will happen. A platform that reduces this preparation could make more mandates viable. The effect depends on whether the freed time can be used and whether candidates lead to useful conversations. A longer list can create more work if it contains many poorly suited businesses.
 

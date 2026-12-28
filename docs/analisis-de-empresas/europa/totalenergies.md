@@ -33,6 +33,8 @@ video_takeaways:
 
 # TotalEnergies · Cada alerta vale lo que cambia en el activo
 
+{{ include_html("snippets/analisis-de-empresas/europa/totalenergies/laboratorio.html", anim_shell="on") }}
+
 Un responsable de mantenimiento recibe el lunes una señal sobre un equipo que sigue funcionando. La próxima parada prevista queda a varias semanas. Si espera, quizá aproveche esa ventana y evite una interrupción adicional. Si adelanta la revisión, tendrá que justificar el coste y encontrar personal disponible. La señal llega antes de que exista una avería confirmada. La escena es hipotética, pero la decisión resume el problema económico que plantea TotalEnergies con su mantenimiento predictivo.
 
 En otra mesa, una emisión de metano aparece en los datos de un activo. El equipo de seguimiento debe establecer qué ocurrió, avisar al operador y comprobar si la corrección ha terminado. Aquí las horas importan de otra manera. Una detección temprana puede reducir la cantidad emitida, siempre que la señal conduzca a una actuación efectiva. Contar avisos y medir el resultado de la reparación exige registros distintos.
@@ -46,6 +48,8 @@ El tiempo que transcurre hasta recibir una alerta y el que lleva corregir la cau
 ## El coste de mantener un activo disponible
 
 TotalEnergies registró en 2025 un flujo de caja de explotación de 27.343 millones de dólares y una inversión bruta de 22.200 millones. El CFFO, su indicador de flujo de explotación excluyendo capital circulante, alcanzó 27.839 millones. El documento de registro explica los ajustes entre ambas medidas de flujo. Las cifras pertenecen al grupo y abarcan muchas actividades. No identifican el gasto en mantenimiento predictivo ni los ingresos que una alerta concreta habría protegido. [Documento de registro 2025, pp. 62 y 66 PDF][urd]
+
+{{ include_html("snippets/analisis-de-empresas/europa/totalenergies/capital-publicado.html", anim_shell="on") }}
 
 <figure>
   <img src="/assets/images/totalenergies/feyzin.jpg" width="1440" height="1080" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Vista de la refinería de Feyzin, Francia">

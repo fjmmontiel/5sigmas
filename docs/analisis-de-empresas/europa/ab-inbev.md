@@ -33,6 +33,8 @@ video_takeaways:
 
 # AB InBev · Qué cambia en la visita al comercio y en el consumo energético de la fábrica
 
+{{ include_html("snippets/analisis-de-empresas/europa/ab-inbev/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 **Interpretación propia.** Un comercial llega a un establecimiento con una lista de tareas preparada para ese comercio. El pedido puede haberse realizado ya por vía digital. La visita permite revisar disponibilidad, surtido y necesidades del cliente. El valor de cambiar la agenda depende del margen adicional que produzca la relación después de promociones, entrega y tiempo comercial. Dedicar más minutos a una prioridad puede ser útil, aunque el efecto económico requiere seguir los pedidos y sus costes.
@@ -61,6 +63,8 @@ Los resultados del tercer trimestre de 2026 sitúan BEES en 30 mercados al 30 de
 En nueve meses, el EBITDA normalizado fue de 17.332 millones de dólares, frente a 15.750 millones en el periodo comparable de 2025. La variación de los importes declarados incorpora efectos de perímetro y conversión monetaria que pueden diferir del crecimiento orgánico comunicado por la empresa. El resultado depende de precios, volúmenes, costes y mezcla de mercados. La expansión digital puede influir en varias decisiones comerciales, aunque las cuentas del grupo carecen de un desglose que permita aislar el efecto de BEES Force.
 
 Los ingresos declarados de nueve meses fueron de 48.439 millones de dólares, frente a 43.764 millones. La empresa comunicó crecimiento orgánico del 5,4 % en ese periodo. El EBITDA normalizado creció un 5,0 % según su comparación orgánica y el margen correspondiente fue del 35,8 %, con una contracción comunicada de 15 puntos básicos. El crecimiento orgánico y la diferencia entre importes declarados pueden divergir por divisas y cambios de perímetro. Una comparación de productividad comercial debe identificar qué parte de las ventas cambió por precio, volumen o mezcla y qué costes acompañaron el cambio. [Resultados 3T26, resumen y conciliaciones](https://www.sec.gov/Archives/edgar/data/1668717/000119312526437051/d159047dex991.htm).
+
+{{ include_html("snippets/analisis-de-empresas/europa/ab-inbev/capital-publicado.html", anim_shell="on") }}
 
 En la plataforma conviven pedidos de distinto origen. Una cifra de valor bruto puede crecer porque más comercios utilizan el canal, porque aumenta el valor medio de los pedidos o porque se incorporan productos de terceros. Cada mecanismo tiene un efecto distinto sobre los ingresos y el margen del grupo. Para evaluar el trabajo del comercial importa saber si la visita cambia la disponibilidad, el surtido o la frecuencia de pedido. La actividad digital por sí sola carece de una medida de esas decisiones.
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # LVMH · Preparing a conversation and discovering a product
 
+{{ include_html("snippets/analisis-de-empresas/europa/lvmh/laboratorio.html", anim_shell="on") }}
+
 A Tiffany adviser has an appointment that afternoon. The customer bought a piece several months ago and may be looking for a gift. Before the meeting, she reviews the available history and considers what else it would make sense to show. An automated suggestion might save time searching. It might also distract her with a piece the customer ruled out in an earlier conversation. This hypothetical scene raises a specific question. How much work remains when the system has made a recommendation?
 
 In another city, someone asks about beauty products in a digital conversation. They may receive options from Sephora, compare alternatives and decide whether to buy. The channel could attract someone who would never have opened the retailer’s app. It could also move a purchase that would have happened elsewhere. For the brand, the value depends on what happens after the recommendation and how much margin remains when the transaction is complete.
@@ -27,6 +29,8 @@ LVMH brings both problems together. At Tiffany, a person remains in charge of th
 ## The economics of a customer relationship
 
 LVMH recorded €80.807 billion in revenue in 2025 and €17.755 billion in profit from recurring operations. The corresponding margin was 22.0%, compared with 23.1% in 2024. At year-end the group comprised 75 maisons and 6,283 stores. Of those stores, 2,242 were Sephora. These figures describe the commercial group and one particular network. Neither tells us how many stores use an AI assistant. [2025 registration document, key figures and retail network][urd]
+
+{{ include_html("snippets/analisis-de-empresas/europa/lvmh/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/europa/lvmh/tiendas.html", anim_shell="on") }}
 

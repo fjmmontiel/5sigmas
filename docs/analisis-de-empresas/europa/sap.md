@@ -34,6 +34,8 @@ video_takeaways:
 
 # SAP · De proponer una coincidencia a conciliar un cobro
 
+{{ include_html("snippets/analisis-de-empresas/europa/sap/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 Una empresa recibe una transferencia de un cliente que tiene varias facturas pendientes. El importe coincide con una de ellas, pero la referencia llega incompleta. Una regla puede resolver otros cobros del mismo día y dejar este en la cola de revisión. La persona responsable necesita averiguar qué factura se pagó y comprobar que el asiento refleje la operación correcta. Este ejemplo es hipotético. Sirve para localizar el trabajo que SAP Cash Application intenta reducir y el punto en que una sugerencia se convierte en una anotación contable.
@@ -68,6 +70,8 @@ Una unidad facturable mide una parte del consumo técnico. Una acción puede ser
 El estado financiero de octubre de 2026 ofrece un punto de referencia más reciente. En el tercer trimestre SAP registró 6.668 millones de euros de ingresos de nube y 10.270 millones de ingresos totales, frente a 5.290 y 9.076 millones un año antes. El crecimiento nominal de nube fue del 26 % y a tipos constantes del 25 %. El informe explica que varios efectos específicos del trimestre favorecieron los ingresos de nube, principalmente un reconocimiento acumulado de varios trimestres de clientes que salían de dificultades financieras. Esa explicación limita cualquier atribución directa del crecimiento a la IA. [Estado 3T 2026, pp. 2–3][q3]
 
 El saldo de pedidos de nube pendientes de reconocer en el horizonte definido por SAP alcanzó 24.144 millones de euros en el trimestre. Es una medida contractual de ingresos futuros esperados dentro de su definición. No equivale al ingreso de nube del trimestre ni a consumo de IA. La dirección puede usarla junto con los ingresos para seguir la conversión de contratos en actividad económica. Un analista que quiera aislar el negocio de IA necesitaría además precios, consumo, renovaciones y una explicación de qué parte del contrato se habría firmado sin esas capacidades. [Estado 3T 2026][q3] [Definiciones de medidas][measures]
+
+{{ include_html("snippets/analisis-de-empresas/europa/sap/capital-publicado.html", anim_shell="on") }}
 
 La participación de la nube en los ingresos totales pasó de aproximadamente el 32,3 % en 2021 al 57,1 % en 2025, calculada a partir de las cifras publicadas. El cambio ayuda a entender por qué la modernización del ERP tiene importancia comercial para SAP. El cálculo utiliza ingresos reconocidos de cada ejercicio y reúne toda la nube. El porcentaje de pedidos que incluyen IA pertenece a otro periodo y a otra medida. Multiplicar ambos porcentajes no produciría una estimación válida de ingresos de IA.
 

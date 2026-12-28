@@ -16,6 +16,8 @@ video_takeaways:
 
 # Unilever · What a digital twin saves in an advert and a factory
 
+{{ include_html("snippets/analisis-de-empresas/europa/unilever/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **Our interpretation.** Unilever uses digital twins for two jobs with different economics. A 3D model of packaging makes it possible to reuse a product image across campaign assets. A production-line model can anticipate where material will accumulate or capacity will be lost. The commercial benefit depends on which assets get published. The industrial benefit depends on the conforming units that leave the line. The company reports improvements in both cases. Turning them into an investment decision requires the full cost and the alternative used for comparison. [Unilever, content production](https://www.unilever.com/news/press-and-media/press-releases/2025/unilever-reinvents-product-shoots-with-digital-twins-and-ai/) · [Unilever, manufacturing](https://www.unilever.com/news/news-search/2026/unilever-x-accenture-partnership-scales-digital-twins-across-global-manufacturing/).
@@ -33,6 +35,8 @@ The 2025 continuing-operations perimeter included Beauty & Wellbeing, Personal C
 {{ include_html("snippets/analisis-de-empresas/europa/unilever/escala.html", anim_shell="on") }}
 
 A second view matters for the future. On December 11 Unilever published historical Home & Personal Care plus Other information to illustrate the contemplated perimeter after the transaction. For 2025 it shows €39,614 million of turnover, €6,564 million of operating profit and €7,532 million of underlying operating profit. The respective margins are 16.6% and 19.0%. Other retains certain Foods activities and other businesses. The figures are indicative, unaudited and non-statutory. They do not represent a company already separated on a standalone basis. [HPC + Other historical information, pp. 1, 7 and 10](https://www.unilever.com/files/unilever-historical-financials-hpc-and-other.pdf).
+
+{{ include_html("snippets/analisis-de-empresas/europa/unilever/capital-publicado.html", anim_shell="on") }}
 
 The perimeter difference matters in any chart. The video’s €50,503 million belongs to the 2025 continuing-operations accounts. The €39,614 million in the supplementary information covers a different set of activities. Subtracting the figures and calling the result all Foods sales would lose the distinction between transferred and retained activities. The document says the 2026 accounts will still include Foods and expects classification as discontinued operations in the first half of 2027, when the relevant criteria are met.
 

@@ -33,6 +33,8 @@ video_takeaways:
 
 # Investor AB · Cómo distinguir la gestión de la cartera del uso de IA en las participadas
 
+{{ include_html("snippets/analisis-de-empresas/europa/investor-ab/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 **Interpretación propia.** Un equipo comercial de Piab tiene más oportunidades que capacidad para atenderlas. Debe decidir cuáles abordar primero. El orden puede cambiar si utiliza una clasificación basada en datos, pero el resultado económico depende de las ventas adicionales y de su margen. Investor AB participa en el gobierno de Piab a través de su modelo de propiedad. Una mejora comercial en Piab puede contribuir al valor de su participación. La relación requiere seguir el resultado desde el equipo comercial hasta los flujos de caja y la valoración de la empresa.
@@ -57,6 +59,8 @@ Al cierre de 2025, el valor neto ajustado de activos fue de 1.087,1 miles de mil
 ## Cómo cambia el valor de las participaciones
 
 La actualización de septiembre de 2026 sitúa el valor neto ajustado en 1.258,0 miles de millones de coronas y 411 por acción. Investor comunicó un cambio trimestral de 43,3 miles de millones, un 4 %. Para los nueve meses informó de un crecimiento del valor neto ajustado del 17 % y una rentabilidad total para el accionista del 24 %, frente al 11 % del índice SIXRX. La evolución del valor de los activos y la rentabilidad de la acción responden a definiciones distintas. La rentabilidad del accionista incorpora la evolución bursátil y los dividendos según la metodología aplicable. La cotización puede cambiar respecto al valor de los activos. Las cifras tampoco identifican la contribución de la IA. [Investor AB, estado de gestión enero-septiembre de 2026](https://www.investorab.com/press/interim-management-statement-january-september-2026-2488317).
+
+{{ include_html("snippets/analisis-de-empresas/europa/investor-ab/capital-publicado.html", anim_shell="on") }}
 
 El mismo informe presenta activos ajustados totales de aproximadamente 1.282 miles de millones de coronas. Las cotizadas representaban 949, Patricia Industries 242 e inversiones en EQT 95. Las proporciones publicadas eran 74 %, 19 % y 7 % de los activos totales, respectivamente. Son cifras redondeadas de una presentación. Los importes de los tres bloques y el total publicado pueden diferir por otros activos y pasivos y por redondeo. La deuda neta y los demás ajustes explican el paso al valor neto ajustado. Para comparar periodos conviene utilizar la conciliación completa del informe. Los porcentajes de activos tampoco representan porcentajes de ventas o empleados. [Investor AB, presentación del tercer trimestre, página 4](https://www.investorab.com/sites/investorab/files/pr/interim-management-statement-january-september-2026.pdf#page=4).
 

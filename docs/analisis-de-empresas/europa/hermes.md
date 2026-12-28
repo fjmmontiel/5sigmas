@@ -33,6 +33,8 @@ video_takeaways:
 
 # Hermès · Dónde entra la IA en una casa artesanal
 
+{{ include_html("snippets/analisis-de-empresas/europa/hermes/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 **Interpretación propia.** Una persona de control interno recibe una operación marcada para revisión. Debe comprobar si se aparta de un procedimiento, documentar la explicación y decidir si requiere seguimiento. Una alerta puede ahorrar tiempo para encontrar una incidencia relevante. También puede añadir trabajo si señala una excepción legítima. El valor depende de lo que se detecta antes, del coste de revisar y del resultado de las decisiones posteriores.
@@ -44,6 +46,8 @@ Hermès ha descrito iniciativas de IA para apoyar la gestión de riesgos y prepa
 ## El negocio que organiza esos flujos
 
 Hermès registró ingresos de 16.002 millones de euros en 2025 y un resultado operativo corriente de 6.569 millones, equivalente al 41,0 % de las ventas. Los ingresos crecieron un 5,5 % a tipos de cambio corrientes y un 8,9 % a tipos constantes. La empresa organiza su estrategia alrededor de la creación, el saber hacer artesanal y una red de distribución exclusiva y equilibrada. Las tiendas complementan el canal digital. La capacidad de producción y la disponibilidad de productos condicionan las decisiones de reposición. [Hermès, cifras clave](https://finance.hermes.com/en/key-figures/) · [Estrategia](https://finance.hermes.com/en/strategy/) · [Documento de registro universal 2025](https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-04/1777391712/260320_hermes_urd2025_en.pdf).
+
+{{ include_html("snippets/analisis-de-empresas/europa/hermes/capital-publicado.html", anim_shell="on") }}
 
 <figure>
   <img src="/assets/images/hermes/faubourg.jpg" width="1280" height="1792" style="width:100%;max-width:29rem;display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="Boutique de Hermès en la rue du Faubourg-Saint-Honoré, París">

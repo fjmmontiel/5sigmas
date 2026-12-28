@@ -33,6 +33,8 @@ video_takeaways:
 
 # Allianz · Qué parte de un siniestro puede resolver la automatización
 
+{{ include_html("snippets/analisis-de-empresas/europa/allianz/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 **Interpretación propia.** Cuando un cliente presenta un siniestro, la aseguradora debe comprobar la información y decidir cómo tramitar el expediente. En algunos casos sencillos, la automatización puede acortar el recorrido. Los casos inciertos requieren atención especializada. El valor económico depende del coste hasta el cierre correcto, incluidas las revisiones posteriores. Una primera respuesta rápida puede convivir con una reapertura costosa. La calidad del resultado y el acceso a una persona forman parte de la evaluación.
@@ -46,6 +48,8 @@ Un expediente que sale de la cola automática puede concentrar más trabajo que 
 ## La economía de tramitar un expediente
 
 Allianz registró un volumen total de negocio de 186.938 millones de euros en 2025 y un resultado operativo de 17.374 millones, frente a 16.023 millones de resultado operativo en 2024. El volumen total de negocio es un indicador definido por el grupo. Combina componentes de seguros de daños, vida y salud y gestión de activos. Su definición responde a la actividad de cada segmento. El resultado operativo reúne actividades muy diferentes. Una comparación con el ahorro de tramitación necesita identificar el segmento, la cartera y el periodo pertinentes. [Allianz, informe anual 2025](https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/investor-relations/en/results-reports/annual-report/ar-2025/en-allianz-group-annual-report-2025.pdf#page=148)
+
+{{ include_html("snippets/analisis-de-empresas/europa/allianz/capital-publicado.html", anim_shell="on") }}
 
 <figure>
   <img src="/assets/images/allianz/munich.jpg" width="1440" height="960" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Entrada de Allianz en Königinstraße, Múnich">

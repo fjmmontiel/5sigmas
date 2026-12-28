@@ -16,6 +16,8 @@ video_takeaways:
 
 # TotalEnergies · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/europa/totalenergies/laboratorio.html", anim_shell="on") }}
+
 On Monday, a maintenance manager receives a signal about a piece of equipment that is still running. The next scheduled shutdown is several weeks away. Waiting might allow the team to use that window and avoid an additional interruption. Bringing the review forward would require a justification for the expense and staff availability. The signal arrives before any failure has been confirmed. This is a hypothetical scene, but the decision captures the business problem posed by TotalEnergies’ predictive maintenance programme.
 
 At another desk, a methane emission appears in the data from an asset. The monitoring team must establish what happened, alert the operator and check whether the correction has been completed. Here, hours matter in a different way. Early detection can reduce the amount emitted, provided the signal leads to effective action. Counting alerts and measuring the outcome of a repair require different records.
@@ -29,6 +31,8 @@ Time to receive a warning and time to fix its cause reflect different decisions.
 ## The cost of keeping an asset available
 
 In 2025 TotalEnergies recorded $27.343 billion in cash flow from operating activities and $22.200 billion in gross investment. CFFO, its measure of cash flow from operations excluding working capital, reached $27.839 billion. The registration document explains the adjustments between the two cash flow measures. These are group figures covering many activities. They identify neither spending on predictive maintenance nor the revenue a particular alert might have protected. [2025 registration document, pp. 62 and 66 PDF][urd]
+
+{{ include_html("snippets/analisis-de-empresas/europa/totalenergies/capital-publicado.html", anim_shell="on") }}
 
 <figure>
   <img src="/assets/images/totalenergies/feyzin.jpg" width="1440" height="1080" style="width:100%;height:auto" loading="lazy" decoding="async" alt="View of the Feyzin refinery in France">

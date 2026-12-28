@@ -33,6 +33,8 @@ video_chapters:
 
 # AXA · El correo que cuesta más revisar que escribir
 
+{{ include_html("snippets/analisis-de-empresas/europa/axa/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Un cliente escribe para preguntar si su seguro de viaje cubre a su hija. En la cadena de correos hay una oferta familiar, una confirmación de pago y una modificación posterior de la póliza. El asistente redacta una respuesta afirmativa en segundos. La persona que debe enviarla tiene que localizar la versión vigente, comprobar quién figura en ella y averiguar cuándo empezó la cobertura.
@@ -54,6 +56,8 @@ En 2025, las primas brutas emitidas y otros ingresos del grupo sumaron 115.524 m
 Daños y responsabilidad aportó 58.038 millones en 2025, frente a los 56.514 millones de 2024. Vida y salud pasó de 51.983 a 56.512 millones. El aumento de esta segunda actividad, 4.529 millones, equivale a cerca del 87 % del crecimiento neto del grupo. El porcentaje parece alto porque otras actividades restaron. La gestión de activos bajó de 1.701 a 875 millones en un ejercicio en el que AXA vendió AXA Investment Managers el 1 de julio. La tabla identifica las principales partidas y deja un pequeño resto respecto al total. [AXA, composición del negocio y venta de AXA IM](https://www-axa-com.cdn.prismic.io/www-axa-com/aZ_Ib8FoBIGEg123_AXA_PR_20260226.pdf#page=2).
 
 En los nueve meses cerrados en septiembre de 2026, la compañía comunicó 93.000 millones de euros de primas brutas y otros ingresos. De ellos, 48.100 millones procedían de daños y responsabilidad y 44.800 millones de vida y salud, en cantidades redondeadas. Las variaciones comparables fueron del 3 % y el 7 % respectivamente. [Indicadores de actividad de los nueve primeros meses de 2026](https://www.axa.com/press/press-releases/9m26-activity-indicators). El anuncio de Copilot se produjo ya dentro del tercer trimestre. Estos importes permiten situar el tamaño de las operaciones que atienden a los asegurados. Para medir qué hizo la herramienta falta saber cuándo recibió acceso cada equipo.
+
+{{ include_html("snippets/analisis-de-empresas/europa/axa/capital-publicado.html", anim_shell="on") }}
 
 ## Por qué el beneficio creció más deprisa
 

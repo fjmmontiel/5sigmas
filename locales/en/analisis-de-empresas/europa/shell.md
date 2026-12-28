@@ -16,6 +16,8 @@ video_takeaways:
 
 # Shell · Which decision can an alert bring forward
 
+{{ include_html("snippets/analisis-de-empresas/europa/shell/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **Editorial interpretation.** A specialist receives an alert about equipment that is still operating. The specialist must decide whether to inspect it before the next scheduled intervention. The signal can create time to prepare the work, while also consuming hours if the equipment is healthy. Value depends on what would have happened without the alert, the cost of intervention and whether lost production can be recovered later. A useful comparison starts with that specific decision.
@@ -27,6 +29,8 @@ Shell describes an initial experience with fifteen valves at Pernis. In March 20
 ## The economics of keeping an asset running
 
 Shell reported operating cash flow of $42,863 million in 2025. In 2024 it was $54,687 million. Its cash capital expenditure measure was $20,915 million in 2025, compared with $21,085 million the previous year. The company presented the rounded amounts as $42.9 billion of operating cash flow and $20.9 billion of cash capital expenditure. Integrated Gas and Upstream together accounted for $14.0 billion of the latter figure. Operating cash flow and investment have different definitions. Investment includes projects of many kinds and does not measure the cost of predictive maintenance. [Shell, 2025 annual report](https://www.sec.gov/Archives/edgar/data/1306965/000162828026017027/shellannualreportandacco.htm) · [Financial statements, cash flows](https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm).
+
+{{ include_html("snippets/analisis-de-empresas/europa/shell/capital-publicado.html", anim_shell="on") }}
 
 <figure>
   <img src="/assets/images/shell/pernis.jpg" width="1440" height="954" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Storage tanks at Shell’s Pernis refinery">

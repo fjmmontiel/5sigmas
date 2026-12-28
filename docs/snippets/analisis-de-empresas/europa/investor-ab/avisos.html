@@ -1,50 +1,51 @@
-<div class="investor-ab-avisos" data-demo="investor-ab-avisos" data-anim-fullscreen="on" data-anim-contrast="force">
+<figure id="p8-59-3-es" class="p8-plot" data-anim-fullscreen="on" data-anim-contrast="force" data-nosnippet>
 <style>
-@scope (.investor-ab-avisos) {
- :scope { --paper:#f7fffd; --ink:#17263d; --navy:#01524d; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
- h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
- p { margin:.6rem 0; line-height:1.42; }
-
- fieldset { display:flex; flex-wrap:wrap; border:none; gap:8px; padding:0; margin:1rem 0; min-width:0; }
- legend { font-weight:700; margin-bottom:.55rem; }
- label { position:relative; cursor:pointer; display:flex; }
- input { position:absolute; opacity:0; width:1px; height:1px; }
- label span { border:1px solid var(--muted); border-radius:6px; padding:.45rem .7rem; font-size:.8rem; font-weight:650; }
- input:checked + span { background:color-mix(in srgb,var(--navy) 12%,var(--paper)); border-color:var(--navy); box-shadow:inset 0 -4px var(--navy); }
- input:focus-visible + span { outline:2px solid var(--navy); outline-offset:2px; }
- .case { display:none; flex-basis:100%; min-width:0; }
- fieldset:has([value="0"]:checked) .case0,fieldset:has([value="1"]:checked) .case1,fieldset:has([value="2"]:checked) .case2 { display:block; }
- .scale { display:flex; justify-content:space-between; font-size:.75rem; }
- .bar { position:relative; display:flex; height:1.5rem; background:var(--track); }
- .bar i { display:block; background:var(--navy); width:var(--w); transform-origin:left; }
- .bar .trip { background:repeating-linear-gradient(130deg,var(--teal) 0 6px,var(--paper) 6px 8px); }
- .bar .redo { background:var(--rust); }
- .case strong { display:block; font-size:1.3rem; line-height:1.2; margin:.7rem 0; }
- @media(prefers-reduced-motion:no-preference) { .bar { animation:investor-ab-avisos-reveal .38s ease-out both; } }
-
-}
-[data-md-color-scheme="slate"] .investor-ab-avisos { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
-@keyframes investor-ab-avisos-reveal { from { clip-path:inset(0 100% 0 0); } to { clip-path:inset(0); } }
-
- @scope (.investor-ab-avisos) {
- .unit { margin:.6rem 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
- .bar { margin:.2rem 0 .4rem; border-radius:4px; overflow:hidden; }
- }
-
- @scope (.investor-ab-avisos) {
- .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
- }
+#p8-59-3-es{background:#f3f7f6;color:#102c44!important;display:block;margin:0 auto;width:100%;padding:clamp(12px,3vw,30px);box-sizing:border-box;text-align:left;font:normal 16px/1.42 Arial,sans-serif;--anim-content-fg:#102c44;--anim-content-link:#2745a2}
+#p8-59-3-es h3{margin:0 0 12px;color:#102c44!important;font:700 clamp(21px,3.8vw,33px)/1.12 Arial,sans-serif;letter-spacing:-.035em}
+#p8-59-3-es svg{max-width:100%;background:#f3f7f6;overflow:visible}
+#p8-59-3-es .p8-tools{display:flex;align-items:center;gap:12px;margin:12px 0}
+#p8-59-3-es button{font:600 14px/1.3 Arial,sans-serif;color:white!important;background:#203d7b;min-width:94px;padding:10px 12px;border-radius:20px;cursor:pointer}
+#p8-59-3-es input{flex:1;min-width:0;width:100%;accent-color:#007c70;cursor:ew-resize}
+#p8-59-3-es figcaption{font:normal clamp(15px,2.2vw,19px)/1.4 Arial,sans-serif;color:#102c44!important;text-align:left;max-width:none;padding:0;margin:0}
+#p8-59-3-es small{display:block;font:normal 13px/1.4 Arial,sans-serif;color:#40576a!important;margin-top:10px}
+#p8-59-3-es details{border:0;border-top:1px solid #b4c5cd;background:none;color:#20384b!important;box-shadow:none;padding:0;margin:15px 0 0;font:normal 14px/1.55 Arial,sans-serif}
+#p8-59-3-es summary{padding:10px 0;margin:0;background:transparent;color:#20384b!important;font-weight:600;cursor:pointer}
+#p8-59-3-es summary:before,#p8-59-3-es summary:after{display:none}
+#p8-59-3-es :focus-visible{outline:3px solid #b55113;outline-offset:3px}
+#p8-59-3-es details p{font:normal 14px/1.5 Arial,sans-serif;margin:8px 0 12px;color:#102c44!important}
+#p8-59-3-es details a{color:#20449f!important;overflow-wrap:anywhere}
+#p8-59-3-es details[open] summary{font-weight:bold}
+#p8-59-3-es .p8-tools[hidden]{display:none}
+#p8-59-3-es button{border:0}
 </style>
 <h3>Los tres bloques de inversión</h3>
-<p>Septiembre de 2026 · Peso publicado sobre activos ajustados. Otras partidas y redondeos afectan a la suma.</p>
-<fieldset><legend>Bloque</legend><label><input type="radio" name="investor-ab-avisos" value="0" checked><span>Cotizadas</span></label>
-<label><input type="radio" name="investor-ab-avisos" value="1"><span>Patricia Industries</span></label>
-<label><input type="radio" name="investor-ab-avisos" value="2"><span>EQT</span></label>
-<div class="case case0"><strong>Cotizadas · 74%</strong><div class="bar" aria-hidden="true"><i class="call" style="--w:74%"></i></div><p>949 mil millones de SEK</p></div>
-<div class="case case1"><strong>Patricia Industries · 19%</strong><div class="bar" aria-hidden="true"><i class="call" style="--w:19%"></i></div><p>242 mil millones de SEK</p></div>
-<div class="case case2"><strong>EQT · 7%</strong><div class="bar" aria-hidden="true"><i class="call" style="--w:7%"></i></div><p>95 mil millones de SEK</p></div>
-</fieldset>
-</div>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Los tres bloques de inversión" viewBox="0 0 680 338" style="font-family:Arial,sans-serif;display:block;width:100%;height:auto"><title>Los tres bloques de inversión</title><text x="20" y="35" font-size="21" fill="#546C7B" text-anchor="start" font-weight="650">Septiembre · Miles de millones de SEK</text><rect x="28" y="80" width="30" height="152.44" rx="0" fill="#304CB5" stroke="none" stroke-width="1"/><g data-m="in,0.0,1.1,0" opacity="1"><path d="M58 80 C215 80 227 66.0 390 66.0V106.0 C227 106.0 215 232.44 58 232.44Z" fill="#304CB5" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".88"/></g><g data-m="in,0.8,1.65,0" opacity="1"><text x="408" y="83.0" font-size="20" fill="#546C7B" text-anchor="start" font-weight="650">Cotizadas</text><text x="408" y="113.0" font-size="27" fill="#304CB5" text-anchor="start" font-weight="650">949 · 74 %</text></g><rect x="28" y="232.44" width="30" height="39.14" rx="0" fill="#007C70" stroke="none" stroke-width="1"/><g data-m="in,0.7,1.8,0" opacity="1"><path d="M58 232.44 C215 232.44 227 172.43 390 172.43V211.57 C227 211.57 215 271.58 58 271.58Z" fill="#007C70" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".88"/></g><g data-m="in,1.5,2.35,0" opacity="1"><text x="408" y="189.0" font-size="20" fill="#546C7B" text-anchor="start" font-weight="650">Patricia Industries</text><text x="408" y="219.0" font-size="27" fill="#007C70" text-anchor="start" font-weight="650">242 · 19 %</text></g><rect x="28" y="271.58" width="30" height="14.42" rx="0" fill="#B55113" stroke="none" stroke-width="1"/><g data-m="in,1.4,2.5,0" opacity="1"><path d="M58 271.58 C215 271.58 227 290.79 390 290.79V305.21 C227 305.21 215 286.0 58 286.0Z" fill="#B55113" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".88"/></g><g data-m="in,2.2,3.0500000000000003,0" opacity="1"><text x="408" y="295.0" font-size="20" fill="#546C7B" text-anchor="start" font-weight="650">EQT</text><text x="408" y="325.0" font-size="27" fill="#B55113" text-anchor="start" font-weight="650">95 · 7 %</text></g></svg>
+<div class="p8-tools" hidden><button type="button">Reproducir</button><input type="range" min="0" max="6000" value="6000" step="50" aria-label="Tiempo de la animación"></div>
+<figcaption>Las cotizadas representan el 74 % de los activos ajustados, Patricia Industries el 19 % y EQT el 7 %. Los pesos publicados están redondeados.<small>Investor AB · 9M 2026</small></figcaption>
+<details><summary>Datos y supuestos</summary>Los tres bloques de inversión Septiembre de 2026 · Peso publicado sobre activos ajustados. Otras partidas y redondeos afectan a la suma. Bloque Cotizadas Patricia Industries EQT Cotizadas · 74% 949 mil millones de SEK Patricia Industries · 19% 242 mil millones de SEK EQT · 7% 95 mil millones de SEK </details>
+<script>
+(()=>{
+function animateDrawing(root,offset=0){
+ return [...root.querySelectorAll('[data-m]')].map(e=>{
+ let [kind,a,b,n]=e.dataset.m.split(',');a=+a;b=+b;
+ let frames={in:{opacity:[0,1]},out:{opacity:[1,0]},x:{transform:['translateX('+n+'px)','translateX(0px)']},y:{transform:['translateY('+n+'px)','translateY(0px)']},bar:{transform:['scaleX(0)','scaleX(1)']},rise:{transform:['scaleY(0)','scaleY(1)']},trace:{strokeDashoffset:[1.001,0]},pop:{transform:['scale(.02)','scale(1)'],opacity:[0,1]},spin:{transform:['rotate('+n+'deg)','rotate(0deg)']}}[kind];
+ if(kind==='trace')e=e.firstElementChild;
+ if(kind==='pop'||kind==='spin'){e.style.transformBox='fill-box';e.style.transformOrigin='center'}
+ let a1=e.animate(frames,{duration:1000*(b-a),delay:offset+1000*a,easing:kind==='x'||kind==='trace'?'linear':'cubic-bezier(.36,.03,.3,1)',fill:'both'});a1.pause();a1.currentTime=0;return a1
+ })
+}
+
+const root=document.currentScript.closest('figure'),tools=root.querySelector('.p8-tools'),button=tools.querySelector('button'),seek=tools.querySelector('input');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,anim=animateDrawing(root);
+let frame=0,t=0,last=0,used=false;
+function draw(ms){t=Math.min(ms,6000);anim.forEach(a=>a.currentTime=t);seek.value=t;seek.setAttribute('aria-valuetext',(t/1000).toFixed(1)+' s')}
+function stop(){cancelAnimationFrame(frame);frame=0;button.textContent=t>=6000?'Repetir':'Reproducir'}
+function tick(now){draw(now-last);if(t>=6000)stop();else frame=requestAnimationFrame(tick)}
+function play(){if(t>=6000)draw(0);last=performance.now()-t;frame=requestAnimationFrame(tick);button.textContent='Pausa'}
+button.onclick=()=>{used=true;frame?stop():play()};
+seek.oninput=()=>{used=true;draw(+seek.value);stop()};
+tools.hidden=false;draw(6000);stop();
+new IntersectionObserver(([e])=>{if(e.isIntersecting&&!used&&!reduced){used=true;play()}else if(!e.isIntersecting&&frame){draw(6000);stop()}},{threshold:.25}).observe(root.querySelector('svg'));
+})()
+</script>
+</figure>

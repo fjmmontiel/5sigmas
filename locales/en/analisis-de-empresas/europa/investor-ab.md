@@ -16,6 +16,8 @@ video_takeaways:
 
 # Investor AB · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/europa/investor-ab/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **Editorial interpretation.** A Piab sales team has more opportunities than it can contact. It must decide which to approach first. A ranking based on data can change that order, but the economic result depends on additional sales and their contribution margin. Investor AB participates in Piab’s governance through its ownership model. An improvement in Piab’s sales process could contribute to the value of the holding. Establishing that connection requires following the result from the sales team through to cash flows and the company’s valuation.
@@ -40,6 +42,8 @@ At year-end 2025, adjusted net asset value was SEK 1,087.1 billion, or SEK 355 p
 ## How the value of holdings changes
 
 The September 2026 update puts adjusted net asset value at SEK 1,258.0 billion and SEK 411 per share. Investor reported a quarterly change of SEK 43.3 billion, or 4 percent. For the nine months it reported adjusted NAV growth of 17 percent and total shareholder return of 24 percent, compared with 11 percent for the SIXRX index. Asset value growth and share return have different definitions. Shareholder return includes the share price and dividends under the applicable methodology. The market price can change relative to asset value. The figures also leave the contribution of AI unidentified. [Investor AB, January–September 2026 management statement](https://www.investorab.com/press/interim-management-statement-january-september-2026-2488317).
+
+{{ include_html("snippets/analisis-de-empresas/europa/investor-ab/capital-publicado.html", anim_shell="on") }}
 
 The same report presents total adjusted assets of approximately SEK 1,282 billion. Listed Companies accounted for SEK 949 billion, Patricia Industries for SEK 242 billion and Investments in EQT for SEK 95 billion. The published proportions were 74, 19 and 7 percent of total assets, respectively. These presentation figures are rounded. The three amounts can differ from the published total because of other assets and liabilities and rounding. Net debt and other adjustments explain the transition to adjusted net asset value. Comparisons across periods should use the report’s full reconciliation. Asset shares also differ from shares of sales or employees. [Investor AB, third-quarter presentation, page 4](https://www.investorab.com/sites/investorab/files/pr/interim-management-statement-january-september-2026.pdf#page=4).
 
