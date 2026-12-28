@@ -4,7 +4,14 @@ import re
 from html import escape
 from pathlib import Path
 
+from locale_alternates import _tool_route_pairs
+
 FIGURES = json.loads(Path(__file__).with_suffix('.json').read_text(encoding='utf-8'))
+# The same bilingual example follows the localized calculator slug.
+for canonical, localized in _tool_route_pairs('en').items():
+    if canonical in FIGURES:
+        FIGURES[localized] = FIGURES[canonical]
+
 ICONS = {
     'chip': 'M5 5h14v14H5zM9 9h6v6H9zM8 2v3m8-3v3M8 19v3m8-3v3M2 8h3m-3 8h3m14-8h3m-3 8h3',
     'wave': 'M2 10v4m4-8v12M10 3v18m4-14v10m4-12v14m4-9v4',
@@ -91,6 +98,11 @@ def add_figures(html, src, english, include_html):
         # later by direct_reader_navigation and must stay a separate block.
         if anchor == 'intro':
             pattern = r'^<p>(?!⏱).*?</p>'
+        elif anchor == 'workbench':
+            # Leave controls and live results together above the worked example.
+            pattern = r'(?=<section class="s5-section">)'
+        elif anchor == 'watch':
+            pattern = r'(?=<section class="s5-video-watch__summary")'
         elif isinstance(anchor, dict):
             # Long sections can change topic without a new heading.
             prefix = re.escape(anchor['paragraph'][locale])

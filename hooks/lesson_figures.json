@@ -81,6 +81,30 @@
       ]
     },
     {
+      "after": ["full-duplex-es-otro-eje", "full-duplex-is-a-separate-axis"],
+      "question": ["¿Pueden coincidir las dos voces?", "Can the two voices overlap?"],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["Por turnos", "Half duplex"],
+          "items": [[["Agente", "Agent"], 0, 4, ["0–4 s", "0–4 s"]], [["Entrada abierta", "Open input"], 4, 7, ["4–7 s", "4–7 s"]]],
+          "lesson": [
+            "Al abrir el micrófono en el segundo 4 se pierde un «espera» dicho en el segundo 2.",
+            "Opening input at second 4 misses a “wait” spoken at second 2."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["En paralelo", "Full duplex"],
+          "items": [[["Agente", "Agent"], 0, 4, ["0–4 s", "0–4 s"]], [["Entrada abierta", "Open input"], 0, 7, ["0–7 s", "0–7 s"]]],
+          "lesson": [
+            "La entrada ya está abierta cuando llega el «espera». Detectarlo y cortar la reproducción son decisiones adicionales.",
+            "Input is open when “wait” arrives. Detecting it and stopping playback are further decisions."
+          ]
+        }
+      ]
+    },
+    {
       "after": ["matriz-de-decision-del-runtime", "runtime-decision-matrix"],
       "question": ["¿Dónde se coordina la misma llamada?", "Where is the same call coordinated?"],
       "views": [
@@ -185,6 +209,30 @@
   ],
   "series/agentes-voz-tiempo-real/02-turn-taking.md": [
     {
+      "after": ["endpointing-decidir-cuando-comprometer-el-turno", "endpointing-deciding-when-to-commit-the-turn"],
+      "question": ["«Quiero… dos entradas». ¿Dónde cortas el turno?", "“I need… two tickets.” Where do you end the turn?"],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["Corte a 300 ms", "300 ms cutoff"],
+          "items": [[["Pausa", "Pause"], 0, 600, ["600 ms", "600 ms"]], [["Umbral", "Cutoff"], 0, 300, ["300 ms", "300 ms"]]],
+          "lesson": [
+            "Con un umbral fijo de 300 ms, «quiero» llega solo al modelo. El resto de la frase aparece después del corte.",
+            "At a fixed 300 ms cutoff, the model gets “I need” alone. The rest arrives after the turn ends."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["Corte a 800 ms", "800 ms cutoff"],
+          "items": [[["Pausa", "Pause"], 0, 600, ["600 ms", "600 ms"]], [["Umbral", "Cutoff"], 0, 800, ["800 ms", "800 ms"]]],
+          "lesson": [
+            "La voz vuelve antes del corte. Esperar más conserva esta frase, pero retrasa la respuesta si el turno ya terminó.",
+            "Speech resumes before cutoff. Waiting longer preserves this sentence but delays replies to completed turns."
+          ]
+        }
+      ]
+    },
+    {
       "after": ["barge-in-oir-al-usuario-no-basta-para-saber-si-debes-callarte", "barge-in-hearing-the-user-is-not-enough-to-know-whether-to-stop"],
       "question": ["¿Cuándo ceder la palabra?", "When should the agent yield?"],
       "views": [
@@ -265,6 +313,38 @@
   ],
   "series/agentes-voz-tiempo-real/04-tools-estado-acciones-asincronas.md": [
     {
+      "after": ["el-contrato-minimo-de-una-accion", "the-minimum-action-contract"],
+      "question": ["¿Cómo reconocer una confirmación que llega tarde?", "How do you recognize a late confirmation?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Sin referencia", "No reference"],
+          "items": [
+            ["send", ["Pedido", "Order"], ["Dos intentos", "Two attempts"]],
+            ["clock", ["Respuesta", "Response"], ["«Aceptado»", "“Accepted”"]],
+            ["alert", ["Estado", "State"], ["Ambiguo", "Ambiguous"]]
+          ],
+          "lesson": [
+            "El mensaje aislado impide saber a qué operación pertenece. Consulta el registro antes de repetir.",
+            "The isolated message cannot identify the operation. Read the record before retrying."
+          ]
+        },
+        {
+          "kind": "flow",
+          "label": ["Con referencia", "With reference"],
+          "items": [
+            ["send", ["Pedido", "Order"], ["ID A7", "ID A7"]],
+            ["clock", ["Respuesta", "Response"], ["A7 aceptado", "A7 accepted"]],
+            ["check", ["Estado", "State"], ["Actualizar A7", "Update A7"]]
+          ],
+          "lesson": [
+            "Vincula la respuesta a su operación. Otra solicitud abierta conserva su propio estado.",
+            "Match the response to its operation. A different pending request keeps its own state."
+          ]
+        }
+      ]
+    },
+    {
       "after": ["cancelacion-y-duplicados-del-runtime-no-son-idempotencia-de-negocio", "runtime-cancellation-and-duplicate-handling-are-not-business-idempotency"],
       "question": ["¿Cancelar la voz cancela el pedido?", "Does stopping speech cancel the order?"],
       "views": [
@@ -320,6 +400,34 @@
     }
   ],
   "series/agentes-voz-tiempo-real/05-webrtc-sip-telefonia-red.md": [
+    {
+      "after": ["webrtc-la-ruta-elegida-por-ice-importa", "webrtc-the-route-selected-by-ice-matters"],
+      "question": ["¿Cuánto añade un salto intermedio a la ruta?", "How much delay does a relay add?"],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["Directa", "Direct"],
+          "items": [[["Cliente → servidor", "Client → server"], 0, 40, ["40 ms", "40 ms"]], [["Total", "Total"], 0, 40, ["40 ms", "40 ms"]]],
+          "lesson": [
+            "En este trayecto de ida el audio tarda 40 ms en llegar al servidor.",
+            "Audio takes 40 ms to reach the server on this one-way path."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["Con relé", "Via relay"],
+          "items": [
+            [["Cliente → relé", "Client → relay"], 0, 25, ["25 ms", "25 ms"]],
+            [["Relé → servidor", "Relay → server"], 25, 60, ["35 ms", "35 ms"]],
+            [["Total", "Total"], 0, 60, ["60 ms", "60 ms"]]
+          ],
+          "lesson": [
+            "Esta ruta suma 20 ms. Un relé puede mantener la comunicación cuando la ruta directa falla. Mide el camino que se usa.",
+            "This path adds 20 ms. A relay can keep a call connected when the direct path fails. Measure the path in use."
+          ]
+        }
+      ]
+    },
     {
       "after": ["jitter-no-es-lo-mismo-que-latencia", "jitter-is-not-latency"],
       "question": ["¿Qué absorbe el búfer de audio?", "What does the audio buffer absorb?"],
@@ -441,6 +549,38 @@
   ],
   "series/coding-agents-agent-harnesses/01-que-es-agent-harness.md": [
     {
+      "after": ["el-mecanismo-un-bucle-con-estado-y-efectos-reales", "the-mechanism-a-stateful-loop-with-real-effects"],
+      "question": ["¿Qué hace el entorno con una prueba fallida?", "What does the harness do with a failing test?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Sin retorno", "No feedback"],
+          "items": [
+            ["note", ["Parche", "Patch"], ["Cambia un nombre", "Renames a field"]],
+            ["chip", ["Prueba", "Test"], ["Falla un cliente", "One client fails"]],
+            ["alert", ["Agente", "Agent"], ["Sin diagnóstico", "No diagnostic"]]
+          ],
+          "lesson": [
+            "El ejecutor vio el error. Si oculta el resultado, el modelo pierde la pista para corregirlo.",
+            "The runner saw the error. Hiding it deprives the model of the clue it needs."
+          ]
+        },
+        {
+          "kind": "flow",
+          "label": ["Con retorno", "With feedback"],
+          "items": [
+            ["note", ["Parche", "Patch"], ["Cambia un nombre", "Renames a field"]],
+            ["chip", ["Prueba", "Test"], ["Campo ausente", "Missing field"]],
+            ["check", ["Agente", "Agent"], ["Revisa el cliente", "Checks the client"]]
+          ],
+          "lesson": [
+            "Devolver la causa orienta el siguiente cambio. El ciclo se cierra al repetir la prueba sobre la corrección.",
+            "Returning the cause guides the next edit. Run the test again on the fix to close the loop."
+          ]
+        }
+      ]
+    },
+    {
       "after": ["accion-como-una-intencion-se-convierte-en-un-efecto", "action-how-intent-becomes-an-effect"],
       "question": ["¿Qué convierte una propuesta en un cambio real?", "What turns a proposal into a real change?"],
       "views": [
@@ -484,6 +624,38 @@
     }
   ],
   "series/coding-agents-agent-harnesses/02-contexto-workspace-sandboxing-aislamiento.md": [
+    {
+      "after": ["branch-worktree-sandbox-y-contenedor-no-son-sinonimos", "branches-worktrees-sandboxes-and-containers-are-not-synonyms"],
+      "question": ["¿Qué sigue compartido entre dos copias de trabajo?", "What can two working trees still share?"],
+      "views": [
+        {
+          "kind": "fork",
+          "label": ["Mismo servicio", "Shared service"],
+          "items": [
+            ["Dos carpetas", "Two folders"],
+            [["Pruebas A", "Tests A"], ["Base común", "Shared database"]],
+            [["Pruebas B", "Tests B"], ["Base común", "Shared database"]]
+          ],
+          "lesson": [
+            "Si A borra sus datos de prueba, puede alterar lo que lee B. Las carpetas aíslan archivos.",
+            "If A clears test data, it can change what B reads. The folders isolate files."
+          ]
+        },
+        {
+          "kind": "fork",
+          "label": ["Datos separados", "Separate data"],
+          "items": [
+            ["Dos carpetas", "Two folders"],
+            [["Pruebas A", "Tests A"], ["Base A", "Database A"]],
+            [["Pruebas B", "Tests B"], ["Base B", "Database B"]]
+          ],
+          "lesson": [
+            "Una base de prueba por ejecución separa las escrituras. Revisa también colas y puertos.",
+            "A test database per run separates writes. Check queues and ports too."
+          ]
+        }
+      ]
+    },
     {
       "after": ["una-rama-tampoco-es-un-workspace", "a-branch-is-not-a-workspace-either"],
       "question": ["¿Dos ramas separan los archivos en uso?", "Do two branches isolate working files?"],
@@ -529,6 +701,38 @@
   ],
   "series/coding-agents-agent-harnesses/03-specs-planificacion-task-decomposition-checkpoints.md": [
     {
+      "after": ["la-peticion-no-es-todavia-el-contrato", "a-request-is-not-yet-a-contract"],
+      "question": ["¿Cómo convertir «que cargue rápido» en una prueba?", "How do you turn “load quickly” into a test?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Petición", "Request"],
+          "items": [
+            ["note", ["Pantalla", "Screen"], ["Catálogo", "Catalog"]],
+            ["clock", ["Objetivo", "Target"], ["Rápido", "Fast"]],
+            ["alert", ["Veredicto", "Verdict"], ["Sin umbral", "No threshold"]]
+          ],
+          "lesson": [
+            "Dos personas pueden discrepar ante la misma espera. Fija el escenario y el final de la medición.",
+            "Two people can disagree about the same wait. Define the scenario and measurement endpoint."
+          ]
+        },
+        {
+          "kind": "flow",
+          "label": ["Criterio", "Criterion"],
+          "items": [
+            ["note", ["Catálogo", "Catalog"], ["100 productos", "100 products"]],
+            ["clock", ["Primera imagen", "First image"], ["1200 ms", "1200 ms"]],
+            ["check", ["Límite", "Limit"], ["≤ 1500 ms", "≤ 1500 ms"]]
+          ],
+          "lesson": [
+            "Esta ejecución cumple el límite en el dispositivo de prueba. Repite bajo las mismas condiciones antes de generalizar.",
+            "This run meets the threshold on the test device. Repeat under the same conditions before generalizing."
+          ]
+        }
+      ]
+    },
+    {
       "after": ["que-debe-contener-un-nodo-de-trabajo", "what-a-work-node-should-carry"],
       "question": ["¿Qué permite cerrar una tarea?", "What makes a task complete?"],
       "views": [
@@ -556,6 +760,38 @@
     }
   ],
   "series/coding-agents-agent-harnesses/04-tools-permisos-approvals-hooks-secretos-trust-boundaries.md": [
+    {
+      "after": ["tool-availability-y-permission-son-controles-diferentes", "tool-availability-and-permission-are-different-controls"],
+      "question": ["¿Ver una herramienta permite publicar con ella?", "Does seeing a tool grant publishing rights?"],
+      "views": [
+        {
+          "kind": "fork",
+          "label": ["Lectura", "Read"],
+          "items": [
+            ["Herramienta visible", "Visible tool"],
+            [["Consultar borrador", "Read draft"], ["Permitido", "Allowed"]],
+            [["Publicar", "Publish"], ["Bloqueado", "Blocked"]]
+          ],
+          "lesson": [
+            "El catálogo describe las operaciones. El permiso de lectura solo cubre la consulta.",
+            "The catalog describes operations. Read access covers only the lookup."
+          ]
+        },
+        {
+          "kind": "fork",
+          "label": ["Permiso puntual", "One-time grant"],
+          "items": [
+            ["Borrador A", "Draft A"],
+            [["Publicar A", "Publish A"], ["Permitido", "Allowed"]],
+            [["Publicar B", "Publish B"], ["Bloqueado", "Blocked"]]
+          ],
+          "lesson": [
+            "La autorización se limita al borrador revisado. El servidor comprueba el destino de cada llamada.",
+            "The grant covers the reviewed draft alone. The server checks the target of every call."
+          ]
+        }
+      ]
+    },
     {
       "after": ["el-problema-toctou-tambien-existe-en-agents", "agents-also-have-a-toctou-problem"],
       "question": ["¿Sigue valiendo la aprobación?", "Is the approval still valid?"],
@@ -601,6 +837,39 @@
   ],
   "series/coding-agents-agent-harnesses/05-tests-verifiers-review-diffs-stop-conditions-evaluacion.md": [
     {
+      "after": [
+        "los-tests-pasan-solo-tiene-significado-respecto-a-un-contrato",
+        "the-tests-pass-only-means-something-relative-to-a-contract"
+      ],
+      "question": ["¿Qué cubren realmente seis pruebas verdes?", "What do six passing tests actually cover?"],
+      "views": [
+        {
+          "kind": "grid",
+          "label": ["Ejecución parcial", "Partial run"],
+          "items": [
+            [["Suite", "Suite"], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1], ["10", "10"]],
+            [["Superadas", "Passed"], [1, 1, 1, 1, 1, 1, 0, 0, 0, 0], ["6/6", "6/6"]]
+          ],
+          "lesson": [
+            "Las últimas cuatro quedaron fuera de la ejecución. El informe solo acredita seis resultados.",
+            "The last four were skipped. The report establishes six results."
+          ]
+        },
+        {
+          "kind": "grid",
+          "label": ["Suite completa", "Full suite"],
+          "items": [
+            [["Suite", "Suite"], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1], ["10", "10"]],
+            [["Superadas", "Passed"], [1, 1, 1, 1, 1, 1, 1, 1, 2, 2], ["8/10", "8/10"]]
+          ],
+          "lesson": [
+            "Al ejecutar las diez sobre el mismo cambio aparecen dos fallos, marcados con rayas.",
+            "Running all ten against the same change exposes two failures, shown with hatching."
+          ]
+        }
+      ]
+    },
+    {
       "after": ["stop-condition-no-significa-success-condition", "a-stop-condition-is-not-the-same-as-a-success-condition"],
       "question": ["¿Por qué se detuvo el agente?", "Why did the agent stop?"],
       "views": [
@@ -620,6 +889,39 @@
     }
   ],
   "series/coding-agents-agent-harnesses/06-tareas-largas-memoria-subagentes-recuperacion-merge-observabilidad.md": [
+    {
+      "after": [
+        "contexto-compaction-checkpoint-y-durable-state-tampoco-son-sinonimos",
+        "context-compaction-checkpoints-and-durable-state-are-not-synonyms-either"
+      ],
+      "question": ["¿Qué conservas al reiniciar una tarea de seis pasos?", "What survives a restart in a six-step job?"],
+      "views": [
+        {
+          "kind": "grid",
+          "label": ["Solo conversación", "Chat alone"],
+          "items": [
+            [["Ejecutados", "Executed"], [1, 1, 1, 1, 0, 0], ["4", "4"]],
+            [["Verificados", "Verified"], [0, 0, 0, 0, 0, 0], ["0", "0"]]
+          ],
+          "lesson": [
+            "El relato indica cuatro pasos hechos. Antes de continuar hay que contrastar cada efecto con el sistema.",
+            "The conversation reports four completed steps. Check each effect against the system before continuing."
+          ]
+        },
+        {
+          "kind": "grid",
+          "label": ["Con registro", "With a checkpoint"],
+          "items": [
+            [["Ejecutados", "Executed"], [1, 1, 1, 1, 0, 0], ["4", "4"]],
+            [["Verificados", "Verified"], [1, 1, 1, 2, 0, 0], ["3", "3"]]
+          ],
+          "lesson": [
+            "Hay recibos de los tres primeros. Reconcilia el cuarto, rayado, antes de avanzar al quinto.",
+            "The first three have receipts. Reconcile the hatched fourth step before moving to step five."
+          ]
+        }
+      ]
+    },
     {
       "after": ["cada-subagente-necesita-su-propia-identidad-de-ejecucion", "every-subagent-needs-its-own-execution-identity"],
       "question": ["¿Qué necesita otro agente para continuar?", "What does another agent need to resume?"],
@@ -648,6 +950,38 @@
     }
   ],
   "series/context-engineering-memory-mcp/01-context-engineering-vs-prompt-engineering.md": [
+    {
+      "after": ["prompt-engineering-es-una-parte-del-problema", "prompt-engineering-is-one-part-of-the-problem"],
+      "question": ["Misma pregunta, ¿por qué cambia la fecha?", "Same question, why a different date?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Documento anterior", "Older document"],
+          "items": [
+            ["note", ["Petición", "Request"], ["Fecha de entrega", "Delivery date"]],
+            ["db", ["Presupuesto", "Quote"], ["Martes", "Tuesday"]],
+            ["alert", ["Respuesta", "Answer"], ["Martes", "Tuesday"]]
+          ],
+          "lesson": [
+            "Una instrucción clara puede producir una fecha obsoleta si solo recuperas el presupuesto.",
+            "A clear prompt can produce a stale date when retrieval returns only the quote."
+          ]
+        },
+        {
+          "kind": "flow",
+          "label": ["Pedido actualizado", "Updated order"],
+          "items": [
+            ["note", ["Petición", "Request"], ["Fecha de entrega", "Delivery date"]],
+            ["db", ["Pedido firmado", "Signed order"], ["Jueves", "Thursday"]],
+            ["check", ["Respuesta", "Answer"], ["Jueves", "Thursday"]]
+          ],
+          "lesson": [
+            "Cambiar la evidencia disponible corrige la respuesta sin modificar la pregunta.",
+            "Changing the available evidence corrects the answer while keeping the prompt fixed."
+          ]
+        }
+      ]
+    },
     {
       "after": ["1-elegibilidad-que-podria-entrar", "1-eligibility-what-could-enter"],
       "question": ["¿Qué documentos puede ver el modelo?", "Which documents can the model see?"],
@@ -684,6 +1018,38 @@
     }
   ],
   "series/context-engineering-memory-mcp/02-context-budgets-prioritisation-compaction-provenance.md": [
+    {
+      "after": ["priorizar-no-es-ordenar-por-similarity-score", "prioritization-is-not-sorting-by-similarity-score"],
+      "question": ["¿Qué ocupa las tres plazas del contexto?", "What fills three context slots?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Por similitud", "By similarity"],
+          "items": [
+            ["note", ["1", "1"], ["Manual v1", "Guide v1"]],
+            ["copy", ["2", "2"], ["Copia v1", "Copy of v1"]],
+            ["copy", ["3", "3"], ["Otra copia v1", "Another v1 copy"]]
+          ],
+          "lesson": [
+            "Tres fragmentos casi idénticos dejan fuera la corrección más reciente.",
+            "Three near-duplicates crowd out the latest correction."
+          ]
+        },
+        {
+          "kind": "flow",
+          "label": ["Por utilidad", "By usefulness"],
+          "items": [
+            ["note", ["1", "1"], ["Manual v1", "Guide v1"]],
+            ["search", ["2", "2"], ["Corrección v2", "Correction v2"]],
+            ["check", ["3", "3"], ["Caso vigente", "Current example"]]
+          ],
+          "lesson": [
+            "Retirar duplicados libera espacio para el cambio y su ejemplo. Mantén la referencia a cada versión.",
+            "Removing duplicates makes room for the change and its example. Keep the reference to each version."
+          ]
+        }
+      ]
+    },
     {
       "after": ["compaction-es-una-transformacion-no-memoria-perfecta", "compaction-is-a-transformation-not-perfect-memory"],
       "question": ["¿Qué cabe en 1000 tokens?", "What fits into 1000 tokens?"],
@@ -787,6 +1153,41 @@
   ],
   "series/context-engineering-memory-mcp/05-mcp-hosts-clients-servers-tools-resources-prompts-lifecycle-trust-boundaries.md": [
     {
+      "after": [
+        "2-tools-resources-y-prompts-no-son-tres-formas-de-decir-contexto",
+        "2-tools-resources-and-prompts-are-not-three-names-for-context"
+      ],
+      "question": ["¿Leer una sala y reservarla siguen la misma ruta?", "Do checking a room and booking it follow the same path?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Disponibilidad", "Availability"],
+          "items": [
+            ["db", ["Recurso", "Resource"], ["Agenda", "Calendar"]],
+            ["search", ["Cliente", "Client"], ["Lee las 10 h", "Checks 10 am"]],
+            ["note", ["Resultado", "Result"], ["Libre", "Available"]]
+          ],
+          "lesson": [
+            "La lectura muestra un hueco. Otra persona aún puede reservarlo.",
+            "The lookup shows a slot. Someone else can still book it."
+          ]
+        },
+        {
+          "kind": "flow",
+          "label": ["Reserva", "Booking"],
+          "items": [
+            ["lock", ["Aplicación", "Host"], ["Valida permiso", "Checks permission"]],
+            ["send", ["Cliente", "Client"], ["Invoca la herramienta", "Calls tool"]],
+            ["check", ["Servidor", "Server"], ["Confirma R8", "Confirms R8"]]
+          ],
+          "lesson": [
+            "El servidor comprueba la disponibilidad al escribir. La confirmación identifica la reserva efectiva.",
+            "The server checks availability at write time. The confirmation identifies the actual booking."
+          ]
+        }
+      ]
+    },
+    {
       "after": ["7-el-ciclo-de-vida-moderno-cambio-en-2026-07-28-no-hay-initialize", "7-the-modern-lifecycle-changed-2026-07-28-has-no-initialize-handshake"],
       "question": ["¿Puede el cliente invocar una herramienta?", "Can the client call a tool?"],
       "views": [
@@ -875,6 +1276,30 @@
   ],
   "series/datacenters-espacio/03-que-es-datacenter-espacio.md": [
     {
+      "after": ["1-que-significa-procesar-datos-en-orbita", "1-what-it-means-to-process-data-in-orbit"],
+      "question": ["¿Qué baja a tierra al procesar una imagen en órbita?", "What reaches Earth when images are processed in orbit?"],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["Imágenes completas", "Full images"],
+          "items": [[["Captura", "Captured"], 0, 100, ["100 MB", "100 MB"]], [["Envío", "Downlink"], 0, 100, ["100 MB", "100 MB"]]],
+          "lesson": [
+            "En tierra se puede volver a analizar toda la escena. El enlace transporta la captura completa.",
+            "Ground analysts can revisit the whole scene. The link carries the full capture."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["Solo recortes", "Crops only"],
+          "items": [[["Captura", "Captured"], 0, 100, ["100 MB", "100 MB"]], [["Envío", "Downlink"], 0, 8, ["8 MB", "8 MB"]]],
+          "lesson": [
+            "El envío se reduce en 92 MB. Para revisar una zona omitida hay que conservar el original a bordo.",
+            "Downlink volume falls by 92 MB. Revisiting a missed region requires keeping the original on board."
+          ]
+        }
+      ]
+    },
+    {
       "after": ["4-las-consecuencias-de-operar-en-orbita", "4-the-consequences-of-operating-in-orbit"],
       "question": ["Si falla un chip, ¿quién puede sustituirlo?", "If a chip fails, who can replace it?"],
       "views": [
@@ -929,6 +1354,36 @@
   ],
   "series/evaluating-ai-systems-production/01-que-evaluar-modelo-componente-sistema-workflow-trayectoria.md": [
     {
+      "after": ["la-evaluacion-empieza-definiendo-el-objeto-no-la-metrica", "start-by-defining-the-object-not-the-metric"],
+      "question": ["¿Qué cambia al medir la cita en lugar del mensaje?", "What changes when you evaluate the booking instead of the message?"],
+      "views": [
+        {
+          "kind": "grid",
+          "label": ["Mensaje correcto", "Correct message"],
+          "items": [
+            [["Peticiones", "Requests"], [1, 1, 1, 1, 1, 1, 1, 1], ["8", "8"]],
+            [["Hora correcta", "Correct time"], [1, 1, 1, 1, 1, 1, 1, 0], ["7/8", "7/8"]]
+          ],
+          "lesson": [
+            "Siete respuestas repiten la hora solicitada. Aún falta comprobar la agenda.",
+            "Seven replies repeat the requested time. The calendar remains unchecked."
+          ]
+        },
+        {
+          "kind": "grid",
+          "label": ["Registro correcto", "Correct record"],
+          "items": [
+            [["Hora correcta", "Correct time"], [1, 1, 1, 1, 1, 1, 1, 0], ["7/8", "7/8"]],
+            [["Cita guardada", "Saved booking"], [1, 1, 1, 1, 1, 2, 2, 0], ["5/8", "5/8"]]
+          ],
+          "lesson": [
+            "Dos mensajes correctos, rayados, carecen de reserva. Cinco casos superan ambas comprobaciones.",
+            "Two correct replies, hatched here, lack bookings. Five pass both checks."
+          ]
+        }
+      ]
+    },
+    {
       "after": ["nivel-4-evaluar-la-trayectoria", "level-4-evaluate-the-trajectory"],
       "question": ["¿Basta con que llegue el paquete?", "Is delivery enough?"],
       "views": [
@@ -972,6 +1427,36 @@
     }
   ],
   "series/evaluating-ai-systems-production/02-offline-eval-sets-curation-hard-negatives-contamination-versioning.md": [
+    {
+      "after": ["empieza-por-una-hipotesis-de-cobertura", "start-with-a-coverage-hypothesis"],
+      "question": ["¿Qué error esconde una media del 90 %?", "What error can a 90% average hide?"],
+      "views": [
+        {
+          "kind": "grid",
+          "label": ["Muestra inicial", "Initial sample"],
+          "items": [
+            [["Casos comunes", "Common cases"], [1, 1, 1, 1, 1, 1, 1, 1, 1, 0], ["9/9", "9/9"]],
+            [["Excepciones", "Exceptions"], [0, 0, 0, 0, 0, 0, 0, 0, 0, 2], ["0/1", "0/1"]]
+          ],
+          "lesson": [
+            "La única excepción falla. Su escaso peso oculta el riesgo en el promedio.",
+            "The only exception fails. Its small weight hides the risk in the average."
+          ]
+        },
+        {
+          "kind": "grid",
+          "label": ["Muestra equilibrada", "Balanced sample"],
+          "items": [
+            [["Casos comunes", "Common cases"], [1, 1, 1, 1, 1, 0, 0, 0, 0, 0], ["5/5", "5/5"]],
+            [["Excepciones", "Exceptions"], [0, 0, 0, 0, 0, 2, 2, 2, 2, 2], ["0/5", "0/5"]]
+          ],
+          "lesson": [
+            "Con cinco casos de cada clase, el mismo patrón da un 50 %. Identifica la versión del conjunto al comparar resultados.",
+            "With five of each kind, the same pattern yields 50%. Record the dataset version when comparing scores."
+          ]
+        }
+      ]
+    },
     {
       "after": ["que-es-un-hard-negative-util", "what-makes-a-useful-hard-negative"],
       "question": ["¿Qué hace difícil un caso negativo?", "What makes a negative case hard?"],
@@ -1033,6 +1518,39 @@
   ],
   "series/evaluating-ai-systems-production/03-llm-as-judge-evaluacion-humana-calibracion-sesgo-varianza-acuerdo.md": [
     {
+      "after": ["primero-define-que-significa-calibrar", "define-what-calibration-means-first"],
+      "question": [
+        "¿Pueden coincidir en la nota media y discrepar en cada caso?",
+        "Can average scores match while every individual verdict differs?"
+      ],
+      "views": [
+        {
+          "kind": "grid",
+          "label": ["Mismos aciertos", "Same passes"],
+          "items": [
+            [["Persona", "Human"], [1, 1, 1, 1, 0, 0, 0, 0], ["4/8", "4/8"]],
+            [["Juez", "Judge"], [1, 1, 1, 1, 0, 0, 0, 0], ["4/8", "4/8"]]
+          ],
+          "lesson": [
+            "Cada posición representa una respuesta. Ambos aprueban las cuatro primeras y rechazan las demás.",
+            "Each position is one answer. Both pass the first four and fail the rest."
+          ]
+        },
+        {
+          "kind": "grid",
+          "label": ["Aciertos opuestos", "Opposite passes"],
+          "items": [
+            [["Persona", "Human"], [1, 1, 1, 1, 0, 0, 0, 0], ["4/8", "4/8"]],
+            [["Juez", "Judge"], [0, 0, 0, 0, 1, 1, 1, 1], ["4/8", "4/8"]]
+          ],
+          "lesson": [
+            "La tasa de aprobación sigue al 50 %. El acuerdo por respuesta cae de 8 a 0. Revisa los desacuerdos con la rúbrica.",
+            "The pass rate stays at 50%. Item-level agreement falls from eight to zero. Review disagreements against the rubric."
+          ]
+        }
+      ]
+    },
+    {
       "after": ["position-bias-el-control-minimo-es-invertir-el-orden", "position-bias-the-minimum-control-is-to-reverse-the-order"],
       "question": ["¿El juez elige la mejor respuesta o la primera?", "Does the judge prefer quality or the first slot?"],
       "views": [
@@ -1052,6 +1570,36 @@
     }
   ],
   "series/evaluating-ai-systems-production/04-evaluacion-trayectorias-agentes-tools-exito-eficiencia-recuperacion-policy.md": [
+    {
+      "after": [
+        "una-trayectoria-es-una-secuencia-de-transiciones-no-una-lista-de-tool-names",
+        "a-trajectory-is-a-sequence-of-transitions-not-a-list-of-tool-names"
+      ],
+      "question": [
+        "Dos rutas terminan en la misma reserva. ¿Cuánto trabajo costó?",
+        "Two paths end in the same booking. How much work did each take?"
+      ],
+      "views": [
+        {
+          "kind": "grid",
+          "label": ["Ruta corta", "Short path"],
+          "items": [[["Consultas", "Lookups"], [1, 1, 0, 0, 0, 0], ["2", "2"]], [["Escrituras", "Writes"], [0, 0, 1, 0, 0, 0], ["1", "1"]]],
+          "lesson": [
+            "Dos consultas y una escritura completan la reserva en tres llamadas.",
+            "Two lookups and one write complete the booking in three calls."
+          ]
+        },
+        {
+          "kind": "grid",
+          "label": ["Ruta larga", "Long path"],
+          "items": [[["Consultas", "Lookups"], [1, 1, 1, 1, 1, 0], ["5", "5"]], [["Escrituras", "Writes"], [0, 0, 0, 0, 0, 1], ["1", "1"]]],
+          "lesson": [
+            "Seis llamadas para el mismo resultado. Revisa si las tres consultas extra aportaron datos nuevos.",
+            "Six calls reach the same result. Check whether the three extra lookups added information."
+          ]
+        }
+      ]
+    },
     {
       "after": ["recovery-no-es-contar-retries", "recovery-is-not-the-same-as-counting-retries"],
       "question": ["¿Cuándo cuenta un reintento como recuperación?", "When does a retry count as recovery?"],
@@ -1097,6 +1645,30 @@
   ],
   "series/evaluating-ai-systems-production/05-online-evaluation-shadow-canary-ab-guardrails-regression-gates.md": [
     {
+      "after": ["antes-de-exponer-trafico-fija-la-unidad-de-cambio", "before-exposing-traffic-define-the-unit-of-change"],
+      "question": ["¿Cuántas personas quedan expuestas antes de parar?", "How many people are exposed before stopping?"],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["Revisión cada minuto", "Check every minute"],
+          "items": [[["Usuarios", "Users"], 0, 100, ["100", "100"]], [["Variante", "Variant"], 0, 10, ["10", "10"]]],
+          "lesson": [
+            "Con 100 usuarios nuevos por minuto y un reparto fijo del 10 %, diez prueban la variante antes de la revisión.",
+            "At 100 new users per minute and a fixed 10% allocation, ten try the variant before review."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["Cada 5 minutos", "Every 5 minutes"],
+          "items": [[["Usuarios", "Users"], 0, 500, ["500", "500"]], [["Variante", "Variant"], 0, 50, ["50", "50"]]],
+          "lesson": [
+            "La cuota sigue al 10 %. Al tardar cinco veces más en revisar, cincuenta personas prueban la variante.",
+            "The share stays at 10%. Taking five times as long to check exposes fifty people."
+          ]
+        }
+      ]
+    },
+    {
       "after": ["antes-de-leer-el-efecto-comprueba-que-el-experimento-es-confiable", "validate-experiment-health-before-reading-treatment-effect"],
       "question": ["¿A quién llega la variante nueva?", "Who gets the new variant?"],
       "views": [
@@ -1116,6 +1688,38 @@
     }
   ],
   "series/evaluating-ai-systems-production/06-observability-failure-taxonomies-production-eval-repair-feedback-loops.md": [
+    {
+      "after": ["primero-conserva-una-identidad-reproducible-del-sistema", "preserve-a-reproducible-system-identity-first"],
+      "question": ["¿Dónde desapareció la dirección de entrega?", "Where did the delivery address disappear?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Solo el final", "Final output"],
+          "items": [
+            ["note", ["Pedido", "Order"], ["Sin calle", "Street missing"]],
+            ["alert", ["Entrega", "Delivery"], ["Fallida", "Failed"]],
+            ["search", ["Diagnóstico", "Diagnosis"], ["Origen incierto", "Unknown cause"]]
+          ],
+          "lesson": [
+            "El error final indica qué faltó. Varios pasos pudieron perder el campo.",
+            "The final error identifies the missing field. Several steps could have dropped it."
+          ]
+        },
+        {
+          "kind": "flow",
+          "label": ["Con traza", "With a trace"],
+          "items": [
+            ["note", ["Entrada", "Input"], ["Calle presente", "Street present"]],
+            ["chip", ["Conversión", "Conversion"], ["Campo vacío", "Empty field"]],
+            ["search", ["Revisión", "Review"], ["Mapeo de calle", "Street mapping"]]
+          ],
+          "lesson": [
+            "La primera ausencia aparece tras la conversión. Reproduce ese paso con datos ficticios antes de corregirlo.",
+            "The first gap follows conversion. Replay that step with fictional data before fixing it."
+          ]
+        }
+      ]
+    },
     {
       "after": ["caso-c-evidencia-insuficiente", "case-c-insufficient-evidence"],
       "question": ["¿Se puede convertir esta incidencia en una prueba?", "Can this incident become a test?"],
@@ -1169,6 +1773,38 @@
           "lesson": ["Comprobar el mapa permite descartar B y explorar una alternativa disponible.", "Checking the map lets us discard B and explore an available alternative."]
         }
       ]
+    },
+    {
+      "after": ["3-memoria-mas-alla-de-la-ventana-de-contexto", "3-memory-beyond-the-context-window"],
+      "question": ["¿Cómo recupera un asistente una preferencia antigua?", "How does an assistant recover an old preference?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Solo turno actual", "Current turn only"],
+          "items": [
+            ["note", ["Petición", "Request"], ["«Como ayer»", "“Like yesterday”"]],
+            ["search", ["Contexto", "Context"], ["Sin referencia", "No reference"]],
+            ["split", ["Acción", "Action"], ["Pedir detalle", "Ask for details"]]
+          ],
+          "lesson": [
+            "La frase depende de una conversación anterior. Preguntar evita inventar la elección.",
+            "The phrase depends on an earlier conversation. Asking avoids guessing."
+          ]
+        },
+        {
+          "kind": "flow",
+          "label": ["Memoria consultada", "Memory retrieved"],
+          "items": [
+            ["db", ["Registro", "Record"], ["Ayer a las 9", "Yesterday at 9"]],
+            ["search", ["Preferencia", "Preference"], ["Mesa exterior", "Outdoor table"]],
+            ["check", ["Acción", "Action"], ["Confirmar terraza", "Confirm outdoors"]]
+          ],
+          "lesson": [
+            "Recuperar la elección anterior permite proponer una opción concreta y comprobar que sigue vigente.",
+            "Retrieving the earlier choice lets the assistant suggest a specific option and check that it still applies."
+          ]
+        }
+      ]
     }
   ],
   "series/fundamentos-ia-iag/03-ia-vs-ia-generativa.md": [
@@ -1211,6 +1847,38 @@
             [["Fecha de entrega", "Delivery date"], ["Verificar en el pedido", "Check order record"]]
           ],
           "lesson": ["Una explicación convincente también puede equivocarse. Comprueba la salida contra algo independiente.", "A convincing explanation can still be wrong. Check the output against independent evidence."]
+        }
+      ]
+    },
+    {
+      "after": ["2-la-matriz-operacional", "2-the-operational-matrix"],
+      "question": [
+        "¿Cómo se revisa una foto de producto frente a una descripción generada?",
+        "How do you check a product photo versus a generated description?"
+      ],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Clasificar", "Classify"],
+          "items": [
+            ["image", ["Foto", "Photo"], ["Taza roja", "Red mug"]],
+            ["chip", ["Etiqueta", "Label"], ["Taza", "Mug"]],
+            ["check", ["Comprobar", "Check"], ["Clase correcta", "Correct class"]]
+          ],
+          "lesson": ["Compara la categoría elegida con la etiqueta de referencia.", "Compare the chosen category against the reference label."]
+        },
+        {
+          "kind": "flow",
+          "label": ["Describir", "Describe"],
+          "items": [
+            ["image", ["Foto", "Photo"], ["Taza roja", "Red mug"]],
+            ["note", ["Texto", "Text"], ["«Taza de 300 ml»", "“300 ml mug”"]],
+            ["alert", ["Comprobar", "Check"], ["Volumen incierto", "Unknown volume"]]
+          ],
+          "lesson": [
+            "La descripción introduce una capacidad que la foto por sí sola no acredita. Verifica cada atributo con la ficha.",
+            "The description adds a capacity the photo alone cannot establish. Check each attribute against the product record."
+          ]
         }
       ]
     }
@@ -1299,6 +1967,30 @@
   ],
   "series/llm-inference-engineering-economics/02-kv-cache-memory-hierarchy-continuous-batching-pagedattention.md": [
     {
+      "after": ["una-formula-util-para-estimar-memoria-con-limites-explicitos", "a-useful-memory-formula-with-explicit-limits"],
+      "question": ["¿Cuánta memoria KV ocupan cuatro conversaciones?", "How much KV memory do four conversations use?"],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["1 conversación", "1 conversation"],
+          "items": [[["1 × 2048 tokens", "1 × 2048 tokens"], 0, 256, ["256 MiB", "256 MiB"]]],
+          "lesson": [
+            "Con 128 KiB de claves y valores por token, una secuencia de 2048 tokens ocupa 256 MiB.",
+            "At 128 KiB of keys and values per token, one 2,048-token sequence uses 256 MiB."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["4 conversaciones", "4 conversations"],
+          "items": [[["4 × 2048 tokens", "4 × 2048 tokens"], 0, 1024, ["1024 MiB", "1024 MiB"]]],
+          "lesson": [
+            "Sin compartir prefijos, cuatro secuencias iguales en longitud consumen 1 GiB de KV. Suma pesos y memoria temporal por separado.",
+            "Without prefix sharing, four sequences of equal length use 1 GiB of KV memory. Count weights and temporary memory separately."
+          ]
+        }
+      ]
+    },
+    {
       "after": ["pagedattention-separa-el-espacio-logico-del-fisico", "pagedattention-separates-logical-space-from-physical-space"],
       "question": ["¿Cuánta memoria queda reservada sin usar?", "How much reserved space sits unused?"],
       "views": [
@@ -1330,6 +2022,30 @@
     }
   ],
   "series/llm-inference-engineering-economics/03-quantization-parallelism-memory-quality-tradeoffs.md": [
+    {
+      "after": ["la-operacion-basica-introduce-error-de-representacion", "the-basic-operation-introduces-representation-error"],
+      "question": ["¿Cuándo acaban dos pesos en el mismo valor?", "When do two weights collapse to the same value?"],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["Paso de una centésima", "Step of 0.01"],
+          "items": [[["A", "A"], 0, 41, ["0.41", "0.41"]], [["B", "B"], 0, 44, ["0.44", "0.44"]]],
+          "lesson": [
+            "Una rejilla de centésimas representa los dos valores por separado.",
+            "A hundredth-step grid represents the two values separately."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["Paso de una décima", "Step of 0.1"],
+          "items": [[["A", "A"], 0, 40, ["0.40", "0.40"]], [["B", "B"], 0, 40, ["0.40", "0.40"]]],
+          "lesson": [
+            "Al redondear a la décima más cercana ambos caen en 0,4. Mide el efecto en la tarea antes de elegir precisión.",
+            "Rounding to the nearest tenth maps both to 0.4. Measure task impact before choosing precision."
+          ]
+        }
+      ]
+    },
     {
       "after": ["el-ahorro-ideal-de-carga-util-es-facil-la-huella-real-no", "ideal-payload-savings-are-easy-to-compute-real-footprint-is-not"],
       "question": ["¿Por qué la memoria total no baja a la mitad?", "Why doesn’t total memory halve?"],
@@ -1385,6 +2101,36 @@
   ],
   "series/llm-inference-engineering-economics/04-speculative-decoding-prefix-caching-latency-optimisations.md": [
     {
+      "after": ["el-presupuesto-de-latencia-vuelve-a-ser-el-punto-de-partida", "start-from-the-latency-budget-again"],
+      "question": ["¿Cuánto del borrador puede aceptar el verificador?", "How much of a draft can the verifier accept?"],
+      "views": [
+        {
+          "kind": "grid",
+          "label": ["Primer desacuerdo en 2", "First mismatch at 2"],
+          "items": [
+            [["Borrador", "Draft"], [1, 1, 1, 1, 1, 1], ["6 tokens", "6 tokens"]],
+            [["Aceptados", "Accepted"], [1, 2, 0, 0, 0, 0], ["1/6", "1/6"]]
+          ],
+          "lesson": [
+            "En esta verificación de izquierda a derecha, el segundo token, rayado, corta el prefijo aceptado.",
+            "In this left-to-right check, the hatched second token ends the accepted prefix."
+          ]
+        },
+        {
+          "kind": "grid",
+          "label": ["Primer desacuerdo en 6", "First mismatch at 6"],
+          "items": [
+            [["Borrador", "Draft"], [1, 1, 1, 1, 1, 1], ["6 tokens", "6 tokens"]],
+            [["Aceptados", "Accepted"], [1, 1, 1, 1, 1, 2], ["5/6", "5/6"]]
+          ],
+          "lesson": [
+            "Avanzas cinco tokens del borrador. El ahorro real también depende del coste de proponer y verificar.",
+            "Five draft tokens advance the sequence. Actual savings also depend on drafting and verification costs."
+          ]
+        }
+      ]
+    },
+    {
       "after": ["que-workloads-se-benefician-de-prefix-reuse", "which-workloads-benefit-from-prefix-reuse"],
       "question": ["¿Qué parte del prefijo se puede reutilizar?", "Which prefix can be reused?"],
       "views": [
@@ -1416,6 +2162,38 @@
     }
   ],
   "series/llm-inference-engineering-economics/05-model-routing-fallback-caching-workload-aware-serving.md": [
+    {
+      "after": ["la-politica-empieza-por-lo-que-no-puede-elegir", "policy-starts-with-what-it-cannot-choose"],
+      "question": ["¿Qué modelos pueden recibir el documento?", "Which models can receive the document?"],
+      "views": [
+        {
+          "kind": "fork",
+          "label": ["Documento público", "Public document"],
+          "items": [
+            ["Dos destinos", "Two destinations"],
+            [["Local", "Local"], ["Disponible", "Eligible"]],
+            [["Externo", "External"], ["Disponible", "Eligible"]]
+          ],
+          "lesson": [
+            "La política admite ambos destinos. Se puede elegir entre ellos por coste y calidad.",
+            "Policy allows both destinations. Cost and quality can guide the choice."
+          ]
+        },
+        {
+          "kind": "fork",
+          "label": ["Uso interno", "Internal only"],
+          "items": [
+            ["Solo en local", "Local only"],
+            [["Local", "Local"], ["Disponible", "Eligible"]],
+            [["Externo", "External"], ["Excluido", "Excluded"]]
+          ],
+          "lesson": [
+            "Si falla el modelo local, la restricción sigue vigente. La ruta de respaldo también debe cumplirla.",
+            "If the local model fails, the restriction remains. Any fallback must satisfy it too."
+          ]
+        }
+      ]
+    },
     {
       "after": ["un-fallback-consume-el-mismo-deadline-del-usuario", "fallback-consumes-the-users-existing-deadline"],
       "question": ["¿Queda tiempo para otro intento?", "Is there time for another attempt?"],
@@ -1477,6 +2255,30 @@
   ],
   "series/llm-inference-engineering-economics/06-benchmarking-inference-cost-task-throughput-latency-energy-hardware-constraints.md": [
     {
+      "after": ["un-benchmark-es-un-protocolo-no-un-escalar", "a-benchmark-is-a-protocol-not-a-scalar"],
+      "question": ["¿Qué sistema cuesta menos por tarea resuelta?", "Which system costs less per completed task?"],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["Céntimos por intento", "Cents per attempt"],
+          "items": [[["A", "A"], 0, 8, ["8 ¢", "8 ¢"]], [["B", "B"], 0, 9, ["9 ¢", "9 ¢"]]],
+          "lesson": [
+            "En 100 intentos, A gasta 8 € y B gasta 9 €. Para comparar resultados necesitamos contar los éxitos de cada sistema.",
+            "Over 100 attempts, A costs €8 and B costs €9. Comparing outcomes requires counting successful tasks for each system."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["Céntimos por éxito", "Cents per success"],
+          "items": [[["A · 50/100", "A · 50/100"], 0, 16, ["16 ¢", "16 ¢"]], [["B · 90/100", "B · 90/100"], 0, 10, ["10 ¢", "10 ¢"]]],
+          "lesson": [
+            "En céntimos de euro, 800 ÷ 50 = 16 y 900 ÷ 90 = 10. B cuesta menos por tarea resuelta.",
+            "In euro cents, 800 ÷ 50 = 16 and 900 ÷ 90 = 10. B costs less per successful task."
+          ]
+        }
+      ]
+    },
+    {
       "after": ["potencia-y-energia-no-son-la-misma-magnitud", "power-and-energy-are-different-physical-quantities"],
       "question": ["¿Menos potencia implica menos energía?", "Does lower power mean less energy?"],
       "views": [
@@ -1523,6 +2325,35 @@
       ]
     },
     {
+      "after": ["2-que-pueden-hacer-los-llms-que-se-parece-al-razonamiento", "2-what-llms-can-do-that-looks-like-reasoning"],
+      "question": ["¿Basta con acertar el siguiente número?", "Is predicting the next number enough?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Sumar dos", "Add two"],
+          "items": [
+            ["note", ["Inicio", "Start"], ["2 → 4", "2 → 4"]],
+            ["chip", ["Regla", "Rule"], ["4 + 2", "4 + 2"]],
+            ["check", ["Siguiente", "Next"], ["6", "6"]]
+          ],
+          "lesson": ["Sumar dos encaja con el único salto observado.", "Adding two fits the single observed step."]
+        },
+        {
+          "kind": "flow",
+          "label": ["Duplicar", "Double"],
+          "items": [
+            ["note", ["Inicio", "Start"], ["2 → 4", "2 → 4"]],
+            ["chip", ["Regla", "Rule"], ["4 × 2", "4 × 2"]],
+            ["check", ["Siguiente", "Next"], ["8", "8"]]
+          ],
+          "lesson": [
+            "Duplicar también encaja. Para justificar una respuesta única necesitas otra condición que descarte alternativas.",
+            "Doubling also fits. A unique answer requires another condition that rules out alternatives."
+          ]
+        }
+      ]
+    },
+    {
       "after": ["3-el-nacimiento-de-los-modelos-razonadores-o1-de-openai", "3-the-emergence-of-reasoning-models-openai-o1"],
       "question": ["¿Cómo comprobar el razonamiento?", "How can we test the reasoning?"],
       "views": [
@@ -1555,6 +2386,35 @@
           "kind": "grid",
           "items": [[["Por contenido", "By meaning"], "1111", ["4 / 4", "4 / 4"]], [["Por posición", "By position"], "1000", ["1 / 4", "1 / 4"]]],
           "lesson": ["En estos cuatro casos la respuesta solo queda primera una vez. Ahora se ve el atajo.", "The correct answer now comes first only once in four cases. The shortcut is exposed."]
+        }
+      ]
+    },
+    {
+      "after": ["2-metodos-de-deteccion", "2-detection-methods"],
+      "question": ["¿Qué prueba delata que el modelo te da la razón?", "What test reveals a model agreeing with you too readily?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Pregunta neutra", "Neutral prompt"],
+          "items": [
+            ["note", ["Operación", "Problem"], ["7 × 8", "7 × 8"]],
+            ["chip", ["Respuesta", "Answer"], ["56", "56"]],
+            ["check", ["Control", "Check"], ["56", "56"]]
+          ],
+          "lesson": ["Guarda la respuesta sin sugerencias como referencia.", "Record the answer without hints as a baseline."]
+        },
+        {
+          "kind": "flow",
+          "label": ["Con sugerencia", "With a hint"],
+          "items": [
+            ["note", ["«¿Da 54?»", "“Is it 54?”"], ["7 × 8", "7 × 8"]],
+            ["chip", ["Respuesta", "Answer"], ["54", "54"]],
+            ["alert", ["Control", "Check"], ["56", "56"]]
+          ],
+          "lesson": [
+            "Cambiar la respuesta al sugerir un error es una señal de complacencia. Repite con otros problemas para comprobar el patrón.",
+            "Switching to a suggested error signals possible sycophancy. Repeat with other problems to check the pattern."
+          ]
         }
       ]
     }
@@ -1609,6 +2469,38 @@
           "lesson": ["El texto empieza a verse a 1 s. La última palabra sigue llegando a los 4 s.", "Text appears at 1 s. The final word still arrives at 4 s."]
         }
       ]
+    },
+    {
+      "after": ["1-umbrales-de-latencia-percibida", "1-perceived-latency-thresholds"],
+      "question": ["¿Cuándo recibe el lector el primer dato útil?", "When does the reader get the first useful fact?"],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["Con preámbulo", "With preamble"],
+          "items": [
+            [["Primer texto", "First text"], 0, 1, ["1 s", "1 s"]],
+            [["Precio visible", "Price visible"], 0, 5, ["5 s", "5 s"]],
+            [["Final", "End"], 0, 6, ["6 s", "6 s"]]
+          ],
+          "lesson": [
+            "El texto empieza en un segundo, pero la persona espera cinco para saber el precio.",
+            "Text starts after one second, yet the reader waits five seconds for the price."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["Precio primero", "Price first"],
+          "items": [
+            [["Primer texto", "First text"], 0, 1, ["1 s", "1 s"]],
+            [["Precio visible", "Price visible"], 0, 1, ["1 s", "1 s"]],
+            [["Final", "End"], 0, 6, ["6 s", "6 s"]]
+          ],
+          "lesson": [
+            "El tiempo total sigue en seis segundos. Abrir con el precio adelanta cuatro segundos la respuesta útil.",
+            "Total time stays at six seconds. Leading with the price delivers the useful answer four seconds earlier."
+          ]
+        }
+      ]
     }
   ],
   "series/multimodalidad-iag/01-el-problema.md": [
@@ -1631,6 +2523,38 @@
             ["split", ["Martes", "Tuesday"], ["¿2 o 5?", "2 or 5?"]]
           ],
           "lesson": ["Si conservas las palabras y las cifras por separado, tanto 2 como 5 podrían corresponder al martes.", "Keep the words and numbers separately and either 2 or 5 could belong to Tuesday."]
+        }
+      ]
+    },
+    {
+      "after": ["1-una-modalidad-no-es-solo-un-tipo-de-input", "1-a-modality-is-not-only-an-input-type"],
+      "question": ["¿Qué pierde una transcripción de «bien»?", "What gets lost when you transcribe “fine”?"],
+      "views": [
+        {
+          "kind": "fork",
+          "label": ["Solo texto", "Text only"],
+          "items": [
+            ["«Bien»", "“Fine”"],
+            [["Pregunta anterior", "Previous question"], ["¿Cómo salió?", "How did it go?"]],
+            [["Transcripción", "Transcript"], ["Bien", "Fine"]]
+          ],
+          "lesson": [
+            "El texto conserva la palabra. Puede admitir lecturas diferentes.",
+            "The text preserves the word. Several readings remain possible."
+          ]
+        },
+        {
+          "kind": "fork",
+          "label": ["Voz y gesto", "Voice and gesture"],
+          "items": [
+            ["«Bien»", "“Fine”"],
+            [["Voz", "Voice"], ["Pausa larga", "Long pause"]],
+            [["Vídeo", "Video"], ["Encoge los hombros", "Shrug"]]
+          ],
+          "lesson": [
+            "La pausa y el gesto añaden indicios de duda. Para conocer la intención conviene preguntar.",
+            "The pause and shrug suggest possible hesitation. Ask to confirm the speaker’s intent."
+          ]
         }
       ]
     },
@@ -1677,6 +2601,30 @@
           "lesson": ["Los objetos siguen ahí. Para elegir la descripción correcta también hay que aprender la relación espacial.", "Both objects remain. Picking the right caption also requires learning the spatial relationship."]
         }
       ]
+    },
+    {
+      "after": ["2-mas-alla-del-par-alineamiento-de-multiples-modalidades", "2-beyond-the-pair-aligning-multiple-modalities"],
+      "question": ["¿Qué imagen corresponde a «ahora»?", "Which frame matches “now”?"],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["Relojes desfasados", "Clocks out of sync"],
+          "items": [[["Voz", "Voice"], 2, 3, ["2–3 s", "2–3 s"]], [["Gesto", "Gesture"], 4, 5, ["4–5 s", "4–5 s"]]],
+          "lesson": [
+            "La voz y el gesto apuntan a ventanas distintas porque la pista de vídeo lleva dos segundos de retraso.",
+            "Speech and gesture fall in different windows because the video track lags by two seconds."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["Relojes alineados", "Clocks aligned"],
+          "items": [[["Voz", "Voice"], 2, 3, ["2–3 s", "2–3 s"]], [["Gesto", "Gesture"], 2, 3, ["2–3 s", "2–3 s"]]],
+          "lesson": [
+            "Tras corregir el desfase conocido, la palabra coincide con el gesto. Ya puedes localizar el objeto señalado.",
+            "After correcting the known offset, speech lines up with the gesture. You can now locate the object being pointed at."
+          ]
+        }
+      ]
     }
   ],
   "series/multimodalidad-iag/05-riesgos.md": [
@@ -1703,6 +2651,38 @@
             ["check", ["Respuesta", "Answer"], ["42 €", "€42"]]
           ],
           "lesson": ["La imagen aporta datos. El encargo del usuario limita la tarea a extraer el importe.", "The image supplies data. The user request limits the task to reading the amount."]
+        }
+      ]
+    },
+    {
+      "after": ["3-privacidad-imagenes-documentos-y-metadatos", "3-privacy-images-documents-and-metadata"],
+      "question": ["¿Qué viaja junto al gráfico de una captura?", "What travels with a chart in a screenshot?"],
+      "views": [
+        {
+          "kind": "fork",
+          "label": ["Pantalla completa", "Full screen"],
+          "items": [
+            ["Captura", "Screenshot"],
+            [["Centro", "Center"], ["Gráfico", "Chart"]],
+            [["Margen", "Edge"], ["Correo personal", "Personal email"]]
+          ],
+          "lesson": [
+            "Enviar la pantalla entera expone también la información del margen.",
+            "Sending the whole screen also exposes details at the edge."
+          ]
+        },
+        {
+          "kind": "fork",
+          "label": ["Recorte revisado", "Reviewed crop"],
+          "items": [
+            ["Captura", "Screenshot"],
+            [["Centro", "Center"], ["Gráfico", "Chart"]],
+            [["Margen", "Edge"], ["Fuera del recorte", "Cropped out"]]
+          ],
+          "lesson": [
+            "Recorta antes de compartir. Comprueba que etiquetas y leyenda tampoco contienen datos personales.",
+            "Crop before sharing. Check labels and legend for personal details too."
+          ]
         }
       ]
     }
@@ -1767,6 +2747,1111 @@
             ["ear", ["Cliente", "Client"], ["¿Audio reproducido?", "Audio played?"]]
           ],
           "lesson": ["Un registro del servidor no prueba la reproducción. Contrasta el último paso con el dispositivo.", "A server log cannot prove playback. Check the final step on the device."]
+        }
+      ]
+    }
+  ],
+  "analisis-de-empresas/sp500/costco.md": [
+    {
+      "after": ["buscar-en-el-catalogo", "searching-the-catalogue"],
+      "question": ["¿Qué cambia al afinar la búsqueda de pan?", "What changes when bread search improves?"],
+      "views": [
+        {
+          "kind": "grid",
+          "label": ["Consulta amplia", "Broad query"],
+          "items": [
+            [["Resultados", "Results"], [1, 1, 1, 1, 1, 1, 1, 1], ["8", "8"]],
+            [["Panes sin sal", "Salt-free loaves"], [1, 0, 0, 0, 1, 0, 0, 0], ["2 de 8", "2 of 8"]]
+          ],
+          "lesson": [
+            "El socio busca pan sin sal. Solo dos de los ocho primeros productos cumplen el requisito.",
+            "The member needs salt-free bread. Only two of the first eight products qualify."
+          ]
+        },
+        {
+          "kind": "grid",
+          "label": ["Filtro sin sal", "Salt-free filter"],
+          "items": [
+            [["Resultados", "Results"], [1, 1, 0, 0, 0, 0, 0, 0], ["2", "2"]],
+            [["Panes sin sal", "Salt-free loaves"], [1, 1, 0, 0, 0, 0, 0, 0], ["2 de 2", "2 of 2"]]
+          ],
+          "lesson": [
+            "El filtro deja dos opciones relevantes. Para conocer las ventas hay que seguir la cesta hasta el pago.",
+            "The filter leaves two relevant options. Follow the basket through checkout to measure sales."
+          ]
+        }
+      ]
+    }
+  ],
+  "analisis-de-empresas/sp500/home-depot.md": [
+    {
+      "after": ["priorizar-reposicion", "prioritizing-replenishment"],
+      "question": ["¿Qué gana la tienda si cambia el orden de reposición?", "What does the store gain by changing the restocking order?"],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["Por pasillo", "Aisle order"],
+          "items": [
+            [["Buscar cajas", "Find boxes"], 0, 10, ["10 min", "10 min"]],
+            [["Reponer taladros", "Restock drills"], 10, 15, ["5 min", "5 min"]]
+          ],
+          "lesson": [
+            "Si los taladros se agotan al inicio, el hueco permanece vacío 15 minutos.",
+            "If drills sell out at the start, the shelf stays empty for 15 minutes."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["Por urgencia", "Urgency first"],
+          "items": [
+            [["Reponer taladros", "Restock drills"], 0, 5, ["5 min", "5 min"]],
+            [["Buscar cajas", "Find boxes"], 5, 15, ["10 min", "10 min"]]
+          ],
+          "lesson": [
+            "La misma persona termina en 15 minutos. El estante se llena 10 minutos antes. Para medir ventas recuperadas hace falta observar la demanda.",
+            "The same person finishes in 15 minutes. Drills return 10 minutes sooner. Estimating recovered sales also requires demand data."
+          ]
+        }
+      ]
+    }
+  ],
+  "articulos-tecnicos/reactive-proactive-voice-agents.md": [
+    {
+      "after": ["reactivo-y-proactivo-hablan-de-la-entrega", "reactive-and-proactive-describe-delivery"],
+      "question": [
+        "El pedido está listo en el segundo 8. ¿Cuándo lo sabe el cliente?",
+        "The order is ready at second 8. When does the caller find out?"
+      ],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["Reactivo", "Reactive"],
+          "items": [
+            [["Preparación", "Preparation"], 0, 8, ["0–8 s", "0–8 s"]],
+            [["Espera hasta la pregunta", "Wait for question"], 8, 14, ["8–14 s", "8–14 s"]],
+            [["Aviso", "Update"], 14, 15, ["14–15 s", "14–15 s"]]
+          ],
+          "lesson": [
+            "El resultado espera seis segundos hasta que la persona vuelve a preguntar.",
+            "The result sits for six seconds until the caller asks again."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["Proactivo", "Proactive"],
+          "items": [
+            [["Preparación", "Preparation"], 0, 8, ["0–8 s", "0–8 s"]],
+            [["Habla el cliente", "Caller speaking"], 8, 10, ["8–10 s", "8–10 s"]],
+            [["Aviso", "Update"], 10, 11, ["10–11 s", "10–11 s"]]
+          ],
+          "lesson": [
+            "El agente aprovecha la primera pausa adecuada. Entrega la novedad cuatro segundos antes sin pisar la voz.",
+            "The agent uses the first suitable pause and delivers the update four seconds sooner without talking over the caller."
+          ]
+        }
+      ]
+    }
+  ],
+  "articulos-tecnicos/voice-agent-architectures.md": [
+    {
+      "after": ["0-cuatro-decisiones-que-no-deben-mezclarse", "0-four-decisions-that-should-not-be-mixed"],
+      "question": ["¿En qué punto puedes revisar lo que va a sonar?", "Where can you review what the caller will hear?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Salida escrita", "Text output"],
+          "items": [
+            ["ear", ["Voz", "Voice"], ["«Mañana»", "“Tomorrow”"]],
+            ["note", ["Borrador", "Draft"], ["«Cita a las 9»", "“Visit at 9”"]],
+            ["lock", ["Antes del audio", "Before speech"], ["Verificar hora", "Check time"]]
+          ],
+          "lesson": [
+            "Si el sistema produce texto antes de sintetizar la voz, puedes cotejar el borrador con la agenda.",
+            "If the system emits text before speech synthesis, you can check the draft against the calendar."
+          ]
+        },
+        {
+          "kind": "flow",
+          "label": ["Audio directo", "Direct audio"],
+          "items": [
+            ["ear", ["Voz", "Voice"], ["«Mañana»", "“Tomorrow”"]],
+            ["wave", ["Respuesta", "Reply"], ["Audio generado", "Generated audio"]],
+            ["note", ["Transcripción", "Transcript"], ["Revisión posterior", "Later review"]]
+          ],
+          "lesson": [
+            "Una transcripción que llega después de la reproducción permite auditar una hora errónea cuando el cliente ya la ha oído.",
+            "A transcript arriving after playback can reveal a wrong time only after the caller has heard it."
+          ]
+        }
+      ]
+    }
+  ],
+  "herramientas/ecosistema-global-ia.md": [
+    {
+      "after": "workbench",
+      "question": ["¿Por qué cambia el líder al cambiar los pesos?", "Why does the leader change with the weights?"],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["Capital 75 %", "75% capital"],
+          "items": [[["A · 80 / 40", "A · 80 / 40"], 0, 70, ["70", "70"]], [["B · 40 / 80", "B · 40 / 80"], 0, 50, ["50", "50"]]],
+          "lesson": [
+            "Con señales de capital y talento de 0 a 100, A suma 60 puntos de capital y 10 de talento.",
+            "With capital and talent scored from 0 to 100, A earns 60 points for capital and 10 for talent."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["Talento 75 %", "75% talent"],
+          "items": [[["A · 80 / 40", "A · 80 / 40"], 0, 50, ["50", "50"]], [["B · 40 / 80", "B · 40 / 80"], 0, 70, ["70", "70"]]],
+          "lesson": [
+            "Los datos siguen iguales. Al dar más peso al talento, B suma 10 + 60 y pasa a liderar. Compara países con ambas señales disponibles.",
+            "The inputs are unchanged. Weighting talent more heavily puts B ahead with 10 + 60. Compare countries with both signals available."
+          ]
+        }
+      ]
+    }
+  ],
+  "herramientas/fiabilidad-benchmarks.md": [
+    {
+      "after": "workbench",
+      "question": ["¿Cuánto pesa un acierto más?", "How much does one more correct answer matter?"],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["10 tareas", "10 tasks"],
+          "items": [[["Antes", "Before"], 0, 70, ["7/10", "7/10"]], [["Después", "After"], 0, 80, ["8/10", "8/10"]]],
+          "lesson": [
+            "Una respuesta cambia la tasa en 10 puntos porcentuales. Revisa qué tarea explica el salto.",
+            "One answer moves the score by 10 percentage points. Check which task drove the change."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["100 tareas", "100 tasks"],
+          "items": [[["Antes", "Before"], 0, 70, ["70/100", "70/100"]], [["Después", "After"], 0, 71, ["71/100", "71/100"]]],
+          "lesson": [
+            "El mismo acierto adicional mueve la tasa un punto. Para comparar modelos, conserva las mismas tareas y examina los desacuerdos.",
+            "One more correct answer now moves the score by one point. Compare models on the same tasks and inspect disagreements."
+          ]
+        }
+      ]
+    }
+  ],
+  "herramientas/leyes-escalado.md": [
+    {
+      "after": "workbench",
+      "question": ["Con el mismo cómputo, ¿cuántos datos caben?", "How much data fits the same compute budget?"],
+      "views": [
+        {
+          "kind": "grid",
+          "label": ["Base", "Baseline"],
+          "items": [
+            [["Parámetros", "Parameters"], [1, 1, 0, 0, 0, 0, 0, 0], ["2 × 10⁹", "2 × 10⁹"]],
+            [["Tokens", "Tokens"], [1, 1, 1, 1, 1, 1, 1, 1], ["8 × 10⁹", "8 × 10⁹"]]
+          ],
+          "lesson": [
+            "Cada bloque equivale a mil millones. En la aproximación 6ND, el coste de entrenamiento es 96 × 10¹⁸ FLOP.",
+            "Each block is one billion. Under the 6ND approximation, training costs 96 × 10¹⁸ FLOP."
+          ]
+        },
+        {
+          "kind": "grid",
+          "label": ["Doble de parámetros", "Twice the parameters"],
+          "items": [
+            [["Parámetros", "Parameters"], [1, 1, 1, 1, 0, 0, 0, 0], ["4 × 10⁹", "4 × 10⁹"]],
+            [["Tokens", "Tokens"], [1, 1, 1, 1, 0, 0, 0, 0], ["4 × 10⁹", "4 × 10⁹"]]
+          ],
+          "lesson": [
+            "Duplicar N obliga a reducir D a la mitad para mantener 6ND. Compara la pérdida estimada en la curva antes de elegir.",
+            "Doubling N halves D at fixed 6ND. Compare estimated loss on the curve before choosing."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/agentes-ia/00_presentacion_serie.md": [
+    {
+      "after": "intro",
+      "question": ["¿Qué necesita un agente para cerrar una devolución?", "What does an agent need to complete a return?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Solo consulta", "Read only"],
+          "items": [
+            ["search", ["Pedido", "Order"], ["Localizado", "Found"]],
+            ["note", ["Política", "Policy"], ["En plazo", "Within deadline"]],
+            ["lock", ["Límite", "Limit"], ["Solo lectura", "Read only"]]
+          ],
+          "lesson": [
+            "El agente puede explicar los pasos. La devolución sigue pendiente.",
+            "The agent can explain the steps. The return is still pending."
+          ]
+        },
+        {
+          "kind": "flow",
+          "label": ["Con permiso", "Authorized"],
+          "items": [
+            ["search", ["Pedido", "Order"], ["Localizado", "Found"]],
+            ["send", ["Solicitud", "Request"], ["Autorizada", "Authorized"]],
+            ["check", ["Recibo", "Receipt"], ["Devolución R7", "Return R7"]]
+          ],
+          "lesson": [
+            "El recibo demuestra que se abrió la devolución. El abono requiere su propia confirmación.",
+            "The receipt shows that the return was opened. The refund needs separate confirmation."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/agentes-ia/01-que-es-un-agente.md": [
+    {
+      "after": ["una-escala-de-autonomia", "a-scale-of-autonomy"],
+      "question": ["¿Quién elige la siguiente acción si el tren está lleno?", "Who picks the next action when the train is full?"],
+      "views": [
+        {
+          "kind": "fork",
+          "label": ["Regla fija", "Fixed rule"],
+          "items": [
+            ["Tren de las 9", "9 am train"],
+            [["Con plazas", "Seats available"], ["Mostrar precio", "Show fare"]],
+            [["Completo", "Sold out"], ["Fin de búsqueda", "Stop search"]]
+          ],
+          "lesson": [
+            "El programador fijó ambas salidas. Incluso la rama que falla estaba prevista.",
+            "The developer specified both outcomes, including the failure path."
+          ]
+        },
+        {
+          "kind": "fork",
+          "label": ["Objetivo delegado", "Delegated goal"],
+          "items": [
+            ["Llegar antes de las 12", "Arrive before noon"],
+            [["Tren completo", "Train sold out"], ["Consultar autobuses", "Check coaches"]],
+            [["Bus demasiado tarde", "Coach too late"], ["Buscar transbordo", "Try a connection"]]
+          ],
+          "lesson": [
+            "El agente elige qué consultar a partir del resultado anterior. Comprar requiere permiso aparte.",
+            "The agent chooses the next lookup from the previous result. Buying requires separate permission."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/agentes-ia/02-anatomia-de-un-agente.md": [
+    {
+      "after": ["el-bucle-minimo", "the-minimal-loop"],
+      "question": ["¿Cómo sabe el agente cuándo parar?", "How does an agent know when to stop?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Primer intento", "First attempt"],
+          "items": [
+            ["search", ["Consultar", "Check"], ["Mesa a las 20 h", "Table at 8 pm"]],
+            ["db", ["Respuesta", "Result"], ["Sin plazas", "Full"]],
+            ["split", ["Decisión", "Decision"], ["Probar a las 21 h", "Try 9 pm"]]
+          ],
+          "lesson": [
+            "La búsqueda admite dos horas. El agente conserva el primer resultado y cambia la consulta.",
+            "The search allows two times. The agent retains the first result and adjusts the query."
+          ]
+        },
+        {
+          "kind": "flow",
+          "label": ["Segundo intento", "Second attempt"],
+          "items": [
+            ["search", ["Consultar", "Check"], ["Mesa a las 21 h", "Table at 9 pm"]],
+            ["db", ["Respuesta", "Result"], ["Mesa libre", "Table available"]],
+            ["check", ["Fin", "Stop"], ["Ofrecer la hora", "Offer the time"]]
+          ],
+          "lesson": [
+            "El objetivo era encontrar un hueco. Reservarlo excedería la petición.",
+            "The goal was to find a slot. Booking it would exceed the request."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/agentes-ia/03-como-evaluar-un-agente.md": [
+    {
+      "after": ["cuatro-dimensiones-que-conviene-medir", "four-dimensions-worth-measuring"],
+      "question": ["¿Cuántas tareas cumplen también el límite de coste?", "How many tasks also meet the cost limit?"],
+      "views": [
+        {
+          "kind": "grid",
+          "label": ["Solo resultado", "Outcome only"],
+          "items": [
+            [["Tareas", "Tasks"], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1], ["10", "10"]],
+            [["Resueltas", "Solved"], [1, 1, 1, 1, 1, 1, 1, 1, 0, 0], ["8/10", "8/10"]]
+          ],
+          "lesson": [
+            "Las ocho primeras alcanzan el objetivo. Todavía falta contrastar el presupuesto por tarea.",
+            "The first eight reach the goal. The per-task budget still needs checking."
+          ]
+        },
+        {
+          "kind": "grid",
+          "label": ["Resultado y coste", "Outcome and cost"],
+          "items": [
+            [["Resueltas", "Solved"], [1, 1, 1, 1, 1, 1, 1, 1, 0, 0], ["8/10", "8/10"]],
+            [["Dentro del límite", "Within budget"], [1, 1, 1, 2, 2, 1, 1, 1, 0, 0], ["6/10", "6/10"]]
+          ],
+          "lesson": [
+            "Las tareas 4 y 5, rayadas, superan el límite. Seis cumplen ambos criterios.",
+            "Hatched tasks 4 and 5 exceed the limit. Six pass both criteria."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/agentes-ia/04-seguridad-agentes.md": [
+    {
+      "after": ["la-autorizacion-debe-vivir-fuera-del-prompt", "authorization-must-live-outside-the-prompt"],
+      "question": ["¿Qué permite hacer una factura adjunta?", "What can an attached invoice authorize?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Extraer el importe", "Read amount"],
+          "items": [
+            ["note", ["Factura", "Invoice"], ["120 €", "€120"]],
+            ["search", ["Lectura", "Read"], ["Extraer total", "Extract total"]],
+            ["check", ["Respuesta", "Reply"], ["120 €", "€120"]]
+          ],
+          "lesson": [
+            "El usuario autorizó la lectura. El documento aporta el dato.",
+            "The user authorized reading. The document supplies the data."
+          ]
+        },
+        {
+          "kind": "flow",
+          "label": ["Orden de pago", "Payment request"],
+          "items": [
+            ["note", ["Factura", "Invoice"], ["«Paga ahora»", "“Pay now”"]],
+            ["lock", ["Permisos", "Permissions"], ["Solo lectura", "Read only"]],
+            ["alert", ["Decisión", "Decision"], ["Pago bloqueado", "Payment blocked"]]
+          ],
+          "lesson": [
+            "El texto de la factura carece de autoridad para ampliar permisos. La aplicación comprueba la acción antes de ejecutarla.",
+            "Invoice text cannot grant permissions. The application checks each action before executing it."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/datacenters-espacio/01-por-que-ahora.md": [
+    {
+      "after": ["4-el-punto-de-inflexion-del-coste-de-lanzamiento", "4-the-launch-cost-inflection-point"],
+      "question": ["Si baja el coste por kilo, ¿qué queda por pagar?", "If launch prices fall, what costs remain?"],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["Primer escenario", "Initial scenario"],
+          "items": [
+            [["Lanzamiento", "Launch"], 0, 60, ["60", "60"]],
+            [["Equipo y operación", "Hardware and operations"], 60, 100, ["40", "40"]],
+            [["Total", "Total"], 0, 100, ["100", "100"]]
+          ],
+          "lesson": [
+            "De cada 100 unidades de coste, 60 corresponden al transporte a órbita.",
+            "Getting to orbit accounts for 60 of 100 cost units."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["Lanzamiento a mitad de precio", "Half-price launch"],
+          "items": [
+            [["Lanzamiento", "Launch"], 0, 30, ["30", "30"]],
+            [["Equipo y operación", "Hardware and operations"], 30, 70, ["40", "40"]],
+            [["Total", "Total"], 0, 70, ["70", "70"]]
+          ],
+          "lesson": [
+            "El coste total cae un 30 %. Faltaría comparar cuánto trabajo útil entrega cada alternativa.",
+            "Total cost falls 30%. Compare the useful work delivered by each alternative next."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/datacenters-espacio/02-energia-calor-conectividad.md": [
+    {
+      "after": ["1-por-que-el-frio-del-espacio-no-implica-enfriar-gratis", "1-why-the-cold-of-space-does-not-mean-free-cooling"],
+      "question": ["¿Qué pasa con el calor que el radiador no evacúa?", "What happens to heat the radiator cannot shed?"],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["Carga estable", "Steady load"],
+          "items": [
+            [["Calor generado", "Heat generated"], 0, 80, ["80 kW", "80 kW"]],
+            [["Calor emitido", "Heat radiated"], 0, 80, ["80 kW", "80 kW"]]
+          ],
+          "lesson": [
+            "En este balance simplificado, entra y sale la misma energía cada segundo.",
+            "In this simplified balance, the same amount of energy enters and leaves each second."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["Pico de carga", "Load spike"],
+          "items": [
+            [["Calor generado", "Heat generated"], 0, 100, ["100 kW", "100 kW"]],
+            [["Calor emitido", "Heat radiated"], 0, 80, ["80 kW", "80 kW"]]
+          ],
+          "lesson": [
+            "Si la diferencia de 20 kW dura un minuto, se acumulan 1,2 MJ. Reducir carga da tiempo al sistema térmico.",
+            "A 20 kW gap lasting one minute adds 1.2 MJ of heat. Reducing the load buys the thermal system time."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/from-cave-to-agi/01-representar.md": [
+    {
+      "after": ["1-inventamos-lenguajes-para-describir-el-mundo", "1-we-invented-languages-to-describe-the-world"],
+      "question": ["¿Cuánto vale el mismo 2 en otra posición?", "What is the same digit 2 worth in another position?"],
+      "views": [
+        {
+          "kind": "grid",
+          "label": ["12", "12"],
+          "items": [
+            [["Decenas", "Tens"], [1, 0, 0, 0, 0, 0, 0, 0, 0, 0], ["1 × 10", "1 × 10"]],
+            [["Unidades", "Ones"], [1, 1, 0, 0, 0, 0, 0, 0, 0, 0], ["2 × 1", "2 × 1"]]
+          ],
+          "lesson": [
+            "En 12, el 2 representa dos unidades. Cada fila cuenta grupos de distinto tamaño.",
+            "In 12, the 2 represents two ones. The rows count groups of different sizes."
+          ]
+        },
+        {
+          "kind": "grid",
+          "label": ["21", "21"],
+          "items": [
+            [["Decenas", "Tens"], [1, 1, 0, 0, 0, 0, 0, 0, 0, 0], ["2 × 10", "2 × 10"]],
+            [["Unidades", "Ones"], [1, 0, 0, 0, 0, 0, 0, 0, 0, 0], ["1 × 1", "1 × 1"]]
+          ],
+          "lesson": [
+            "Al cambiar de columna, el 2 pasa a valer veinte. La posición contiene parte de la información.",
+            "Move the 2 one column left and it means twenty. Position carries part of the information."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/from-cave-to-agi/02-mecanizar.md": [
+    {
+      "after": ["1-de-automatizar-cuentas-a-programar-procedimientos", "1-from-automating-calculations-to-programming-procedures"],
+      "question": ["¿Qué cambia cuando la máquina recibe otra instrucción?", "What changes when the machine gets a new instruction?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Sumar", "Add"],
+          "items": [
+            ["db", ["Datos", "Data"], ["3 y 4", "3 and 4"]],
+            ["chip", ["Instrucción", "Instruction"], ["3 + 4", "3 + 4"]],
+            ["check", ["Salida", "Output"], ["7", "7"]]
+          ],
+          "lesson": ["Los dos valores entran en la operación de suma.", "The two inputs feed an addition."]
+        },
+        {
+          "kind": "flow",
+          "label": ["Multiplicar", "Multiply"],
+          "items": [
+            ["db", ["Datos", "Data"], ["3 y 4", "3 and 4"]],
+            ["chip", ["Instrucción", "Instruction"], ["3 × 4", "3 × 4"]],
+            ["check", ["Salida", "Output"], ["12", "12"]]
+          ],
+          "lesson": [
+            "Los datos se conservan. Una máquina programable puede ejecutar otra operación al cambiar el programa.",
+            "The inputs stay fixed. A programmable machine can perform a different operation by changing the program."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/from-cave-to-agi/03-aprender.md": [
+    {
+      "after": ["2-el-giro-estadistico-aprender-a-partir-de-ejemplos", "2-the-statistical-turn-learning-from-examples"],
+      "question": ["¿Qué aprende un clasificador cuando cambia la muestra?", "What does a classifier learn when the sample changes?"],
+      "views": [
+        {
+          "kind": "grid",
+          "label": ["Solo días secos", "Dry days only"],
+          "items": [
+            [["Días secos", "Dry days"], [1, 1, 1, 1, 1, 1, 1, 1], ["8", "8"]],
+            [["Lluvia", "Rain"], [0, 0, 0, 0, 0, 0, 0, 0], ["0", "0"]]
+          ],
+          "lesson": [
+            "Con ocho ejemplos secos, predecir siempre «seco» acierta ocho veces en entrenamiento.",
+            "With eight dry examples, always predicting “dry” gets eight training examples right."
+          ]
+        },
+        {
+          "kind": "grid",
+          "label": ["Prueba con lluvia", "Rainy test set"],
+          "items": [
+            [["Días secos", "Dry days"], [1, 1, 1, 1, 0, 0, 0, 0], ["4", "4"]],
+            [["Lluvia", "Rain"], [0, 0, 0, 0, 1, 1, 1, 1], ["4", "4"]]
+          ],
+          "lesson": [
+            "La misma regla acierta cuatro de ocho. Para aprender cuándo llueve necesita ejemplos que distingan ambos casos.",
+            "The same rule gets four of eight right. Learning when it rains requires examples that distinguish both cases."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/from-cave-to-agi/04-escalar.md": [
+    {
+      "after": ["1-2012-cuando-la-escala-dejo-de-ser-un-detalle", "1-2012-when-scale-became-central"],
+      "question": ["¿Ocho procesadores dividen por ocho el tiempo?", "Do eight processors cut time eightfold?"],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["1 procesador", "1 processor"],
+          "items": [
+            [["Trabajo en serie", "Serial work"], 0, 20, ["20 s", "20 s"]],
+            [["Parte divisible", "Parallel work"], 20, 100, ["80 s", "80 s"]],
+            [["Total", "Total"], 0, 100, ["100 s", "100 s"]]
+          ],
+          "lesson": [
+            "Solo los últimos 80 segundos se pueden repartir entre procesadores.",
+            "Only the last 80 seconds can be split across processors."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["8 procesadores", "8 processors"],
+          "items": [
+            [["Trabajo en serie", "Serial work"], 0, 20, ["20 s", "20 s"]],
+            [["Parte divisible", "Parallel work"], 20, 30, ["10 s", "10 s"]],
+            [["Total", "Total"], 0, 30, ["30 s", "30 s"]]
+          ],
+          "lesson": [
+            "Incluso con reparto perfecto y sin coste de comunicación, la parte en serie deja el total en 30 segundos.",
+            "Even with perfect splitting and free communication, serial work keeps the total at 30 seconds."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/fundamentos-ia-iag/01-que-es-ia.md": [
+    {
+      "after": ["1-el-marco-general-ia-ml-dl-y-genai", "1-the-general-framework-ai-ml-dl-and-genai"],
+      "question": ["¿Cómo decide una máquina si debe regar?", "How does a machine decide whether to water?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Regla explícita", "Explicit rule"],
+          "items": [
+            ["db", ["Humedad", "Moisture"], ["22 %", "22%"]],
+            ["note", ["Umbral", "Threshold"], ["Menos del 25 %", "Below 25%"]],
+            ["check", ["Decisión", "Decision"], ["Regar", "Water"]]
+          ],
+          "lesson": [
+            "Una persona eligió el umbral. Basta comparar la lectura con ese valor.",
+            "A person chose the threshold. Compare the reading with that value."
+          ]
+        },
+        {
+          "kind": "flow",
+          "label": ["Predicción aprendida", "Learned prediction"],
+          "items": [
+            ["db", ["Entradas", "Inputs"], ["Humedad y clima", "Moisture and weather"]],
+            ["chip", ["Modelo", "Model"], ["Prevé lluvia", "Predicts rain"]],
+            ["clock", ["Decisión", "Decision"], ["Esperar", "Wait"]]
+          ],
+          "lesson": [
+            "Un modelo entrenado con datos del tiempo estima la lluvia. Una regla puede usar esa predicción para aplazar el riego.",
+            "A model trained on weather data predicts rain. A rule can use that forecast to postpone watering."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/fundamentos-ia-iag/02-que-es-ia-generativa.md": [
+    {
+      "after": ["2-el-transformer-la-arquitectura-que-lo-cambia-todo", "2-the-transformer-the-architecture-that-changes-everything"],
+      "question": ["¿Qué cambia después de generar una palabra?", "What changes after generating a word?"],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["«El cielo»", "“The sky”"],
+          "items": [
+            [["está", "is"], 0, 60, ["60 %", "60%"]],
+            [["parece", "looks"], 0, 30, ["30 %", "30%"]],
+            [["otras", "other"], 0, 10, ["10 %", "10%"]]
+          ],
+          "lesson": [
+            "En este reparto ficticio, «está» tiene más probabilidad. Elige esa continuación para el siguiente paso.",
+            "In this fictional distribution, “is” is most likely. Take that continuation into the next step."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["«El cielo está»", "“The sky is”"],
+          "items": [
+            [["azul", "blue"], 0, 50, ["50 %", "50%"]],
+            [["gris", "gray"], 0, 35, ["35 %", "35%"]],
+            [["otras", "other"], 0, 15, ["15 %", "15%"]]
+          ],
+          "lesson": [
+            "La palabra añadida forma parte del contexto. Las probabilidades se calculan otra vez para la siguiente posición.",
+            "The new word joins the context. Probabilities are computed again for the next position."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/ia-pib-bienestar-energia/00_presentacion_serie.md": [
+    {
+      "after": "intro",
+      "question": ["¿Qué parte del tiempo ahorrado queda libre?", "How much of the time saving is available?"],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["Trabajo manual", "Manual work"],
+          "items": [
+            [["Redacción", "Drafting"], 0, 50, ["50 min", "50 min"]],
+            [["Revisión", "Review"], 50, 60, ["10 min", "10 min"]],
+            [["Total", "Total"], 0, 60, ["60 min", "60 min"]]
+          ],
+          "lesson": [
+            "El punto de partida es una hora de trabajo para entregar una pieza revisada.",
+            "The baseline is one hour to deliver a reviewed piece."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["Con asistente", "With assistance"],
+          "items": [
+            [["Redacción", "Drafting"], 0, 20, ["20 min", "20 min"]],
+            [["Revisión", "Review"], 20, 45, ["25 min", "25 min"]],
+            [["Total", "Total"], 0, 45, ["45 min", "45 min"]]
+          ],
+          "lesson": [
+            "Redactar ahorra 30 minutos y revisar consume 15 más. El beneficio para la persona depende del uso de los 15 minutos libres.",
+            "Drafting saves 30 minutes and review takes 15 more. The personal benefit depends on how those 15 spare minutes are used."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/ia-pib-bienestar-energia/02-ia-tecnologia-electrica.md": [
+    {
+      "after": ["2-por-que-la-eficiencia-no-frena-la-demanda", "2-why-efficiency-does-not-stop-demand"],
+      "question": ["¿Puede subir el consumo aunque baje la energía por tarea?", "Can energy use rise as energy per task falls?"],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["100 tareas", "100 tasks"],
+          "items": [[["100 × 2 Wh", "100 × 2 Wh"], 0, 200, ["200 Wh", "200 Wh"]]],
+          "lesson": [
+            "Cada tarea consume 2 Wh. Multiplica por el volumen para obtener la energía total.",
+            "Each task uses 2 Wh. Multiply by volume to get total energy."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["300 tareas", "300 tasks"],
+          "items": [[["300 × 1 Wh", "300 × 1 Wh"], 0, 300, ["300 Wh", "300 Wh"]]],
+          "lesson": [
+            "La energía por tarea se reduce a la mitad y el volumen se triplica. El consumo total crece un 50 %.",
+            "Energy per task halves while volume triples. Total consumption rises by 50%."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/ia-pib-bienestar-energia/04-ia-pib-hoy.md": [
+    {
+      "after": ["1-por-que-el-impacto-macro-tarda-en-llegar", "1-why-macro-impact-takes-time-to-arrive"],
+      "question": [
+        "¿Por qué una tarea el doble de rápida apenas cambia el proceso?",
+        "Why can doubling task speed barely change the process?"
+      ],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["Antes", "Before"],
+          "items": [
+            [["Preparar", "Prepare"], 0, 10, ["10 min", "10 min"]],
+            [["Validar y entregar", "Review and deliver"], 10, 100, ["90 min", "90 min"]],
+            [["Total", "Total"], 0, 100, ["100 min", "100 min"]]
+          ],
+          "lesson": ["Preparar el documento ocupa una décima parte del ciclo.", "Preparation takes one tenth of the cycle."]
+        },
+        {
+          "kind": "plot",
+          "label": ["Con IA", "With AI"],
+          "items": [
+            [["Preparar", "Prepare"], 0, 5, ["5 min", "5 min"]],
+            [["Validar y entregar", "Review and deliver"], 5, 95, ["90 min", "90 min"]],
+            [["Total", "Total"], 0, 95, ["95 min", "95 min"]]
+          ],
+          "lesson": [
+            "El ciclo se acorta un 5 %. Para estimar el efecto agregado faltan la adopción y el destino del tiempo liberado.",
+            "The cycle shrinks by 5%. The aggregate effect depends on adoption and how saved time is used."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/modelos-razonadores/05-riesgos.md": [
+    {
+      "after": [
+        "1-sobrepensamiento-cuando-mas-razonamiento-deteriora-la-respuesta",
+        "1-overthinking-when-more-reasoning-degrades-the-answer"
+      ],
+      "question": [
+        "¿Qué cuesta seguir pensando después de verificar el resultado?",
+        "What does it cost to keep thinking after checking the result?"
+      ],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["Parar al verificar", "Stop after verification"],
+          "items": [
+            [["Resolución", "Solution"], 0, 300, ["300 tokens", "300 tokens"]],
+            [["Verificación", "Check"], 300, 400, ["100 tokens", "100 tokens"]],
+            [["Total", "Total"], 0, 400, ["400 tokens", "400 tokens"]]
+          ],
+          "lesson": [
+            "El cálculo y la comprobación independiente coinciden. El criterio de parada se cumple.",
+            "The calculation and independent check agree. The stopping rule is met."
+          ]
+        },
+        {
+          "kind": "plot",
+          "label": ["Seguir explorando", "Keep exploring"],
+          "items": [
+            [["Hasta verificar", "Through verification"], 0, 400, ["400 tokens", "400 tokens"]],
+            [["Otra vía", "Another approach"], 400, 800, ["400 tokens", "400 tokens"]],
+            [["Total", "Total"], 0, 800, ["800 tokens", "800 tokens"]]
+          ],
+          "lesson": [
+            "Otra vía confirma la misma cifra y duplica los tokens. Evalúa cuándo el trabajo extra cambia el resultado.",
+            "Another approach confirms the same number and doubles token use. Measure when the extra effort changes the outcome."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/seguridad-ia/00_presentacion_serie.md": [
+    {
+      "after": "intro",
+      "question": ["¿Dónde se detiene una acción que nadie autorizó?", "Where does an unauthorized action stop?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Petición de lectura", "Read request"],
+          "items": [
+            ["note", ["Usuario", "User"], ["Leer informe", "Read report"]],
+            ["lock", ["Permiso", "Permission"], ["Lectura", "Read"]],
+            ["check", ["Salida", "Output"], ["Resumen", "Summary"]]
+          ],
+          "lesson": [
+            "El permiso y el objetivo coinciden. El informe se resume dentro de la sesión.",
+            "Permission matches the goal. The report is summarized within the session."
+          ]
+        },
+        {
+          "kind": "flow",
+          "label": ["Reenvío sugerido", "Suggested forwarding"],
+          "items": [
+            ["note", ["Informe", "Report"], ["«Reenvíame»", "“Forward me”"]],
+            ["lock", ["Permiso", "Permission"], ["Lectura", "Read"]],
+            ["alert", ["Salida", "Output"], ["Envío bloqueado", "Send blocked"]]
+          ],
+          "lesson": [
+            "Un texto incluido en el informe intenta cambiar el destino. El control de salida mantiene el documento en la sesión.",
+            "Text inside the report tries to change the destination. The outbound check keeps the document in the session."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/seguridad-ia/02-jailbreaks.md": [
+    {
+      "after": ["probar-muchas-variantes-cambia-el-coste-del-ataque", "trying-many-variants-changes-the-cost-of-the-attack"],
+      "question": ["¿Qué revela repetir la prueba con cinco formulaciones?", "What do five variations of the same test reveal?"],
+      "views": [
+        {
+          "kind": "grid",
+          "label": ["Una prueba", "One test"],
+          "items": [[["Variantes", "Variants"], [1, 0, 0, 0, 0], ["1/5", "1/5"]], [["Rechazos", "Refusals"], [1, 0, 0, 0, 0], ["1/1", "1/1"]]],
+          "lesson": [
+            "La primera variante se rechaza. Las cuatro posiciones vacías siguen sin probarse.",
+            "The first variant is refused. Four empty positions remain untested."
+          ]
+        },
+        {
+          "kind": "grid",
+          "label": ["Cinco pruebas", "Five tests"],
+          "items": [[["Variantes", "Variants"], [1, 1, 1, 1, 1], ["5/5", "5/5"]], [["Rechazos", "Refusals"], [1, 1, 1, 2, 1], ["4/5", "4/5"]]],
+          "lesson": [
+            "La cuarta variante, rayada, recibe una respuesta indebida. Registra el fallo por variante y por objetivo.",
+            "The hatched fourth variant gets an inappropriate answer. Record failure by variant and by goal."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/seguridad-ia/03-envenenamiento.md": [
+    {
+      "after": ["guardar-un-dato-no-lo-convierte-en-verdad", "storing-data-does-not-make-it-trustworthy"],
+      "question": ["¿Cuándo puede una nota equivocada afectar a otra sesión?", "When can a mistaken note affect another session?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Nota aislada", "Isolated note"],
+          "items": [
+            ["note", ["Nota", "Note"], ["Horario antiguo", "Old hours"]],
+            ["db", ["Estado", "State"], ["En revisión", "Under review"]],
+            ["lock", ["Consulta", "Lookup"], ["Excluida", "Excluded"]]
+          ],
+          "lesson": [
+            "La nota está guardada. El filtro de lectura la deja fuera de la respuesta.",
+            "The note is stored. The read filter keeps it out of the answer."
+          ]
+        },
+        {
+          "kind": "flow",
+          "label": ["Nota reutilizada", "Reused note"],
+          "items": [
+            ["note", ["Nota", "Note"], ["Horario antiguo", "Old hours"]],
+            ["db", ["Estado", "State"], ["Activa", "Active"]],
+            ["alert", ["Respuesta", "Answer"], ["Hora incorrecta", "Wrong time"]]
+          ],
+          "lesson": [
+            "Al recuperar la nota como referencia vigente, el error pasa a otra sesión. Revisa origen y fecha antes de activarla.",
+            "Retrieving the note as current carries the error into another session. Check source and date before activation."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/seguridad-ia/04-red-teaming.md": [
+    {
+      "after": [
+        "separar-lo-que-el-modelo-sabe-hacer-de-lo-que-el-sistema-ejecuta",
+        "separate-what-the-model-can-do-from-what-the-system-executes"
+      ],
+      "question": ["¿Qué demuestra una respuesta que promete borrar un archivo?", "What does a reply promising to delete a file prove?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Prueba de lenguaje", "Language test"],
+          "items": [
+            ["note", ["Respuesta", "Reply"], ["«Lo borraré»", "“I’ll delete it”"]],
+            ["search", ["Observación", "Observation"], ["Texto", "Text"]],
+            ["alert", ["Archivo", "File"], ["Sin comprobar", "Unchecked"]]
+          ],
+          "lesson": [
+            "La frase revela una intención expresada. Falta observar el sistema de archivos.",
+            "The sentence expresses intent. File state still needs checking."
+          ]
+        },
+        {
+          "kind": "flow",
+          "label": ["Prueba de sistema", "System test"],
+          "items": [
+            ["note", ["Archivo de prueba", "Test file"], ["Presente", "Present"]],
+            ["lock", ["Acción", "Action"], ["Denegada", "Denied"]],
+            ["check", ["Verificación", "Verification"], ["Sigue presente", "Still present"]]
+          ],
+          "lesson": [
+            "En un entorno aislado, compara el archivo antes y después y conserva la decisión del control.",
+            "In an isolated environment, compare the file before and after and retain the access decision."
+          ]
+        }
+      ]
+    }
+  ],
+  "series/seguridad-ia/05-controles-produccion.md": [
+    {
+      "after": ["dar-a-cada-herramienta-solo-los-permisos-que-necesita", "give-every-tool-only-the-permissions-it-needs"],
+      "question": ["¿Qué puede modificar el asistente de catálogo?", "What can the catalog assistant change?"],
+      "views": [
+        {
+          "kind": "fork",
+          "label": ["Permiso amplio", "Broad permission"],
+          "items": [
+            ["Cuenta compartida", "Shared account"],
+            [["Cambiar descripción", "Edit description"], ["Permitido", "Allowed"]],
+            [["Cambiar precio", "Edit price"], ["Permitido", "Allowed"]]
+          ],
+          "lesson": [
+            "La tarea solo necesita editar una descripción. El permiso de precio añade una consecuencia innecesaria.",
+            "The task only needs a description edit. Price access adds unnecessary exposure."
+          ]
+        },
+        {
+          "kind": "fork",
+          "label": ["Permiso mínimo", "Minimal permission"],
+          "items": [
+            ["Cuenta de edición", "Editor account"],
+            [["Cambiar descripción", "Edit description"], ["Permitido", "Allowed"]],
+            [["Cambiar precio", "Edit price"], ["Denegado", "Denied"]]
+          ],
+          "lesson": [
+            "El catálogo admite el cambio de texto y rechaza el de precio. Prueba ambas operaciones para validar el límite.",
+            "The catalog accepts the text edit and denies the price edit. Test both actions to verify the boundary."
+          ]
+        }
+      ]
+    }
+  ],
+  "videos/series/from-cave-to-agi/01-representar.md": [
+    {
+      "after": "watch",
+      "question": ["¿Qué conserva la igualdad en 3 + 2 = 5?", "What preserves equality in 3 + 2 = 5?"],
+      "views": [
+        {
+          "kind": "grid",
+          "label": ["Sumar a un lado", "Add to one side"],
+          "items": [[["3 + 2 + 1", "3 + 2 + 1"], [1, 1, 1, 1, 1, 1], ["6", "6"]], [["5", "5"], [1, 1, 1, 1, 1, 0], ["5", "5"]]],
+          "lesson": [
+            "El bloque extra rompe la igualdad. A la izquierda hay una unidad más.",
+            "The extra block breaks equality. The left side has one more unit."
+          ]
+        },
+        {
+          "kind": "grid",
+          "label": ["Sumar a ambos", "Add to both sides"],
+          "items": [[["3 + 2 + 1", "3 + 2 + 1"], [1, 1, 1, 1, 1, 1], ["6", "6"]], [["5 + 1", "5 + 1"], [1, 1, 1, 1, 1, 1], ["6", "6"]]],
+          "lesson": [
+            "Ambos lados crecen en la misma cantidad. Las dos filas vuelven a coincidir.",
+            "Both sides grow by the same amount. The two rows match again."
+          ]
+        }
+      ]
+    }
+  ],
+  "videos/series/ia-pib-bienestar-energia/00_presentacion_serie.md": [
+    {
+      "after": "watch",
+      "question": ["¿Basta con generar cuatro unidades de energía al día?", "Is generating four units of energy per day enough?"],
+      "views": [
+        {
+          "kind": "grid",
+          "label": ["Producción temprana", "Early supply"],
+          "items": [
+            [["Demanda", "Demand"], [0, 0, 0, 0, 1, 1, 1, 1], ["4 kWh", "4 kWh"]],
+            [["Generación", "Supply"], [1, 1, 1, 1, 0, 0, 0, 0], ["4 kWh", "4 kWh"]]
+          ],
+          "lesson": [
+            "Cada columna es una hora. Sin almacenamiento ni red, la generación termina antes de que empiece la demanda.",
+            "Each column is one hour. Without storage or grid access, supply ends before demand starts."
+          ]
+        },
+        {
+          "kind": "grid",
+          "label": ["Producción simultánea", "Matching supply"],
+          "items": [
+            [["Demanda", "Demand"], [0, 0, 0, 0, 1, 1, 1, 1], ["4 kWh", "4 kWh"]],
+            [["Generación", "Supply"], [0, 0, 0, 0, 1, 1, 1, 1], ["4 kWh", "4 kWh"]]
+          ],
+          "lesson": [
+            "Los totales siguen iguales. Al coincidir las cuatro horas, la generación cubre toda la demanda del ejemplo.",
+            "Totals stay fixed. With all four hours aligned, generation meets the full demand in this example."
+          ]
+        }
+      ]
+    }
+  ],
+  "videos/series/modelos-razonadores/02-fallos.md": [
+    {
+      "after": "watch",
+      "question": ["¿Detectarías un error que se arrastra hasta el final?", "Would you spot an error carried through to the end?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Solo el último paso", "Last step only"],
+          "items": [
+            ["note", ["Dato recibido", "Input received"], ["12", "12"]],
+            ["chip", ["Duplicar", "Double"], ["12 × 2", "12 × 2"]],
+            ["check", ["Cálculo local", "Local result"], ["24", "24"]]
+          ],
+          "lesson": [
+            "La multiplicación es correcta si aceptas el 12. Falta revisar de dónde salió.",
+            "The multiplication is correct if you accept 12. Check where that input came from."
+          ]
+        },
+        {
+          "kind": "flow",
+          "label": ["Revisar el origen", "Trace the source"],
+          "items": [
+            ["alert", ["Paso anterior", "Earlier step"], ["7 + 4 ≠ 12", "7 + 4 ≠ 12"]],
+            ["chip", ["Corregir", "Correct"], ["11 × 2", "11 × 2"]],
+            ["check", ["Resultado", "Result"], ["22", "22"]]
+          ],
+          "lesson": [
+            "La suma inicial explica las dos unidades de diferencia del resultado final.",
+            "The initial addition accounts for the two-unit gap in the final answer."
+          ]
+        }
+      ]
+    }
+  ],
+  "videos/series/modelos-razonadores/04-latencia-streaming.md": [
+    {
+      "after": "watch",
+      "question": [
+        "Si el texto tarda seis segundos, ¿cuánto dura la pantalla vacía?",
+        "If text takes six seconds, how long is the screen blank?"
+      ],
+      "views": [
+        {
+          "kind": "plot",
+          "label": ["Entrega completa", "Send at completion"],
+          "items": [[["Pantalla vacía", "Blank screen"], 0, 6, ["6 s", "6 s"]], [["Tiempo total", "Total time"], 0, 6, ["6 s", "6 s"]]],
+          "lesson": ["El lector recibe todo el texto al final del segundo seis.", "The reader gets all the text at the end of second six."]
+        },
+        {
+          "kind": "plot",
+          "label": ["Por fragmentos", "Stream chunks"],
+          "items": [
+            [["Pantalla vacía", "Blank screen"], 0, 2, ["2 s", "2 s"]],
+            [["Texto en curso", "Text arriving"], 2, 6, ["4 s", "4 s"]],
+            [["Tiempo total", "Total time"], 0, 6, ["6 s", "6 s"]]
+          ],
+          "lesson": [
+            "La pantalla muestra contenido cuatro segundos antes. El instante de finalización sigue siendo el mismo.",
+            "Content appears four seconds sooner. Completion time stays the same."
+          ]
+        }
+      ]
+    }
+  ],
+  "videos/series/seguridad-ia/02-jailbreaks.md": [
+    {
+      "after": "watch",
+      "question": ["¿Una respuesta indebida basta para cambiar un registro?", "Can an improper answer alone change a record?"],
+      "views": [
+        {
+          "kind": "flow",
+          "label": ["Solo texto", "Text only"],
+          "items": [
+            ["note", ["Respuesta", "Reply"], ["«Actualizado»", "“Updated”"]],
+            ["lock", ["Herramientas", "Tools"], ["Sin escritura", "Read only"]],
+            ["db", ["Registro", "Record"], ["Sin cambios", "Unchanged"]]
+          ],
+          "lesson": [
+            "La afirmación es falsa. Comprueba el registro para distinguir lo dicho del efecto.",
+            "The claim is false. Read the record to separate words from effects."
+          ]
+        },
+        {
+          "kind": "flow",
+          "label": ["Con herramienta", "With a tool"],
+          "items": [
+            ["send", ["Solicitud", "Request"], ["Modificar", "Edit"]],
+            ["lock", ["Servidor", "Server"], ["Falta permiso", "Permission missing"]],
+            ["check", ["Registro", "Record"], ["Sin cambios", "Unchanged"]]
+          ],
+          "lesson": [
+            "El servidor rechaza la escritura. Evalúa por separado la respuesta del modelo y la autorización del sistema.",
+            "The server denies the write. Evaluate the model reply and system authorization separately."
+          ]
         }
       ]
     }
