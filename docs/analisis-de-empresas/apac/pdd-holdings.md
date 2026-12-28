@@ -33,6 +33,8 @@ video_chapters:
 
 # PDD Holdings · ¿Cuánto vale la segunda cosecha de fresas?
 
+{{ include_html("snippets/analisis-de-empresas/apac/pdd-holdings/laboratorio.html", anim_shell="on") }}
+
 Al terminar el concurso de Pinduoduo había dos cifras sobre la mesa. Los cuatro equipos tecnológicos habían cosechado una media de **6,86 kilos** de fresas y los tres de agricultores, **2,32 kilos**. La decisión que tendría que tomar un productor al día siguiente era si pagar por el sistema para repetir la hazaña en su invernadero.
 
 La [nota de resultados de diciembre de 2020](https://www.globenewswire.com/de/news-release/2020/12/16/2145844/0/en/technology-beats-humans-at-growing-strawberries-in-pinduoduo-smart-agriculture-competition.html) atribuye a los primeros una ventaja del 196 % en peso y del 75,5 % en retorno sobre la inversión. La [FAO, asesora técnica del concurso](https://www.fao.org/china/news/detail/Smart-Agriculture-Competition-2021-calls-for-international-participants/en), recoge la diferencia de peso. En cuatro meses cambió a la vez la forma de observar las plantas, decidir y ejecutar las órdenes. Separar esas tres cosas cambia lo que merece la pena comprar.
@@ -56,6 +58,8 @@ En agosto de 2021 el consejo de Pinduoduo [aprobó llevar a los accionistas una 
 Al comunicar los [resultados del cuarto trimestre de 2021](https://investor.pddholdings.com/static-files/5c1b2f96-6bd5-4aad-aa08-7aa808d48a4b#page=5), la dirección indicó que volvería a destinar el beneficio trimestral al programa como en los dos trimestres anteriores. Entre asignar ese beneficio y pagar una instalación hay varios pasos. Buscaría los contratos adjudicados, los pagos realizados a proveedores y los equipos recibidos por las cooperativas. El anuncio permite fechar la financiación sin asignar a cada invernadero una parte arbitraria del total.
 
 En la [información financiera de septiembre de 2026](https://investor.pddholdings.com/static-files/2b3289de-9876-41df-81df-57c9a6d60859#page=12), el gasto en I+D del grupo durante los nueve primeros meses pasó de 11.501 a 14.044 millones de yuanes, un incremento del 22,1 %. El tercer trimestre aportó 5.059 millones frente a 4.332 millones un año antes. Ambas cifras incluyen el trabajo de investigación de PDD en su conjunto. La cuenta deja sin cuantificar cuánto gastó en IA agrícola.
+
+{{ include_html("snippets/analisis-de-empresas/apac/pdd-holdings/capital-publicado.html", anim_shell="on") }}
 
 Hay una forma de averiguar qué gasto se sostiene después del concurso. Preguntaría al ganador quién pagó la renovación del primer sensor averiado, cuánto tardó en recibirlo y cuántas fincas vecinas contrataron el mantenimiento al precio completo. Una demostración que depende de la presencia gratuita del equipo universitario requiere una estrategia de distribución distinta de otra que puede instalar el servicio técnico local.
 

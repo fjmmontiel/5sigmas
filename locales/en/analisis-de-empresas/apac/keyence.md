@@ -16,6 +16,8 @@ video_takeaways:
 
 # Keyence · Who runs the report when its author is away?
 
+{{ include_html("snippets/analisis-de-empresas/apac/keyence/laboratorio.html", anim_shell="on") }}
+
 A job that runs on the first day of every month presents an unusual automation problem. There are just twelve opportunities a year to observe it under live conditions. The day the person who knows the job is away may also be the day the file format changes.
 
 In [an interview published by Keyence](https://www.keyence.com/ss/products/software/rk/resources/case-studies/phillipstube.jsp), Phillips Tube Group’s Marty Beyer and Paden Baumer describe how their IT team scheduled recurring work at the US steel tube manufacturer with RK software. Some jobs fell on the first day and others during the first week. Moving the dates and steps into software reduced dependence on individual employees, according to the customer.
@@ -39,6 +41,8 @@ Sharing access raises a practical question. Before allocating costs by departmen
 In the six months from 21 March to 20 September 2026 [Keyence reported sales of 735.399 billion yen](https://www.keyence.co.jp/pdf/HalfReport_202610_ja.pdf#page=6) and operating income of 408.262 billion. These grew by 34.9% and 50% respectively on the same half a year earlier. Management mentions product development and strengthening its sales efforts. To understand the cost of selling automation to a small factory I would start by counting the hours spent on those visits.
 
 The [half-year notes](https://www.keyence.co.jp/pdf/HalfReport_202610_ja.pdf#page=17) show 17.466 billion yen in R&D against 16.582 billion a year earlier. [Cash paid for tangible fixed assets](https://www.keyence.co.jp/pdf/HalfReport_202610_ja.pdf#page=16) declined from 11.599 billion to 9.977 billion. Equipment investment can fall while effort devoted to software development grows. Measuring investment in the RK assistant requires identifying its developers, computing costs and components shared with other products.
+
+{{ include_html("snippets/analisis-de-empresas/apac/keyence/capital-publicado.html", anim_shell="on") }}
 
 On the sales side, a specialist spending an afternoon with a customer learns the rules needed to turn a screen demonstration into a usable report. If the same date problem arises in thirty factories, Keyence can build the solution into the product. If every factory interprets a close differently, consulting hours will rise with the customer base. I would compare support for each buyer’s first workflow with support for its fifth. That is where I would look for the economic advantage of a repeatable product.
 

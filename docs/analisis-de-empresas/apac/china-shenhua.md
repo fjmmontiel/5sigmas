@@ -33,6 +33,8 @@ video_chapters:
 
 # China Shenhua · La lectura correcta en el turno equivocado
 
+{{ include_html("snippets/analisis-de-empresas/apac/china-shenhua/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Imagina que al cerrar un turno en una mina se archiva una lectura de gas. La cifra coincide con el tablero. La hora y la ubicación corresponden a otra ronda. Un control que solo comparase números daría el registro por bueno.
@@ -64,6 +66,8 @@ Alguien que quisiese invertir en esa cadena tendría que escoger entre quitarle 
 En [el cuadro de inversión de China Shenhua](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003712.pdf#page=72), el grupo da por ejecutados 44.686 millones de yuanes en 2025, excluidos los derechos mineros. De ese total, 14.169 millones corresponden al negocio del carbón, 19.308 millones a generación eléctrica y 7.833 millones a transporte. La memoria describe obras en minas y centrales, locomotoras y ampliaciones portuarias. Una cámara en una explotación puede convivir en el mismo presupuesto con kilómetros de infraestructura.
 
 El [plan aprobado para 2026](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003712.pdf#page=73) ascendía a 38.023 millones de yuanes con la misma exclusión. En carbón, los 11.859 millones previstos se repartían entre 3.858 para obra nueva y ampliaciones o reformas, 2.842 para compra de equipos y 5.159 para otros desembolsos. Entre los proyectos figuran minas inteligentes. Convertir la partida de equipos en una cifra de inversión en IA atribuiría a un algoritmo hasta el último yuan de maquinaria convencional.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-shenhua/capital-publicado.html", anim_shell="on") }}
 
 Para reconstruir el coste del reconocimiento empezaría por el inventario de cámaras instalado antes del proyecto. Si ya existía una imagen adecuada, el coste adicional incluye el enlace con el archivo y la comprobación de cada formato. Donde la imagen nunca se guardó habrá que comprar también almacenamiento y decidir cuánto tiempo se conserva. Dos minas que compren el mismo programa pueden acabar con presupuestos muy distintos.
 

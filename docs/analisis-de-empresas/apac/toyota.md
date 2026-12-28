@@ -33,6 +33,8 @@ video_chapters:
 
 # Toyota · ¿Cuánto cuesta instalar la IA en la cuarta línea?
 
+{{ include_html("snippets/analisis-de-empresas/apac/toyota/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Un presupuesto de más de cien millones de yenes para instalar tres modelos de IA en una fábrica. Dos compañeros de control de calidad que deciden probar por su cuenta. Y una pregunta para la siguiente planta de Toyota. ¿Cuánto del trabajo que hicieron se puede aprovechar allí?
@@ -58,6 +60,8 @@ El segmento de automoción generó 2,78 billones de yenes de resultado operativo
 ### El dinero que sí figura en las cuentas
 
 En la [presentación del cierre de marzo de 2026](https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_en.pdf#page=29), Toyota sitúa la inversión de capital en 2,39 billones de yenes. Un año antes eran 2,13 billones. Con las cifras sin redondear, el aumento fue de 255.800 millones de yenes. Es fácil imaginar unos cuantos ordenadores dentro de ese incremento. Atribuírselo a la automatización obligaría a identificar los activos que se pusieron en servicio y los equipos a los que sustituyeron.
+
+{{ include_html("snippets/analisis-de-empresas/apac/toyota/capital-publicado.html", anim_shell="on") }}
 
 La misma tabla permite seguir el esfuerzo en I+D. Pasó de 1,33 a 1,52 billones de yenes en un año. Importa leer la nota seis. Toyota recoge aquí los desembolsos asociados a la actividad investigadora y de desarrollo del periodo, con un criterio distinto del que aplica a los costes de I+D de la cuenta de resultados consolidada. Sumar las dos series contaría parte del esfuerzo dos veces.
 

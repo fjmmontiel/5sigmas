@@ -16,6 +16,8 @@ video_takeaways:
 
 # ITOCHU · The last bag sets the delivery date
 
+{{ include_html("snippets/analisis-de-empresas/apac/itochu/laboratorio.html", anim_shell="on") }}
+
 A factory needs a hundred bags of a particular plastic. One supplier can deliver eighty tomorrow and twenty in ten days. Another offers all hundred in four days. Which is faster? It depends on whether the buyer can start with a partial delivery or must wait for the last bag.
 
 {{ include_html("snippets/analisis-de-empresas/apac/itochu/pedido.html", anim_shell="on") }}
@@ -118,6 +120,8 @@ Another application [helps ITOCHU source potential investments](https://www.itoc
 In January 2020 ITOCHU [announced an investment in Couger](https://www.itochu.co.jp/en/news/press/2020/200120.html), an AI developer working on areas including gesture and facial expression recognition. The plan included access to customers in the group’s commercial network. A stake of this kind can create value through appreciation in the company and through business generated in distribution channels.
 
 The [announcement of ITOCHU Technology Ventures’ sixth fund](https://www.itochu.co.jp/en/news/press/2025/250331.html) in March 2025 identifies another investment already made in Sakana AI. The same document gives a fund size of ¥16.1 billion and a planned ITOCHU contribution of ¥2.5 billion. The latter represents about 15.5% of committed capital. The size of the Sakana AI stake remains unspecified.
+
+{{ include_html("snippets/analisis-de-empresas/apac/itochu/capital-publicado.html", anim_shell="on") }}
 
 I would keep a separate account for the materials search tool. It would include warehouse connections, initial data sheet processing, licenses and the hours quality staff spend resolving questionable matches. The cited documents leave the cost of this application undisclosed. Venture funding and spending on facilities in the energy and chemicals segment would leave that question unanswered.
 

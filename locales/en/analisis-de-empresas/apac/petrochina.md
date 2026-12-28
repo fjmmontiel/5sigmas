@@ -16,6 +16,8 @@ video_takeaways:
 
 # PetroChina · What faster imaging can tell us about the subsurface
 
+{{ include_html("snippets/analisis-de-empresas/apac/petrochina/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 The team has until Friday to decide whether an area warrants a closer look. A calculation that used to take ten hours finishes in one. The team can deliver its report sooner or spend the nine hours testing another explanation of what lies underground. Which choice would improve the outcome more?
@@ -41,6 +43,8 @@ The group recorded capital expenditure of 269.089 billion yuan in 2025. Oil, gas
 [The same PetroChina table](https://www.petrochina.com.cn/ptr/ndbg/202605/c734755cc9764eb5ba8628aac4e3230c/files/c7e4f2a5e9aa4c9eacafb02ff2367d78.pdf#page=37) allows us to follow three years if we preserve what each column represents. In 2024 group capital spending reached RMB275.849 billion and oil, gas and new energy accounted for RMB227.633 billion. In 2025 the former fell by RMB6.76 billion and the latter by RMB22.539 billion. The difference calls for a look beyond the business that uses seismic images.
 
 Subtracting the division from the total puts the remaining businesses at RMB48.216 billion and then RMB63.995 billion. For 2026 the company estimated total spending of RMB279.4 billion, with RMB220.8 billion for oil, gas and new energy. Under that scenario the division would regain RMB15.706 billion while the other businesses fell to RMB58.6 billion. The group total tells only part of the story of changing priorities.
+
+{{ include_html("snippets/analisis-de-empresas/apac/petrochina/capital-publicado.html", anim_shell="on") }}
 
 In [the June 2026 accounts](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800441.pdf#page=179), the segment note records RMB75.015 billion of capital spending in the first half, including RMB54.41 billion in oil, gas and new energy. That last figure amounts to just under a quarter of the earlier annual estimate. Before extrapolating I would ask for the delivery schedule of major projects. A bill for a completed facility can concentrate work spanning many quarters into a single month.
 

@@ -33,6 +33,8 @@ video_chapters:
 
 # China Yangtze Power · El robot que bajó a Xiluodu
 
+{{ include_html("snippets/analisis-de-empresas/apac/china-yangtze-power/laboratorio.html", anim_shell="on") }}
+
 Antes de que llegase el robot, seis buzos se turnaban durante cuarenta días para inspeccionar el cuenco de amortiguación de la central hidroeléctrica de Xiluodu. Según [China Yangtze Power](https://www.cypc.com.cn/cypc/zxgg99/xwzx29/ssxw/2025121210405556948/index.html), la inspección con el nuevo equipo llevó menos de veinte días. En aquel recinto el agua alcanzaba 46 metros de profundidad.
 
 El dato más tentador para hablar de IA es también el más fácil de atribuir mal. Cambió el vehículo, la forma de recoger imágenes y el lugar desde el que trabajaba el personal. Para saber cuánto aporta un algoritmo de detección habría que mantener constantes esas mejoras y comparar dos lecturas del mismo fondo.
@@ -56,6 +58,8 @@ Hay una segunda cifra de investigación que cambia bastante la lectura de las cu
 Alguien que compare dos empresas por la línea de gastos podría llegar a la conclusión de que investiga más la que reconoce todo el coste de un proyecto el primer año. En la otra, una parte puede haberse registrado en un activo cuyo coste irá pasando a resultados durante varios ejercicios. Para comparar programas pediría el gasto y las nuevas cantidades capitalizadas de cada año, conservando aparte la amortización de proyectos anteriores.
 
 En [el estado de flujos de efectivo consolidado](https://www.cypc.com.cn/cypc/attachDir/2026/05/2026051815345898336.pdf#page=88), los pagos por adquirir o construir activos fijos, intangibles y otros activos a largo plazo fueron de 18.488 millones de yuanes en 2025 y 14.634 millones en 2024, redondeando al millón. Sumar los 2.455 millones de I+D a esos 18.488 sería arriesgado. Parte del trabajo capitalizado podría estar recogida en los pagos y hay diferencias de fecha entre reconocer una inversión y pagarla.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-yangtze-power/capital-publicado.html", anim_shell="on") }}
 
 [La nota sobre el personal investigador](https://www.cypc.com.cn/cypc/attachDir/2026/05/2026051815345898336.pdf#page=15) identifica 191 personas a tiempo completo y 1.761 con dedicación parcial. Para presupuestar una segunda campaña de inspección pediría las jornadas que aportaron los especialistas de obra civil, los operadores y el equipo que interpretó las imágenes. Contar a cada colaborador como si trabajara todo el año en el robot daría otra cifra difícil de defender. El gasto específico en IA del vehículo queda sin separar en estas cuentas.
 

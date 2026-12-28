@@ -33,6 +33,8 @@ video_chapters:
 
 # Sinopec · Cuánto vale una hora de perforación en Fuling
 
+{{ include_html("snippets/analisis-de-empresas/apac/sinopec/laboratorio.html", anim_shell="on") }}
+
 Una alarma en el pozo Jiaoye 16-5HF dejó a un técnico ante una pregunta práctica. ¿Habían visto algo parecido en las inmediaciones? Introdujo las condiciones de la incidencia en un buscador que devolvió tres precedentes. El equipo utilizó también datos del terreno de pozos vecinos. Según el [relato de Sinopec en Jianghan](https://jhof.sinopec.com/jhof/news/mtjj/2026/6/I1519033101714456577.shtml), desplegar la respuesta llevó 54 minutos, alrededor de una hora menos de lo habitual.
 
 {{ include_html("snippets/analisis-de-empresas/apac/sinopec/reloj.html", anim_shell="on") }}
@@ -62,6 +64,8 @@ Si se cumple la segunda parte del presupuesto de la división, el ejercicio suma
 En 2025, por cada cien yuanes de inversión de capital, unos 48 pasaron por exploración y producción. En el primer semestre de 2026 fueron 58. A simple vista parecería que la división ha ganado diez puntos en las decisiones de inversión. El pago de una planta de refino o de una instalación química en la segunda mitad del año también puede producir ese efecto en junio.
 
 Sumando el gasto realizado al intervalo que Sinopec anticipaba para el segundo semestre, el total anual quedaría entre 131.600 y 148.600 millones de yuanes. Con el mismo cálculo para exploración y producción, el peso estimado de la división se movería entre el 48,7 y el 54,9 %. El porcentaje más bajo corresponde al extremo más alto del presupuesto conjunto. Las dos estimaciones utilizan exactamente la misma cifra para el negocio de exploración y producción.
+
+{{ include_html("snippets/analisis-de-empresas/apac/sinopec/capital-publicado.html", anim_shell="on") }}
 
 Para saber si el centro integrado está ganando terreno dentro de esa actividad seguiría la renovación de contratos de asistencia a distancia en equipos que ya han utilizado el servicio una campaña completa. Preguntaría qué compran por segunda vez los responsables del presupuesto, cuánto pagan por jornada cubierta y qué ocurre con las guardias presenciales. Son datos que podrían cambiar mi valoración del proyecto aunque la distribución del capital entre divisiones siguiera intacta.
 

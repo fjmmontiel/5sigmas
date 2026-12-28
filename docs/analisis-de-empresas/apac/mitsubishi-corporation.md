@@ -33,6 +33,8 @@ video_chapters:
 
 # Mitsubishi Corporation · Neumáticos antes de la primera nevada
 
+{{ include_html("snippets/analisis-de-empresas/apac/mitsubishi-corporation/laboratorio.html", anim_shell="on") }}
+
 Un distribuidor tiene cien juegos de neumáticos de invierno cuando llegan cien pedidos. Al terminar el día conserva veinte juegos y ha perdido veinte ventas. Basta con que haya repartido el inventario a partes iguales entre dos tiendas y los clientes hayan pedido setenta juegos en una y treinta en la otra.
 
 Es un ejemplo de 5Sigmas. Supone una única medida de neumático, clientes que no esperan y dos establecimientos que ya no pueden intercambiar mercancía. Permite distinguir dos trabajos de la filial de Mitsubishi Corporation que colabora con Bridgestone. Uno consiste en anticipar cuántos neumáticos se pedirán. El otro es decidir dónde dejarlos mientras aún hay tiempo de moverlos.
@@ -95,6 +97,8 @@ En una prueba real registraría, por pedido, la hora de cada fuente, el pronóst
 ## La filial dentro del grupo
 
 En sus [resultados consolidados a marzo de 2026](https://www.mitsubishicorp.com/jp/en/ir/library/earnings/pdf/202605e.pdf#page=5), Mitsubishi Corporation declaró ingresos de 18.916 miles de millones de yenes, frente a 18.617,6 miles de millones un año antes. El beneficio atribuible a los propietarios de la matriz bajó de 950.700 a 800.500 millones de yenes. El grupo cita entre los factores que movieron los ingresos los precios de mercado y el cambio en la consolidación de Lawson.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mitsubishi-corporation/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/apac/mitsubishi-corporation/grupo.html", anim_shell="on") }}
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # Fast Retailing · Hearing the request for a softer shirt
 
+{{ include_html("snippets/analisis-de-empresas/apac/fast-retailing/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Two customers want to change the same thermal shirt. One wants more warmth. The other wants a softer feel and natural fibres. If both messages end up in a folder labelled “improve fabric”, the design team has just lost an important detail.
@@ -39,6 +41,8 @@ The same data show 3,510 stores at the end of fiscal 2026, sixty fewer than a ye
 At the end of August 2026 [Fast Retailing reported capital expenditure of 112.7 billion yen](https://www.fastretailing.com/eng/ir/library/pdf/tanshin202608_4q_eng.pdf#page=5). UNIQLO International accounted for 68.8 billion and the brand’s Japanese business for 11.3 billion. The systems and other category stands at 26.7 billion, close to 24 in every hundred yen of the total. That category gives an initial sense of the weight shared infrastructure can carry at a company growing across continents.
 
 In [the plan for the year ending August 2027](https://www.fastretailing.com/eng/ir/library/pdf/yearendreport202608_eng.pdf#page=53), the group envisages investment of 133.45 billion yen. The other category, which includes IT, comes to 28.2 billion. UNIQLO International has 87.437 billion allocated to about 105 openings and construction of an automated warehouse. The table excludes investment in right-of-use assets relating to lease payments.
+
+{{ include_html("snippets/analisis-de-empresas/apac/fast-retailing/capital-publicado.html", anim_shell="on") }}
 
 Comparing the category including IT with the previous year’s systems and other line gives a planned increase of about 1.5 billion yen. The increase for UNIQLO International exceeds 18.6 billion. Before reading the larger budget as a commitment to feedback analysis I would check how much of the new capacity is needed just to run warehouses and serve additional stores.
 

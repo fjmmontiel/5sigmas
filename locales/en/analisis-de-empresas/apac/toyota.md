@@ -16,6 +16,8 @@ video_takeaways:
 
 # Toyota · What does it cost to put AI on the fourth line?
 
+{{ include_html("snippets/analisis-de-empresas/apac/toyota/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A quote of more than a hundred million yen to put three AI models on a factory floor. Two colleagues in quality control who decide to try it themselves. And a question for the next Toyota plant. How much of the work can another team reuse?
@@ -41,6 +43,8 @@ Automotive operations earned 2.78 trillion yen in operating income, down 29.5% f
 ### What the accounts actually show
 
 In its [March 2026 results presentation](https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_en.pdf#page=29), Toyota puts capital spending at ¥2.39 trillion, up from ¥2.13 trillion a year earlier. The underlying figures give an increase of ¥255.8 billion. It is easy to imagine a few computers somewhere in that increase. To attribute it to automation, we would need to identify the assets that went into service and the equipment they replaced.
+
+{{ include_html("snippets/analisis-de-empresas/apac/toyota/capital-publicado.html", anim_shell="on") }}
 
 The same table tracks R&D spending, which rose from ¥1.33 trillion to ¥1.52 trillion in a year. Footnote six matters. Toyota tracks spending incurred on research and development activities during the period here. It uses a different basis for R&D costs on the consolidated income statement. Adding the two measures would count some of the work twice.
 

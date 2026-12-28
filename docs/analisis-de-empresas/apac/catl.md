@@ -33,6 +33,8 @@ video_chapters:
 
 # CATL · Siete candidatos entre más de 1.600 compuestos
 
+{{ include_html("snippets/analisis-de-empresas/apac/catl/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Si un laboratorio solo tiene tiempo de probar siete materiales esta semana, ¿cómo elige cuáles merecen el turno? El 31 de octubre de 2026, Robin Zeng, presidente de CATL, describió en Shanghái una búsqueda que deja entrever el tamaño del problema. Según [el relato de la empresa](https://www.catl.com/en/news/7044.html), su sistema evaluó más de 1.600 compuestos y señaló siete materiales prometedores.
@@ -55,6 +57,8 @@ Que el volumen medido en energía crezca más que la facturación invita a pregu
 {{ include_html("snippets/analisis-de-empresas/apac/catl/escala.html", anim_shell="on") }}
 
 La compañía destinó 22.100 millones de yuanes a investigación y desarrollo, alrededor de 5,2 por cada cien ingresados. En su [balance anual](https://www.catl.com/en/news/6773.html) describe seis centros de I+D y unas 23.000 personas dedicadas a esa actividad. El presupuesto abarca toda la investigación del grupo.
+
+{{ include_html("snippets/analisis-de-empresas/apac/catl/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/apac/catl/investigacion.html", anim_shell="on") }}
 

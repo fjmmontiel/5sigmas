@@ -16,6 +16,8 @@ video_takeaways:
 
 # Recruit Holdings · The two clocks behind Indeed’s AI
 
+{{ include_html("snippets/analisis-de-empresas/apac/recruit-holdings/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A recruiting team can save a whole morning’s work and still take a month to fill a vacancy. All it takes is for the person approving the offer to meet the team only once a month. The reverse can happen too. Moving an interview from Monday to the preceding Friday cuts three calendar days without saving a minute of interview time.
@@ -51,6 +53,8 @@ In the [fiscal second-quarter summary](https://recruit-holdings.com/en/ir/librar
 ### Spending we can trace
 
 In its [half-year cash flows](https://file.recruit-holdings.com/files/en/Recruit_202703Q2_earnings_en.pdf#page=13), the group paid 25.30 billion yen for intangible assets and 3.38 billion for property and equipment. A year earlier those categories took 26.85 billion and 7.03 billion respectively. Together they fell from 33.88 billion to 28.68 billion. The decline of 5.21 billion yen coincided with expanding commercial use of AI.
+
+{{ include_html("snippets/analisis-de-empresas/apac/recruit-holdings/capital-publicado.html", anim_shell="on") }}
 
 Both categories mix group activities and omit costs that may run directly through operations. To value the assistant, I would ask Indeed for the hours spent maintaining professional profiles, the cost of reviewing a questionable instruction and the bill for model queries. A search producing few applications may involve checking many profiles before choosing whom to contact.
 
