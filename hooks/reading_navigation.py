@@ -404,7 +404,7 @@ def _render_end(
 
 
 def _render_context(collection: dict[str, Any], index: int, ui: dict[str, str]) -> str:
-    section = ui["learn_section"] if collection["type"] == "series" else ui["build_section"]
+    section = "Series" if collection["type"] == "series" else ui["build_section"]
     page = collection["pages"][index]
     return (
         f'<div class="s5-reader-context" aria-label="{escape(ui["context_aria"], quote=True)}">'

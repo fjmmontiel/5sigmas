@@ -133,7 +133,8 @@ for (const selector of ['.s5-reader-context', '.s5-reader-shell', '.s5-reader-di
 
 const contextText = await page.locator('.s5-reader-context').innerText().catch(() => '');
 const normalizedContext = normalizeVisible(contextText);
-if (!normalizedContext.includes('learn') || !normalizedContext.includes('chapter 2 of 5') || !normalizedContext.includes('ai agents')) {
+const readerSection = await page.locator('.s5-reader-context [data-s5-reader-open]').innerText();
+if (normalizeVisible(readerSection) !== 'series' || !normalizedContext.includes('chapter 2 of 5') || !normalizedContext.includes('ai agents')) {
   failures.push(`${readerRoute}: localized reader context is incomplete: ${JSON.stringify(contextText)}`);
 }
 

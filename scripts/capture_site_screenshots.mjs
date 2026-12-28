@@ -340,6 +340,13 @@ try {
 
     if (capture.path === articlePath) await validateReader(page, capture.viewport);
     if (capture.path === '/visuales/') await validateVisualHub(page, capture.viewport);
+    if (capture.seedResume) {
+      const actions = await page.locator('.s5-resume__actions > *').evaluateAll(nodes =>
+        nodes.map(node => [node.offsetWidth, node.offsetHeight]));
+      if (actions.length !== 3 || actions.some(([width, height]) => width < 44 || height < 44)) {
+        throw new Error(`Missing or undersized saved-video controls: ${JSON.stringify(actions)}`);
+      }
+    }
 
     if (capture.filterTopic) {
       await page.locator(`[data-s5-topic="${capture.filterTopic}"]`).click();

@@ -13,28 +13,6 @@ hide:
   <div class="s5-home-cover__intro">
     <div class="s5-eyebrow">5sigmas · Inteligencia artificial, sin ruido</div>
     <h1>Ver la IA.<br />Entenderla de verdad.</h1>
-    <p>Cada tema conecta un vídeo breve, una animación interactiva, un capítulo técnico y las fuentes originales. Primero construyes intuición. Después manipulas el mecanismo, compruebas sus límites y profundizas en la evidencia.</p>
-
-    <nav class="s5-goal-nav" aria-label="Elige tu objetivo">
-      <a href="/videos/series/fundamentos-ia-iag/01-que-es-ia/">Empezar desde cero →</a>
-      <a href="/herramientas/coste-latencia-llm/">Calcular coste y latencia →</a>
-      <a href="/temas/evaluacion-modelos/">Evaluar modelos →</a>
-    </nav>
-
-    <div class="s5-learning-loop" role="list" aria-label="Método de aprendizaje de 5sigmas">
-      <div class="s5-learning-loop__item" role="listitem">
-        <span class="s5-learning-loop__n">01</span>
-        <span><strong>Ver</strong><small>Orientarte en 1–2 minutos</small></span>
-      </div>
-      <div class="s5-learning-loop__item" role="listitem">
-        <span class="s5-learning-loop__n">02</span>
-        <span><strong>Manipular</strong><small>Cambiar variables y comprobar el mecanismo</small></span>
-      </div>
-      <div class="s5-learning-loop__item" role="listitem">
-        <span class="s5-learning-loop__n">03</span>
-        <span><strong>Profundizar</strong><small>Capítulo y fuentes</small></span>
-      </div>
-    </div>
   </div>
 
   <article class="s5-start-card" aria-labelledby="first-lesson">
@@ -59,7 +37,33 @@ hide:
         <a href="/series/#serie-fundamentos-ia-iag">Ver los 4 capítulos →</a>
       </div>
     </div>
-  </article></section>
+  </article>
+
+  <div class="s5-home-cover__guide">
+    <p>Cada tema conecta un vídeo breve, una animación interactiva, un capítulo técnico y las fuentes originales. Primero construyes intuición. Después manipulas el mecanismo, compruebas sus límites y profundizas en la evidencia.</p>
+
+    <nav class="s5-goal-nav" aria-label="Elige tu objetivo">
+      <a href="/videos/series/fundamentos-ia-iag/01-que-es-ia/">Empezar desde cero →</a>
+      <a href="/herramientas/coste-latencia-llm/">Calcular coste y latencia →</a>
+      <a href="/temas/evaluacion-modelos/">Evaluar modelos →</a>
+    </nav>
+
+    <div class="s5-learning-loop" role="list" aria-label="Método de aprendizaje de 5sigmas">
+      <div class="s5-learning-loop__item" role="listitem">
+        <span class="s5-learning-loop__n">01</span>
+        <span><strong>Ver</strong><small>Orientarte en 1–2 minutos</small></span>
+      </div>
+      <div class="s5-learning-loop__item" role="listitem">
+        <span class="s5-learning-loop__n">02</span>
+        <span><strong>Manipular</strong><small>Cambiar variables y comprobar el mecanismo</small></span>
+      </div>
+      <div class="s5-learning-loop__item" role="listitem">
+        <span class="s5-learning-loop__n">03</span>
+        <span><strong>Profundizar</strong><small>Capítulo y fuentes</small></span>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="s5-section" aria-labelledby="s5-concepts-title">
   <div class="s5-section-head">

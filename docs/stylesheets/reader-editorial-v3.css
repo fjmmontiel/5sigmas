@@ -73,8 +73,8 @@ body:has(.s5-reader-shell) .md-typeset > h1 {
   display: block !important;
   max-width: 15ch !important;
   margin: 0 0 .82rem !important;
-  font-size: clamp(3.15rem, 4.4vw, 4.65rem) !important;
-  line-height: .95 !important;
+  font-size: var(--s5-page-title) !important;
+  line-height: 1.06 !important;
   letter-spacing: -.064em !important;
   overflow-wrap: normal;
   text-wrap: balance;
@@ -145,7 +145,7 @@ body:has(.s5-reader-shell) .md-typeset > h1 {
 }
 
 .s5-reader-course strong {
-  font-size: .56rem;
+  font-size: var(--s5-control-text);
   font-weight: 760;
 }
 
@@ -560,9 +560,6 @@ body:has(.s5-reader-shell) .anim-brand-shell:has(.anim-brand-shell__viewport > .
     border-left: 1px solid var(--s5-line);
   }
 
-  .s5-reader-course strong {
-    font-size: .54rem;
-  }
 }
 
 @media (max-width: 800px) {
@@ -597,7 +594,7 @@ body:has(.s5-reader-shell) .anim-brand-shell:has(.anim-brand-shell__viewport > .
     flex-wrap: nowrap;
     gap: .28rem;
     margin-bottom: .62rem;
-    font-size: .48rem;
+    font-size: .6rem;
   }
 
   .s5-reader-context strong {
@@ -605,10 +602,8 @@ body:has(.s5-reader-shell) .anim-brand-shell:has(.anim-brand-shell__viewport > .
   }
 
   body:has(.s5-reader-shell) .md-typeset > h1 {
-    max-width: 13ch !important;
+    max-width: 100% !important;
     margin-bottom: .68rem !important;
-    font-size: clamp(2.25rem, 10.8vw, 2.72rem) !important;
-    line-height: .965 !important;
     letter-spacing: -.056em !important;
     overflow-wrap: break-word;
   }

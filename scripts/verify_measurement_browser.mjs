@@ -195,11 +195,10 @@ try {
       assert.equal(await page.locator('#s5-measurement-privacy').getAttribute('lang'), testCase.locale);
       assert.equal(await page.locator('[data-s5-consent="granted"]').innerText(),
         testCase.locale === 'es' ? 'Aceptar medición' : 'Allow measurement');
-      // Override smooth scrolling for this test action so screenshots show a
-      // stationary viewport, not a compositor frame from an ongoing scroll.
-      await page.evaluate(() => document.querySelector('[data-s5-model-explorer]').scrollIntoView({ block: 'start', behavior: 'instant' }));
-      await settle(page);
       const panelBounds = await panelGeometry(page, testCase);
+      const mainBounds = await page.locator('main').boundingBox();
+      assert.ok(panelBounds.y + panelBounds.height <= mainBounds.y + 1,
+        `${testCase.name}: first-visit choices must not cover the tool`);
       const screenshot = join(outputRoot, `${testCase.name}-consent.png`);
       await page.screenshot({ path: screenshot, animations: 'disabled' });
 

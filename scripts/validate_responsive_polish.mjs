@@ -36,6 +36,43 @@ const waitForStableBox = async (locator, { timeout = 4000, tolerance = 1 } = {})
   throw new Error(`Element did not reach stable geometry: ${JSON.stringify(previous)}.`);
 };
 
+const validateSharedLayout = async (browser) => {
+  const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  for (const prefix of ['', '/en']) {
+    await page.goto(`${baseUrl}${prefix}/`, { waitUntil: 'networkidle' });
+    const [desktop, mobile] = await page.evaluate(() => {
+      const links = selector => [...document.querySelectorAll(selector)]
+        .map(link => [link.textContent.trim(), link.pathname]);
+      return [
+        links('.s5-reader-global-nav > a'),
+        links('.md-nav--primary > ul > li > a, .md-nav--primary > ul > li > .md-nav__container > a').slice(1, 5),
+      ];
+    });
+    if (desktop.length !== 4 || JSON.stringify(desktop) !== JSON.stringify(mobile)) {
+      throw new Error(`Primary navigation differs between header and drawer: ${JSON.stringify({ desktop, mobile })}`);
+    }
+    const media = await page.locator('.s5-start-card__media video').boundingBox();
+    if (!media || media.y + media.height > page.viewportSize().height) {
+      throw new Error(`${prefix}/: first lesson video must fit in the mobile viewport`);
+    }
+
+    await page.goto(`${baseUrl}${prefix}/visuales/`, { waitUntil: 'networkidle' });
+    const controls = await page.locator('.s5-visual-hub__jump a').evaluateAll(links =>
+      links.map(link => [parseFloat(getComputedStyle(link).fontSize), link.offsetHeight]));
+    if (controls.length !== 3 || controls.some(([size, height]) => size < 14 || height < 44)) {
+      throw new Error(`Visual navigation is too small: ${JSON.stringify(controls)}`);
+    }
+    const tool = prefix ? '/en/tools/llm-cost-latency/' : '/herramientas/coste-latencia-llm/';
+    await page.goto(baseUrl + tool, { waitUntil: 'networkidle' });
+    const selector = await page.locator('.s5-tool-controls select').first().boundingBox();
+    if (!selector || selector.y + selector.height > page.viewportSize().height) {
+      throw new Error(`${tool}: first model selector must fit in the mobile viewport`);
+    }
+    await assertNoHorizontalOverflow(page, tool);
+  }
+  await page.close();
+};
+
 const validateMaterialDrawer = async (browser) => {
   const page = await browser.newPage({ viewport: { width: 900, height: 844 }, deviceScaleFactor: 1 });
   await page.goto(`${baseUrl}/series/from-cave-to-agi/00_presentacion_serie/`, { waitUntil: 'networkidle' });
@@ -207,6 +244,7 @@ await fs.mkdir(outputDir, { recursive: true });
 const browser = await chromium.launch({ headless: true });
 
 try {
+  await validateSharedLayout(browser);
   await validateMaterialDrawer(browser);
   await validateReaderLibrary(browser);
   await validateVideoFilters(browser);

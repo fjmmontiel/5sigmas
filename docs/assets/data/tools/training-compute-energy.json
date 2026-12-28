@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-09-25",
+  "updated": "2026-12-28",
   "scope": "Training-compute and facility-energy estimator for accelerator clusters. Hardware values are reference presets; utilization, power draw, non-accelerator IT overhead and PUE remain explicit user assumptions.",
   "freshness_policy": "Review hardware presets on upstream NVIDIA specification changes and at least every 90 days. Methodology sources are reviewed when MFU, dense-training compute or PUE semantics materially change.",
   "presets": [
@@ -51,14 +51,14 @@
       "title": "H100 Tensor Core GPU product specifications and NVIDIA BF16 training guidance",
       "url": "https://www.nvidia.com/en-us/data-center/h100/",
       "secondary_url": "https://docs.nvidia.com/bionemo-recipes/latest/main/recipes/recipes/opengenome2_llama_native_te/",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-28",
       "notes": "NVIDIA lists H100 SXM maximum TDP up to 700 W. Current NVIDIA training documentation uses 989 TFLOP/s/GPU as the maximum theoretical dense BF16 throughput for H100 when calculating MFU."
     },
     "nvidia-h200": {
       "organization": "NVIDIA",
       "title": "H200 Tensor Core GPU product specifications",
       "url": "https://www.nvidia.com/en-us/data-center/h200/",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-28",
       "notes": "NVIDIA lists H200 SXM at 1,979 BF16 TFLOP/s with sparsity and up to 700 W configurable maximum TDP. The dense BF16 preset is therefore represented as half the sparsity-assisted figure."
     },
     "hoffmann-2022": {
@@ -72,7 +72,7 @@
       "organization": "The Green Grid",
       "title": "Power Usage Effectiveness (PUE)",
       "url": "https://www.thegreengrid.org/node/372",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-28",
       "notes": "PUE is defined as total data-center energy divided by IT equipment energy. The estimator applies PUE after accelerator plus non-accelerator IT energy."
     },
     "nvidia-b200": {
@@ -80,7 +80,7 @@
       "title": "HGX B200 specifications and NVIDIA B200 power guidance",
       "url": "https://www.nvidia.com/en-us/data-center/hgx/",
       "secondary_url": "https://docs.nvidia.com/dgx/dgxb200-user-guide/power-capping.html",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-28",
       "notes": "HGX B200 publishes 36 FP16/BF16 PFLOP/s with sparsity across 8 GPUs; NVIDIA states dense is half, yielding 2.25 PFLOP/s per GPU. NVIDIA documents B200 power limits up to 1,000 W."
     },
     "nvidia-b300": {
@@ -88,7 +88,7 @@
       "title": "HGX B300 specifications and DGX B300 deployment guidance",
       "url": "https://www.nvidia.com/en-us/data-center/hgx/",
       "secondary_url": "https://docs.nvidia.com/dgx-basepod/deployment-guides/dgx-basepod-b200/latest/b300/b300-nmc.html",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-28",
       "notes": "HGX B300 publishes 36 FP16/BF16 PFLOP/s with sparsity across 8 GPUs; NVIDIA states dense is half, yielding 2.25 PFLOP/s per GPU. Current NVIDIA deployment output shows B300 SXM6 AC configured at an 1,100 W cap."
     }
   }

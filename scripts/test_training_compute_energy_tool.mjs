@@ -13,7 +13,7 @@ function close(actual, expected, rel = 1e-9) {
 }
 
 Core.assertDataset(dataset);
-if (dataset.updated !== '2026-09-25') throw new Error('Training hardware snapshot must be current');
+if (dataset.updated !== '2026-12-28') throw new Error('Training hardware snapshot must be current');
 const h100 = Core.presetById(dataset, 'h100-sxm-bf16');
 const b200 = Core.presetById(dataset, 'b200-sxm-bf16');
 const b300 = Core.presetById(dataset, 'b300-sxm-bf16');

@@ -47,21 +47,21 @@ body:has(.s5-landing) .md-path {
 /* Landing intros: enough authority without delaying the content. */
 .s5-page-intro {
   max-width: 900px;
-  padding: clamp(3.2rem, 5.4vw, 4.8rem) 0 clamp(1.25rem, 2.4vw, 2rem) !important;
+  padding: clamp(1rem, 2vw, 1.6rem) 0 1rem !important;
 }
 
 .s5-page-intro h1 {
-  max-width: 11ch;
-  font-size: clamp(3.15rem, 6.25vw, 5.9rem);
-  line-height: .92;
+  max-width: 22ch;
+  font-size: var(--s5-page-title);
+  line-height: 1.06;
   letter-spacing: -.067em;
 }
 
 .s5-page-intro p {
   max-width: 590px !important;
-  margin-top: 1.25rem;
-  font-size: 1rem;
-  line-height: 1.58;
+  margin-top: .65rem;
+  font-size: clamp(.8rem, .74rem + .28vw, .95rem);
+  line-height: 1.5;
 }
 
 .s5-page-intro + .s5-section {
@@ -100,15 +100,15 @@ body:has(.s5-landing) .md-path {
 }
 
 .s5-home-cover__intro h1 {
-  max-width: 10ch;
-  font-size: clamp(3.65rem, 6vw, 5.9rem);
-  line-height: .91;
+  max-width: 14ch;
+  font-size: calc(var(--s5-page-title) * 1.16);
+  line-height: 1;
 }
 
-.s5-home-cover__intro > p {
+.s5-home-cover__guide > p {
   max-width: 50ch !important;
-  margin-top: 1.35rem;
-  font-size: 1.03rem;
+  margin-top: 0;
+  font-size: clamp(.8rem, .74rem + .28vw, .95rem);
   line-height: 1.58;
 }
 
@@ -284,8 +284,8 @@ body:has(.s5-landing) .md-path {
   max-width: 17ch;
   margin-top: .5rem;
   margin-bottom: 2rem;
-  font-size: clamp(3.05rem, 5.3vw, 4.75rem);
-  line-height: .97;
+  font-size: var(--s5-page-title);
+  line-height: 1.06;
 }
 
 .md-main__inner:not(:has(.s5-landing)) .md-typeset > p,
@@ -331,23 +331,6 @@ body:has(.s5-landing) .md-path {
     width: calc(100vw - 2rem);
   }
 
-  .s5-page-intro {
-    padding: 2.15rem 0 .8rem !important;
-  }
-
-  .s5-page-intro h1 {
-    max-width: 10ch;
-    font-size: clamp(2.65rem, 11.8vw, 3.25rem);
-    line-height: .92;
-  }
-
-  .s5-page-intro p {
-    max-width: 38ch !important;
-    margin-top: 1rem;
-    font-size: .94rem;
-    line-height: 1.55;
-  }
-
   .s5-page-intro + .s5-section {
     margin-top: 2.25rem !important;
   }
@@ -375,14 +358,7 @@ body:has(.s5-landing) .md-path {
     padding-top: 0;
   }
 
-  .s5-home-cover__intro h1 {
-    max-width: 10ch;
-    font-size: clamp(2.55rem, 11.8vw, 3.1rem);
-  }
-
-  .s5-home-cover__intro > p {
-    margin-top: .9rem;
-    font-size: .84rem;
+  .s5-home-cover__guide > p {
     line-height: 1.5;
   }
 
@@ -477,8 +453,6 @@ body:has(.s5-landing) .md-path {
 
   .md-main__inner:not(:has(.s5-landing)) .md-typeset > h1 {
     margin-bottom: 1.55rem;
-    font-size: clamp(2.55rem, 12vw, 3.2rem);
-    line-height: .95;
   }
 
   .md-main__inner:not(:has(.s5-landing)) .md-typeset > p {
