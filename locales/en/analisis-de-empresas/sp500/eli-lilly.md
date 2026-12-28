@@ -16,6 +16,8 @@ video_takeaways:
 
 # Eli Lilly · A factory change reaches the decision table
 
+{{ include_html("snippets/analisis-de-empresas/sp500/eli-lilly/laboratorio.html", anim_shell="on") }}
+
 ## A factory change reaches the decision table
 
 A manufacturing owner receives two proposals to increase line capacity. One rearranges tasks and another requires a physical change that will need validation. She can compare them in a virtual representation before booking factory time. Simulation provides estimates of queues, utilisation and waiting. She still needs to know whether the configuration meets quality criteria and whether improvement persists in actual operation. This scene is hypothetical. It shows why a capacity prediction and an authorised decision carry different costs and evidence.
@@ -90,6 +92,8 @@ Manufacturing capacity and digital employee access can have different investment
 ## How much of the budget can be attributed to AI
 
 Lilly announced a [3.5 billion dollar site in Lehigh Valley](https://investor.lilly.com/news-releases/news-release-details/lilly-breaks-ground-pennsylvanias-lehigh-valley-35-billion-site) and named machine learning and digital automation among the planned technologies. The figure covers the entire industrial project. Measuring actual AI spending would require payments made and a breakdown of equipment, integration, software and services attributable to that function.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/eli-lilly/capital-publicado.html", anim_shell="on") }}
 
 The [Limerick description](https://www.lilly.com/ie/who-we-are/about-lilly-limerick) gives another example of data integration and automation. The [lab announced with NVIDIA](https://nvidianews.nvidia.com/news/nvidia-and-lilly-announce-co-innovation-lab-to-reinvent-drug-discovery-in-the-age-of-ai) is a research collaboration. Adding them together as manufacturing payments for the same period would mix projects, schedules and objectives.
 

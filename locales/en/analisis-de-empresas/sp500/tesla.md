@@ -16,6 +16,8 @@ video_takeaways:
 
 # Tesla · From assisting a driver to running a trip
 
+{{ include_html("snippets/analisis-de-empresas/sp500/tesla/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 ## A subscription and a trip
@@ -132,6 +134,8 @@ Financial categories group different revenue sources. Services and other include
 Capital expenditure also differs from period expense in earnings. A facility can generate depreciation over years and consume cash during construction. Fleet valuation should model initial outlay, useful life and residual value. Monthly contribution can be positive before investment is recovered. Discount rates and timing affect present value, particularly when a city takes time to reach sufficient utilisation.
 
 The over-&#36;20-billion 2026 capex figure is a company expectation. It includes compute and industrial expansion alongside fleet assets and networks. The &#36;13,010 million spent covers nine months. Subtracting it from an annual expectation does not yield committed remaining spend, because the target is open-ended and projects can change schedule.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/tesla/capital-publicado.html", anim_shell="on") }}
 
 Long-term valuation needs to separate shared and avoidable expenses. Compute infrastructure may serve several products. Allocating it by usage, reserved capacity or incremental cost produces different results. State the rule and test how balances change under reasonable alternatives. Incremental cost can matter for expansion even though recovering the full investment requires a broader view.
 

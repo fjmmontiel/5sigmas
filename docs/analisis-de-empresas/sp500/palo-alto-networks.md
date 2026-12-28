@@ -33,6 +33,8 @@ video_takeaways:
 
 # Palo Alto Networks · Un agente necesita cerrar un caso que sigue abierto
 
+{{ include_html("snippets/analisis-de-empresas/sp500/palo-alto-networks/laboratorio.html", anim_shell="on") }}
+
 ## Un agente necesita cerrar un caso que sigue abierto
 
 Una empresa avisa de que varias conexiones pierden estabilidad después de un cambio de configuración. El agente de soporte recibe un caso con mensajes, capturas y una cronología incompleta. Tiene que determinar qué información falta y qué respuesta puede enviar sin comprometer un diagnóstico todavía incierto. Podría consultar el historial del producto y pedir al cliente una comprobación adicional. También puede usar un asistente interno para localizar antecedentes relevantes. Esta escena es hipotética. Permite distinguir el tiempo que tarda en aparecer una respuesta del que necesita el equipo para resolver el problema de forma aceptable.
@@ -129,6 +131,8 @@ Cien avisos cerrados pueden corresponder a cien interrupciones o a diez. Si la a
 ## Dónde aparecen los costes y los ingresos
 
 En el primer trimestre fiscal de 2027, cerrado el 31 de octubre de 2026, Palo Alto Networks registró 3.445 millones de dólares de ingresos. De ellos, 595 millones correspondieron a productos y 2.850 millones a suscripciones y soporte. La segunda categoría representa aproximadamente el 82,7 % del total. Son cifras de ingresos consolidados del trimestre. La categoría de suscripciones y soporte reúne actividades distintas y no equivale al ingreso del equipo que utiliza el asistente. Tampoco se publica una línea de ventas atribuida a esa herramienta interna. [Resultados Q1 FY2027, tabla de operaciones](https://investors.paloaltonetworks.com/node/21041/pdf#page=1)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/palo-alto-networks/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/palo-alto-networks/escala.html", anim_shell="on") }}
 

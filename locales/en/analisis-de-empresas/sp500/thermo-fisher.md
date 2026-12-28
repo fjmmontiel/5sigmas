@@ -16,6 +16,8 @@ video_takeaways:
 
 # Thermo Fisher Scientific · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/thermo-fisher/laboratorio.html", anim_shell="on") }}
+
 ## An invoice and an enquiry
 
 A supplier invoice arrives with a purchase order number outside the usual field. Meanwhile, a customer writes an enquiry that passes through several teams before finding an owner. These are hypothetical scenes. Both illustrate work that exists even when information is already digital. The first requires an obligation to be recorded correctly. The second requires a need to reach the team able to resolve it.
@@ -38,6 +40,8 @@ An invoice can have every field legible and still be held up by a discrepancy wi
 The company sells products, instruments and services to organisations needing specialised equipment and supplies. That activity produces supplier invoices and customer requests with very different characteristics. Lower administrative costs may improve a contract’s margin or release team capacity. Establishing which effect occurred requires linking measured work to expenditure that changes.
 
 In 2025 Thermo Fisher reported &#36;44.556 billion of revenue and &#36;7.746 billion of US GAAP operating income. [In Q3 2026 it reported](https://ir.thermofisher.com/investors/news-events/news/news-details/2026/Thermo-Fisher-Scientific-Reports-Third-Quarter-2026-Results/) about &#36;12.14 billion of revenue, against &#36;11.12 billion a year earlier. GAAP operating margin was 18.6%, compared with 17.4%. These are consolidated figures. They do not identify the contribution of invoice automation or enquiry classification.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/thermo-fisher/capital-publicado.html", anim_shell="on") }}
 
 Group size provides context for the opportunity, while the published invoice volume belongs to the team described by UiPath. The geographical spread of the business can introduce different formats and purchasing conditions. A cost evaluation should keep documents with different characteristics separate. If the share of simple invoices rises, average cost may fall even when extraction performs the same within each category. The comparison needs the old and current mix to explain the overall change.
 

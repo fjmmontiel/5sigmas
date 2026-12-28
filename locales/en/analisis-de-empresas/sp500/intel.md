@@ -16,6 +16,8 @@ video_takeaways:
 
 # Intel · A wafer can still be recovered
 
+{{ include_html("snippets/analisis-de-empresas/sp500/intel/laboratorio.html", anim_shell="on") }}
+
 ## A wafer can still be recovered
 
 A wafer is undergoing thinning. During the process a mark appears that may indicate a surface or positioning issue. The line owner must decide whether to stop the tool and inspect the piece. Waiting for later inspection avoids an immediate interruption, but may allow the defect to reach a point where the wafer can no longer be recovered. The scene is hypothetical. The value of earlier observation depends on the alert arriving in time, being correct and enabling useful action.
@@ -166,6 +168,8 @@ Intel’s manufacturing page connects early inspection with less scrap and highe
 The Foundry quality policy describes built-in quality, continuous improvement and closed-loop learning as manufacturing principles. For a defect classifier, the loop closes when an engineer confirms a cause, records the pattern and updates the inspection method. A model that only produces a score does not close the workflow. The page publishes no quantified AI defect reduction, so expansion needs comparisons of escapes, false positives and resolution time against the previous practice. [The quality policy](https://www.intel.com/content/www/us/en/foundry/overview/quality.html) places inspection within that discipline.
 
 Intel’s €5 billion investment announced for Leixlip in July 2026 is intended to expand and modernise existing capacity for Xeon 6 and future Intel Xeon products on Intel 3. Intel also describes automating the track that connects campus modules. That capacity decision highlights the cost of inspection downtime: a slow station can constrain use of new tools. The release does not measure computer vision’s effect on output. [The Leixlip expansion](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-invests-5-billion-euro-to-expand-manufacturing-in-europe.html) explains the industrial programme.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/intel/capital-publicado.html", anim_shell="on") }}
 
 Intel’s Edge AI Suites provide reference implementations and benchmark guides so teams can evaluate a configuration before moving it to the factory floor. Intel describes integration with existing systems, defect-rate tracking and alerts for corrective action. For this investment, comparing pipeline performance with available hardware may avoid buying accelerators the task does not need. Reference specifications still require validation with real cameras, lighting and shifts. [The Edge AI Suites](https://www.intel.com/content/www/us/en/software/edge-platform-industry.html) show that evaluation path.
 

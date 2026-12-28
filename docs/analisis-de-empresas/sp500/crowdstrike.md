@@ -33,6 +33,8 @@ video_takeaways:
 
 # CrowdStrike · Priorizar avisos y revisar cambios internos
 
+{{ include_html("snippets/analisis-de-empresas/sp500/crowdstrike/laboratorio.html", anim_shell="on") }}
+
 ## Un aviso en la cola
 
 Una analista empieza el turno con una cola de avisos. Dos parecen referirse al mismo episodio y otro llega sin contexto suficiente. El reloj corre, pero cerrar el tercero por intuición puede obligar a revisar el expediente más tarde. La escena es hipotética. En un servicio gestionado, el trabajo consiste en decidir qué merece atención y dejar constancia de por qué. El orden de la cola tiene consecuencias para las personas que esperan una respuesta.
@@ -167,6 +169,8 @@ Para aislar el efecto de la asistencia, una organización podría comparar grupo
 ## Las cuentas de CrowdStrike
 
 En el tercer trimestre del ejercicio 2027, cerrado el 31 de octubre de 2026, [CrowdStrike declaró ingresos](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial/) de 1.583,419 millones de dólares. Las suscripciones aportaron 1.502,926 millones y los servicios profesionales 80,493 millones. La compañía comunicó 6.260,640 millones de dólares de ingresos recurrentes anualizados, o ARR, a la fecha de cierre. Esta última medida anualiza el valor de contratos de suscripción según su definición y tiene una base distinta de los ingresos reconocidos en el trimestre.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/crowdstrike/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/crowdstrike/escala.html", anim_shell="on") }}
 

@@ -33,6 +33,8 @@ video_takeaways:
 
 # Merck & Co. · Un cambio necesita una evaluación regulatoria
 
+{{ include_html("snippets/analisis-de-empresas/sp500/merck/laboratorio.html", anim_shell="on") }}
+
 ## Un cambio necesita una evaluación regulatoria
 
 Una responsable recibe una propuesta de cambio interno. Antes de decidir cómo tramitarla necesita identificar qué mercados podrían verse afectados y qué obligaciones de notificación debe revisar. La información está distribuida entre documentos y sistemas. Puede buscarla manualmente o consultar una herramienta que sugiera referencias. La responsable conserva la decisión y necesita justificarla. Esta escena es hipotética. Permite distinguir el tiempo de encontrar información del tiempo de completar una evaluación aprobada, con sus consecuencias sobre plazos y costes.
@@ -173,6 +175,8 @@ El propietario del piloto puede fijar antes de empezar qué se considera una cor
 ## Merck conecta IA con control de cambios
 
 Merck anunció en abril de 2026 una colaboración plurianual con Google Cloud cuyo valor puede alcanzar 1.000 millones de dólares. El alcance declarado incluye investigación, fabricación, área comercial y funciones corporativas. Para una evaluación regulatoria, esa escala explica la decisión de invertir en una plataforma común, aunque no demuestra que un agente pueda aprobar una variación de fabricación. [La alianza con Google Cloud](https://www.merck.com/news/merck-and-google-cloud-partner-to-accelerate-agentic-ai-enterprise-transformation/) amplía la digitalización para 75.000 empleados. El caso concreto sigue siendo más estrecho: reunir evidencia y preparar una evaluación de cambio para que la persona responsable decida.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/merck/capital-publicado.html", anim_shell="on") }}
 
 Merck afirma que más del 80 por ciento de su plantilla usa la plataforma propietaria de IA. También informa que las evaluaciones de riesgo de suministro ante interrupciones pueden generarse en menos de 30 minutos y que utiliza visión artificial para revisar viales y jeringas. [La descripción de sus aplicaciones de IA](https://www.merck.com/stories/5-ways-were-transforming-artificial-intelligence-into-impact/) muestra una cartera con usos distintos. Una adopción alta no valida la calidad de cada salida regulatoria. El indicador operativo útil sería el tiempo hasta una evaluación aprobada, junto con omisiones, correcciones y referencias vencidas por tipo de cambio.
 

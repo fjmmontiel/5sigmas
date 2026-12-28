@@ -16,6 +16,8 @@ video_takeaways:
 
 # Johnson & Johnson · A candidate site still needs assessment
 
+{{ include_html("snippets/analisis-de-empresas/sp500/johnson-johnson/laboratorio.html", anim_shell="on") }}
+
 ## A candidate site still needs assessment
 
 A clinical operations team prepares to select study sites. It has a list of institutions and aggregated data suggesting where eligible participants might be found. The next decision is which sites merit feasibility assessment. A long list may broaden the search and increase review hours. A short one may omit institutions able to contribute a more diverse population. This scene is hypothetical. Utility is measured in consistently assessed sites and decisions the team can justify.
@@ -72,6 +74,8 @@ Analysis should distinguish recommendations from executed decisions. A proposal 
 ## Two accounts for valuing work
 
 J&J reported worldwide sales of &#36;25,399 million in Q3 2026, versus &#36;23,993 million in Q3 2025. Reported growth was 5.9%. The accounts cover group businesses and do not isolate revenue from site selection or Agent Alpha. Research and development and logistics belong to different cost processes. Improved site review can release specialist capacity. Better inventory can reduce tied-up capital if service levels are maintained. [Q3 results](https://investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-Q3-2026-results-raises-2026-guidance/default.aspx)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/johnson-johnson/capital-publicado.html", anim_shell="on") }}
 
 Cost per assessed site includes data preparation, operations work, exception review and system maintenance. Identification speed has value if it reduces hours to a valid decision or permits more useful sites to be assessed. Time to activation also depends on other approvals and resources. A reduction in the initial stage may not change activation date. Attribution requires a timeline separating stages and recording external constraints.
 

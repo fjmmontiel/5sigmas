@@ -16,6 +16,8 @@ video_takeaways:
 
 # GE Aerospace · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/ge-aerospace/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 ## Two decisions during a civil visit
@@ -122,6 +124,8 @@ In a hypothetical example sixty images are flagged. If three belong to each part
 ## From service to GE’s accounts
 
 In Q3 2026 GE Aerospace reported &#36;14.1 billion in GAAP revenue, up 16% year on year. Adjusted revenue was &#36;13.3 billion on a different presentation basis. Commercial Engines & Services recorded &#36;10,342 million in the quarter, including &#36;7,735 million of services and &#36;2,607 million of equipment. Segment and group figures have different scopes and should not be added. [GE Aerospace · Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/ge-20260930.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/ge-aerospace/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/ge-aerospace/escala.html", anim_shell="on") }}
 

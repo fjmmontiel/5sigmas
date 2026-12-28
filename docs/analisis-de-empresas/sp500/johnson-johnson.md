@@ -33,6 +33,8 @@ video_takeaways:
 
 # Johnson & Johnson · Un centro candidato aún necesita una evaluación
 
+{{ include_html("snippets/analisis-de-empresas/sp500/johnson-johnson/laboratorio.html", anim_shell="on") }}
+
 ## Un centro candidato aún necesita una evaluación
 
 Un equipo de operaciones clínicas prepara la selección de centros para un estudio. Tiene una lista de instituciones y datos agregados que sugieren dónde podría haber participantes elegibles. La siguiente decisión es qué centros merecen una evaluación de viabilidad. Un listado largo puede ampliar la búsqueda y aumentar las horas de revisión. Un listado corto puede omitir instituciones capaces de aportar una población más diversa. Esta escena es hipotética. La utilidad se mide en centros evaluados con criterios consistentes y en decisiones que el equipo puede justificar.
@@ -89,6 +91,8 @@ El análisis requiere distinguir recomendaciones de decisiones ejecutadas. Una p
 ## Dos cuentas para valorar el trabajo
 
 J&J declaró ventas mundiales de 25.399 millones de dólares en Q3 2026, frente a 23.993 millones en Q3 2025. El crecimiento publicado fue 5,9 %. Las cuentas abarcan los negocios del grupo y no separan ingresos de selección de centros o de Agent Alpha. La investigación y desarrollo y la logística pertenecen a procesos de coste distintos. Una mejora en revisión de centros puede liberar capacidad de especialistas. Una mejora de inventario puede reducir capital inmovilizado, siempre que se mantenga el nivel de servicio. [Resultados Q3](https://investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-Q3-2026-results-raises-2026-guidance/default.aspx)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/johnson-johnson/capital-publicado.html", anim_shell="on") }}
 
 El coste por centro evaluado incluye preparación de datos, trabajo de operaciones, revisión de excepciones y mantenimiento del sistema. La rapidez de identificación tiene valor si reduce horas hasta una decisión válida o permite evaluar más centros útiles. El tiempo hasta activar un centro también depende de otras aprobaciones y recursos. Una reducción en la etapa inicial puede no modificar la fecha de activación. Para atribuir una diferencia se requiere una cronología que separe cada tramo y documente restricciones externas.
 
