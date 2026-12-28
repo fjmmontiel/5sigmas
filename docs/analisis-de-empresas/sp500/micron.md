@@ -33,6 +33,8 @@ video_takeaways:
 
 # Micron · Inspeccionar obleas y entregar memoria para IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/micron/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 **Interpretación propia.** Micron utiliza visión en fabricación y vende memoria especializada para IA. El rendimiento de una fábrica y los ingresos de HBM requieren pruebas distintas.
@@ -147,6 +149,8 @@ En Q1 FY2027, DRAM aportó 46.497 millones de USD y NAND 16.595 millones. Otros 
 El flujo operativo del trimestre fue de 48.248 millones, frente a 8.411 millones un año antes. Los desembolsos de inmovilizado material fueron de 13.210 millones frente a 5.389 millones. La empresa recibió además incentivos públicos para compensar inversión. Los pagos brutos de caja y la inversión neta de incentivos requieren una conciliación antes de compararse.
 
 Micron estimó unos 24.000 millones de USD de inversión en inmovilizado neta de incentivos durante el primer semestre de FY2027 y más en el segundo. La previsión depende de condiciones de mercado y calendario de cobros. El balance muestra activos ya instalados y construcción en curso. Un desembolso puede preceder durante meses a los ingresos asociados. [Micron · Q1 results](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/micron/capital-publicado.html", anim_shell="on") }}
 
 La dirección identifica riesgos de desajuste entre demanda prevista y efectiva, retrasos en tecnologías nuevas y capacidad ociosa. Algunos clientes pueden sobreestimar necesidades al solicitar suministro. Para valorar el ciclo conviene revisar precios medios, bits enviados e inventarios. Un margen alto durante escasez no garantiza el mismo margen cuando aumenta la oferta.
 

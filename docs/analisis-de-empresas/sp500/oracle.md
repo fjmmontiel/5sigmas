@@ -34,6 +34,8 @@ video_takeaways:
 
 # Oracle · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/oracle/laboratorio.html", anim_shell="on") }}
+
 ## Un recibo y una solicitud esperan a equipos distintos
 
 Una empleada vuelve de un viaje y necesita justificar una comida. Tiene un recibo y un cargo de tarjeta. Al mismo tiempo, un cliente abre una solicitud de soporte cuyo asunto parece corresponder a dos productos. La primera tarea termina cuando finanzas acepta una línea de gastos. La segunda, cuando la solicitud llega al equipo adecuado y el cliente obtiene una respuesta útil. Las escenas son hipotéticas y permiten observar dos procesos que Oracle describe en sus propias operaciones.
@@ -150,6 +152,8 @@ Oracle publicó el 14 de diciembre sus resultados del segundo trimestre de FY202
 Las ventas de nube reflejan compras de clientes de servicios de distinto tipo. El aumento de infraestructura puede incluir capacidad destinada a cargas de IA y otras aplicaciones. Las aplicaciones incluyen productos de gestión que los clientes pueden utilizar con distintas funciones habilitadas. Ninguna de esas categorías mide directamente las horas que los empleados de Oracle ahorran en sus propios gastos.
 
 El flujo de caja operativo fue de 6.400 millones y el flujo libre de −24.400 millones en el trimestre. Oracle explicó que la entrega anticipada de capacidad adelantó inversiones de capital. Las obligaciones de desempeño pendientes ascendían a 638.000 millones. Son compromisos comerciales futuros cuyo reconocimiento depende de la prestación prevista.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/oracle/capital-publicado.html", anim_shell="on") }}
 
 El tamaño de esas obligaciones ayuda a situar la escala de la infraestructura contratada. No indica cuánto trabajo interno se automatizó. Una comparación de rentabilidad necesita separar inversión, operación y reconocimiento de ingresos. Atribuir el flujo libre negativo a un proceso concreto de gastos o soporte carecería de base en las cuentas publicadas.
 

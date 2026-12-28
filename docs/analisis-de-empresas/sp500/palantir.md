@@ -33,6 +33,8 @@ video_takeaways:
 
 # Palantir · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/palantir/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 ## Una propuesta de ruta y una etiqueta de comida
@@ -127,6 +129,8 @@ Palantir reconoce ingresos por sus contratos de software y servicios asociados. 
 {{ include_html("snippets/analisis-de-empresas/sp500/palantir/escala.html", anim_shell="on") }}
 
 En los nueve meses cerrados en septiembre, los ingresos totales fueron 5.881 millones de USD y los comerciales 2.887 millones. Los ingresos comerciales estadounidenses ascendieron a unos 2.300 millones, frente a unos 1.000 millones en el periodo comparable. La empresa comunica un crecimiento del 144 % para esta última categoría a partir de cifras sin redondear. Comparar un trimestre con nueve meses requiere ajustar el periodo antes de interpretar una variación. [Palantir · Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/palantir/capital-publicado.html", anim_shell="on") }}
 
 El beneficio del cliente puede crear disposición a pagar, pero la distribución depende de contratos, implantación y competencia. General Mills podría retener la mayor parte del ahorro operativo y pagar una tarifa que cubra el software. Palantir debe asumir costes de infraestructura, personal y entrega según su contrato. El 10-Q no desglosa ingresos ni margen de General Mills o Aramark. Restar el ahorro comunicado a los ingresos de Palantir mezclaría cuentas de entidades distintas.
 

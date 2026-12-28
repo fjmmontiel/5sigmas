@@ -16,6 +16,8 @@ video_takeaways:
 
 # Meta · What an ad and a resolved conversation measure
 
+{{ include_html("snippets/analisis-de-empresas/sp500/meta/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **Our interpretation.** Meta can improve ad selection and business support. Each journey needs its own test of cost, quality and outcome.
@@ -124,6 +126,8 @@ Average daily active people across the family reached 3.64 billion in September 
 Operating income was &#36;12,988 million against &#36;20,535 million a year earlier. Expenses included a &#36;9,890 million charge related to a litigation agreement concerning teens and social media. Meta explained that without the charge operating income would have been &#36;22,878 million. The adjustment shows the charge’s weight while the reported result remains the starting point. [Meta · Q3 results](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx)
 
 Quarterly capex, including finance lease principal, was about &#36;34,910 million. The company put its annual outlook between &#36;135,000 million and &#36;145,000 million. Investment serves several products and teams. Public accounts do not separate the cost of a Business Agent query or the cost per conversion from Andromeda. [Meta · capex and outlook](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/meta/capital-publicado.html", anim_shell="on") }}
 
 Operating income and investment follow different schedules. A data center can consume cash during construction and deliver capacity months later. Depreciation spreads an asset’s cost over its estimated life. To assess the return on added capacity, one needs to know when it enters service, how much it is used and what work it produces.
 

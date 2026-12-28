@@ -33,6 +33,8 @@ video_takeaways:
 
 # Airbus · Detectar una avería antes de que interrumpa un vuelo
 
+{{ include_html("snippets/analisis-de-empresas/europa/airbus/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 **Interpretación propia.** Airbus puede aportar valor en dos momentos de la aviación comercial. En una aerolínea, una señal temprana puede dar tiempo para que un equipo autorizado evalúe una intervención antes de que se cancele un vuelo. En la fábrica, la visión artificial puede ayudar a registrar una incidencia de superficie durante la inspección. La decisión corresponde a los profesionales responsables. El beneficio económico exige medir lo que ocurre después del aviso, incluidos los costes de revisión y las incidencias que no se detectan. [Airbus, Skywise y easyJet](https://www.aircraft.airbus.com/en/newsroom/news/2024-10-keeping-the-fleet-flying) · [Airbus, informe del Consejo 2024](https://www.airbus.com/sites/g/files/jlcbta136/files/2025-04/Airbus%2520Report%2520of%2520the%2520Board%2520of%2520Directors%25202024%2520%25282%2529.pdf#page=35).
@@ -44,6 +46,8 @@ video_takeaways:
 **Hecho documentado.** Airbus cerró 2025 con 73.420 millones de euros de ingresos consolidados. Aviación comercial facturó 52.577 millones y entregó 793 aviones. Los pedidos pendientes se convierten en ventas a medida que se cumplen las obligaciones de cada contrato. Tras la entrega, Airbus también ofrece servicios digitales para operadores. Las cuentas consolidadas incluyen otras actividades, por lo que su margen no mide la rentabilidad de Skywise ni la de una línea de montaje. [Estados financieros FY25](https://www.airbus.com/sites/g/files/jlcbta136/files/2026-02/airbus_fy_2025_financial_statements.pdf#page=24) · [Resultados FY25 por negocio](https://www.airbus.com/sites/default/files/2026-04/airbus_annual_review.pdf#page=14).
 
 La actualización de nueve meses publicada el 28 de octubre de 2026 registró 547 entregas comerciales, 40 más que un año antes. Los ingresos del grupo alcanzaron 50.600 millones de euros, un 7 % más, y el EBIT ajustado fue de 4.500 millones, un 8 % más. El flujo de caja libre antes de financiación a clientes fue de menos 1.300 millones. Son cifras de nueve meses y del grupo cuando se indica. No aíslan el efecto de las herramientas digitales. [Carta al accionista de noviembre de 2026, p. 2](https://mediaassets.airbus.com/pm_38_946_946371-m2y4s6v7cr.pdf?fileName=aero-notes-71-november-2026.pdf#page=2).
+
+{{ include_html("snippets/analisis-de-empresas/europa/airbus/capital-publicado.html", anim_shell="on") }}
 
 La revisión anual muestra que los servicios representaron el 11 % de los ingresos externos de la actividad Airbus, frente al 89 % de plataformas. Esa distribución abarca servicios de distinto tipo. No identifica ingresos específicos de Skywise ni el margen de sus contratos. Aplicar el porcentaje al volumen de cancelaciones evitadas mezclaría una medida financiera con un resultado operativo del cliente. [Revisión anual 2025, distribución por actividad](https://www.airbus.com/sites/default/files/2026-04/airbus_annual_review.pdf#page=14).
 

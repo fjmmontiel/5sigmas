@@ -16,6 +16,8 @@ video_takeaways:
 
 # Airbus · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/europa/airbus/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **Our interpretation.** Airbus can create value at two points in commercial aviation. At an airline, an early signal can give an authorised team time to assess an intervention before a flight is cancelled. In the factory, computer vision can help record a surface finding during inspection. Responsible professionals make the decisions. The economics depend on what happens after an alert, including review costs and findings that go undetected. [Airbus, Skywise and easyJet](https://www.aircraft.airbus.com/en/newsroom/news/2024-10-keeping-the-fleet-flying) · [Airbus, 2024 Board report](https://www.airbus.com/sites/g/files/jlcbta136/files/2025-04/Airbus%2520Report%2520of%2520the%2520Board%2520of%2520Directors%25202024%2520%25282%2529.pdf#page=35).
@@ -27,6 +29,8 @@ video_takeaways:
 **Documented fact.** Airbus ended 2025 with €73.420 billion in consolidated revenue. Commercial Aircraft recorded €52.577 billion in revenue and delivered 793 aircraft. Backlog converts into sales as contractual obligations are met. After delivery, Airbus also offers digital services to operators. Consolidated accounts include other activities, so the group margin does not measure the profitability of Skywise or a final assembly line. [FY25 financial statements](https://www.airbus.com/sites/g/files/jlcbta136/files/2026-02/airbus_fy_2025_financial_statements.pdf#page=24) · [FY25 business results](https://www.airbus.com/sites/default/files/2026-04/airbus_annual_review.pdf#page=14).
 
 The nine-month update published on October 28, 2026 recorded 547 commercial deliveries, 40 more than a year earlier. Group revenue reached €50.6 billion, up 7%, and adjusted EBIT was €4.5 billion, up 8%. Free cash flow before customer financing was minus €1.3 billion. These are nine-month figures and, where indicated, group figures. They do not isolate the effect of digital tools. [November 2026 shareholder letter, p. 2](https://mediaassets.airbus.com/pm_38_946_946371-m2y4s6v7cr.pdf?fileName=aero-notes-71-november-2026.pdf#page=2).
+
+{{ include_html("snippets/analisis-de-empresas/europa/airbus/capital-publicado.html", anim_shell="on") }}
 
 The annual review shows services represented 11% of external revenue in the Airbus activity, against 89% for platforms. That distribution includes different kinds of service. It does not identify Skywise revenue or contract margins. Applying the percentage to avoided cancellations would mix a financial measure with a customer operating outcome. [2025 annual review, revenue by activity](https://www.airbus.com/sites/default/files/2026-04/airbus_annual_review.pdf#page=14).
 

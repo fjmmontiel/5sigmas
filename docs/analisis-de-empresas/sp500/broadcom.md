@@ -34,6 +34,8 @@ video_takeaways:
 
 # Broadcom · Del silicio al coste por tarea
 
+{{ include_html("snippets/analisis-de-empresas/sp500/broadcom/laboratorio.html", anim_shell="on") }}
+
 ## Una decisión antes de llenar el rack
 
 Un operador de infraestructura evalúa una instalación para responder preguntas de clientes. El servicio debe mantener una respuesta rápida cuando llegan muchas solicitudes a la vez. Tiene delante dos presupuestos de capacidad y una previsión de demanda que todavía puede cambiar. La escena es hipotética. La decisión central consiste en elegir cuánto equipo comprar, cómo conectarlo y qué volumen de trabajo justificará mantenerlo encendido.
@@ -126,6 +128,8 @@ En el trimestre cerrado el 1 de noviembre de 2026 Broadcom registró ingresos de
 La cifra de IA forma parte del negocio de semiconductores. No equivale al ingreso de Jalapeño ni permite calcular cuánto corresponde a una tarea concreta. Los ingresos de software incluyen actividades más amplias que la inferencia privada. Una comparación de crecimiento debe conservar esos perímetros y distinguir los resultados realizados de las previsiones de la dirección.
 
 El 10-K describe garantías de valor residual ligadas a arrendamientos de racks. Un acuerdo con una entidad existente tiene un límite de 29.000 millones de dólares y una exposición potencial de 1.500 millones al cierre. El informe indica que no se habían producido eventos que activasen pagos. Otro acuerdo tiene un límite de 43.000 millones y no había desplegado racks al cierre. Los límites son contingentes y corresponden a acuerdos distintos.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/broadcom/capital-publicado.html", anim_shell="on") }}
 
 La empresa describe también un compromiso de préstamo de hasta 15.700 millones para facilitar compras de racks de un cliente. Son condiciones de financiación que importan al evaluar riesgo de utilización y contraparte. Sumar los límites a los ingresos o tratarlos como pérdidas realizadas distorsionaría las cuentas. El seguimiento útil observa despliegues, pagos, garantías activadas y capacidad de los clientes para utilizar los equipos.
 

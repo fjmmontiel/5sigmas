@@ -16,6 +16,8 @@ video_takeaways:
 
 # Safran · What maintenance can be brought forward?
 
+{{ include_html("snippets/analisis-de-empresas/europa/safran/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff · 21 December 2026**
 
 A commercial airline is preparing its aircraft schedule for the next few weeks. A team receives an alert concerning an engine still in service. The person responsible must assess whether the signal warrants a change to the plan and whether there is a window to make it without cancelling flights. A premature decision could ground an aircraft that would have kept flying. A late one could turn a planned visit into a costly interruption.
@@ -144,6 +146,8 @@ Safran reported €17,571 million in adjusted revenue in the first half of 2026,
 LEAP deliveries reached 1,030 engines in the half year, up 41%. Safran reported strong civil aftermarket activity, with contributions from CFM56 and LEAP. Civil engine spare parts sales rose 27.9% in dollars and services 40.4% in the same currency. The company linked some of the services growth to LEAP flight-hour contracts. Delivery volume and the mix of work affect the accounts. None of these figures identifies incremental revenue from CFM alerts or FleetLife.
 
 Physical capacity also matters. In October 2024 Safran announced a plan worth more than €1 billion to develop its global LEAP maintenance, repair and overhaul network. The announcement describes planned industrial investment. It does not allocate that amount to AI. If the workshop network expands while monitoring improves, separating the two effects is essential to valuing each decision. [Safran, LEAP MRO network plan, 29 October 2024](https://www.safran-group.com/pressroom/safran-invests-over-eu1-billion-develop-global-mro-network-its-leap-engine-2024-10-29)
+
+{{ include_html("snippets/analisis-de-empresas/europa/safran/capital-publicado.html", anim_shell="on") }}
 
 A new contract may expand coverage without immediately reducing average cost. Bringing fleets on board requires data integration, team training and continued specialist review. If each operator's systems differ, adaptation can absorb some economies of scale. The budget must include the recurring cost of keeping data and recommendations useful. Wider deployment would have greater value if those costs rose more slowly than recovered days.
 

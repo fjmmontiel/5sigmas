@@ -33,6 +33,8 @@ video_takeaways:
 
 # Cisco · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/cisco/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 ## Una decisión comercial y un caso de soporte
@@ -135,6 +137,8 @@ Cisco vende infraestructura de red, seguridad, colaboración y servicios. Las cu
 {{ include_html("snippets/analisis-de-empresas/sp500/cisco/escala.html", anim_shell="on") }}
 
 El crecimiento interanual de ingresos fue del 24 % y el de productos del 32 %. Cisco comunicó un 43 % de crecimiento en Networking. Estas cifras corresponden a categorías comerciales amplias. No miden cuántos clientes compraron por una conversación preparada con MyAgent ni cuánto se ahorró en soporte. Vincular el aumento de ingresos con la asistencia comercial exigiría una comparación de oportunidades similares y un control del ciclo de compra, del producto y del tamaño de cliente. [Cisco · Q1 FY2027 10-Q](https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/csco-20261024.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/cisco/capital-publicado.html", anim_shell="on") }}
 
 En ventas, el tiempo liberado puede dedicarse a más conversaciones o a preparar mejor las existentes. Su valor económico depende de que haya demanda y de que el tiempo ahorrado no se consuma revisando respuestas. Si el vendedor cobra un salario fijo, una hora disponible no reduce automáticamente el gasto. Puede aumentar capacidad o mejorar calidad. Para convertirla en beneficio financiero habría que demostrar más margen realizado o un gasto evitable con una relación causal defendible.
 

@@ -17,6 +17,8 @@ video_takeaways:
 
 # Oracle · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/oracle/laboratorio.html", anim_shell="on") }}
+
 ## A receipt and a request await different teams
 
 An employee returns from a trip and needs to substantiate a meal. She has a receipt and a card charge. Meanwhile, a customer opens a support request whose subject appears to relate to two products. The first task ends when finance accepts an expense line. The second ends when the request reaches the right team and the customer gets a useful answer. These hypothetical scenes illustrate two processes Oracle describes in its own operations.
@@ -133,6 +135,8 @@ Oracle published its second-quarter FY2027 results on 14 December. Revenue was &
 Cloud sales reflect customers buying different kinds of services. Infrastructure growth may include capacity for AI workloads and other applications. Cloud applications include management products whose customers may enable different features. None of those categories directly measures the time Oracle employees save on their own expenses.
 
 Operating cash flow was &#36;6.4 billion and free cash flow was −&#36;24.4 billion in the quarter. Oracle explained that earlier delivery of capacity brought forward capital expenditure. Remaining performance obligations stood at &#36;638 billion. These are future commercial commitments whose recognition depends on the planned service.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/oracle/capital-publicado.html", anim_shell="on") }}
 
 The size of those obligations helps establish the scale of contracted infrastructure. It says nothing about how much internal work was automated. A profitability comparison needs to separate investment, operations and revenue recognition. Assigning negative free cash flow to a particular expense or support process would have no basis in the published accounts.
 
