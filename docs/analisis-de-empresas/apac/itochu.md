@@ -16,19 +16,46 @@ video: itochu-video.mp4
 video_poster: itochu-video.jpg
 video_title: ITOCHU · El último saco decide la fecha de entrega
 video_summary: ITOCHU compara plásticos, existencias y plazos con IA. Un pedido de cien sacos muestra qué debe verificar el vendedor antes de prometer una fecha.
-video_duration: PT54S
+video_duration: PT131.2S
 video_captions: itochu-video-visual-text.vtt
 video_transcript: itochu-video-transcript.html
 video_chapters:
-- name: Dos fichas de plástico
+- name: "Del requisito al material disponible"
   start: 0
-  end: 18
-- name: El buscador de ITOCHU
-  start: 18
-  end: 36
-- name: La promesa al cliente
-  start: 36
-  end: 54
+  end: 9.833333
+- name: "Dos ensayos de temperatura"
+  start: 9.833333
+  end: 20.866667
+- name: "Lo que se puede prometer al comprador"
+  start: 20.866667
+  end: 31.9
+- name: "¿Son los mismos ochenta sacos?"
+  start: 31.9
+  end: 42.933333
+- name: "La llegada del último saco"
+  start: 42.933333
+  end: 53.966667
+- name: "Cuándo pagar el suplemento"
+  start: 53.966667
+  end: 65
+- name: "El margen después del transporte"
+  start: 65
+  end: 76.033333
+- name: "Más ofertas en diez horas"
+  start: 76.033333
+  end: 87.066667
+- name: "De dónde salen las horas"
+  start: 87.066667
+  end: 98.1
+- name: "La escala del tiempo estimado"
+  start: 98.1
+  end: 109.133333
+- name: "La escala de la comercializadora"
+  start: 109.133333
+  end: 120.166667
+- name: "La aportación prevista al sexto fondo"
+  start: 120.166667
+  end: 131.2
 ---
 
 # ITOCHU · El último saco decide la fecha de entrega

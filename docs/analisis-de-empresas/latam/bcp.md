@@ -16,19 +16,46 @@ video: bcp-video.mp4
 video_poster: bcp-video.jpg
 video_title: BCP · Cómo encontrar una compra sin conocer el menú del banco
 video_summary: El BCP usa IA para sugerir preguntas en su web. Seguir un cargo antiguo permite medir dónde termina la ayuda y empieza la gestión.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: bcp-video-visual-text.vtt
 video_transcript: bcp-video-transcript.html
 video_chapters:
-- name: Una compra de hace meses
+- name: "La misma tarea con dos vocabularios"
   start: 0
-  end: 18
-- name: Dos pantallas distintas
-  start: 18
-  end: 36
-- name: El último paso
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Dos maneras de empezar"
+  start: 11.033333
+  end: 22.066667
+- name: "De la guía al cargo"
+  start: 22.066667
+  end: 33.1
+- name: "Dónde se pierde el cliente"
+  start: 33.1
+  end: 44.133333
+- name: "El recibo del hotel"
+  start: 44.133333
+  end: 55.166667
+- name: "Sesiones resueltas a la primera"
+  start: 55.166667
+  end: 66.2
+- name: "Qué parte del coste se recupera"
+  start: 66.2
+  end: 77.233333
+- name: "Los gastos bajaron más que los ingresos"
+  start: 77.233333
+  end: 88.266667
+- name: "Dos partidas de la cuenta individual"
+  start: 88.266667
+  end: 99.3
+- name: "Inversión reconocida en intangibles"
+  start: 99.3
+  end: 110.333333
+- name: "Dónde entraron las altas de 2025"
+  start: 110.333333
+  end: 121.366667
+- name: "Saldo pendiente sobre intangibles netos"
+  start: 121.366667
+  end: 132.4
 ---
 
 # BCP · Cómo encontrar una compra sin conocer el menú del banco

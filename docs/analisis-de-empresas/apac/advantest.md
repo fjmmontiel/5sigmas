@@ -16,19 +16,46 @@ video: advantest-video.mp4
 video_poster: advantest-video.jpg
 video_title: Advantest · ¿Falla el chip o el equipo de prueba?
 video_summary: Advantest vende equipos para probar chips y usa IA para detectar repeticiones anómalas. ¿Cuánto tiempo puede ahorrar una alerta?
-video_duration: PT54S
+video_duration: PT132.166667S
 video_captions: advantest-video-visual-text.vtt
 video_transcript: advantest-video-transcript.html
 video_chapters:
-- name: La segunda prueba
+- name: "La primera oblea guía la limpieza"
   start: 0
-  end: 18
-- name: Un aviso en plena producción
-  start: 18
-  end: 36
-- name: Dónde buscar
-  start: 36
-  end: 54
+  end: 10.833333
+- name: "La cola de la segunda prueba"
+  start: 10.833333
+  end: 21.866667
+- name: "Qué comprobar primero"
+  start: 21.866667
+  end: 32.866667
+- name: "Desviación del contacto de la sonda"
+  start: 32.866667
+  end: 43.9
+- name: "Qué ocupa la estación de prueba"
+  start: 43.9
+  end: 54.933333
+- name: "Minutos de máquina"
+  start: 54.933333
+  end: 65.966667
+- name: "¿Dónde cabe una prueba de media hora?"
+  start: 65.966667
+  end: 77
+- name: "Dos ritmos de crecimiento"
+  start: 77
+  end: 88.033333
+- name: "El peso de los sistemas de prueba"
+  start: 88.033333
+  end: 99.066667
+- name: "Composición de las ventas semestrales"
+  start: 99.066667
+  end: 110.1
+- name: "El esfuerzo en investigación y desarrollo"
+  start: 110.1
+  end: 121.133333
+- name: "Previsión de ventas para marzo de 2027"
+  start: 121.133333
+  end: 132.166667
 ---
 
 # Advantest · ¿Falla el chip o el equipo de prueba?

@@ -16,19 +16,46 @@ video: tokyo-electron-video.mp4
 video_poster: tokyo-electron-video.jpg
 video_title: Tokyo Electron · Cuándo detener una cámara para limpiarla
 video_summary: Tokyo Electron usa IA para estudiar los intervalos entre limpiezas. ¿Cuándo compensa mantener una cámara en marcha dos horas más?
-video_duration: PT54S
+video_duration: PT131.5S
 video_captions: tokyo-electron-video-visual-text.vtt
 video_transcript: tokyo-electron-video-transcript.html
 video_chapters:
-- name: Una cámara de proceso
+- name: "Tres formas de recuperar disponibilidad"
   start: 0
-  end: 18
-- name: Ensayar antes de intervenir
-  start: 18
-  end: 36
-- name: La cuenta de las obleas
-  start: 36
-  end: 54
+  end: 10.333333
+- name: "Dos formas de ganar tiempo"
+  start: 10.333333
+  end: 21.366667
+- name: "Una avería se come el ahorro"
+  start: 21.366667
+  end: 32.4
+- name: "La misma trayectoria en dos máquinas"
+  start: 32.4
+  end: 43.233333
+- name: "Recorridos de mantenimiento validados"
+  start: 43.233333
+  end: 54.266667
+- name: "La producción que supera el control"
+  start: 54.266667
+  end: 65.3
+- name: "Qué parte del servicio creció"
+  start: 65.3
+  end: 76.333333
+- name: "Qué vendió el servicio posventa"
+  start: 76.333333
+  end: 87.366667
+- name: "Ventas de equipos y servicios del grupo"
+  start: 87.366667
+  end: 98.4
+- name: "Cuánto absorbe la investigación"
+  start: 98.4
+  end: 109.433333
+- name: "Presupuestos que siguen caminos distintos"
+  start: 109.433333
+  end: 120.466667
+- name: "La inversión prevista para FY2027"
+  start: 120.466667
+  end: 131.5
 ---
 
 # Tokyo Electron · Cuándo detener una cámara para limpiarla

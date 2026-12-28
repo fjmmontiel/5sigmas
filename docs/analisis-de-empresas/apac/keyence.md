@@ -16,19 +16,46 @@ video: keyence-video.mp4
 video_poster: keyence-video.jpg
 video_title: Keyence · Quién prepara el informe cuando falta su autor
 video_summary: Cómo usa Phillips Tube Group el software de Keyence para programar tareas y qué errores pueden sobrevivir a un cierre automático.
-video_duration: PT54S
+video_duration: PT131.866667S
 video_captions: keyence-video-visual-text.vtt
 video_transcript: keyence-video-transcript.html
 video_chapters:
-- name: El cierre de mes
+- name: "Dos plazos para el mismo mes"
   start: 0
-  end: 18
-- name: Quién prepara las reglas
-  start: 18
-  end: 36
-- name: Una prueba de cierre
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "¿Suman 80 tubos dos filas de 40?"
+  start: 11.033333
+  end: 22.066667
+- name: "El correo que quizá ya salió"
+  start: 22.066667
+  end: 33.1
+- name: "La cola de las ocho"
+  start: 33.1
+  end: 44.133333
+- name: "Ejecuciones pendientes de revisión"
+  start: 44.133333
+  end: 55.166667
+- name: "Qué queda de las quince horas"
+  start: 55.166667
+  end: 66.2
+- name: "Cuándo se agota la ventaja inicial"
+  start: 66.2
+  end: 77.233333
+- name: "Recuperación del tiempo invertido"
+  start: 77.233333
+  end: 88.266667
+- name: "Las ventas crecen más deprisa"
+  start: 88.266667
+  end: 99.3
+- name: "Margen operativo anual"
+  start: 99.3
+  end: 109.8
+- name: "Resultado sobre ventas del semestre"
+  start: 109.8
+  end: 120.833333
+- name: "Inversión del grupo en el semestre"
+  start: 120.833333
+  end: 131.866667
 ---
 
 # Keyence · Quién prepara el informe cuando falta su autor

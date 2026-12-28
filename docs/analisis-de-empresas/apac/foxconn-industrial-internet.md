@@ -16,19 +16,46 @@ video: foxconn-industrial-internet-video.mp4
 video_poster: foxconn-industrial-internet-video.jpg
 video_title: Foxconn Industrial Internet · ¿Defecto o reflejo?
 video_summary: FII describe la inspección óptica con AION. Calculamos cómo influyen los falsos avisos y los defectos omitidos en el coste de revisar una placa.
-video_duration: PT54S
+video_duration: PT131.166667S
 video_captions: foxconn-industrial-internet-video-visual-text.vtt
 video_transcript: foxconn-industrial-internet-video-transcript.html
 video_chapters:
-- name: El brillo de una soldadura
+- name: "La placa permanece quieta"
   start: 0
-  end: 18
-- name: Entrenar la inspección
-  start: 18
-  end: 36
-- name: La cola de revisión
-  start: 36
-  end: 54
+  end: 10.333333
+- name: "Una placa bajo dos lámparas"
+  start: 10.333333
+  end: 20.833333
+- name: "La inspección en la plataforma AION"
+  start: 20.833333
+  end: 31.866667
+- name: "Una línea fuera del entrenamiento"
+  start: 31.866667
+  end: 42.9
+- name: "Imágenes con referencia confirmada"
+  start: 42.9
+  end: 53.933333
+- name: "Qué aprende el detector de la misma placa"
+  start: 53.933333
+  end: 64.966667
+- name: "Dos formas de contar los nueve aciertos"
+  start: 64.966667
+  end: 76
+- name: "Las revisiones que se evitan"
+  start: 76
+  end: 87.033333
+- name: "Dónde aparece el defecto"
+  start: 87.033333
+  end: 98.066667
+- name: "El año dentro del acumulado"
+  start: 98.066667
+  end: 109.1
+- name: "Avance sobre el mínimo de inversión"
+  start: 109.1
+  end: 120.133333
+- name: "Resultados de los nueve primeros meses"
+  start: 120.133333
+  end: 131.166667
 ---
 
 # Foxconn Industrial Internet · ¿Defecto o reflejo?

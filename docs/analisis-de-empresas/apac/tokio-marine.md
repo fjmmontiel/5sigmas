@@ -16,19 +16,46 @@ video: tokio-marine-video.mp4
 video_poster: tokio-marine-video.jpg
 video_title: Tokio Marine · Dos expedientes con la misma fotografía
 video_summary: Tokio Marine & Nichido busca imágenes repetidas o manipuladas en Japón. Calculamos qué cuesta investigar una alerta en un seguro de incendios.
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: tokio-marine-video-visual-text.vtt
 video_transcript: tokio-marine-video-transcript.html
 video_chapters:
-- name: La segunda fotografía
+- name: "La imagen y su historial"
   start: 0
-  end: 18
-- name: Dos señales distintas
-  start: 18
-  end: 36
-- name: El coste de comprobar
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "El contraste de imágenes en Japón"
+  start: 11.033333
+  end: 22.066667
+- name: "¿Cuándo se presentó la foto?"
+  start: 22.066667
+  end: 33.1
+- name: "Una foto del tejado, ¿cuántas coincidencias?"
+  start: 33.1
+  end: 44.133333
+- name: "Fuentes independientes del expediente"
+  start: 44.133333
+  end: 55.166667
+- name: "Una fotografía, tres talleres"
+  start: 55.166667
+  end: 66
+- name: "Dos horas para investigar"
+  start: 66
+  end: 77.033333
+- name: "Lo que el detector añade"
+  start: 77.033333
+  end: 88.066667
+- name: "Después de resolver la reclamación"
+  start: 88.066667
+  end: 99.1
+- name: "Dos flujos del grupo asegurador"
+  start: 99.1
+  end: 110.133333
+- name: "Resultados y objetivo en dos servicios"
+  start: 110.133333
+  end: 121.166667
+- name: "Inversión del grupo en software"
+  start: 121.166667
+  end: 132.2
 ---
 
 # Tokio Marine · Dos expedientes con la misma fotografía

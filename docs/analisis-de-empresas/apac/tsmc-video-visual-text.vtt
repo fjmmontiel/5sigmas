@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-TSMC fabrica chips diseñados por sus clientes.
+00:00:00.000 --> 00:00:11.000
+Seguir el calor por la fábrica
+La línea de producción consume electricidad y genera calor. Retirar ese calor exige energía adicional para mover y enfriar el agua.
 
-00:00:06.000 --> 00:00:12.000
-En 2025 facturó 122.420 millones de dólares estadounidenses.
+00:00:11.000 --> 00:00:22.033
+El ahorro estimado de agua fría
+TSMC comunicó un ahorro estimado de 180 gigavatios hora al año en doce fábricas. El promedio aritmético es de quince por planta.
 
-00:00:12.000 --> 00:00:18.000
-El circuito de agua fría retira calor de la fábrica.
+00:00:22.033 --> 00:00:33.067
+Dos formas de expresar una mejora
+Para retirar el mismo calor, mejorar la relación de eficiencia un 10 % reduce doscientos kilovatios hora a 181,8. Bajar el consumo un 10 % deja 180.
 
-00:00:18.000 --> 00:00:24.000
-En 2019, TSMC incorporó una red neuronal al control de la refrigeración.
+00:00:33.067 --> 00:00:44.100
+Dos mejoras comparten parte del ahorro
+Por separado, cambiar el control ahorra diez kilovatios hora y renovar las aspas ahorra siete. Juntos reducen el consumo de cien a 85.
 
-00:00:24.000 --> 00:00:30.000
-En enero de 2020, doce fábricas utilizaban el sistema.
+00:00:44.100 --> 00:00:55.133
+El margen térmico de la sala
+Una desviación de 2,8 grados baja a 1,7 y entra en la banda de dos grados. En el tercer ensayo, 2,2 continúa fuera de ella.
 
-00:00:30.000 --> 00:00:36.000
-TSMC estimó un ahorro anual conjunto de 180 GWh de electricidad.
+00:00:55.133 --> 00:01:06.167
+La unidad coincide. El periodo cambia.
+Los 180 gigavatios hora de agua fría corresponden a un año. La previsión de 190 para litografía acumula el ahorro hasta 2030.
 
-00:00:36.000 --> 00:00:42.000
-Si las máquinas trabajan menos, pueden generar menos calor.
+00:01:06.167 --> 00:01:17.200
+El gasto frente al valor recuperado
+Si mantener el control cuesta dieciocho millones de dólares taiwaneses al año, seis gigavatios hora a tres millones cada uno cubren el servicio.
 
-00:00:42.000 --> 00:00:48.000
-Compararía horas con la misma carga térmica y el mismo clima.
+00:01:17.200 --> 00:01:28.233
+Inversión cubierta por el ahorro anual
+Ocho gigavatios hora netos permiten recuperar 24 millones de dólares taiwaneses. Tras el mantenimiento quedan seis millones para financiar la instalación.
 
-00:00:48.000 --> 00:00:54.000
-¿Cuánta electricidad se ahorra sin reducir la producción válida?
+00:01:28.233 --> 00:01:39.267
+El crecimiento cambia con la moneda
+Las ventas de 2025 crecieron un 31,6 % en dólares taiwaneses y un 35,9 % en dólares estadounidenses. Se trata de los mismos ingresos.
+
+00:01:39.267 --> 00:01:50.300
+De 2 a 7 nanómetros
+En el tercer trimestre de 2026 los procesos de dos y tres nanómetros sumaron el 41 % de los ingresos por obleas. Hasta siete sumaron el 79 %.
+
+00:01:50.300 --> 00:02:01.333
+La caja del trimestre en moneda local
+Restar el desembolso de capital de la caja operativa deja 476.560 millones de dólares taiwaneses de flujo libre en el trimestre.
+
+00:02:01.333 --> 00:02:12.367
+El presupuesto anual de inversión
+En octubre la dirección mantuvo su presupuesto anual de inversión entre sesenta mil y 64.000 millones de dólares estadounidenses para 2026.

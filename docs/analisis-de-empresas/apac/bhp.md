@@ -16,19 +16,46 @@ video: bhp-video.mp4
 video_poster: bhp-video.jpg
 video_title: BHP · Cien kilos de cobre que pueden desaparecer en una hora
 video_summary: Cómo usa BHP la IA en las concentradoras de Chile y por qué recuperar más cobre de cada tonelada puede dejar menos metal al final del turno.
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: bhp-video-visual-text.vtt
 video_transcript: bhp-video-transcript.html
 video_chapters:
-- name: El cobre que se escapa
+- name: "El cobre en mil toneladas"
   start: 0
-  end: 18
-- name: La decisión en la planta
-  start: 18
-  end: 36
-- name: El precio de ese punto
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Las señales de Escondida"
+  start: 11.033333
+  end: 22.066667
+- name: "Qué pérdidas redujo la molienda"
+  start: 22.066667
+  end: 32.9
+- name: "El coste de frenar el molino"
+  start: 32.9
+  end: 43.933333
+- name: "Los cien kilos y la hora del laboratorio"
+  start: 43.933333
+  end: 54.966667
+- name: "Recomendaciones al cambiar de turno"
+  start: 54.966667
+  end: 66
+- name: "Recursos ahorrados en Spence"
+  start: 66
+  end: 77.033333
+- name: "Margen después del coste fijo"
+  start: 77.033333
+  end: 88.066667
+- name: "Inversión cubierta por el cobre adicional"
+  start: 88.066667
+  end: 99.1
+- name: "El peso de Escondida"
+  start: 99.1
+  end: 110.133333
+- name: "La proporción de ventas de Escondida"
+  start: 110.133333
+  end: 121.166667
+- name: "Inversión en la operación de Escondida"
+  start: 121.166667
+  end: 132.2
 ---
 
 # BHP · Cien kilos de cobre que pueden desaparecer en una hora

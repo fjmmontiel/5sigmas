@@ -16,19 +16,46 @@ video: tsmc-video.mp4
 video_poster: tsmc-video.jpg
 video_title: TSMC · La IA que trabaja lejos de los chips
 video_summary: Cómo aplicó TSMC una red neuronal al agua fría de sus fábricas y qué habría que comparar para comprobar los 180 GWh de ahorro anual estimado.
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: tsmc-video-visual-text.vtt
 video_transcript: tsmc-video-transcript.html
 video_chapters:
-- name: El calor de una fábrica de chips
+- name: "Seguir el calor por la fábrica"
   start: 0
-  end: 18
-- name: Cómo se regula el agua fría
-  start: 18
-  end: 36
-- name: El efecto de la producción
-  start: 36
-  end: 54
+  end: 11
+- name: "El ahorro estimado de agua fría"
+  start: 11
+  end: 22.033333
+- name: "Dos formas de expresar una mejora"
+  start: 22.033333
+  end: 33.066667
+- name: "Dos mejoras comparten parte del ahorro"
+  start: 33.066667
+  end: 44.1
+- name: "El margen térmico de la sala"
+  start: 44.1
+  end: 55.133333
+- name: "La unidad coincide. El periodo cambia."
+  start: 55.133333
+  end: 66.166667
+- name: "El gasto frente al valor recuperado"
+  start: 66.166667
+  end: 77.2
+- name: "Inversión cubierta por el ahorro anual"
+  start: 77.2
+  end: 88.233333
+- name: "El crecimiento cambia con la moneda"
+  start: 88.233333
+  end: 99.266667
+- name: "De 2 a 7 nanómetros"
+  start: 99.266667
+  end: 110.3
+- name: "La caja del trimestre en moneda local"
+  start: 110.3
+  end: 121.333333
+- name: "El presupuesto anual de inversión"
+  start: 121.333333
+  end: 132.366667
 ---
 
 # TSMC · La IA que trabaja lejos de los chips

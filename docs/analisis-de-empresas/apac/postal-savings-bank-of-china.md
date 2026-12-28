@@ -16,19 +16,46 @@ video: postal-savings-bank-of-china-video.mp4
 video_poster: postal-savings-bank-of-china-video.jpg
 video_title: Postal Savings Bank of China · Una deuda de 50 o de 50.000
 video_summary: Postal Savings Bank of China revisa balances de pymes con IA. Ocho errores en cien campos pueden obligar al banco a reabrir entre uno y ocho expedientes.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: postal-savings-bank-of-china-video-visual-text.vtt
 video_transcript: postal-savings-bank-of-china-video-transcript.html
 video_chapters:
-- name: Una cifra en un balance
+- name: "La misma casilla, dos deudas"
   start: 0
-  end: 18
-- name: Dos pruebas distintas
-  start: 18
-  end: 36
-- name: La casilla decisiva
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "El balance visto por una ventana"
+  start: 11.033333
+  end: 22.066667
+- name: "Un balance que cuadra dos veces"
+  start: 22.066667
+  end: 33.1
+- name: "Dos tareas del centro de revisión"
+  start: 33.1
+  end: 44.133333
+- name: "Ocho fallos en cien campos"
+  start: 44.133333
+  end: 55.166667
+- name: "Expedientes con evidencia completa"
+  start: 55.166667
+  end: 66.2
+- name: "Minutos del turno"
+  start: 66.2
+  end: 77.233333
+- name: "Tiempo disponible al cabo de veinte turnos"
+  start: 77.233333
+  end: 88.266667
+- name: "El balance de PSBC"
+  start: 88.266667
+  end: 99.3
+- name: "Evolución de los préstamos a clientes"
+  start: 99.3
+  end: 110.333333
+- name: "Tres ejercicios de inversión tecnológica"
+  start: 110.333333
+  end: 121.366667
+- name: "Tecnología sobre ingresos operativos"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Postal Savings Bank of China · Una deuda de 50 o de 50.000

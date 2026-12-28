@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-A simulation can run six times as fast.
+00:00:00.000 --> 00:00:10.167
+The circuit before chip fabrication
+MediaTek paired Cadence Virtuoso Studio with Spectre X and H100 processors to accelerate analogue design and circuit simulation.
 
-00:00:06.000 --> 00:00:12.000
-Does that mean the team finishes a chip in one sixth of the time?
+00:00:10.167 --> 00:00:21.200
+Two figures with different scopes
+MediaTek reported up to six times the simulation speed and 30% more productivity in two-nanometre design. The measures cover different tasks.
 
-00:00:12.000 --> 00:00:18.000
-MediaTek published two figures for its two-nanometre designs.
+00:00:21.200 --> 00:00:32.233
+Seven hours remain unchanged
+Only three of the original ten hours go to simulation. Speeding that part up sixfold leaves half an hour of computing and seven hours of other work.
 
-00:00:18.000 --> 00:00:24.000
-MediaTek adopted AI tools from Cadence for circuit design.
+00:00:32.233 --> 00:00:43.267
+The first decision of the day
+The designer starts at six in the evening. Whether the job ends at seven or midnight, review starts at nine the following morning.
 
-00:00:24.000 --> 00:00:30.000
-It reported up to six times the simulation performance on NVIDIA GPUs.
+00:00:43.267 --> 00:00:54.300
+Two sign-offs before release
+If verification falls from twenty hours to ten and packaging takes sixteen, delivery moves forward four hours. Both sign-offs are required.
 
-00:00:30.000 --> 00:00:36.000
-The productivity gain it reported was 30%.
+00:00:54.300 --> 00:01:05.333
+Eight reviews per shift
+A team validates eight outputs per shift. If the simulator delivers twenty, twelve carry over to the next shift even though computation is complete.
 
-00:00:36.000 --> 00:00:42.000
-Imagine a ten-hour project. Three hours go to simulation.
+00:01:05.333 --> 00:01:16.367
+Time to block acceptance
+A block with twenty hours of simulation may require twenty more for review. With extra corrections, total turnaround can reach 64 hours.
 
-00:00:42.000 --> 00:00:48.000
-If those three hours shrink to half an hour, seven other hours remain.
+00:01:16.367 --> 00:01:27.400
+Margin after fixed cost
+The environment costs 120,000 dollars per project. At six hundred dollars for each cancelled external block, two hundred cover the cost.
 
-00:00:48.000 --> 00:00:54.000
-How many designs can the team review before sending them to the foundry?
+00:01:27.400 --> 00:01:38.400
+Available integration budget
+Cancelling 260 blocks would avoid 156,000 dollars in expenses. After paying for the environment, 36,000 would remain to fund integration.
+
+00:01:38.400 --> 00:01:49.433
+The scale of engineering work
+MediaTek devoted 24.9% of 2025 sales to research and development. Operating profit reached 103,470 million Taiwan dollars.
+
+00:01:49.433 --> 00:02:00.467
+Cumulative research spending
+Research and development spending rose by 10,885 million Taiwan dollars in the nine months through September versus the same period in 2025.
+
+00:02:00.467 --> 00:02:11.500
+MediaTek asset purchases
+Through September 2026 MediaTek paid 21,846 million Taiwan dollars for tangible assets and 12,189 million for intangible assets.

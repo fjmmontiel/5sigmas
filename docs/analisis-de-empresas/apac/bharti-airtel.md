@@ -16,19 +16,46 @@ video: bharti-airtel-video.mp4
 video_poster: bharti-airtel-video.jpg
 video_title: Bharti Airtel · Una pausa antes de recibir el código del banco
 video_summary: Airtel usa IA para advertir de un riesgo al recibir un código bancario en una llamada. Cómo distinguir los avisos de las pérdidas evitadas.
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: bharti-airtel-video-visual-text.vtt
 video_transcript: bharti-airtel-video-transcript.html
 video_chapters:
-- name: Un aviso en mitad de la llamada
+- name: "Dos avisos en momentos distintos"
   start: 0
-  end: 18
-- name: La decisión en pantalla
-  start: 18
-  end: 36
-- name: El resultado que falta
-  start: 36
-  end: 54
+  end: 11
+- name: "Estado al anunciarse la función"
+  start: 11
+  end: 22.033333
+- name: "El alcance del filtro de red"
+  start: 22.033333
+  end: 33.066667
+- name: "Qué alertas confirman los revisores"
+  start: 33.066667
+  end: 44.1
+- name: "Qué verá quien reciba una alerta"
+  start: 44.1
+  end: 55.133333
+- name: "Cien avisos en pantalla"
+  start: 55.133333
+  end: 66.166667
+- name: "Cuánto debe aportar cada unidad"
+  start: 66.166667
+  end: 77.2
+- name: "Margen para financiar el despliegue"
+  start: 77.2
+  end: 88.233333
+- name: "El coste de operar la red"
+  start: 88.233333
+  end: 99.266667
+- name: "Qué parte corresponde a la India"
+  start: 99.266667
+  end: 110.3
+- name: "Ingreso por usuario móvil en la India"
+  start: 110.3
+  end: 121.333333
+- name: "Inversión de capital del trimestre"
+  start: 121.333333
+  end: 132.366667
 ---
 
 # Bharti Airtel · Una pausa antes de recibir el código del banco

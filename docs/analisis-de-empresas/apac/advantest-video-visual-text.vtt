@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-En un lote de cien chips hay que volver a probar diez.
+00:00:00.000 --> 00:00:10.833
+La primera oblea guía la limpieza
+En dos centros de STMicroelectronics, Advantest describió cómo aprender el patrón de fallos de la primera oblea y adaptar la limpieza en las siguientes.
 
-00:00:06.000 --> 00:00:12.000
-En el lote anterior solo fueron dos.
+00:00:10.833 --> 00:00:21.867
+La cola de la segunda prueba
+En dos lotes de cien chips las repeticiones pasan de dos a diez. La estación debe absorber ocho pruebas adicionales para el segundo lote.
 
-00:00:12.000 --> 00:00:18.000
-¿Ha cambiado el chip o el equipo que lo mide?
+00:00:21.867 --> 00:00:32.867
+Qué comprobar primero
+Si los ocho casos se concentran en una estación, se prueba una pieza de referencia. Si siguen al lote, se examina el historial de fabricación.
 
-00:00:18.000 --> 00:00:24.000
-Advantest vende equipos para probar semiconductores.
+00:00:32.867 --> 00:00:43.900
+Desviación del contacto de la sonda
+Con un umbral de dos desviaciones, una lectura de 1,9 invita a repetir la medida. Una de 2,4 supera el límite del ejemplo.
 
-00:00:24.000 --> 00:00:30.000
-Su sistema ACS usa IA para detectar anomalías en tiempo real.
+00:00:43.900 --> 00:00:54.933
+Qué ocupa la estación de prueba
+Con un intervalo fijo se dedican dieciséis minutos a limpieza y repeticiones. Adaptarlo puede reducir el total a doce o elevarlo a dieciocho.
 
-00:00:30.000 --> 00:00:36.000
-Puede avisar cuando se disparan las repeticiones de una prueba.
+00:00:54.933 --> 00:01:05.967
+Minutos de máquina
+Ocho pruebas extra de treinta segundos añaden cuatro minutos por lote. Con cinco lotes consecutivos el sobrecoste llega a veinte minutos.
 
-00:00:36.000 --> 00:00:42.000
-Imaginemos que las ocho repeticiones extra vienen del mismo puesto.
+00:01:05.967 --> 00:01:17.000
+¿Dónde cabe una prueba de media hora?
+Cuatro huecos de quince minutos suman una hora. Un ensayo de media hora requiere dos consecutivos en una estación con la tarjeta adecuada.
 
-00:00:42.000 --> 00:00:48.000
-Probar allí una pieza conocida ayudaría a comprobar el equipo.
+00:01:17.000 --> 00:01:28.033
+Dos ritmos de crecimiento
+Advantest elevó sus ventas un 44,7 % y su beneficio operativo un 118,8 % en el ejercicio fiscal cerrado en marzo de 2026.
 
-00:00:48.000 --> 00:00:54.000
-¿Cuántos chips más llegarán a ese puesto antes de que alguien actúe?
+00:01:28.033 --> 00:01:39.067
+El peso de los sistemas de prueba
+Los sistemas de prueba aportaron 1.019.400 millones de yenes en FY2025. Su peso en las ventas aumentó desde el 87,6 % al 90,3 %.
+
+00:01:39.067 --> 00:01:50.100
+Composición de las ventas semestrales
+Entre abril y septiembre de 2026 se registraron ventas de 845.200 millones de yenes. Los sistemas de prueba aportaron 770.231 millones.
+
+00:01:50.100 --> 00:02:01.133
+El esfuerzo en investigación y desarrollo
+El gasto semestral en investigación y desarrollo sumó 44.900 millones de yenes, en torno al 5,3 % de las ventas del periodo.
+
+00:02:01.133 --> 00:02:12.167
+Previsión de ventas para marzo de 2027
+Advantest revisó su previsión de ventas para el año que termina en marzo de 2027. La nueva cifra supera en 149.000 millones de yenes a la de julio.

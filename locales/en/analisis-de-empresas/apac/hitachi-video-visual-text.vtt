@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Steel leaves the rolling mill. Its edge ripples while the centre stays flat.
+00:00:00.000 --> 00:00:09.833
+Learning from each correction
+Hitachi’s control system measures strip shape during rolling. Adjustments by experienced operators serve as a reference for correcting it.
 
-00:00:06.000 --> 00:00:12.000
-A skilled operator knows how to adjust the rolls.
+00:00:09.833 --> 00:00:20.867
+The history of one adjustment
+Hitachi introduced the technology in 2017. JFE Steel adopted it in production in 2021 and the companies announced a joint offering in 2024.
 
-00:00:12.000 --> 00:00:18.000
-How do you teach a machine that move?
+00:00:20.867 --> 00:00:31.900
+How far the strip travels
+At ten metres per second, taking three seconds to adjust lets thirty metres pass. Cutting response time to one second limits the length to ten.
 
-00:00:18.000 --> 00:00:24.000
-In 2017 Hitachi showed how a system could learn from expert adjustments.
+00:00:31.900 --> 00:00:42.933
+Where to cut the coil
+On a 1,200-metre coil, removing twenty metres at metre 340 leaves room for one five-hundred-metre length. At metre 590 two lengths fit.
 
-00:00:24.000 --> 00:00:30.000
-AI links each correction to the shape of the sheet.
+00:00:42.933 --> 00:00:53.967
+Coils retaining first grade
+Ten coils undergo the same final inspection. If nine retain first grade, one misses the standard. If only six do, four fall short.
 
-00:00:30.000 --> 00:00:36.000
-The control system screens out abnormal model outputs.
+00:00:53.967 --> 00:01:05.000
+Spending versus value recovered
+The service costs 3.6 million yen a month. At twelve thousand per tonne retaining first grade, three hundred tonnes cover the expense.
 
-00:00:36.000 --> 00:00:42.000
-JFE Steel introduced the system on its production lines in 2021.
+00:01:05.000 --> 00:01:16.033
+Investment covered by quality gains
+Retaining the original grade on 375 tonnes each month releases nine hundred thousand yen. The annual balance could fund 10.8 million in investment.
 
-00:00:42.000 --> 00:00:48.000
-By 2024 the two companies offered the system with advice from JFE.
+00:01:16.033 --> 00:01:27.067
+How large is the group?
+Hitachi ended the year to March 2026 with revenue of 10,586.7 billion yen. In the previous year revenue was 9,783.3 billion yen.
 
-00:00:48.000 --> 00:00:54.000
-How many usable metres can it recover at each coil change?
+00:01:27.067 --> 00:01:37.733
+Lumada’s share
+Lumada contributed 40% of revenue. Its adjusted EBITA margin was 16% compared with 12.4% for the group including this business.
+
+00:01:37.733 --> 00:01:48.767
+The generative AI investment plan
+In June 2024 Hitachi announced plans to invest 300 billion yen in generative AI for fiscal 2024. JFE had used the control system since 2021.
+
+00:01:48.767 --> 00:01:59.800
+Half-year expenses and payments
+Through September 2026 the group recorded 152,800 million yen in research expenses. Payments for tangible and intangible assets are measured separately.
+
+00:01:59.800 --> 00:02:10.800
+HMAX sales outlook
+In December Hitachi projected HMAX sales of 510 billion yen for fiscal 2026. The offering spans several business activities.

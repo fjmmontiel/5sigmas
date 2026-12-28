@@ -16,19 +16,46 @@ video: china-shenhua-video.mp4
 video_poster: china-shenhua-video.jpg
 video_title: China Shenhua · La lectura correcta en el turno equivocado
 video_summary: China Shenhua automatiza la lectura de tableros de gas en Shendong Coal. Una cifra correcta en el turno equivocado pone a prueba el archivo.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: china-shenhua-video-visual-text.vtt
 video_transcript: china-shenhua-video-transcript.html
 video_chapters:
-- name: El dato que cambia de sitio
+- name: "El viaje del carbón dentro de Shenhua"
   start: 0
-  end: 18
-- name: Del tablero al informe
-  start: 18
-  end: 36
-- name: La comprobación completa
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Dónde termina el carbón"
+  start: 11.033333
+  end: 22.066667
+- name: "Quién paga el transporte"
+  start: 22.066667
+  end: 33.1
+- name: "Cómo se llega a los ingresos publicados"
+  start: 33.1
+  end: 44.133333
+- name: "Un robot sobre la cinta de transporte"
+  start: 44.133333
+  end: 55.166667
+- name: "Cada lectura necesita contexto"
+  start: 55.166667
+  end: 66.2
+- name: "Mil registros históricos"
+  start: 66.2
+  end: 77.233333
+- name: "El mismo equipo aparece tres veces"
+  start: 77.233333
+  end: 88.266667
+- name: "Registros con origen verificable"
+  start: 88.266667
+  end: 99.3
+- name: "Margen después del coste fijo"
+  start: 99.3
+  end: 110.333333
+- name: "Inversión ejecutada y plan aprobado"
+  start: 110.333333
+  end: 121.366667
+- name: "Cómo se distribuye el plan de carbón"
+  start: 121.366667
+  end: 132.4
 ---
 
 # China Shenhua · La lectura correcta en el turno equivocado

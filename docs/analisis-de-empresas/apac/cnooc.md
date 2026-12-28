@@ -16,19 +16,46 @@ video: cnooc-video.mp4
 video_poster: cnooc-video.jpg
 video_title: CNOOC · ¿De dónde viene la mancha que ve el satélite?
 video_summary: CNOOC combina imágenes de satélite e IA para rastrear vertidos. Trece rondas de vigilancia en Tianjin muestran qué se puede medir.
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: cnooc-video-visual-text.vtt
 video_transcript: cnooc-video-transcript.html
 video_chapters:
-- name: Una mancha en el mar
+- name: "De la imagen a la causa"
   start: 0
-  end: 18
-- name: Dos tipos de observación
-  start: 18
-  end: 36
-- name: Del aviso a la confirmación
-  start: 36
-  end: 54
+  end: 11
+- name: "Vigilancia en Tianjin"
+  start: 11
+  end: 22.033333
+- name: "Veinticuatro sectores de mar"
+  start: 22.033333
+  end: 33.066667
+- name: "El tiempo de una pista equivocada"
+  start: 33.066667
+  end: 44.1
+- name: "Producción recuperada tras la tormenta"
+  start: 44.1
+  end: 55.133333
+- name: "El gasto frente al valor recuperado"
+  start: 55.133333
+  end: 66.166667
+- name: "Valor acumulado de los informes evitados"
+  start: 66.166667
+  end: 77.2
+- name: "De dónde vienen los ingresos"
+  start: 77.2
+  end: 88.233333
+- name: "El crudo y los líquidos"
+  start: 88.233333
+  end: 99.266667
+- name: "Cuánto compensó el gas natural"
+  start: 99.266667
+  end: 110.3
+- name: "Inversión por actividad y pagos de capital"
+  start: 110.3
+  end: 121.333333
+- name: "El peso de los proyectos de desarrollo"
+  start: 121.333333
+  end: 132.366667
 ---
 
 # CNOOC · ¿De dónde viene la mancha que ve el satélite?

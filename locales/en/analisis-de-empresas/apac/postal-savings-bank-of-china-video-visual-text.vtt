@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-A business applies for credit and sends the bank a balance sheet photo.
+00:00:00.000 --> 00:00:11.033
+One field, two debts
+The value in a cell depends on the heading. Fifty on a statement expressed in thousands represents fifty thousand yuan of debt.
 
-00:00:06.000 --> 00:00:12.000
-Postal Savings Bank of China uses AI to review small business accounts.
+00:00:11.033 --> 00:00:22.067
+Looking at a balance sheet through a window
+Opening the full sheet reveals the year. Fifty belongs to 2024 and the 2025 debt amounts to 65,000 yuan, an increase of 30%.
 
-00:00:12.000 --> 00:00:18.000
-What if the model reads the amount but misses the unit?
+00:00:22.067 --> 00:00:33.100
+A statement that balances twice
+Debt represents 62.5% under both readings of the balance sheet. With assets of eighty thousand yuan, the loan request amounts to 12.5%.
 
-00:00:18.000 --> 00:00:24.000
-PSBC classifies images at its review hub.
+00:00:33.100 --> 00:00:44.133
+Two tasks at the review hub
+PSBC’s centre serves more than twenty internal use cases. It reports around 98% accuracy in image classification and 92% in data extraction.
 
-00:00:24.000 --> 00:00:30.000
-The bank reports about 98% accuracy in classifying them.
+00:00:44.133 --> 00:00:55.167
+Eight errors in a hundred fields
+Ten rows represent ten files. Eight errors in one row leave nine clean files. Spreading them across eight rows leaves only two.
 
-00:00:30.000 --> 00:00:36.000
-Accuracy in extracting key information is around 92%.
+00:00:55.167 --> 00:01:06.200
+Files with complete evidence
+A complete file requires correct fields and a link to the original page. Moving from 55 to ninety complete files cuts the queue to ten.
 
-00:00:36.000 --> 00:00:42.000
-Imagine a balance sheet showing debt in thousands of yuan.
+00:01:06.200 --> 00:01:17.233
+Minutes in a shift
+Transcribing a hundred applications saves two hundred minutes. At six minutes per extra review, check number 34 exhausts the entire saving.
 
-00:00:42.000 --> 00:00:48.000
-An entry of 50 means 50,000 yuan.
+00:01:17.233 --> 00:01:28.267
+Time available after twenty shifts
+Thirty additional checks leave twenty minutes free per shift. Twenty shifts would free a total of six hours and forty minutes.
 
-00:00:48.000 --> 00:00:54.000
-Can the analyst see the header next to the figure before signing off?
+00:01:28.267 --> 00:01:39.300
+PSBC balance sheet
+PSBC ended 2025 with assets of 18.68 trillion yuan, up 9.35%. Loans grew 8.25% to 9.65 trillion.
+
+00:01:39.300 --> 00:01:50.333
+Change in customer loans
+By September 2026 loans had risen by 743,470 million yuan since December. The average value per transaction also affects the balance.
+
+00:01:50.333 --> 00:02:01.367
+Three years of technology investment
+Technology investment fell by 505 million yuan in 2025 after rising in 2024. Spending in the latest year remained above 2023.
+
+00:02:01.367 --> 00:02:11.700
+Technology spending over operating income
+Technology spending equals 3.31% of operating income. The figure covers all technology across the bank.

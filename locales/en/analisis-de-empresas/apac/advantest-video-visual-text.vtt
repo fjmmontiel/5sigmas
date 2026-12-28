@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Ten chips in a batch of one hundred need a second test.
+00:00:00.000 --> 00:00:10.167
+The first wafer guides cleaning
+At two STMicroelectronics sites Advantest described learning the fault pattern on the first wafer and adapting probe cleaning on subsequent wafers.
 
-00:00:06.000 --> 00:00:12.000
-Only two needed a second test in the previous batch.
+00:00:10.167 --> 00:00:21.200
+Waiting for a second test
+In two lots of a hundred chips retests increase from two to ten. The station must absorb eight additional tests on the second lot.
 
-00:00:12.000 --> 00:00:18.000
-Has the chip changed or has the test equipment changed?
+00:00:21.200 --> 00:00:31.700
+What to check first
+If all eight cases cluster at a station, test a reference part. If they follow the lot, examine its manufacturing history.
 
-00:00:18.000 --> 00:00:24.000
-Advantest sells semiconductor test equipment.
+00:00:31.700 --> 00:00:42.733
+Probe contact deviation
+At a threshold of two standard deviations, a reading of 1.9 warrants a repeat measurement. A reading of 2.4 exceeds the example limit.
 
-00:00:24.000 --> 00:00:30.000
-Its ACS system uses AI to spot anomalies in real time.
+00:00:42.733 --> 00:00:53.767
+What occupies the tester
+A fixed interval uses sixteen minutes for cleaning and retesting. Adapting the schedule can cut that to twelve or raise it to eighteen.
 
-00:00:30.000 --> 00:00:36.000
-It can flag an unusual surge in repeat tests.
+00:00:53.767 --> 00:01:04.800
+Machine minutes
+Eight additional tests of thirty seconds add four minutes per lot. Over five consecutive lots the additional time reaches twenty minutes.
 
-00:00:36.000 --> 00:00:42.000
-Suppose the eight extra retests all come from one station.
+00:01:04.800 --> 00:01:15.833
+Where does a half-hour test fit?
+Four fifteen-minute gaps add up to an hour. A half-hour test needs two consecutive gaps on a station with the right card.
 
-00:00:42.000 --> 00:00:48.000
-Testing a known part there could help check the equipment.
+00:01:15.833 --> 00:01:26.833
+Two growth rates
+Advantest increased sales by 44.7% and operating profit by 118.8% in the fiscal year that ended in March 2026.
 
-00:00:48.000 --> 00:00:54.000
-How many more chips will reach that station before someone acts?
+00:01:26.833 --> 00:01:37.167
+Test systems as a share of sales
+Test systems contributed 1,019,400 million yen in FY2025. Their share of group sales increased from 87.6% to 90.3%.
+
+00:01:37.167 --> 00:01:48.167
+Half-year sales mix
+From April through September 2026 sales reached 845,200 million yen. Test systems contributed 770,231 million of that amount.
+
+00:01:48.167 --> 00:01:59.200
+Research and development spending
+Research and development spending for the half year came to 44,900 million yen, about 5.3% of sales over the period.
+
+00:01:59.200 --> 00:02:10.233
+Sales outlook for March 2027
+Advantest revised its sales forecast for the year ending in March 2027. The new estimate exceeds the July figure by 149,000 million yen.

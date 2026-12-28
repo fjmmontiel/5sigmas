@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Una superficie brillante puede parecer dañada bajo una lámpara.
+00:00:00.000 --> 00:00:10.333
+La placa permanece quieta
+La placa permanece en el soporte mientras se mueve la lámpara. El reflejo se desplaza, pero la marca oscura conserva su posición.
 
-00:00:06.000 --> 00:00:12.000
-Al girar la luz, el reflejo cambia de sitio.
+00:00:10.333 --> 00:00:20.833
+Una placa bajo dos lámparas
+Dos fotografías con luz desde lados distintos permiten comprobar qué marcas se repiten en las mismas coordenadas de la placa.
 
-00:00:12.000 --> 00:00:18.000
-¿Qué ocurre si el sistema aprendió a reconocer ese brillo?
+00:00:20.833 --> 00:00:31.867
+La inspección en la plataforma AION
+Foxconn Industrial Internet presenta la inspección óptica como una aplicación de AION. La plataforma permite desarrollar, desplegar y supervisar modelos.
 
-00:00:18.000 --> 00:00:24.000
-Foxconn Industrial Internet describe su plataforma de IA AION.
+00:00:31.867 --> 00:00:42.900
+Una línea fuera del entrenamiento
+Se reservan las piezas de una cámara para probar el modelo y se entrena con las otras dos. Cada línea puede ocupar el lugar de prueba.
 
-00:00:24.000 --> 00:00:30.000
-Entre sus usos figura la inspección óptica automática.
+00:00:42.900 --> 00:00:53.933
+Imágenes con referencia confirmada
+Entre cien fotografías pueden quedar doce etiquetas pendientes de revisión. Si quedan cuatro, se dispone de 96 fotos para la prueba.
 
-00:00:30.000 --> 00:00:36.000
-Una prueba exigente reserva una línea completa para evaluar el modelo.
+00:00:53.933 --> 00:01:04.967
+Qué aprende el detector de la misma placa
+Si se mezclan las tomas de cada placa, 32 de cuarenta fotos de prueba pueden mostrar placas conocidas. Separar las placas evita esa repetición.
 
-00:00:36.000 --> 00:00:42.000
-Imagina que de mil piezas, diez tienen defectos.
+00:01:04.967 --> 00:01:16.000
+Dos formas de contar los nueve aciertos
+El sistema encuentra nueve defectos de diez. Al mirar las 54 alertas emitidas, solo el 16,7 % corresponde a defectos confirmados.
 
-00:00:42.000 --> 00:00:48.000
-El sistema encuentra nueve y también señala 45 piezas buenas.
+00:01:16.000 --> 00:01:27.033
+Las revisiones que se evitan
+A dos minutos por aviso, pasar de 54 a veinte revisiones libera 68 minutos. El ajuste deja escapar un defecto adicional.
 
-00:00:48.000 --> 00:00:54.000
-De cada seis piezas que llegan a revisión, solo una tiene un defecto.
+00:01:27.033 --> 00:01:38.067
+Dónde aparece el defecto
+Ahorrar 68 yuanes deja 48 si corregir en planta cuesta veinte. Si el fallo llega al cliente y cuesta quinientos, se pierden 432.
+
+00:01:38.067 --> 00:01:49.100
+El año dentro del acumulado
+FII registró 11.151 millones de yuanes en investigación y desarrollo durante 2025. El acumulado del programa iniciado en 2024 alcanzó 21.780 millones.
+
+00:01:49.100 --> 00:02:00.133
+Avance sobre el mínimo de inversión
+El compromiso supera cincuenta mil millones de yuanes en cinco años. Alcanzar ese mínimo requeriría otros 28.220 millones tras el segundo ejercicio.
+
+00:02:00.133 --> 00:02:11.167
+Resultados de los nueve primeros meses
+En los nueve meses hasta septiembre de 2026 los ingresos subieron un 55,88 %. FII declaró 40.375 millones de yuanes de beneficio atribuible.

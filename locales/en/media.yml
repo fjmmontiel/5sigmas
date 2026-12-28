@@ -8128,19 +8128,46 @@ analisis-de-empresas/apac/advantest.md:
   video_poster: advantest-video.jpg
   video_title: Advantest · Is it the chip or the tester?
   video_summary: Advantest sells chip testers and uses AI to spot unusual retest patterns. How much machine time can an early warning save?
-  video_duration: PT54S
+  video_duration: PT130.233333S
   video_captions: advantest-video-visual-text.vtt
   video_transcript: advantest-video-transcript.html
   video_chapters:
-  - name: The second test
+  - name: "The first wafer guides cleaning"
     start: 0
-    end: 18
-  - name: An alert during production
-    start: 18
-    end: 36
-  - name: Where to look
-    start: 36
-    end: 54
+    end: 10.166667
+  - name: "Waiting for a second test"
+    start: 10.166667
+    end: 21.2
+  - name: "What to check first"
+    start: 21.2
+    end: 31.7
+  - name: "Probe contact deviation"
+    start: 31.7
+    end: 42.733333
+  - name: "What occupies the tester"
+    start: 42.733333
+    end: 53.766667
+  - name: "Machine minutes"
+    start: 53.766667
+    end: 64.8
+  - name: "Where does a half-hour test fit?"
+    start: 64.8
+    end: 75.833333
+  - name: "Two growth rates"
+    start: 75.833333
+    end: 86.833333
+  - name: "Test systems as a share of sales"
+    start: 86.833333
+    end: 97.166667
+  - name: "Half-year sales mix"
+    start: 97.166667
+    end: 108.166667
+  - name: "Research and development spending"
+    start: 108.166667
+    end: 119.2
+  - name: "Sales outlook for March 2027"
+    start: 119.2
+    end: 130.233333
 analisis-de-empresas/apac/agricultural-bank-of-china.md:
   video: agricultural-bank-of-china-video.mp4
   video_poster: agricultural-bank-of-china-video.jpg
@@ -8191,19 +8218,46 @@ analisis-de-empresas/apac/alibaba.md:
   video_poster: alibaba-video.jpg
   video_title: Alibaba · The other end of the cable
   video_summary: Alibaba improved relevance for complex searches. A cable that ends up back in the warehouse shows what to measure after the click.
-  video_duration: PT54S
+  video_duration: PT131.266667S
   video_captions: alibaba-video-visual-text.vtt
   video_transcript: alibaba-video-transcript.html
   video_chapters:
-  - name: The cable that does not fit
+  - name: "One phone and two sockets"
     start: 0
-    end: 18
-  - name: Alibaba search
-    start: 18
-    end: 36
-  - name: After the click
-    start: 36
-    end: 54
+    end: 11
+  - name: "The scale of Alibaba’s catalogue"
+    start: 11
+    end: 22.033333
+  - name: "The gain reported by Alibaba"
+    start: 22.033333
+    end: 33.066667
+  - name: "What gaining 20 points means"
+    start: 33.066667
+    end: 44.1
+  - name: "Three cables under one listing"
+    start: 44.1
+    end: 55.133333
+  - name: "Who keeps the cable?"
+    start: 55.133333
+    end: 66.166667
+  - name: "Compatibility returns"
+    start: 66.166667
+    end: 77.2
+  - name: "Share of cost recovered"
+    start: 77.2
+    end: 88.233333
+  - name: "Alibaba’s business"
+    start: 88.233333
+    end: 98.566667
+  - name: "Who pays for cloud services?"
+    start: 98.566667
+    end: 109.4
+  - name: "Cloud and AI investment commitment"
+    start: 109.4
+    end: 120.433333
+  - name: "First shopping experiences with Qwen"
+    start: 120.433333
+    end: 131.266667
 analisis-de-empresas/latam/ambev.md:
   video: ambev-video.mp4
   video_poster: ambev-video.jpg
@@ -8281,19 +8335,46 @@ analisis-de-empresas/latam/banco-de-chile.md:
   video_poster: banco-de-chile-video.jpg
   video_title: Banco de Chile · The second branch test
   video_summary: Banco de Chile gave about 12,000 employees access to Copilot Chat. What does it cost to take a tool from one branch to another?
-  video_duration: PT54S
+  video_duration: PT132.4S
   video_captions: banco-de-chile-video-visual-text.vtt
   video_transcript: banco-de-chile-video-transcript.html
   video_chapters:
-  - name: The second branch
+  - name: "Adapting the second branch"
     start: 0
-    end: 18
-  - name: What the bank announced
-    start: 18
-    end: 36
-  - name: The time it takes to copy
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "What each group counts"
+    start: 11.033333
+    end: 22.066667
+  - name: "Time to break even"
+    start: 22.066667
+    end: 33.1
+  - name: "Margin after fixed cost"
+    start: 33.1
+    end: 44.133333
+  - name: "Request number fifteen"
+    start: 44.133333
+    end: 55.166667
+  - name: "Value of sharing a change"
+    start: 55.166667
+    end: 66.2
+  - name: "Budget remaining after the change"
+    start: 66.2
+    end: 77.233333
+  - name: "Bank results"
+    start: 77.233333
+    end: 88.266667
+  - name: "Purchases and amortisation of intangibles"
+    start: 88.266667
+    end: 99.3
+  - name: "Net carrying amount of intangible assets"
+    start: 99.3
+    end: 110.333333
+  - name: "Planned investment split"
+    start: 110.333333
+    end: 121.366667
+  - name: "Allocation of planned investment"
+    start: 121.366667
+    end: 132.4
 analisis-de-empresas/latam/banco-do-brasil.md:
   video: banco-do-brasil-video.mp4
   video_poster: banco-do-brasil-video.jpg
@@ -8389,73 +8470,181 @@ analisis-de-empresas/latam/banorte.md:
   video_poster: banorte-video.jpg
   video_title: Banorte · What is one fewer message worth to Maya?
   video_summary: Maya gets over two million messages a month at Banorte. How to count distinct requests and include customers who leave before finishing.
-  video_duration: PT54S
+  video_duration: PT129.766667S
   video_captions: banorte-video-visual-text.vtt
   video_transcript: banorte-video-transcript.html
   video_chapters:
-  - name: What is one fewer message worth?
+  - name: "What reaches Maya each month"
     start: 0
-    end: 18
-  - name: Messages to Maya
-    start: 18
-    end: 36
-  - name: Two sample conversations
-    start: 36
-    end: 54
+    end: 10.333333
+  - name: "Two reports, one threshold"
+    start: 10.333333
+    end: 21.366667
+  - name: "Messages per request"
+    start: 21.366667
+    end: 32.4
+  - name: "One task in fewer steps"
+    start: 32.4
+    end: 43.433333
+  - name: "The risk of losing downloads"
+    start: 43.433333
+    end: 54.466667
+  - name: "The cost of starting again"
+    start: 54.466667
+    end: 65.5
+  - name: "The break-even point"
+    start: 65.5
+    end: 76.533333
+  - name: "Cumulative balance of keeping the request"
+    start: 76.533333
+    end: 87.566667
+  - name: "Money and transactions"
+    start: 87.566667
+    end: 97.9
+  - name: "Transactions by channel"
+    start: 97.9
+    end: 108.233333
+  - name: "Banorte technology investment"
+    start: 108.233333
+    end: 119.266667
+  - name: "Administrative and promotional expense"
+    start: 119.266667
+    end: 129.766667
 analisis-de-empresas/latam/bcp.md:
   video: bcp-video.mp4
   video_poster: bcp-video.jpg
   video_title: BCP · Finding an old purchase without knowing the bank’s menu
   video_summary: BCP uses AI to suggest questions on its website. Following an old charge shows how to measure the gap between finding help and finishing a task.
-  video_duration: PT54S
+  video_duration: PT132.333333S
   video_captions: bcp-video-visual-text.vtt
   video_transcript: bcp-video-transcript.html
   video_chapters:
-  - name: A purchase from months ago
+  - name: "Two descriptions of the same task"
     start: 0
-    end: 18
-  - name: Two different screens
-    start: 18
-    end: 36
-  - name: The last step
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Two ways to start"
+    start: 11.033333
+    end: 22.066667
+  - name: "From guide to charge"
+    start: 22.066667
+    end: 33.1
+  - name: "Where customers get stuck"
+    start: 33.1
+    end: 44.133333
+  - name: "The hotel receipt"
+    start: 44.133333
+    end: 55.166667
+  - name: "Sessions resolved on the first search"
+    start: 55.166667
+    end: 66.2
+  - name: "Share of cost recovered"
+    start: 66.2
+    end: 77.233333
+  - name: "Expenses fell faster than income"
+    start: 77.233333
+    end: 88.266667
+  - name: "Two standalone income statement lines"
+    start: 88.266667
+    end: 99.266667
+  - name: "Recognised investment in intangibles"
+    start: 99.266667
+    end: 110.266667
+  - name: "Where 2025 additions were recorded"
+    start: 110.266667
+    end: 121.3
+  - name: "Work in progress over net intangibles"
+    start: 121.3
+    end: 132.333333
 analisis-de-empresas/apac/bharti-airtel.md:
   video: bharti-airtel-video.mp4
   video_poster: bharti-airtel-video.jpg
   video_title: Bharti Airtel · A pause before the bank code arrives
   video_summary: Airtel uses AI to flag a risk when a bank code arrives during a call. How to distinguish warning counts from losses prevented.
-  video_duration: PT54S
+  video_duration: PT131.8S
   video_captions: bharti-airtel-video-visual-text.vtt
   video_transcript: bharti-airtel-video-transcript.html
   video_chapters:
-  - name: A warning during a call
+  - name: "Two warnings at different times"
     start: 0
-    end: 18
-  - name: A decision on screen
-    start: 18
-    end: 36
-  - name: The missing outcome
-    start: 36
-    end: 54
+    end: 11
+  - name: "Status at launch"
+    start: 11
+    end: 21.666667
+  - name: "The reach of network filtering"
+    start: 21.666667
+    end: 32.7
+  - name: "Which alerts reviewers confirm"
+    start: 32.7
+    end: 43.733333
+  - name: "What an alert recipient will see"
+    start: 43.733333
+    end: 54.766667
+  - name: "A hundred warnings on screen"
+    start: 54.766667
+    end: 65.8
+  - name: "Required contribution per unit"
+    start: 65.8
+    end: 76.833333
+  - name: "Room to fund deployment"
+    start: 76.833333
+    end: 87.666667
+  - name: "The cost of operating the network"
+    start: 87.666667
+    end: 98.7
+  - name: "India within the group"
+    start: 98.7
+    end: 109.733333
+  - name: "Revenue per mobile user in India"
+    start: 109.733333
+    end: 120.766667
+  - name: "Quarterly capital expenditure"
+    start: 120.766667
+    end: 131.8
 analisis-de-empresas/apac/bhp.md:
   video: bhp-video.mp4
   video_poster: bhp-video.jpg
   video_title: BHP · A hundred kilograms of copper that can vanish in an hour
   video_summary: How BHP uses AI at its Chilean concentrators and why recovering more copper from each tonne can leave less metal at the end of a shift.
-  video_duration: PT54S
+  video_duration: PT131.466667S
   video_captions: bhp-video-visual-text.vtt
   video_transcript: bhp-video-transcript.html
   video_chapters:
-  - name: The copper that gets away
+  - name: "Copper in a thousand tonnes"
     start: 0
-    end: 18
-  - name: A decision at the plant
-    start: 18
-    end: 36
-  - name: The cost of one point
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Escondida signals"
+    start: 11.033333
+    end: 22.066667
+  - name: "Which losses declined in milling"
+    start: 22.066667
+    end: 32.566667
+  - name: "The cost of slowing the mill"
+    start: 32.566667
+    end: 43.6
+  - name: "A hundred kilograms and the laboratory clock"
+    start: 43.6
+    end: 54.633333
+  - name: "Recommendations at shift change"
+    start: 54.633333
+    end: 65.666667
+  - name: "Resource savings at Spence"
+    start: 65.666667
+    end: 76.7
+  - name: "Margin after fixed cost"
+    start: 76.7
+    end: 87.733333
+  - name: "Investment covered by additional copper"
+    start: 87.733333
+    end: 98.766667
+  - name: "How big is Escondida?"
+    start: 98.766667
+    end: 109.8
+  - name: "Escondida share of group sales"
+    start: 109.8
+    end: 120.466667
+  - name: "Capital spending at Escondida"
+    start: 120.466667
+    end: 131.466667
 analisis-de-empresas/latam/bradesco.md:
   video: bradesco-video.mp4
   video_poster: bradesco-video.jpg
@@ -8497,19 +8686,46 @@ analisis-de-empresas/apac/catl.md:
   video_poster: catl-video.jpg
   video_title: CATL · Seven candidates from over 1,600 compounds
   video_summary: CATL identified seven candidates from over 1,600 compounds. The cost of discarding materials shows how to evaluate AI in the lab.
-  video_duration: PT54S
+  video_duration: PT130.933333S
   video_captions: catl-video-visual-text.vtt
   video_transcript: catl-video-transcript.html
   video_chapters:
-  - name: Seven materials
+  - name: "From compounds to candidates"
     start: 0
-    end: 18
-  - name: From model to cell
-    start: 18
-    end: 36
-  - name: The laboratory test
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "What the engineer receives"
+    start: 11.033333
+    end: 21.533333
+  - name: "Test slots per hundred candidates"
+    start: 21.533333
+    end: 32.566667
+  - name: "Ten lab slots"
+    start: 32.566667
+    end: 43.6
+  - name: "Spending versus value recovered"
+    start: 43.6
+    end: 54.633333
+  - name: "Recoverable investment per campaign"
+    start: 54.633333
+    end: 65.3
+  - name: "Two measures of growth"
+    start: 65.3
+    end: 76.333333
+  - name: "Sales across battery businesses"
+    start: 76.333333
+    end: 87.333333
+  - name: "Gross margin by business"
+    start: 87.333333
+    end: 98.366667
+  - name: "Materials and recycling margin"
+    start: 98.366667
+    end: 108.866667
+  - name: "Research in the accounts"
+    start: 108.866667
+    end: 119.9
+  - name: "Scope of research investment"
+    start: 119.9
+    end: 130.933333
 analisis-de-empresas/latam/cerro-verde.md:
   video: cerro-verde-video.mp4
   video_poster: cerro-verde-video.jpg
@@ -8668,55 +8884,136 @@ analisis-de-empresas/apac/china-mobile.md:
   video_poster: china-mobile-video.jpg
   video_title: China Mobile · Counting the same fault twice
   video_summary: China Mobile links data from shops, call centres and field teams. How to test whether AI prevents a second call about the same broadband fault.
-  video_duration: PT54S
+  video_duration: PT132.033333S
   video_captions: china-mobile-video-visual-text.vtt
   video_transcript: china-mobile-video-transcript.html
   video_chapters:
-  - name: A second call
+  - name: "The history of a fault"
     start: 0
-    end: 18
-  - name: Two service measures
-    start: 18
-    end: 36
-  - name: A test with two teams
-    start: 36
-    end: 54
+    end: 10.666667
+  - name: "One home and two open tickets"
+    start: 10.666667
+    end: 21.7
+  - name: "Customer service outcomes"
+    start: 21.7
+    end: 32.733333
+  - name: "How much time is there to spare?"
+    start: 32.733333
+    end: 43.766667
+  - name: "Required contribution per unit"
+    start: 43.766667
+    end: 54.8
+  - name: "Investment covered by avoided visits"
+    start: 54.8
+    end: 65.833333
+  - name: "Activity in three time windows"
+    start: 65.833333
+    end: 76.866667
+  - name: "Two ways to measure AI"
+    start: 76.866667
+    end: 87.9
+  - name: "AI services within revenue"
+    start: 87.9
+    end: 98.933333
+  - name: "The network and the bill"
+    start: 98.933333
+    end: 109.966667
+  - name: "Two years of capital expenditure"
+    start: 109.966667
+    end: 121
+  - name: "The capital spending plan for 2026"
+    start: 121
+    end: 132.033333
 analisis-de-empresas/apac/china-shenhua.md:
   video: china-shenhua-video.mp4
   video_poster: china-shenhua-video.jpg
   video_title: China Shenhua · The right reading on the wrong shift
   video_summary: China Shenhua automates gas board records at Shendong Coal. A correct value assigned to the wrong shift puts the archive to the test.
-  video_duration: PT54S
+  video_duration: PT130.8S
   video_captions: china-shenhua-video-visual-text.vtt
   video_transcript: china-shenhua-video-transcript.html
   video_chapters:
-  - name: When a reading changes places
+  - name: "Where coal goes inside Shenhua"
     start: 0
-    end: 18
-  - name: From board to report
-    start: 18
-    end: 36
-  - name: Checking the full record
-    start: 36
-    end: 54
+    end: 10.666667
+  - name: "Where coal ends up"
+    start: 10.666667
+    end: 21.7
+  - name: "Who pays for transport?"
+    start: 21.7
+    end: 32.733333
+  - name: "Reconciling reported revenue"
+    start: 32.733333
+    end: 43.766667
+  - name: "A robot above the conveyor"
+    start: 43.766667
+    end: 53.6
+  - name: "Every reading needs context"
+    start: 53.6
+    end: 64.633333
+  - name: "One thousand historical records"
+    start: 64.633333
+    end: 75.666667
+  - name: "The same unit shows up three times"
+    start: 75.666667
+    end: 86.7
+  - name: "Records with a verifiable source"
+    start: 86.7
+    end: 97.733333
+  - name: "Margin after fixed cost"
+    start: 97.733333
+    end: 108.766667
+  - name: "Actual spending and approved plan"
+    start: 108.766667
+    end: 119.8
+  - name: "Breakdown of the coal spending plan"
+    start: 119.8
+    end: 130.8
 analisis-de-empresas/apac/cnooc.md:
   video: cnooc-video.mp4
   video_poster: cnooc-video.jpg
   video_title: CNOOC · Where did the patch on the satellite image come from?
   video_summary: CNOOC uses satellite images and AI to trace spills. Thirteen monitoring rounds in Tianjin illustrate what the reported figures can measure.
-  video_duration: PT54S
+  video_duration: PT131.7S
   video_captions: cnooc-video-visual-text.vtt
   video_transcript: cnooc-video-transcript.html
   video_chapters:
-  - name: A patch on the sea
+  - name: "From image to cause"
     start: 0
-    end: 18
-  - name: Two kinds of observation
-    start: 18
-    end: 36
-  - name: From alert to confirmation
-    start: 36
-    end: 54
+    end: 10.333333
+  - name: "Monitoring in Tianjin"
+    start: 10.333333
+    end: 21.366667
+  - name: "Twenty-four sea sectors"
+    start: 21.366667
+    end: 32.4
+  - name: "Time spent on a false lead"
+    start: 32.4
+    end: 43.433333
+  - name: "Production recovered after a storm"
+    start: 43.433333
+    end: 54.466667
+  - name: "Spending versus value recovered"
+    start: 54.466667
+    end: 65.5
+  - name: "Cumulative value of avoided reports"
+    start: 65.5
+    end: 76.533333
+  - name: "Where the revenue comes from"
+    start: 76.533333
+    end: 87.566667
+  - name: "Crude and liquids"
+    start: 87.566667
+    end: 98.6
+  - name: "How much natural gas offset"
+    start: 98.6
+    end: 109.633333
+  - name: "Investment by activity and capital payments"
+    start: 109.633333
+    end: 120.666667
+  - name: "The share of development projects"
+    start: 120.666667
+    end: 131.7
 analisis-de-empresas/latam/coca-cola-femsa.md:
   video: coca-cola-femsa-video.mp4
   video_poster: coca-cola-femsa-video.jpg
@@ -8803,19 +9100,46 @@ analisis-de-empresas/apac/cxmt.md:
   video_poster: cxmt-video.jpg
   video_title: CXMT · Mobile memory and energy use
   video_summary: CXMT reported a 20% power reduction in LPDDR6 tests. A meeting summary illustrates how that could translate into longer phone battery life.
-  video_duration: PT54S
+  video_duration: PT132.133333S
   video_captions: cxmt-video-visual-text.vtt
   video_transcript: cxmt-video-transcript.html
   video_chapters:
-  - name: A summary on your phone
+  - name: "How much battery power goes to memory"
     start: 0
-    end: 18
-  - name: One component in the phone
-    start: 18
-    end: 36
-  - name: An example with a hundred units
-    start: 36
-    end: 54
+    end: 11
+  - name: "What the whole phone saves"
+    start: 11
+    end: 22.033333
+  - name: "What each percentage compares"
+    start: 22.033333
+    end: 33.066667
+  - name: "Comparing peak values"
+    start: 33.066667
+    end: 44.1
+  - name: "How much sooner does the answer arrive?"
+    start: 44.1
+    end: 55.133333
+  - name: "The battery pays for retries too"
+    start: 55.133333
+    end: 66.166667
+  - name: "Cycles sustaining performance"
+    start: 66.166667
+    end: 77.2
+  - name: "Share of cost recovered"
+    start: 77.2
+    end: 88.233333
+  - name: "Balance at 240,000 handsets"
+    start: 88.233333
+    end: 99.233333
+  - name: "The first nine months"
+    start: 99.233333
+    end: 110.266667
+  - name: "Cash coverage of asset payments"
+    start: 110.266667
+    end: 121.3
+  - name: "Payments for long-lived assets"
+    start: 121.3
+    end: 132.133333
 analisis-de-empresas/apac/dbs.md:
   video: dbs-video.mp4
   video_poster: dbs-video.jpg
@@ -8902,19 +9226,46 @@ analisis-de-empresas/apac/fast-retailing.md:
   video_poster: fast-retailing-video.jpg
   video_title: Fast Retailing · Hearing the request for a softer shirt
   video_summary: UNIQLO received 39.21 million pieces of feedback in fiscal 2025. See how AI helps separate requests about the same thermal shirt.
-  video_duration: PT54S
+  video_duration: PT131.5S
   video_captions: fast-retailing-video-visual-text.vtt
   video_transcript: fast-retailing-video-transcript.html
   video_chapters:
-  - name: A winter request
+  - name: "Two HEATTECH requests"
     start: 0
-    end: 18
-  - name: The product team
-    start: 18
-    end: 36
-  - name: A signal across two sizes
-    start: 36
-    end: 54
+    end: 10.333333
+  - name: "What the evidence covers"
+    start: 10.333333
+    end: 21.166667
+  - name: "Growth in customer feedback"
+    start: 21.166667
+    end: 32.2
+  - name: "Which size to check first"
+    start: 32.2
+    end: 43.233333
+  - name: "Two sleeves after washing"
+    start: 43.233333
+    end: 54.266667
+  - name: "Samples versus workshop capacity"
+    start: 54.266667
+    end: 65.3
+  - name: "Required contribution per unit"
+    start: 65.3
+    end: 76.333333
+  - name: "Group accounts"
+    start: 76.333333
+    end: 87.366667
+  - name: "The year-end network"
+    start: 87.366667
+    end: 98.4
+  - name: "Breakdown of 2026 investment"
+    start: 98.4
+    end: 109.433333
+  - name: "From actual spending to the 2027 plan"
+    start: 109.433333
+    end: 120.466667
+  - name: "UNIQLO International’s share"
+    start: 120.466667
+    end: 131.5
 analisis-de-empresas/latam/femsa.md:
   video: femsa-video.mp4
   video_poster: femsa-video.jpg
@@ -9091,19 +9442,46 @@ analisis-de-empresas/apac/hitachi.md:
   video_poster: hitachi-video.jpg
   video_title: Hitachi · How a rolling mill learns to iron out a ripple
   video_summary: Hitachi learns from rolling mill operators’ adjustments. JFE Steel put the system on its lines and joined Hitachi to offer it to other mills.
-  video_duration: PT54S
+  video_duration: PT130.8S
   video_captions: hitachi-video-visual-text.vtt
   video_transcript: hitachi-video-transcript.html
   video_chapters:
-  - name: The wave in the steel
+  - name: "Learning from each correction"
     start: 0
-    end: 18
-  - name: From sheet to controller
-    start: 18
-    end: 36
-  - name: The production test
-    start: 36
-    end: 54
+    end: 9.833333
+  - name: "The history of one adjustment"
+    start: 9.833333
+    end: 20.866667
+  - name: "How far the strip travels"
+    start: 20.866667
+    end: 31.9
+  - name: "Where to cut the coil"
+    start: 31.9
+    end: 42.933333
+  - name: "Coils retaining first grade"
+    start: 42.933333
+    end: 53.966667
+  - name: "Spending versus value recovered"
+    start: 53.966667
+    end: 65
+  - name: "Investment covered by quality gains"
+    start: 65
+    end: 76.033333
+  - name: "How large is the group?"
+    start: 76.033333
+    end: 87.066667
+  - name: "Lumada’s share"
+    start: 87.066667
+    end: 97.733333
+  - name: "The generative AI investment plan"
+    start: 97.733333
+    end: 108.766667
+  - name: "Half-year expenses and payments"
+    start: 108.766667
+    end: 119.8
+  - name: "HMAX sales outlook"
+    start: 119.8
+    end: 130.8
 analisis-de-empresas/apac/icbc.md:
   video: icbc-video.mp4
   video_poster: icbc-video.jpg
@@ -9235,55 +9613,136 @@ analisis-de-empresas/apac/jio-platforms.md:
   video_poster: jio-platforms-video.jpg
   video_title: Jio Platforms · The cell that fills up after the match
   video_summary: Jio served 524.4 million customers in March 2026. Fans leaving a stadium illustrate the challenge of using AI to allocate network capacity.
-  video_duration: PT54S
+  video_duration: PT131.166667S
   video_captions: jio-platforms-video-visual-text.vtt
   video_transcript: jio-platforms-video-transcript.html
   video_chapters:
-  - name: Leaving the stadium
+  - name: "Two jobs on one network"
     start: 0
-    end: 18
-  - name: A shifting network
-    start: 18
-    end: 36
-  - name: The next cell
-    start: 36
-    end: 54
+    end: 10.333333
+  - name: "The average hides the queue"
+    start: 10.333333
+    end: 21.366667
+  - name: "A quiet-looking quarter of an hour"
+    start: 21.366667
+    end: 32.4
+  - name: "How much load to shift"
+    start: 32.4
+    end: 43.433333
+  - name: "Verified gains after adjustment"
+    start: 43.433333
+    end: 54.466667
+  - name: "From activity to balance"
+    start: 54.466667
+    end: 65.5
+  - name: "Recoverable investment in a season"
+    start: 65.5
+    end: 76.533333
+  - name: "Operator and parent"
+    start: 76.533333
+    end: 87.566667
+  - name: "Two measures of data use"
+    start: 87.566667
+    end: 98.6
+  - name: "The cost of operating the network"
+    start: 98.6
+    end: 109.1
+  - name: "Other network costs"
+    start: 109.1
+    end: 120.133333
+  - name: "From construction to operating assets"
+    start: 120.133333
+    end: 131.166667
 analisis-de-empresas/apac/kweichow-moutai.md:
   video: kweichow-moutai-video.mp4
   video_poster: kweichow-moutai-video.jpg
   video_title: Kweichow Moutai · How 51.53 million yuan became an asset
   video_summary: How a machine learning project entered Kweichow Moutai’s intangible assets and what a comparison of production batches could establish.
-  video_duration: PT54S
+  video_duration: PT129.233333S
   video_captions: kweichow-moutai-video-visual-text.vtt
   video_transcript: kweichow-moutai-video-transcript.html
   video_chapters:
-  - name: A number from a distillery
+  - name: "Machine learning at the distillery"
     start: 0
-    end: 18
-  - name: From opening balance to asset
-    start: 18
-    end: 36
-  - name: Testing in production
-    start: 36
-    end: 54
+    end: 10.166667
+  - name: "The project entry"
+    start: 10.166667
+    end: 21.2
+  - name: "When the 51.53 million originated"
+    start: 21.2
+    end: 32.233333
+  - name: "How much came from earlier years"
+    start: 32.233333
+    end: 43.266667
+  - name: "Where R&D spending went"
+    start: 43.266667
+    end: 54.1
+  - name: "Operating revenue at the distillery"
+    start: 54.1
+    end: 64.766667
+  - name: "Sales by product"
+    start: 64.766667
+    end: 74.933333
+  - name: "Similar revenue, different margins"
+    start: 74.933333
+    end: 85.1
+  - name: "Recommendations with a known source"
+    start: 85.1
+    end: 96.133333
+  - name: "The time it takes to check recommendations"
+    start: 96.133333
+    end: 107.166667
+  - name: "Annual cost in a five-year scenario"
+    start: 107.166667
+    end: 118.2
+  - name: "Required contribution per unit"
+    start: 118.2
+    end: 129.233333
 analisis-de-empresas/apac/mediatek.md:
   video: mediatek-video.mp4
   video_poster: mediatek-video.jpg
   video_title: MediaTek · The chip still waiting for review
   video_summary: MediaTek reported a 30% productivity gain on two-nanometre designs. Which parts of the work change when GPUs speed up simulation?
-  video_duration: PT54S
+  video_duration: PT131.5S
   video_captions: mediatek-video-visual-text.vtt
   video_transcript: mediatek-video-transcript.html
   video_chapters:
-  - name: Two speeds for one chip
+  - name: "The circuit before chip fabrication"
     start: 0
-    end: 18
-  - name: The simulator and the team
-    start: 18
-    end: 36
-  - name: Review time
-    start: 36
-    end: 54
+    end: 10.166667
+  - name: "Two figures with different scopes"
+    start: 10.166667
+    end: 21.2
+  - name: "Seven hours remain unchanged"
+    start: 21.2
+    end: 32.233333
+  - name: "The first decision of the day"
+    start: 32.233333
+    end: 43.266667
+  - name: "Two sign-offs before release"
+    start: 43.266667
+    end: 54.3
+  - name: "Eight reviews per shift"
+    start: 54.3
+    end: 65.333333
+  - name: "Time to block acceptance"
+    start: 65.333333
+    end: 76.366667
+  - name: "Margin after fixed cost"
+    start: 76.366667
+    end: 87.4
+  - name: "Available integration budget"
+    start: 87.4
+    end: 98.4
+  - name: "The scale of engineering work"
+    start: 98.4
+    end: 109.433333
+  - name: "Cumulative research spending"
+    start: 109.433333
+    end: 120.466667
+  - name: "MediaTek asset purchases"
+    start: 120.466667
+    end: 131.5
 analisis-de-empresas/latam/mercado-libre.md:
   video: mercado-libre-video.mp4
   video_poster: mercado-libre-video.jpg
@@ -9388,19 +9847,46 @@ analisis-de-empresas/apac/petrochina.md:
   video_poster: petrochina-video.jpg
   video_title: PetroChina · What faster imaging can tell us about the subsurface
   video_summary: AI speeds up a seismic calculation at PetroChina. A forty-hour study illustrates how much sooner the team could decide where to drill.
-  video_duration: PT54S
+  video_duration: PT130.3S
   video_captions: petrochina-video-visual-text.vtt
   video_transcript: petrochina-video-transcript.html
   video_chapters:
-  - name: An image of the subsurface
+  - name: "A seismic view below ground"
     start: 0
-    end: 18
-  - name: The signal left to explain
-    start: 18
-    end: 36
-  - name: A week of work
-    start: 36
-    end: 54
+    end: 9.666667
+  - name: "Time to finish the study"
+    start: 9.666667
+    end: 20.7
+  - name: "Two interpretations of the subsurface"
+    start: 20.7
+    end: 31.733333
+  - name: "Two models and a held-out receiver"
+    start: 31.733333
+    end: 42.766667
+  - name: "Targets confirmed after drilling"
+    start: 42.766667
+    end: 53.8
+  - name: "One hour versus ten"
+    start: 53.8
+    end: 64.833333
+  - name: "The break-even point"
+    start: 64.833333
+    end: 75.866667
+  - name: "Revenue and operating profit"
+    start: 75.866667
+    end: 86.2
+  - name: "Production during the year"
+    start: 86.2
+    end: 97.2
+  - name: "Spending on oil, gas and new energy"
+    start: 97.2
+    end: 108.233333
+  - name: "Investment outlook for 2026"
+    start: 108.233333
+    end: 119.266667
+  - name: "Segment spending through June"
+    start: 119.266667
+    end: 130.3
 analisis-de-empresas/apac/ping-an.md:
   video: ping-an-video.mp4
   video_poster: ping-an-video.jpg
@@ -9451,37 +9937,91 @@ analisis-de-empresas/apac/recruit-holdings.md:
   video_poster: recruit-holdings-video.jpg
   video_title: Recruit Holdings · The two clocks behind Indeed’s AI
   video_summary: Indeed studied 225 openings and gathered estimates from 17 employers. Six fewer days to hire and seven hours saved measure different things.
-  video_duration: PT54S
+  video_duration: PT130.966667S
   video_captions: recruit-holdings-video-visual-text.vtt
   video_transcript: recruit-holdings-video-transcript.html
   video_chapters:
-  - name: One opening and two clocks
+  - name: "How Indeed’s assistant finds candidates"
     start: 0
-    end: 18
-  - name: How applicants found the opening
-    start: 18
-    end: 36
-  - name: The team’s calendar
-    start: 36
-    end: 54
+    end: 9.833333
+  - name: "Choose a clock"
+    start: 9.833333
+    end: 20.866667
+  - name: "One multiple, two baselines"
+    start: 20.866667
+    end: 31.9
+  - name: "Vacancies with agreed criteria"
+    start: 31.9
+    end: 42.933333
+  - name: "Where the seven hours go"
+    start: 42.933333
+    end: 53.966667
+  - name: "The interview date that sets the pace"
+    start: 53.966667
+    end: 65
+  - name: "From activity to balance"
+    start: 65
+    end: 76.033333
+  - name: "Recruit’s business"
+    start: 76.033333
+    end: 86.866667
+  - name: "HR Technology"
+    start: 86.866667
+    end: 97.866667
+  - name: "Two quarters in the United States"
+    start: 97.866667
+    end: 108.9
+  - name: "Revenue still needed to meet guidance"
+    start: 108.9
+    end: 119.933333
+  - name: "Half-year payments for assets"
+    start: 119.933333
+    end: 130.966667
 analisis-de-empresas/apac/reliance-industries.md:
   video: reliance-industries-video.mp4
   video_poster: reliance-industries-video.jpg
   video_title: Reliance Industries · What Jio can learn in month nineteen
   video_summary: When Google and Reliance bundled Google AI Pro with Jio plans, they raised two questions about renewing a line and paying for the tool.
-  video_duration: PT54S
+  video_duration: PT131.633333S
   video_captions: reliance-industries-video-visual-text.vtt
   video_transcript: reliance-industries-video-transcript.html
   video_chapters:
-  - name: Month nineteen
+  - name: "The offer and the decision"
     start: 0
-    end: 18
-  - name: Jio’s reach
-    start: 18
-    end: 36
-  - name: Two different businesses
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "One hundred regular users"
+    start: 11.033333
+    end: 22.066667
+  - name: "Two renewal decisions"
+    start: 22.066667
+    end: 32.9
+  - name: "Two decisions for a hundred subscribers"
+    start: 32.9
+    end: 43.933333
+  - name: "Required contribution per unit"
+    start: 43.933333
+    end: 54.966667
+  - name: "Margin by number of paid renewals"
+    start: 54.966667
+    end: 66
+  - name: "From sales to operating revenue"
+    start: 66
+    end: 77.033333
+  - name: "The digital business"
+    start: 77.033333
+    end: 88.033333
+  - name: "Jio customer base"
+    start: 88.033333
+    end: 98.533333
+  - name: "Revenue per user and churn"
+    start: 98.533333
+    end: 109.566667
+  - name: "Capital spending in the quarter"
+    start: 109.566667
+    end: 120.6
+  - name: "A project with an identified customer"
+    start: 120.6
+    end: 131.633333
 analisis-de-empresas/latam/sabesp.md:
   video: sabesp-video.mp4
   video_poster: sabesp-video.jpg
@@ -9505,19 +10045,46 @@ analisis-de-empresas/apac/samsung-electronics.md:
   video_poster: samsung-electronics-video.jpg
   video_title: Samsung Electronics · The train leaving the fastest cell
   video_summary: Samsung and KDDI used AI to tune 5G cells in Japan. A train journey helps explain the reported 31% gain in average peak-hour download speed.
-  video_duration: PT54S
+  video_duration: PT132.366667S
   video_captions: samsung-electronics-video-visual-text.vtt
   video_transcript: samsung-electronics-video-transcript.html
   video_chapters:
-  - name: From phone to network
+  - name: "Adjusting the network at rush hour"
     start: 0
-    end: 18
-  - name: The KDDI trial
-    start: 18
-    end: 36
-  - name: The passenger’s clock
-    start: 36
-    end: 54
+    end: 11
+  - name: "What happened at peak times"
+    start: 11
+    end: 22.033333
+  - name: "Settings for three environments"
+    start: 22.033333
+    end: 33.066667
+  - name: "Timing a download"
+    start: 33.066667
+    end: 44.1
+  - name: "Where to double throughput"
+    start: 44.1
+    end: 55.133333
+  - name: "The last stop before the tunnel"
+    start: 55.133333
+    end: 66.166667
+  - name: "The speed target for each cell"
+    start: 66.166667
+    end: 77.2
+  - name: "Margin after fixed cost"
+    start: 77.2
+    end: 88.233333
+  - name: "The bill depends on the route"
+    start: 88.233333
+    end: 99.266667
+  - name: "Margin across the group"
+    start: 99.266667
+    end: 110.3
+  - name: "Mobile and network businesses"
+    start: 110.3
+    end: 121.333333
+  - name: "Investment by the Japanese operator"
+    start: 121.333333
+    end: 132.366667
 analisis-de-empresas/latam/santander-brasil.md:
   video: santander-brasil-video.mp4
   video_poster: santander-brasil-video.jpg
@@ -9649,37 +10216,91 @@ analisis-de-empresas/apac/softbank-group.md:
   video_poster: softbank-group-video.jpg
   video_title: SoftBank Group · Who used the summer’s AI agents again?
   video_summary: SoftBank Corp. created over 2.5 million agents in ten weeks. Its survey shows what staff learned and leaves open the question of repeat use.
-  video_duration: PT54S
+  video_duration: PT132S
   video_captions: softbank-group-video-visual-text.vtt
   video_transcript: softbank-group-video-transcript.html
   video_chapters:
-  - name: A hundred agents each
+  - name: "Ten weeks of experiments"
     start: 0
-    end: 18
-  - name: What the survey measured
-    start: 18
-    end: 36
-  - name: The second user
-    start: 36
-    end: 54
+    end: 11
+  - name: "What respondents said"
+    start: 11
+    end: 22.033333
+  - name: "Four weekly reports"
+    start: 22.033333
+    end: 33.066667
+  - name: "Who accepted the report?"
+    start: 33.066667
+    end: 44.1
+  - name: "Use by a second person"
+    start: 44.1
+    end: 55.133333
+  - name: "Share of cost recovered"
+    start: 55.133333
+    end: 66.166667
+  - name: "Investment covered by reuse"
+    start: 66.166667
+    end: 77.2
+  - name: "Three relationships with AI"
+    start: 77.2
+    end: 87.866667
+  - name: "Commitment for internal deployment"
+    start: 87.866667
+    end: 98.9
+  - name: "The two Vision Fund 2 payments"
+    start: 98.9
+    end: 109.933333
+  - name: "Cumulative investment in OpenAI"
+    start: 109.933333
+    end: 120.966667
+  - name: "Sales and investment gains"
+    start: 120.966667
+    end: 132
 analisis-de-empresas/apac/sony-group.md:
   video: sony-group-video.mp4
   video_poster: sony-group-video.jpg
   video_title: Sony · Six cameras in a glass house
   video_summary: TVI and EMAV broadcast live for 48 hours. Four Sony cameras used AI to track participants inside a glass house near Lisbon.
-  video_duration: PT54S
+  video_duration: PT132.033333S
   video_captions: sony-group-video-visual-text.vtt
   video_transcript: sony-group-video-transcript.html
   video_chapters:
-  - name: A glass house
+  - name: "The camera assignment"
     start: 0
-    end: 18
-  - name: A moving shot
-    start: 18
-    end: 36
-  - name: Inside the mobile unit
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Cameras behind the 48-hour broadcast"
+    start: 11.033333
+    end: 22.066667
+  - name: "Three camera moves"
+    start: 22.066667
+    end: 32.733333
+  - name: "Where each signal travels"
+    start: 32.733333
+    end: 43.766667
+  - name: "A two-second reaction"
+    start: 43.766667
+    end: 54.8
+  - name: "Six seconds to make a cut"
+    start: 54.8
+    end: 65.833333
+  - name: "When the operator intervenes"
+    start: 65.833333
+    end: 76.866667
+  - name: "From activity to balance"
+    start: 76.866667
+    end: 87.9
+  - name: "Room in the production budget"
+    start: 87.9
+    end: 98.933333
+  - name: "Accounts after the spin-off"
+    start: 98.933333
+    end: 109.966667
+  - name: "Research spending during the half year"
+    start: 109.966667
+    end: 121
+  - name: "The revised outlook for research"
+    start: 121
+    end: 132.033333
 analisis-de-empresas/latam/telefonica-brasil.md:
   video: telefonica-brasil-video.mp4
   video_poster: telefonica-brasil-video.jpg
@@ -9703,55 +10324,136 @@ analisis-de-empresas/apac/tencent.md:
   video_poster: tencent-video.jpg
   video_title: Tencent · The ad that interrupts the best minute
   video_summary: How Tencent uses AI to place ads and why the economics of an episode also depend on how many viewers come back to watch the next one.
-  video_duration: PT54S
+  video_duration: PT131.8S
   video_captions: tencent-video-visual-text.vtt
   video_transcript: tencent-video-transcript.html
   video_chapters:
-  - name: Tencent’s business
+  - name: "One ad, two moments"
     start: 0
-    end: 18
-  - name: Timing an ad
-    start: 18
-    end: 36
-  - name: What the publisher earns
-    start: 36
-    end: 54
+    end: 11
+  - name: "How an ad break is selected"
+    start: 11
+    end: 22.033333
+  - name: "Three breaks for one episode"
+    start: 22.033333
+    end: 33.066667
+  - name: "Two paths to the same revenue"
+    start: 33.066667
+    end: 44.1
+  - name: "Who decides what to measure?"
+    start: 44.1
+    end: 54.766667
+  - name: "When does the break stop paying?"
+    start: 54.766667
+    end: 65.8
+  - name: "Campaigns approved per hundred"
+    start: 65.8
+    end: 76.833333
+  - name: "Required contribution per unit"
+    start: 76.833333
+    end: 87.866667
+  - name: "Where marketing fits in the group"
+    start: 87.866667
+    end: 98.9
+  - name: "Marketing revenue a year apart"
+    start: 98.9
+    end: 109.733333
+  - name: "Two views of adjusted profit"
+    start: 109.733333
+    end: 120.766667
+  - name: "Group capital and research spending"
+    start: 120.766667
+    end: 131.8
 analisis-de-empresas/apac/toyota.md:
   video: toyota-video.mp4
   video_poster: toyota-video.jpg
   video_title: Toyota · What does it cost to put AI on the fourth line?
   video_summary: Two quality colleagues installed three AI models in Miyoshi. What Toyota’s outside quote reveals and how much work another plant would need to repeat.
-  video_duration: PT54S
+  video_duration: PT129.6S
   video_captions: toyota-video-visual-text.vtt
   video_transcript: toyota-video-transcript.html
   video_chapters:
-  - name: A hundred-million-yen quote
+  - name: "From trial to deployment in Miyoshi"
     start: 0
-    end: 18
-  - name: The camera and the line
-    start: 18
-    end: 36
-  - name: How much would it cost to repeat?
-    start: 36
-    end: 54
+    end: 10.166667
+  - name: "Quote and delivery"
+    start: 10.166667
+    end: 21.2
+  - name: "The D-ROOM network of test sites"
+    start: 21.2
+    end: 32.233333
+  - name: "Lighting and false alarms"
+    start: 32.233333
+    end: 43.266667
+  - name: "Thirty alerts in one hour"
+    start: 43.266667
+    end: 54.3
+  - name: "The cost of adding another line"
+    start: 54.3
+    end: 65.333333
+  - name: "Installations ready for handover"
+    start: 65.333333
+    end: 76.366667
+  - name: "Margin after fixed cost"
+    start: 76.366667
+    end: 87.4
+  - name: "Sales and profitability"
+    start: 87.4
+    end: 98.433333
+  - name: "Two businesses inside Toyota"
+    start: 98.433333
+    end: 108.766667
+  - name: "Toyota capital investment"
+    start: 108.766667
+    end: 118.766667
+  - name: "A precedent on the engine line"
+    start: 118.766667
+    end: 129.6
 analisis-de-empresas/apac/tsmc.md:
   video: tsmc-video.mp4
   video_poster: tsmc-video.jpg
   video_title: TSMC · The AI at work away from the chips
   video_summary: How TSMC applied a neural network to chilled water at its fabs and how to test the estimate of 180 GWh in annual electricity savings.
-  video_duration: PT54S
+  video_duration: PT132S
   video_captions: tsmc-video-visual-text.vtt
   video_transcript: tsmc-video-transcript.html
   video_chapters:
-  - name: The heat inside a chip fab
+  - name: "Following heat through a fab"
     start: 0
-    end: 18
-  - name: Controlling chilled water
-    start: 18
-    end: 36
-  - name: How output affects the result
-    start: 36
-    end: 54
+    end: 10.666667
+  - name: "Estimated chilled-water savings"
+    start: 10.666667
+    end: 21.7
+  - name: "Two ways to express a gain"
+    start: 21.7
+    end: 32.733333
+  - name: "Two upgrades share some of the saving"
+    start: 32.733333
+    end: 43.766667
+  - name: "Thermal margin in the room"
+    start: 43.766667
+    end: 54.8
+  - name: "Same unit, different time periods"
+    start: 54.8
+    end: 65.833333
+  - name: "Spending versus value recovered"
+    start: 65.833333
+    end: 76.866667
+  - name: "Investment covered by annual savings"
+    start: 76.866667
+    end: 87.9
+  - name: "Growth changes with the currency"
+    start: 87.9
+    end: 98.933333
+  - name: "From 2 to 7 nanometres"
+    start: 98.933333
+    end: 109.966667
+  - name: "Quarterly cash in local currency"
+    start: 109.966667
+    end: 121
+  - name: "The annual capital budget"
+    start: 121
+    end: 132
 analisis-de-empresas/latam/vale.md:
   video: vale-video.mp4
   video_poster: vale-video.jpg
@@ -9857,19 +10559,46 @@ analisis-de-empresas/latam/b3.md:
   video_poster: b3-video.jpg
   video_title: B3 · What a 35% shorter delivery time means
   video_summary: B3 reports a 35% reduction in delivery time with Cursor. Why review queues matter and how to measure what makes it into production.
-  video_duration: PT54S
+  video_duration: PT132.2S
   video_captions: b3-video-visual-text.vtt
   video_transcript: b3-video-transcript.html
   video_chapters:
-  - name: Code for the exchange
+  - name: "From the code editor to the exchange"
     start: 0
-    end: 18
-  - name: What delivery time measures
-    start: 18
-    end: 36
-  - name: A review queue
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Two adoption counts"
+    start: 11.033333
+    end: 22.066667
+  - name: "The life of a suggestion"
+    start: 22.066667
+    end: 33.1
+  - name: "A starting point of twenty days"
+    start: 33.1
+    end: 44.133333
+  - name: "Which stage gets shorter"
+    start: 44.133333
+    end: 55.166667
+  - name: "The review queue"
+    start: 55.166667
+    end: 66.2
+  - name: "When three days are worth four weeks"
+    start: 66.2
+    end: 77.233333
+  - name: "How much outside work is avoided"
+    start: 77.233333
+    end: 88.266667
+  - name: "Project portfolio investment"
+    start: 88.266667
+    end: 99.3
+  - name: "Capital expenditure outlook for 2026"
+    start: 99.3
+    end: 110.133333
+  - name: "Scope of modernisation spending"
+    start: 110.133333
+    end: 121.166667
+  - name: "Revenue from the data business"
+    start: 121.166667
+    end: 132.2
 analisis-de-empresas/latam/backus.md:
   video: backus-video.mp4
   video_poster: backus-video.jpg
@@ -9938,37 +10667,91 @@ analisis-de-empresas/latam/bb-seguridade.md:
   video_poster: bb-seguridade-video.jpg
   video_title: BB Seguridade · What reaches the farm from the lab?
   video_summary: Brasilseg grouped twelve AI experiments into two projects. What BB Seguridade can measure when its insurer tests remote crop inspections.
-  video_duration: PT54S
+  video_duration: PT128.8S
   video_captions: bb-seguridade-video-visual-text.vtt
   video_transcript: bb-seguridade-video-transcript.html
   video_chapters:
-  - name: From experiment to insurance
+  - name: "The field as seen from orbit"
     start: 0
-    end: 18
-  - name: A field seen from above
-    start: 18
-    end: 36
-  - name: A second review
-    start: 36
-    end: 54
+    end: 9.833333
+  - name: "Two Brasilseg programmes"
+    start: 9.833333
+    end: 19.666667
+  - name: "From idea to rollout in Impulso Lab"
+    start: 19.666667
+    end: 30.7
+  - name: "BB Seguros ownership"
+    start: 30.7
+    end: 40.533333
+  - name: "The image date"
+    start: 40.533333
+    end: 51.566667
+  - name: "After reopening the file"
+    start: 51.566667
+    end: 62.6
+  - name: "The missing field map"
+    start: 62.6
+    end: 73.633333
+  - name: "Room to invest in imagery"
+    start: 73.633333
+    end: 84.666667
+  - name: "Brasilseg rural insurance"
+    start: 84.666667
+    end: 95.7
+  - name: "What rural premiums cover"
+    start: 95.7
+    end: 106.733333
+  - name: "Agricultural share of rural premiums"
+    start: 106.733333
+    end: 117.766667
+  - name: "Changes in administrative expenses"
+    start: 117.766667
+    end: 128.8
 analisis-de-empresas/latam/bci.md:
   video: bci-video.mp4
   video_poster: bci-video.jpg
   video_title: Bci Chile · Which discount deserves a Ceres reminder?
   video_summary: Ceres recommends benefits to Bci cardholders. An example in Chilean pesos shows how campaign caps change which offer delivers the largest saving.
-  video_duration: PT54S
+  video_duration: PT128.766667S
   video_captions: bci-video-visual-text.vtt
   video_transcript: bci-video-transcript.html
   video_chapters:
-  - name: The card offer
+  - name: "What Ceres recommends to cardholders"
     start: 0
-    end: 18
-  - name: An illustrative offer
-    start: 18
-    end: 36
-  - name: The effect of a reminder
-    start: 36
-    end: 54
+    end: 9.5
+  - name: "Which offer wins"
+    start: 9.5
+    end: 20.533333
+  - name: "Remaining monthly allowance"
+    start: 20.533333
+    end: 31.566667
+  - name: "The second store’s advantage"
+    start: 31.566667
+    end: 42.6
+  - name: "Twelve entries on the card"
+    start: 42.6
+    end: 53.1
+  - name: "The effect of a reminder"
+    start: 53.1
+    end: 64.133333
+  - name: "Cost per extra use"
+    start: 64.133333
+    end: 75.166667
+  - name: "Sharing the cost"
+    start: 75.166667
+    end: 86.2
+  - name: "Cumulative cost of running the campaign"
+    start: 86.2
+    end: 97.233333
+  - name: "Cash paid for intangible assets"
+    start: 97.233333
+    end: 108.266667
+  - name: "Consolidated year-end balance"
+    start: 108.266667
+    end: 118.266667
+  - name: "From recommendation to refund"
+    start: 118.266667
+    end: 128.766667
 analisis-de-empresas/latam/caixa-seguridade.md:
   video: caixa-seguridade-video.mp4
   video_poster: caixa-seguridade-video.jpg
@@ -10010,19 +10793,46 @@ analisis-de-empresas/apac/china-yangtze-power.md:
   video_poster: china-yangtze-power-video.jpg
   video_title: China Yangtze Power · The robot that went down at Xiluodu
   video_summary: At Xiluodu a robot took under twenty days to complete a forty-day inspection. How much can be attributed to AI?
-  video_duration: PT54S
+  video_duration: PT132.166667S
   video_captions: china-yangtze-power-video-visual-text.vtt
   video_transcript: china-yangtze-power-video-transcript.html
   video_chapters:
-  - name: Underwater at Xiluodu
+  - name: "Below the surface at Xiluodu"
     start: 0
-    end: 18
-  - name: Who reads the signal?
-    start: 18
-    end: 36
-  - name: Testing the model
-    start: 36
-    end: 54
+    end: 11
+  - name: "The Xiluodu inspection"
+    start: 11
+    end: 22.033333
+  - name: "Three surfaces for a robot"
+    start: 22.033333
+    end: 33.066667
+  - name: "One fleet serving six stations"
+    start: 33.066667
+    end: 44.1
+  - name: "Inspections with machine and technician"
+    start: 44.1
+    end: 55.133333
+  - name: "Time for the second station"
+    start: 55.133333
+    end: 66.166667
+  - name: "How much wall was visible"
+    start: 66.166667
+    end: 77.2
+  - name: "Ten alerts across forty zones"
+    start: 77.2
+    end: 88.233333
+  - name: "The missing defects"
+    start: 88.233333
+    end: 99.266667
+  - name: "R&D grows faster than generation"
+    start: 99.266667
+    end: 110.3
+  - name: "Two destinations for 2025 R&D"
+    start: 110.3
+    end: 121.133333
+  - name: "Payments for long-term assets"
+    start: 121.133333
+    end: 132.166667
 analisis-de-empresas/latam/embraer.md:
   video: embraer-video.mp4
   video_poster: embraer-video.jpg
@@ -10046,19 +10856,46 @@ analisis-de-empresas/apac/foxconn-industrial-internet.md:
   video_poster: foxconn-industrial-internet-video.jpg
   video_title: Foxconn Industrial Internet · Defect or reflection?
   video_summary: FII describes optical inspection with AION. We calculate how false alarms and missed defects affect the cost of checking a circuit board.
-  video_duration: PT54S
+  video_duration: PT131.466667S
   video_captions: foxconn-industrial-internet-video-visual-text.vtt
   video_transcript: foxconn-industrial-internet-video-transcript.html
   video_chapters:
-  - name: A glint on a solder joint
+  - name: "The board stays still"
     start: 0
-    end: 18
-  - name: Training for inspection
-    start: 18
-    end: 36
-  - name: The review queue
-    start: 36
-    end: 54
+    end: 10.5
+  - name: "One board under two lamps"
+    start: 10.5
+    end: 21.166667
+  - name: "Inspection on the AION platform"
+    start: 21.166667
+    end: 32.166667
+  - name: "Holding back one line"
+    start: 32.166667
+    end: 43.2
+  - name: "Images with a confirmed reference"
+    start: 43.2
+    end: 54.233333
+  - name: "What the detector learns from the same board"
+    start: 54.233333
+    end: 65.266667
+  - name: "Two ways to count nine hits"
+    start: 65.266667
+    end: 76.3
+  - name: "Reviews avoided"
+    start: 76.3
+    end: 87.333333
+  - name: "Where the defect surfaces"
+    start: 87.333333
+    end: 98.366667
+  - name: "One year within the total"
+    start: 98.366667
+    end: 109.4
+  - name: "Progress against the investment floor"
+    start: 109.4
+    end: 120.433333
+  - name: "Results for the first nine months"
+    start: 120.433333
+    end: 131.466667
 analisis-de-empresas/latam/gmexico-transportes.md:
   video: gmexico-transportes-video.mp4
   video_poster: gmexico-transportes-video.jpg
@@ -10118,37 +10955,91 @@ analisis-de-empresas/apac/itochu.md:
   video_poster: itochu-video.jpg
   video_title: ITOCHU · The last bag sets the delivery date
   video_summary: ITOCHU uses AI to compare plastics, stock and lead times. A hundred-bag order shows what the seller needs to check before promising a date.
-  video_duration: PT54S
+  video_duration: PT131S
   video_captions: itochu-video-visual-text.vtt
   video_transcript: itochu-video-transcript.html
   video_chapters:
-  - name: Two plastics data sheets
+  - name: "From specification to available material"
     start: 0
-    end: 18
-  - name: ITOCHU’s material finder
-    start: 18
-    end: 36
-  - name: The customer promise
-    start: 36
-    end: 54
+    end: 9.833333
+  - name: "Two temperature tests"
+    start: 9.833333
+    end: 20.866667
+  - name: "What the seller can promise"
+    start: 20.866667
+    end: 31.9
+  - name: "Are they the same eighty bags?"
+    start: 31.9
+    end: 42.933333
+  - name: "When the last bag arrives"
+    start: 42.933333
+    end: 53.966667
+  - name: "When to pay the premium"
+    start: 53.966667
+    end: 65
+  - name: "Margin after transport"
+    start: 65
+    end: 76.033333
+  - name: "More quotes in ten hours"
+    start: 76.033333
+    end: 87.066667
+  - name: "Where the hours come from"
+    start: 87.066667
+    end: 98.1
+  - name: "The scale of estimated time savings"
+    start: 98.1
+    end: 109.133333
+  - name: "The trading group’s scale"
+    start: 109.133333
+    end: 119.966667
+  - name: "Planned contribution to the sixth fund"
+    start: 119.966667
+    end: 131
 analisis-de-empresas/apac/keyence.md:
   video: keyence-video.mp4
   video_poster: keyence-video.jpg
   video_title: Keyence · Who runs the report when its author is away?
   video_summary: How Phillips Tube Group uses Keyence software to schedule work and which errors can slip through an automated close.
-  video_duration: PT54S
+  video_duration: PT132.033333S
   video_captions: keyence-video-visual-text.vtt
   video_transcript: keyence-video-transcript.html
   video_chapters:
-  - name: Month-end
+  - name: "Two deadlines in one month"
     start: 0
-    end: 18
-  - name: Who writes the rules?
-    start: 18
-    end: 36
-  - name: A month-end test
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Do two rows of 40 mean 80 tubes?"
+    start: 11.033333
+    end: 22.066667
+  - name: "A message that may already be out"
+    start: 22.066667
+    end: 33.1
+  - name: "The eight o’clock queue"
+    start: 33.1
+    end: 44.133333
+  - name: "Runs awaiting review"
+    start: 44.133333
+    end: 55.166667
+  - name: "What remains of fifteen hours"
+    start: 55.166667
+    end: 66.2
+  - name: "When the initial lead runs out"
+    start: 66.2
+    end: 77.233333
+  - name: "Recovering setup time"
+    start: 77.233333
+    end: 88.266667
+  - name: "Sales grow faster"
+    start: 88.266667
+    end: 99.3
+  - name: "Annual operating margin"
+    start: 99.3
+    end: 109.966667
+  - name: "Half-year operating income over sales"
+    start: 109.966667
+    end: 121
+  - name: "Group investment in the half year"
+    start: 121
+    end: 132.033333
 analisis-de-empresas/latam/latam-airlines.md:
   video: latam-airlines-video.mp4
   video_poster: latam-airlines-video.jpg
@@ -10172,37 +11063,91 @@ analisis-de-empresas/apac/midea.md:
   video_poster: midea-video.jpg
   video_title: Midea · A factory that uses less per unit
   video_summary: Midea combined AI and automation in Jingzhou. How can utility use per unit fall by 20% while total consumption goes up?
-  video_duration: PT54S
+  video_duration: PT132.2S
   video_captions: midea-video-visual-text.vtt
   video_transcript: midea-video-transcript.html
   video_chapters:
-  - name: The Jingzhou factory
+  - name: "Three measures at Jingzhou"
     start: 0
-    end: 18
-  - name: Per unit produced
-    start: 18
-    end: 36
-  - name: When volume grows
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "The resource cost of making more"
+    start: 11.033333
+    end: 22.066667
+  - name: "What stays fixed"
+    start: 22.066667
+    end: 33.1
+  - name: "Six batches on one line"
+    start: 33.1
+    end: 44.133333
+  - name: "The first B order"
+    start: 44.133333
+    end: 55.166667
+  - name: "Two tests in 45 minutes"
+    start: 55.166667
+    end: 66.2
+  - name: "Two plants with the same monthly bill"
+    start: 66.2
+    end: 77.233333
+  - name: "Shifts with comparable energy data"
+    start: 77.233333
+    end: 88.266667
+  - name: "Midea sales in 2025"
+    start: 88.266667
+    end: 99.3
+  - name: "Group digital investment"
+    start: 99.3
+    end: 110.333333
+  - name: "Research spending and three-year plan"
+    start: 110.333333
+    end: 121.166667
+  - name: "Energy project results"
+    start: 121.166667
+    end: 132.2
 analisis-de-empresas/apac/mitsubishi-corporation.md:
   video: mitsubishi-corporation-video.mp4
   video_poster: mitsubishi-corporation-video.jpg
   video_title: Mitsubishi Corporation · Tyres before the first snowfall
   video_summary: MCD3 forecasts winter tyre demand for Bridgestone. When does moving stock between two shops pay for the trip?
-  video_duration: PT54S
+  video_duration: PT130.5S
   video_captions: mitsubishi-corporation-video-visual-text.vtt
   video_transcript: mitsubishi-corporation-video-transcript.html
   video_chapters:
-  - name: The first snowfall
+  - name: "A hundred sets, two destinations"
     start: 0
-    end: 18
-  - name: The MCD3 forecast
-    start: 18
-    end: 36
-  - name: Before the truck leaves
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Two errors cancel out"
+    start: 11.033333
+    end: 22.066667
+  - name: "When sales hide demand"
+    start: 22.066667
+    end: 33.1
+  - name: "Anticipating the first snowfall"
+    start: 33.1
+    end: 42.233333
+  - name: "What changed across Bridgestone’s network"
+    start: 42.233333
+    end: 53.266667
+  - name: "Orders held for stale data"
+    start: 53.266667
+    end: 64.3
+  - name: "The cost of a shortage at the other shop"
+    start: 64.3
+    end: 75.333333
+  - name: "Betting on snow"
+    start: 75.333333
+    end: 86.366667
+  - name: "The cost at the sending store"
+    start: 86.366667
+    end: 97.4
+  - name: "Revenue and profit diverge"
+    start: 97.4
+    end: 108.433333
+  - name: "Attributable profit over revenue"
+    start: 108.433333
+    end: 119.466667
+  - name: "Capital of the technology subsidiary"
+    start: 119.466667
+    end: 130.5
 analisis-de-empresas/apac/mizuho.md:
   video: mizuho-video.mp4
   video_poster: mizuho-video.jpg
@@ -10253,19 +11198,46 @@ analisis-de-empresas/apac/pdd-holdings.md:
   video_poster: pdd-holdings-video.jpg
   video_title: PDD Holdings · What is a second strawberry harvest worth?
   video_summary: Pinduoduo organised a growing trial with AI. We compare strawberry weight, fruit sold and the cost of repeating the harvest.
-  video_duration: PT54S
+  video_duration: PT130.466667S
   video_captions: pdd-holdings-video-visual-text.vtt
   video_transcript: pdd-holdings-video-transcript.html
   video_chapters:
-  - name: Strawberries under glass
+  - name: "Seven teams at harvest"
     start: 0
-    end: 18
-  - name: An irrigation decision
-    start: 18
-    end: 36
-  - name: The second harvest
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "One valve for three plants"
+    start: 11.033333
+    end: 21.533333
+  - name: "Growing beds for a repeat test"
+    start: 21.533333
+    end: 32.566667
+  - name: "How much of the extra 500 kg sells?"
+    start: 32.566667
+    end: 43.6
+  - name: "When the equipment pays for itself"
+    start: 43.6
+    end: 54.633333
+  - name: "Sales threshold over six cycles"
+    start: 54.633333
+    end: 65.666667
+  - name: "Ten crates, two prices"
+    start: 65.666667
+    end: 76.7
+  - name: "What the farm earns by waiting"
+    start: 76.7
+    end: 87.733333
+  - name: "Two revenue streams"
+    start: 87.733333
+    end: 98.566667
+  - name: "The agriculture commitment"
+    start: 98.566667
+    end: 108.4
+  - name: "Group research spending"
+    start: 108.4
+    end: 119.433333
+  - name: "Balance after six harvests"
+    start: 119.433333
+    end: 130.466667
 analisis-de-empresas/latam/penoles.md:
   video: penoles-video.mp4
   video_poster: penoles-video.jpg
@@ -10289,19 +11261,46 @@ analisis-de-empresas/apac/postal-savings-bank-of-china.md:
   video_poster: postal-savings-bank-of-china-video.jpg
   video_title: Postal Savings Bank of China · A debt of 50 or 50,000
   video_summary: Postal Savings Bank of China reviews small business accounts with AI. Eight errors in a hundred fields can send between one and eight files back for review.
-  video_duration: PT54S
+  video_duration: PT131.7S
   video_captions: postal-savings-bank-of-china-video-visual-text.vtt
   video_transcript: postal-savings-bank-of-china-video-transcript.html
   video_chapters:
-  - name: A figure on a balance sheet
+  - name: "One field, two debts"
     start: 0
-    end: 18
-  - name: Two separate tests
-    start: 18
-    end: 36
-  - name: The crucial field
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Looking at a balance sheet through a window"
+    start: 11.033333
+    end: 22.066667
+  - name: "A statement that balances twice"
+    start: 22.066667
+    end: 33.1
+  - name: "Two tasks at the review hub"
+    start: 33.1
+    end: 44.133333
+  - name: "Eight errors in a hundred fields"
+    start: 44.133333
+    end: 55.166667
+  - name: "Files with complete evidence"
+    start: 55.166667
+    end: 66.2
+  - name: "Minutes in a shift"
+    start: 66.2
+    end: 77.233333
+  - name: "Time available after twenty shifts"
+    start: 77.233333
+    end: 88.266667
+  - name: "PSBC balance sheet"
+    start: 88.266667
+    end: 99.3
+  - name: "Change in customer loans"
+    start: 99.3
+    end: 110.333333
+  - name: "Three years of technology investment"
+    start: 110.333333
+    end: 121.366667
+  - name: "Technology spending over operating income"
+    start: 121.366667
+    end: 131.7
 analisis-de-empresas/latam/rede-dor.md:
   video: rede-dor-video.mp4
   video_poster: rede-dor-video.jpg
@@ -10325,19 +11324,46 @@ analisis-de-empresas/apac/sinopec.md:
   video_poster: sinopec-video.jpg
   video_title: Sinopec · What an hour of drilling is worth at Fuling
   video_summary: Sinopec compares drilling incidents with AI at Fuling. What 291 recommendations across 84 wells reveal and when faster diagnosis cuts the bill.
-  video_duration: PT54S
+  video_duration: PT132S
   video_captions: sinopec-video-visual-text.vtt
   video_transcript: sinopec-video-transcript.html
   video_chapters:
-  - name: Trouble at the well
+  - name: "An alarm at the Jiaoye 16-5HF well"
     start: 0
-    end: 18
-  - name: What acceptance measures
-    start: 18
-    end: 36
-  - name: The cost of time
-    start: 36
-    end: 54
+    end: 10.833333
+  - name: "From alarm to response"
+    start: 10.833333
+    end: 21.866667
+  - name: "Fuling coverage"
+    start: 21.866667
+    end: 32.9
+  - name: "How many were accepted?"
+    start: 32.9
+    end: 43.933333
+  - name: "Time to handle complex incidents"
+    start: 43.933333
+    end: 54.966667
+  - name: "Hours that can be used again"
+    start: 54.966667
+    end: 66
+  - name: "A balance of 1,095 hours"
+    start: 66
+    end: 77.033333
+  - name: "Two jobs at once"
+    start: 77.033333
+    end: 88.066667
+  - name: "The contractor’s bill"
+    start: 88.066667
+    end: 99.1
+  - name: "Investment through June"
+    start: 99.1
+    end: 110.133333
+  - name: "Exploration and production budget"
+    start: 110.133333
+    end: 120.966667
+  - name: "Sinopec annual investment range"
+    start: 120.966667
+    end: 132
 analisis-de-empresas/latam/sqm.md:
   video: sqm-video.mp4
   video_poster: sqm-video.jpg
@@ -10361,19 +11387,46 @@ analisis-de-empresas/apac/state-bank-of-india.md:
   video_poster: state-bank-of-india-video.jpg
   video_title: State Bank of India · The payment that is still pending
   video_summary: State Bank of India offers businesses an AI assistant at all hours. How can the bank tell a closed chat from a resolved payment?
-  video_duration: PT54S
+  video_duration: PT132.2S
   video_captions: state-bank-of-india-video-visual-text.vtt
   video_transcript: state-bank-of-india-video-transcript.html
   video_chapters:
-  - name: A payment still pending
+  - name: "Three payment questions"
     start: 0
-    end: 18
-  - name: Three different questions
-    start: 18
-    end: 36
-  - name: Was the question resolved?
-    start: 36
-    end: 54
+    end: 10.833333
+  - name: "The SBI platform and assistant"
+    start: 10.833333
+    end: 21.866667
+  - name: "Same amount, two orders"
+    start: 21.866667
+    end: 32.9
+  - name: "When the supplier hears back"
+    start: 32.9
+    end: 43.933333
+  - name: "Orders matched to the statement"
+    start: 43.933333
+    end: 54.966667
+  - name: "Follow-up changes the count"
+    start: 54.966667
+    end: 66
+  - name: "Verifying the outcome"
+    start: 66
+    end: 77.033333
+  - name: "The cost of calling back"
+    start: 77.033333
+    end: 88.066667
+  - name: "Ten credits pending across a thousand salaries"
+    start: 88.066667
+    end: 99.1
+  - name: "Time available for rollout"
+    start: 99.1
+    end: 110.133333
+  - name: "Advances grow faster than deposits"
+    start: 110.133333
+    end: 121.166667
+  - name: "Profit and other fixed asset additions"
+    start: 121.166667
+    end: 132.2
 analisis-de-empresas/latam/suzano.md:
   video: suzano-video.mp4
   video_poster: suzano-video.jpg
@@ -10397,52 +11450,133 @@ analisis-de-empresas/apac/tcs.md:
   video_poster: tcs-video.jpg
   video_title: TCS · What annualised AI revenue measures
   video_summary: TCS reported 3.1 billion dollars in annualised AI revenue in September 2026. How to read that figure and test what the customer gains.
-  video_duration: PT54S
+  video_duration: PT132.4S
   video_captions: tcs-video-visual-text.vtt
   video_transcript: tcs-video-transcript.html
   video_chapters:
-  - name: AI sales pace
+  - name: "The year and its exit pace"
     start: 0
-    end: 18
-  - name: Reading the pace
-    start: 18
-    end: 36
-  - name: What a client buys
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Annual sales and exit run rate"
+    start: 11.033333
+    end: 22.066667
+  - name: "September quarter results"
+    start: 22.066667
+    end: 33.1
+  - name: "The denominator behind 10%"
+    start: 33.1
+    end: 44.133333
+  - name: "Three possible years with the same final quarter"
+    start: 44.133333
+    end: 55.166667
+  - name: "Time until customer acceptance"
+    start: 55.166667
+    end: 66.2
+  - name: "What changes when billing per case"
+    start: 66.2
+    end: 77.233333
+  - name: "Two clocks for AGL data"
+    start: 77.233333
+    end: 88.266667
+  - name: "One invoice, two definitions"
+    start: 88.266667
+    end: 99.3
+  - name: "Who calls back"
+    start: 99.3
+    end: 110.333333
+  - name: "Pricing an hour of capacity"
+    start: 110.333333
+    end: 121.366667
+  - name: "The investment pledge for HyperVault"
+    start: 121.366667
+    end: 132.4
 analisis-de-empresas/apac/tokio-marine.md:
   video: tokio-marine-video.mp4
   video_poster: tokio-marine-video.jpg
   video_title: Tokio Marine · Two claims with the same photograph
   video_summary: Tokio Marine & Nichido screens for reused or altered images in Japan. We examine what it costs to investigate a fire claim alert.
-  video_duration: PT54S
+  video_duration: PT132S
   video_captions: tokio-marine-video-visual-text.vtt
   video_transcript: tokio-marine-video-transcript.html
   video_chapters:
-  - name: The second photograph
+  - name: "The image and its history"
     start: 0
-    end: 18
-  - name: Two separate signals
-    start: 18
-    end: 36
-  - name: The cost of checking
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Image checks in Japan"
+    start: 11.033333
+    end: 22.066667
+  - name: "When was the image submitted?"
+    start: 22.066667
+    end: 33.1
+  - name: "One roof photo, how many matches?"
+    start: 33.1
+    end: 44.133333
+  - name: "Independent sources for a claim"
+    start: 44.133333
+    end: 55.166667
+  - name: "One photo, three garages"
+    start: 55.166667
+    end: 66.166667
+  - name: "Two hours to investigate"
+    start: 66.166667
+    end: 77.2
+  - name: "What the detector adds"
+    start: 77.2
+    end: 87.866667
+  - name: "After resolving the appeal"
+    start: 87.866667
+    end: 98.9
+  - name: "Two group insurance flows"
+    start: 98.9
+    end: 109.933333
+  - name: "Results and target in two services"
+    start: 109.933333
+    end: 120.966667
+  - name: "Group investment in software"
+    start: 120.966667
+    end: 132
 analisis-de-empresas/apac/tokyo-electron.md:
   video: tokyo-electron-video.mp4
   video_poster: tokyo-electron-video.jpg
   video_title: Tokyo Electron · When to stop a chamber for cleaning
   video_summary: Tokyo Electron uses AI to study the gap between wet cleans. When does running a chamber for two extra hours pay off?
-  video_duration: PT54S
+  video_duration: PT130.466667S
   video_captions: tokyo-electron-video-visual-text.vtt
   video_transcript: tokyo-electron-video-transcript.html
   video_chapters:
-  - name: A process chamber
+  - name: "Three ways to recover availability"
     start: 0
-    end: 18
-  - name: Rehearsing a maintenance job
-    start: 18
-    end: 36
-  - name: Counting wafers
-    start: 36
-    end: 54
+    end: 9.666667
+  - name: "Two ways to free up time"
+    start: 9.666667
+    end: 20.7
+  - name: "A breakdown consumes the saving"
+    start: 20.7
+    end: 31.733333
+  - name: "One path on two machines"
+    start: 31.733333
+    end: 42.233333
+  - name: "Validated maintenance paths"
+    start: 42.233333
+    end: 53.266667
+  - name: "Output that passes inspection"
+    start: 53.266667
+    end: 64.3
+  - name: "Which service line grew"
+    start: 64.3
+    end: 75.333333
+  - name: "What the service business sold"
+    start: 75.333333
+    end: 86.366667
+  - name: "Group equipment and service sales"
+    start: 86.366667
+    end: 97.366667
+  - name: "How much goes to research"
+    start: 97.366667
+    end: 108.4
+  - name: "Budgets moving in opposite directions"
+    start: 108.4
+    end: 119.433333
+  - name: "Planned capital spending for FY2027"
+    start: 119.433333
+    end: 130.466667

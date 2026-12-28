@@ -16,19 +16,46 @@ video: fast-retailing-video.mp4
 video_poster: fast-retailing-video.jpg
 video_title: Fast Retailing · De la opinión al producto
 video_summary: UNIQLO recibió 39,21 millones de comentarios en 2025. Cómo ayuda la IA a distinguir entre dos peticiones sobre la misma camiseta térmica.
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: fast-retailing-video-visual-text.vtt
 video_transcript: fast-retailing-video-transcript.html
 video_chapters:
-- name: Una petición de invierno
+- name: "Dos peticiones sobre HEATTECH"
   start: 0
-  end: 18
-- name: La mesa de producto
-  start: 18
-  end: 36
-- name: Una señal entre dos tallas
-  start: 36
-  end: 54
+  end: 10.833333
+- name: "Hasta dónde llega la evidencia"
+  start: 10.833333
+  end: 21.866667
+- name: "Cómo creció el volumen de opiniones"
+  start: 21.866667
+  end: 32.9
+- name: "Qué talla revisar primero"
+  start: 32.9
+  end: 43.933333
+- name: "Dos mangas después del lavado"
+  start: 43.933333
+  end: 54.966667
+- name: "Muestras frente a capacidad del taller"
+  start: 54.966667
+  end: 66
+- name: "Cuánto debe aportar cada unidad"
+  start: 66
+  end: 77.033333
+- name: "Las cuentas del grupo"
+  start: 77.033333
+  end: 88.066667
+- name: "La red al cierre del año"
+  start: 88.066667
+  end: 99.1
+- name: "Distribución de la inversión de 2026"
+  start: 99.1
+  end: 110.133333
+- name: "De la inversión de 2026 al plan de 2027"
+  start: 110.133333
+  end: 121.166667
+- name: "Qué parte recibe UNIQLO Internacional"
+  start: 121.166667
+  end: 132.2
 ---
 
 # Fast Retailing · Cómo escuchar a quien pide una camiseta más suave

@@ -16,19 +16,46 @@ video: bci-video.mp4
 video_poster: bci-video.jpg
 video_title: Bci Chile · Qué descuento merece un aviso de Ceres
 video_summary: Ceres recomienda beneficios a clientes de tarjetas Bci. Un ejemplo en pesos chilenos muestra cómo los topes de cada campaña cambian la oferta más conveniente.
-video_duration: PT54S
+video_duration: PT131.633333S
 video_captions: bci-video-visual-text.vtt
 video_transcript: bci-video-transcript.html
 video_chapters:
-- name: La oferta de la tarjeta
+- name: "Qué recomienda Ceres al titular de tarjeta"
   start: 0
-  end: 18
-- name: Una promoción hipotética
-  start: 18
-  end: 36
-- name: El efecto del aviso
-  start: 36
-  end: 54
+  end: 10.5
+- name: "Qué oferta gana"
+  start: 10.5
+  end: 21.533333
+- name: "El saldo del mes"
+  start: 21.533333
+  end: 32.566667
+- name: "La ventaja de la segunda tienda"
+  start: 32.566667
+  end: 43.6
+- name: "Doce movimientos en la tarjeta"
+  start: 43.6
+  end: 54.6
+- name: "El efecto del mensaje"
+  start: 54.6
+  end: 65.633333
+- name: "El precio de cada uso adicional"
+  start: 65.633333
+  end: 76.666667
+- name: "Repartir el coste"
+  start: 76.666667
+  end: 87.7
+- name: "Coste acumulado de repetir la campaña"
+  start: 87.7
+  end: 98.733333
+- name: "Pagos por adquisición de intangibles"
+  start: 98.733333
+  end: 109.766667
+- name: "Saldo consolidado al cierre del año"
+  start: 109.766667
+  end: 120.6
+- name: "De la recomendación al reembolso"
+  start: 120.6
+  end: 131.633333
 ---
 
 # Bci Chile · Qué descuento merece un aviso de Ceres

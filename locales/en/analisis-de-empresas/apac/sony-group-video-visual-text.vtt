@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-In a Lisbon shopping centre a television crew built a house.
+00:00:00.000 --> 00:00:11.033
+The camera assignment
+In Lisbon EMAV and TVI used six cameras inside the house. Four were BRC-AM7 units and two were ILME-FR7 units. Another two covered the exterior.
 
-00:00:06.000 --> 00:00:12.000
-TVI and EMAV broadcast live for 48 hours straight.
+00:00:11.033 --> 00:00:22.067
+Cameras behind the 48-hour broadcast
+The continuous broadcast lasted 48 hours. Sony describes AI tracking and the use of two HDC-3200 cameras in the shopping centre.
 
-00:00:12.000 --> 00:00:18.000
-Six remote Sony cameras covered the interior.
+00:00:22.067 --> 00:00:32.733
+Three camera moves
+The framing moves as a person crosses the room. When they sit down the camera can tilt, and when they move away it can adjust zoom.
 
-00:00:18.000 --> 00:00:24.000
-Four AM7 cameras could follow a person using AI.
+00:00:32.733 --> 00:00:43.767
+Where each signal travels
+In Lisbon video travelled over SDI to the production switcher. An operator in the mobile unit could control the cameras over the IP network.
 
-00:00:24.000 --> 00:00:30.000
-The camera uses cues such as posture, head position and clothing.
+00:00:43.767 --> 00:00:54.800
+A two-second reaction
+If a reaction lasts two seconds and recovery takes half a second, 1.5 seconds remain usable. A five-second delay loses the entire reaction.
 
-00:00:30.000 --> 00:00:36.000
-It adjusts pan, tilt and zoom to keep the person in frame.
+00:00:54.800 --> 00:01:05.833
+Six seconds to make a cut
+Camera A loses seconds three and four. If B covers that exact interval, the director has six uninterrupted seconds of usable video.
 
-00:00:36.000 --> 00:00:42.000
-An operator controlled the cameras remotely from the mobile unit.
+00:01:05.833 --> 00:01:16.867
+When the operator intervenes
+Over two camera hours, four tracking losses may require six corrections. A single loss may require several operator interventions.
 
-00:00:42.000 --> 00:00:48.000
-Imagine two people cross paths and one leaves the shot.
+00:01:16.867 --> 00:01:27.900
+From activity to balance
+Preparation and rental add 3,600 euros per production. Avoiding thirty extra hours at 120 euros each covers those costs.
 
-00:00:48.000 --> 00:00:54.000
-How many seconds does it take to recover the intended framing?
+00:01:27.900 --> 00:01:38.933
+Room in the production budget
+With 38 hours avoided, the budget releases 4,560 euros. After covering preparation and rental, 960 euros could go towards integration.
+
+00:01:38.933 --> 00:01:49.967
+Accounts after the spin-off
+Sony’s continuing operations recorded 12,479.6 billion yen in sales and operating profit of 1,447.5 billion for the year to March.
+
+00:01:49.967 --> 00:02:01.000
+Research spending during the half year
+Sony recorded research and development spending of 177,200 and 170,300 million yen in the first two quarters of the following fiscal year.
+
+00:02:01.000 --> 00:02:12.033
+The revised outlook for research
+After spending 762,027 million yen on research and development, Sony projected 700,000 for the new year and raised the outlook to 710,000 in November.

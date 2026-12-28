@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Una fábrica necesita un material que soporte cierta temperatura.
+00:00:00.000 --> 00:00:09.833
+Del requisito al material disponible
+Plastics Material Finder compara la ficha técnica con las existencias del proveedor. ITOCHU también incorpora al coste los plazos y aranceles.
 
-00:00:06.000 --> 00:00:12.000
-Dos proveedores describen el ensayo de forma distinta.
+00:00:09.833 --> 00:00:20.867
+Dos ensayos de temperatura
+Una ficha anuncia noventa grados y otra cien. Si se ensayaron con cargas diferentes, antes de elegir conviene repetir la comparación a igual presión.
 
-00:00:12.000 --> 00:00:18.000
-¿Se pueden comparar sus cifras?
+00:00:20.867 --> 00:00:31.900
+Lo que se puede prometer al comprador
+De cien sacos hay veinte reservados. Otros quince carecen de certificado para este pedido. Quedan 65 que el comercial puede ofrecer.
 
-00:00:18.000 --> 00:00:24.000
-ITOCHU entrenó un modelo con fichas técnicas de materiales.
+00:00:31.900 --> 00:00:42.933
+¿Son los mismos ochenta sacos?
+Con ochenta sacos reservados y ochenta certificados, entre cero y veinte pueden cumplir las dos condiciones de estar libres y documentados.
 
-00:00:24.000 --> 00:00:30.000
-Su herramienta también consulta existencias y calcula costes.
+00:00:42.933 --> 00:00:53.967
+La llegada del último saco
+La entrega parcial deja ochenta sacos el primer día. Los veinte restantes llegan el día diez. La alternativa entrega todo el día cuatro.
 
-00:00:30.000 --> 00:00:36.000
-El vendedor puede buscar el producto con la entrega más rápida.
+00:00:53.967 --> 00:01:05.000
+Cuándo pagar el suplemento
+Si cada día sin material cuesta ochenta euros, pagar trescientos para adelantar cuatro días deja veinte euros de margen. Con dos días se pierden 140.
 
-00:00:36.000 --> 00:00:42.000
-Imagina un pedido de cien sacos y un almacén con ochenta.
+00:01:05.000 --> 00:01:16.033
+El margen después del transporte
+En un pedido de cien sacos se pide un margen mínimo de quince mil yenes. De tres ofertas, solo la primera supera esa cifra.
 
-00:00:42.000 --> 00:00:48.000
-La primera entrega puede llegar mañana y el resto dentro de diez días.
+00:01:16.033 --> 00:01:27.067
+Más ofertas en diez horas
+Con diez horas de trabajo, vender seis pedidos y corregir por 150 euros deja 45 por hora. Cinco sin correcciones dejan cincuenta.
 
-00:00:48.000 --> 00:00:54.000
-Si hacen falta todos para empezar, cuenta la llegada del último saco.
+00:01:27.067 --> 00:01:38.100
+De dónde salen las horas
+ITOCHU estima unas 370.000 horas anuales de reducción con automatización y análisis y más de 2,27 millones adicionales con IA generativa.
+
+00:01:38.100 --> 00:01:49.133
+La escala del tiempo estimado
+Dividir 2,27 millones de horas entre los 26.000 usuarios registrados en septiembre da unas 87 horas por persona como referencia de escala.
+
+00:01:49.133 --> 00:02:00.167
+La escala de la comercializadora
+En marzo de 2026 los ingresos de ITOCHU alcanzaron 14.823.087 millones de yenes. El beneficio atribuible fue de 900.283 millones.
+
+00:02:00.167 --> 00:02:11.200
+La aportación prevista al sexto fondo
+ITOCHU preveía aportar 2.500 millones de yenes al sexto fondo de Technology Ventures. El compromiso representa el 15,5 % de los 16.100 millones del fondo.

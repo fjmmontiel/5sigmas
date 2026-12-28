@@ -16,19 +16,46 @@ video: sinopec-video.mp4
 video_poster: sinopec-video.jpg
 video_title: Sinopec · Cuánto vale una hora de perforación en Fuling
 video_summary: Sinopec compara incidencias de perforación con IA en Fuling. Qué indican las 291 recomendaciones en 84 pozos y cuándo adelantar el diagnóstico reduce la factura.
-video_duration: PT54S
+video_duration: PT132.033333S
 video_captions: sinopec-video-visual-text.vtt
 video_transcript: sinopec-video-transcript.html
 video_chapters:
-- name: Una incidencia en el pozo
+- name: "Una alarma en el pozo Jiaoye 16-5HF"
   start: 0
-  end: 18
-- name: Qué mide la aceptación
-  start: 18
-  end: 36
-- name: El coste del reloj
-  start: 36
-  end: 54
+  end: 10.666667
+- name: "De la alarma a la respuesta"
+  start: 10.666667
+  end: 21.7
+- name: "El alcance de Fuling"
+  start: 21.7
+  end: 32.733333
+- name: "¿Cuántas aceptaron?"
+  start: 32.733333
+  end: 43.766667
+- name: "Tiempo para resolver incidencias complejas"
+  start: 43.766667
+  end: 54.8
+- name: "Horas que se pueden volver a utilizar"
+  start: 54.8
+  end: 65.833333
+- name: "Un saldo de 1.095 horas"
+  start: 65.833333
+  end: 76.866667
+- name: "Dos trabajos a la vez"
+  start: 76.866667
+  end: 87.9
+- name: "La factura del contratista"
+  start: 87.9
+  end: 98.933333
+- name: "Inversión ejecutada hasta junio"
+  start: 98.933333
+  end: 109.966667
+- name: "Presupuesto de exploración y producción"
+  start: 109.966667
+  end: 121
+- name: "Rango de inversión anual de Sinopec"
+  start: 121
+  end: 132.033333
 ---
 
 # Sinopec · Cuánto vale una hora de perforación en Fuling

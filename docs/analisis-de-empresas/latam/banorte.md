@@ -16,19 +16,46 @@ video: banorte-video.mp4
 video_poster: banorte-video.jpg
 video_title: Banorte · ¿Cuánto vale un mensaje menos para Maya?
 video_summary: Maya recibe más de dos millones de mensajes al mes en Banorte. Cómo estimar las gestiones distintas y contar a los clientes que abandonan.
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: banorte-video-visual-text.vtt
 video_transcript: banorte-video-transcript.html
 video_chapters:
-- name: ¿Cuánto vale un mensaje menos?
+- name: "Qué recibe Maya cada mes"
   start: 0
-  end: 18
-- name: Los mensajes de Maya
-  start: 18
-  end: 36
-- name: Dos diálogos de prueba
-  start: 36
-  end: 54
+  end: 11
+- name: "Dos informes, un umbral"
+  start: 11
+  end: 22.033333
+- name: "Los mensajes por solicitud"
+  start: 22.033333
+  end: 33.066667
+- name: "La misma gestión en menos pasos"
+  start: 33.066667
+  end: 44.1
+- name: "El riesgo de perder descargas"
+  start: 44.1
+  end: 55.133333
+- name: "El coste de volver al inicio"
+  start: 55.133333
+  end: 66.166667
+- name: "El punto de equilibrio"
+  start: 66.166667
+  end: 77.2
+- name: "Saldo acumulado de conservar la solicitud"
+  start: 77.2
+  end: 88.233333
+- name: "Los importes y las operaciones"
+  start: 88.233333
+  end: 99.266667
+- name: "Operaciones por tipo de canal"
+  start: 99.266667
+  end: 110.3
+- name: "Inversión tecnológica de Banorte"
+  start: 110.3
+  end: 121.333333
+- name: "Gastos de administración y promoción"
+  start: 121.333333
+  end: 132.366667
 ---
 
 # Banorte · ¿Cuánto vale un mensaje menos para Maya?

@@ -16,19 +16,46 @@ video: hitachi-video.mp4
 video_poster: hitachi-video.jpg
 video_title: Hitachi · Cómo aprende un laminador a corregir una onda
 video_summary: Hitachi aprende de los ajustes de los operarios de laminación. JFE Steel llevó el sistema a sus líneas y hoy ofrece asesoría con Hitachi.
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: hitachi-video-visual-text.vtt
 video_transcript: hitachi-video-transcript.html
 video_chapters:
-- name: La onda en el acero
+- name: "Aprender de cada corrección"
   start: 0
-  end: 18
-- name: De la chapa al control
-  start: 18
-  end: 36
-- name: La prueba en la línea
-  start: 36
-  end: 54
+  end: 10.833333
+- name: "La historia de un ajuste"
+  start: 10.833333
+  end: 21.866667
+- name: "La distancia que recorre la chapa"
+  start: 21.866667
+  end: 32.9
+- name: "Dónde cortar la bobina"
+  start: 32.9
+  end: 43.933333
+- name: "Bobinas que conservan la primera calidad"
+  start: 43.933333
+  end: 54.966667
+- name: "El gasto frente al valor recuperado"
+  start: 54.966667
+  end: 66
+- name: "Inversión cubierta por la calidad"
+  start: 66
+  end: 77.033333
+- name: "Qué tamaño tiene el grupo"
+  start: 77.033333
+  end: 88.066667
+- name: "El peso de Lumada"
+  start: 88.066667
+  end: 99.1
+- name: "El plan de inversión en IA generativa"
+  start: 99.1
+  end: 110.133333
+- name: "El gasto y los pagos del semestre"
+  start: 110.133333
+  end: 121.166667
+- name: "La previsión de ventas de HMAX"
+  start: 121.166667
+  end: 132.2
 ---
 
 # Hitachi · Cómo aprende un laminador a corregir una onda

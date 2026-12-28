@@ -16,19 +16,46 @@ video: recruit-holdings-video.mp4
 video_poster: recruit-holdings-video.jpg
 video_title: Recruit Holdings · Los dos relojes de la IA de Indeed
 video_summary: Indeed estudió 225 vacantes y preguntó a 17 empleadores. Seis días menos para contratar y siete horas de ahorro miden cosas distintas.
-video_duration: PT54S
+video_duration: PT131.866667S
 video_captions: recruit-holdings-video-visual-text.vtt
 video_transcript: recruit-holdings-video-transcript.html
 video_chapters:
-- name: Una vacante y dos relojes
+- name: "Cómo busca candidatos el asistente de Indeed"
   start: 0
-  end: 18
-- name: Quién encontró la vacante
-  start: 18
-  end: 36
-- name: La agenda del equipo
-  start: 36
-  end: 54
+  end: 10.5
+- name: "Elige el reloj"
+  start: 10.5
+  end: 21.533333
+- name: "Un múltiplo y dos tasas de partida"
+  start: 21.533333
+  end: 32.566667
+- name: "Vacantes con criterios acordados"
+  start: 32.566667
+  end: 43.6
+- name: "El destino de las siete horas"
+  start: 43.6
+  end: 54.633333
+- name: "La fecha que condiciona la oferta"
+  start: 54.633333
+  end: 65.666667
+- name: "De la actividad al saldo"
+  start: 65.666667
+  end: 76.7
+- name: "El negocio de Recruit"
+  start: 76.7
+  end: 87.733333
+- name: "Tecnología para el empleo"
+  start: 87.733333
+  end: 98.766667
+- name: "Los dos trimestres en Estados Unidos"
+  start: 98.766667
+  end: 109.8
+- name: "Ingresos pendientes para la previsión"
+  start: 109.8
+  end: 120.833333
+- name: "Pagos por activos en el semestre"
+  start: 120.833333
+  end: 131.866667
 ---
 
 # Recruit Holdings · Los dos relojes de la IA de Indeed

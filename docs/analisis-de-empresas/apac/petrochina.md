@@ -16,19 +16,46 @@ video: petrochina-video.mp4
 video_poster: petrochina-video.jpg
 video_title: PetroChina · Qué se gana al acelerar una imagen del subsuelo
 video_summary: La IA acelera el cálculo sísmico de PetroChina. Un estudio de cuarenta horas ilustra el tiempo que se puede ganar antes de decidir dónde perforar.
-video_duration: PT54S
+video_duration: PT131.7S
 video_captions: petrochina-video-visual-text.vtt
 video_transcript: petrochina-video-transcript.html
 video_chapters:
-- name: Una imagen del subsuelo
+- name: "Lectura sísmica del subsuelo"
   start: 0
-  end: 18
-- name: La señal que falta por explicar
-  start: 18
-  end: 36
-- name: Una semana de trabajo
-  start: 36
-  end: 54
+  end: 10.333333
+- name: "El plazo del estudio"
+  start: 10.333333
+  end: 21.366667
+- name: "Dos interpretaciones del subsuelo"
+  start: 21.366667
+  end: 32.4
+- name: "Dos modelos y un receptor reservado"
+  start: 32.4
+  end: 43.433333
+- name: "Confirmaciones tras perforar"
+  start: 43.433333
+  end: 54.466667
+- name: "Una hora frente a diez"
+  start: 54.466667
+  end: 65.5
+- name: "El punto de equilibrio"
+  start: 65.5
+  end: 76.533333
+- name: "Ingresos y resultado de explotación"
+  start: 76.533333
+  end: 87.566667
+- name: "Volumen extraído en el ejercicio"
+  start: 87.566667
+  end: 98.6
+- name: "Cuánto absorbe petróleo, gas y nuevas energías"
+  start: 98.6
+  end: 109.633333
+- name: "Previsión de inversión para 2026"
+  start: 109.633333
+  end: 120.666667
+- name: "Ejecución del segmento hasta junio"
+  start: 120.666667
+  end: 131.7
 ---
 
 # PetroChina · Qué se gana al acelerar una imagen del subsuelo

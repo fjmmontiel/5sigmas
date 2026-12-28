@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-TSMC makes chips designed by its customers.
+00:00:00.000 --> 00:00:10.667
+Following heat through a fab
+The production line consumes electricity and generates heat. Removing that heat requires extra energy to move and cool the water.
 
-00:00:06.000 --> 00:00:12.000
-In 2025 it recorded US$122.42 billion in revenue.
+00:00:10.667 --> 00:00:21.700
+Estimated chilled-water savings
+TSMC reported estimated savings of 180 gigawatt-hours per year across twelve fabs. The arithmetic mean is fifteen per site.
 
-00:00:12.000 --> 00:00:18.000
-A chilled water loop removes heat from the fab.
+00:00:21.700 --> 00:00:32.733
+Two ways to express a gain
+For the same heat removed, a 10% efficiency ratio gain cuts two hundred kilowatt-hours to 181.8. A 10% consumption cut gives 180.
 
-00:00:18.000 --> 00:00:24.000
-In 2019 TSMC added a neural network to its cooling controls.
+00:00:32.733 --> 00:00:43.767
+Two upgrades share some of the saving
+Individually, new controls save ten kilowatt-hours and replacing the blades saves seven. Together they reduce consumption from a hundred to 85.
 
-00:00:24.000 --> 00:00:30.000
-By January 2020 twelve fabs were using the system.
+00:00:43.767 --> 00:00:54.800
+Thermal margin in the room
+A 2.8-degree deviation falls to 1.7 and enters the two-degree band. In the third test, 2.2 remains outside that band.
 
-00:00:30.000 --> 00:00:36.000
-TSMC estimated combined electricity savings of 180 GWh a year.
+00:00:54.800 --> 00:01:05.833
+Same unit, different time periods
+The 180 gigawatt-hours for chilled water cover one year. The 190 forecast for lithography accumulates projected savings through 2030.
 
-00:00:36.000 --> 00:00:42.000
-When machines do less work, they can produce less heat.
+00:01:05.833 --> 00:01:16.867
+Spending versus value recovered
+If control maintenance costs eighteen million Taiwan dollars annually, six gigawatt-hours worth three million each pay for the service.
 
-00:00:42.000 --> 00:00:48.000
-I would compare hours with the same heat load and weather.
+00:01:16.867 --> 00:01:27.900
+Investment covered by annual savings
+Eight net gigawatt-hours recover 24 million Taiwan dollars. After maintenance, six million remain to fund installation.
 
-00:00:48.000 --> 00:00:54.000
-How much electricity can the fab save while maintaining usable output?
+00:01:27.900 --> 00:01:38.933
+Growth changes with the currency
+Sales in 2025 grew 31.6% in Taiwan dollars and 35.9% in US dollars. Both growth rates describe the same underlying revenue.
+
+00:01:38.933 --> 00:01:49.967
+From 2 to 7 nanometres
+In the third quarter of 2026 two- and three-nanometre processes made up 41% of wafer revenue. Through seven nanometres the share reached 79%.
+
+00:01:49.967 --> 00:02:01.000
+Quarterly cash in local currency
+Subtracting capital expenditure from operating cash leaves 476,560 million Taiwan dollars of free cash flow in the quarter.
+
+00:02:01.000 --> 00:02:12.000
+The annual capital budget
+In October management maintained its full-year 2026 capital spending budget of between sixty billion and sixty-four billion US dollars.
