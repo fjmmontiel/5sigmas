@@ -293,8 +293,15 @@
         syncNotes();
       });
       const toolbar = root.closest(".anim-brand-shell")?.querySelector(".anim-brand-shell__toolbar");
-      if (toolbar && getComputedStyle(toolbar).display !== "none") toolbar.prepend(button);
-      else root.before(button);
+      if (toolbar && getComputedStyle(toolbar).display !== "none") {
+        toolbar.prepend(button);
+      } else if (root.matches(".aix-loop, .aix-eval")) {
+        // Standalone diagrams own their controls. An image role hides child buttons.
+        if (root.getAttribute("role") === "img") root.setAttribute("role", "group");
+        root.prepend(button);
+      } else {
+        root.before(button);
+      }
     }
     syncNotes();
   }
