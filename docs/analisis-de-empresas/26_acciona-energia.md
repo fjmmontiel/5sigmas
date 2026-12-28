@@ -10,22 +10,46 @@ video: 26_acciona-energia-video.mp4
 video_poster: 26_acciona-energia-video.jpg
 video_title: "ACCIONA Energía · ¿Cuánto viento puede aceptar una línea ya construida?"
 video_summary: "Qué separa el ensayo sin actuación, la puesta en marcha y la energía entregada en la red chilena."
-video_duration: PT1M12S
+video_duration: PT132.2S
 video_captions: 26_acciona-energia-video-visual-text.vtt
 video_transcript: 26_acciona-energia-video-transcript.html
 video_chapters:
-- name: "ACCIONA Energía · Chile"
+- name: "La línea que limita al parque"
   start: 0
-  end: 18
-- name: "La prueba de marzo"
-  start: 18
-  end: 36
-- name: "¿Cuánta energía adicional?"
-  start: 36
-  end: 54
-- name: "¿Dónde está el modelo?"
-  start: 54
-  end: 72
+  end: 11.033333
+- name: "De la prueba al anuncio"
+  start: 11.033333
+  end: 21.866667
+- name: "El alcance de la proyección"
+  start: 21.866667
+  end: 32.9
+- name: "Dos mecanismos en la misma empresa"
+  start: 32.9
+  end: 43.933333
+- name: "Los técnicos del centro de control"
+  start: 43.933333
+  end: 54.966667
+- name: "El tiempo de resolución"
+  start: 54.966667
+  end: 66
+- name: "La misma contingencia, dos controles"
+  start: 66
+  end: 77.033333
+- name: "Cuando manda el viento"
+  start: 77.033333
+  end: 88.066667
+- name: "Las cuatro horas del equilibrio"
+  start: 88.066667
+  end: 99.1
+- name: "Margen para recuperar la inversión"
+  start: 99.1
+  end: 110.133333
+- name: "El precio que captura la compañía"
+  start: 110.133333
+  end: 121.166667
+- name: "Tres registros del mismo intervalo"
+  start: 121.166667
+  end: 132.2
 video_takeaways:
   - "El límite de una línea depende de la temperatura del conductor."
   - "En el ensayo de marzo la regulación estaba desactivada."

@@ -10,22 +10,46 @@ video: 31_fluidra-video.mp4
 video_poster: 31_fluidra-video.jpg
 video_title: "Fluidra: cuando la piscina avisa al socorrista"
 video_summary: "Qué demuestra el uso de Lynxight en una piscina y qué falta para medir su aportación al negocio de Fluidra."
-video_duration: PT1M12S
+video_duration: PT128.9S
 video_captions: 31_fluidra-video-visual-text.vtt
 video_transcript: 31_fluidra-video-transcript.html
 video_chapters:
-- name: "Fluidra · El orden importa"
+- name: "Un aviso en la muñeca"
   start: 0
-  end: 18
-- name: "Una alerta en la piscina"
-  start: 18
-  end: 36
-- name: "La prueba que falta"
-  start: 36
-  end: 54
-- name: "A quién compra Newport"
-  start: 54
-  end: 72
+  end: 10.333333
+- name: "La piscina llegó primero"
+  start: 10.333333
+  end: 20.833333
+- name: "Veinte avisos útiles y dos denominadores"
+  start: 20.833333
+  end: 31.866667
+- name: "Desde el aviso hasta la respuesta"
+  start: 31.866667
+  end: 42.9
+- name: "El contrato en Newport"
+  start: 42.9
+  end: 53.933333
+- name: "Las horas del primer año"
+  start: 53.933333
+  end: 64.966667
+- name: "La inversión de Fluidra Ventures"
+  start: 64.966667
+  end: 76
+- name: "La nueva ronda de Lynxight"
+  start: 76
+  end: 87.033333
+- name: "El negocio del grupo"
+  start: 87.033333
+  end: 98.066667
+- name: "El peso de la posventa"
+  start: 98.066667
+  end: 108.733333
+- name: "El calendario de productos conectados"
+  start: 108.733333
+  end: 118.9
+- name: "Dos relojes en la misma piscina"
+  start: 118.9
+  end: 128.9
 video_takeaways:
   - "Mildenhall ya usaba Lynxight antes del anuncio de inversión."
   - "El aviso llega al reloj del socorrista."

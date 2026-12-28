@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: abb-video.jpg
 video_title: ABB · Detectar defectos en la línea y desgaste antes de una parada
 video_summary: Inspección · Separar un interruptor con un posible defecto · Mantenimiento · Decidir cuándo revisar una bomba
-video_duration: PT54S
+video_duration: PT130.3S
 video_captions: abb-video-visual-text.vtt
 video_transcript: abb-video-transcript.html
 video_chapters:
-- name: Frosinone · Inspección de interruptores
+- name: "Una pieza bajo la cámara"
   start: 0
-  end: 18
-- name: Bombas · Anticipar una revisión
-  start: 18
-  end: 36
-- name: Qué medir · Calidad y disponibilidad
-  start: 36
-  end: 54
+  end: 10.166667
+- name: "Qué ocurre en Frosinone"
+  start: 10.166667
+  end: 21.2
+- name: "Tiempo de inspección manual"
+  start: 21.2
+  end: 32.233333
+- name: "Una carrera contra la línea"
+  start: 32.233333
+  end: 43.266667
+- name: "Qué significan 100 revisiones más"
+  start: 43.266667
+  end: 54.3
+- name: "Lo que queda para el sistema"
+  start: 54.3
+  end: 65.333333
+- name: "El valor de detectar cinco defectos más"
+  start: 65.333333
+  end: 76.366667
+- name: "Del sensor al ventilador"
+  start: 76.366667
+  end: 87.4
+- name: "Los resultados de las operaciones continuadas"
+  start: 87.4
+  end: 98.433333
+- name: "Los pedidos del tercer trimestre"
+  start: 98.433333
+  end: 109.466667
+- name: "El acuerdo sobre Robotics"
+  start: 109.466667
+  end: 120.466667
+- name: "Qué ocurrió después de la cámara"
+  start: 120.466667
+  end: 130.3
 video_takeaways:
   - "La cámara identifica interruptores que conviene separar."
   - "ABB estudió 30 bombas durante 30 meses."

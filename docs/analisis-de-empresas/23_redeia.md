@@ -10,22 +10,46 @@ video: 23_redeia-video.mp4
 video_poster: 23_redeia-video.jpg
 video_title: "Redeia: prever cuánta eólica llegará a la red"
 video_summary: "Cómo RedEOL incorpora la respuesta al precio y qué evidencia falta para medir su valor en la operación eléctrica."
-video_duration: PT1M12S
+video_duration: PT131.166667S
 video_captions: 23_redeia-video-visual-text.vtt
 video_transcript: 23_redeia-video-transcript.html
 video_chapters:
-- name: "Redeia · El viento y la red"
+- name: "El viento sopla, pero baja el precio"
   start: 0
-  end: 18
-- name: "¿Qué observa RedEOL?"
-  start: 18
-  end: 36
-- name: "La segunda etapa"
-  start: 36
-  end: 54
-- name: "La prueba pendiente"
-  start: 54
-  end: 72
+  end: 11.033333
+- name: "La red que alimenta la previsión"
+  start: 11.033333
+  end: 22.033333
+- name: "Dos evaluaciones del pronóstico"
+  start: 22.033333
+  end: 33.066667
+- name: "Tres previsiones de una misma hora"
+  start: 33.066667
+  end: 44.1
+- name: "Dos errores se anulan en el total"
+  start: 44.1
+  end: 55.133333
+- name: "La misma potencia de partida"
+  start: 55.133333
+  end: 66.166667
+- name: "El ajuste que paga el modelo"
+  start: 66.166667
+  end: 77.2
+- name: "Quién recibe cada importe"
+  start: 77.2
+  end: 87.033333
+- name: "El coste crece más que la energía"
+  start: 87.033333
+  end: 98.066667
+- name: "La inversión hasta septiembre"
+  start: 98.066667
+  end: 109.1
+- name: "Cuatro años de inversión prevista"
+  start: 109.1
+  end: 120.133333
+- name: "Del viento al sol"
+  start: 120.133333
+  end: 131.166667
 video_takeaways:
   - "El viento determina la producción posible."
   - "El precio puede cambiar cuánto entrega cada parque."

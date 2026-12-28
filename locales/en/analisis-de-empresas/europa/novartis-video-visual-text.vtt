@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Design choices affect the work at trial sites.
+00:00:00.000 --> 00:00:11.033
+Two points to review a trial
+Before opening, the team compares workloads. Once work begins, alerts can flag sites that need a schedule review.
 
-00:00:06.250 --> 00:00:12.050
-Novartis describes simulations to compare options.
+00:00:11.033 --> 00:00:20.867
+Systems described by the company
+Novartis presented Protocol.AI for planning support and Clinical Intelligence Platform for analysing site and investigator information.
 
-00:00:12.050 --> 00:00:18.000
-The team still needs to check whether the design can be run.
+00:00:20.867 --> 00:00:31.867
+Following an alert
+A pending signature affects timing only if it blocks a later activity. Checking when the record was updated helps identify who should act.
 
-00:00:18.650 --> 00:00:24.250
-Teams can observe signs of a delay.
+00:00:31.867 --> 00:00:42.900
+The work behind a hundred alerts
+For every hundred alerts we count those tied to confirmed risks. The others also consume team review time.
 
-00:00:24.250 --> 00:00:30.050
-Novartis reports alerts in recruitment, supply and monitoring.
+00:00:42.900 --> 00:00:53.933
+How months accumulate
+Ten studies face two months of administrative delay each. At $200,000 per month, the cost at risk reaches four million dollars.
 
-00:00:30.050 --> 00:00:36.000
-Measure lead time and which intervention changed.
+00:00:53.933 --> 00:01:04.433
+The cost of review
+Platform and integration cost one million dollars. Reviews add $400,000. Recovering eight months leaves two hundred thousand dollars.
 
-00:00:36.650 --> 00:00:42.250
-Novartis reported $14.522 billion of net sales in Q3 2026.
+00:01:04.433 --> 00:01:15.467
+When review costs are covered
+Seven months recovered cover the annual $1.4 million cost. Recovering five leaves a shortfall of four hundred thousand dollars.
 
-00:00:42.250 --> 00:00:48.050
-That figure covers the whole business.
+00:01:15.467 --> 00:01:26.467
+The price of time
+If each month saves only one hundred thousand dollars, eight months fall short of the investment. Contracts determine which costs disappear.
 
-00:00:48.050 --> 00:00:54.000
-To measure AI impact, compare costs and delays across similar studies.
+00:01:26.467 --> 00:01:37.300
+The full financial year
+Novartis reported net sales of $54,532 million and operating income of $17,644 million over the 2025 financial year.
+
+00:01:37.300 --> 00:01:48.333
+Changes in research spending
+The expense includes accounting effects such as intangible impairments. The amount specifically devoted to the platforms remains unclear.
+
+00:01:48.333 --> 00:01:59.367
+From IFRS to core operating income
+IFRS operating income of $1,843 million rises by 3,153 million for amortisation and impairments and 1,040 million for other adjustments.
+
+00:01:59.367 --> 00:02:10.367
+The date that could move forward
+Third quarter sales reached $14,522 million. Measuring an alert’s impact would require recording which date changed.

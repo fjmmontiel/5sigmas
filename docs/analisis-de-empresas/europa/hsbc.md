@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: hsbc-video.jpg
 video_title: Cómo cambia HSBC la revisión de alertas
 video_summary: Alertas e investigación bancaria
-video_duration: PT54S
+video_duration: PT131.633333S
 video_captions: hsbc-video-visual-text.vtt
 video_transcript: hsbc-video-transcript.html
 video_chapters:
-- name: Qué caso revisa el analista
+- name: "De las reglas al caso investigado"
   start: 0
-  end: 18
-- name: Una medida de 2023
-  start: 18
-  end: 36
-- name: La decisión sigue en el banco
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Qué cambió en la comparación"
+  start: 11.033333
+  end: 22.066667
+- name: "Del movimiento al informe"
+  start: 22.066667
+  end: 33.066667
+- name: "¿Cuánto tarda la primera intervención?"
+  start: 33.066667
+  end: 44.1
+- name: "De alertas a horas de trabajo"
+  start: 44.1
+  end: 55.133333
+- name: "Lo que cuesta mantener el sistema"
+  start: 55.133333
+  end: 66.166667
+- name: "El coste de revisar menos alertas"
+  start: 66.166667
+  end: 77.2
+- name: "Preparar una reunión"
+  start: 77.2
+  end: 87.7
+- name: "El valor que espera el banco"
+  start: 87.7
+  end: 98.733333
+- name: "Los resultados del trimestre"
+  start: 98.733333
+  end: 109.766667
+- name: "El acumulado de nueve meses"
+  start: 109.766667
+  end: 120.8
+- name: "El final del turno"
+  start: 120.8
+  end: 131.633333
 video_takeaways:
   - "El orden de las alertas cambia qué expediente ve primero el analista."
   - "HSBC comunicó un 60 % menos de alertas."

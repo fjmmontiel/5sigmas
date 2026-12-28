@@ -10,22 +10,46 @@ video: 19_mapfre-video.mp4
 video_poster: 19_mapfre-video.jpg
 video_title: "Mapfre: el asistente de voz completa más del 60 % de las solicitudes que atiende sin pasar a un gestor"
 video_summary: "Qué puede cerrar el asistente de voz y cómo medir la asistencia prestada."
-video_duration: PT1M12S
+video_duration: PT131.1S
 video_captions: 19_mapfre-video-visual-text.vtt
 video_transcript: 19_mapfre-video-transcript.html
 video_chapters:
-- name: "Mapfre · ¿Dónde está el coche?"
+- name: "La grúa está al otro lado"
   start: 0
-  end: 18
-- name: "Dos formas de ubicarlo"
-  start: 18
-  end: 36
-- name: "¿Qué mide el 60 %?"
-  start: 36
-  end: 54
-- name: "¿Cuánto espera el cliente?"
-  start: 54
-  end: 72
+  end: 11.033333
+- name: "Tres medidas con bases distintas"
+  start: 11.033333
+  end: 22.066667
+- name: "La solicitud desde el coche"
+  start: 22.066667
+  end: 32.4
+- name: "La misma tasa del 65 %"
+  start: 32.4
+  end: 43.433333
+- name: "Una salida ambigua"
+  start: 43.433333
+  end: 54.466667
+- name: "Tres minutos que pueden desaparecer"
+  start: 54.466667
+  end: 65.5
+- name: "Cuando todas las grúas están ocupadas"
+  start: 65.5
+  end: 76.533333
+- name: "El peso de las averías en verano"
+  start: 76.533333
+  end: 87.366667
+- name: "El ratio combinado de Autos"
+  start: 87.366667
+  end: 98.4
+- name: "La decisión cambia con el momento"
+  start: 98.4
+  end: 109.4
+- name: "Un sensor que parece un golpe"
+  start: 109.4
+  end: 120.066667
+- name: "¿Cuánto invertir por llegada puntual?"
+  start: 120.066667
+  end: 131.1
 video_takeaways:
   - "El sentido de circulación importa para enviar la grúa."
   - "El conductor puede pedir un gestor durante la conversación."

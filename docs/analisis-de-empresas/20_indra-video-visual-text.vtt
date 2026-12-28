@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Un coche pasa bajo un pórtico de la I-485.
+00:00:00.000 --> 00:00:11.033
+El coche que pasa dos veces
+Indra asocia el vehículo con la imagen o el dispositivo. En Carolina del Norte, la autoridad aplica la tarifa y gestiona el cobro.
 
-00:00:06.250 --> 00:00:12.050
-El diseño combina imágenes, etiquetas y LiDAR.
+00:00:11.033 --> 00:00:22.067
+Diez entradas posibles
+Un viaje por el corredor puede generar varios cargos. La entrada en cada segmento activa el cobro según la regla aplicable.
 
-00:00:12.050 --> 00:00:18.000
-Las lecturas deben corresponder al mismo vehículo.
+00:00:22.067 --> 00:00:33.100
+El rastro de una reclamación
+Una etiqueta bien leída aún puede acabar en la cuenta equivocada. Conviene conservar las imágenes y el precio vigente en cada paso.
 
-00:00:18.650 --> 00:00:24.250
-Al abrir, el precio dependía del trayecto y el horario.
+00:00:33.100 --> 00:00:44.133
+La frontera de los 22 pies
+Un coche de dos ejes por debajo del umbral con cuenta paga la tarifa anunciada. El horario también condiciona el precio.
 
-00:00:24.250 --> 00:00:30.050
-El operador anunció revisión manual al inicio.
+00:00:44.133 --> 00:00:55.167
+Cuándo ayuda revisar
+De cien pasos con etiqueta parcial, la revisión corrige doce clasificaciones. La diferencia se reduce cuando la lectura inicial es clara.
 
-00:00:30.050 --> 00:00:36.000
-¿Cuántos registros exigieron correcciones?
+00:00:55.167 --> 00:01:06.200
+Lo que queda tras corregir
+Ambas rutas producen 9.800 cargos correctos sobre diez mil. Antes de integrar la herramienta, la asistida cuesta 3.920 euros menos.
 
-00:00:36.650 --> 00:00:42.250
-En junio se comunicaron más de 750.000 viajes.
+00:01:06.200 --> 00:01:17.233
+El techo de inversión por lote
+Por encima de 3.920 euros en herramienta e integración se pierde la ventaja. El número de cargos correctos se mantiene constante.
 
-00:00:42.250 --> 00:00:48.050
-Es un dato de uso de los carriles.
+00:01:17.233 --> 00:01:28.267
+Más contratos, menos EBIT
+El EBIT de Movilidad pasó de nueve a seis millones de euros. La contratación y la cartera miden trabajo en etapas anteriores.
 
-00:00:48.050 --> 00:00:54.000
-Falta la tasa de cobros correctos.
+00:01:28.267 --> 00:01:39.300
+El peso de Londres
+Transport for London aporta 605 millones de euros a la contratación de Movilidad. Su contrato comprende la recaudación de transporte público.
 
-00:00:54.650 --> 00:01:00.250
-Revisemos una muestra independiente de pasos.
+00:01:39.300 --> 00:01:50.333
+El coste de entregar
+Los ingresos suben en seis millones de euros mientras el margen EBIT baja 1,5 puntos. Las cuentas agrupan proyectos distintos.
 
-00:01:00.250 --> 00:01:06.050
-Sigamos cada cargo hasta resolver las disputas.
+00:01:50.333 --> 00:02:01.367
+Años de servicio contratados
+En la I-485 el mantenimiento tiene un periodo base de cinco años con posibles prórrogas. Londres incluye Oyster y pagos sin contacto.
 
-00:01:06.050 --> 00:01:12.000
-¿Qué coste deja cada cobro correcto?
+00:02:01.367 --> 00:02:12.367
+Un registro por cada entrada
+Al reconstruir un viaje, contrastar la hora y el tramo permite distinguir dos entradas legítimas de un mismo cargo duplicado.

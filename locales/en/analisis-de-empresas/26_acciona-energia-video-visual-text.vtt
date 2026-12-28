@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-In southern Chile, wind turns the turbines.
+00:00:00.000 --> 00:00:11.000
+The line that limits the wind farm
+Transfer control operates on two 220 kV sections between Mulchén, Santa Clara and Charrúa. A contingency can reduce available headroom.
 
-00:00:06.250 --> 00:00:12.050
-Electricity has to travel along two grid sections.
+00:00:11.000 --> 00:00:20.833
+From trial to announcement
+The March trial was documented with regulation disabled. The company announced commissioning in August.
 
-00:00:12.050 --> 00:00:18.000
-Conductor temperature affects the transfer limit.
+00:00:20.833 --> 00:00:31.867
+Scope of the projection
+The company projects 239 additional GWh. Comparing this to annual use by a hundred thousand households illustrates scale. The period is unspecified.
 
-00:00:18.650 --> 00:00:24.250
-The first stage was tested on 19 March 2026.
+00:00:31.867 --> 00:00:42.867
+Two approaches at the same company
+The Chilean letter describes a thermal calculation for the line. WindBrain uses machine learning to detect anomalies in turbines.
 
-00:00:24.250 --> 00:00:30.050
-The system performed calculations and monitoring.
+00:00:42.867 --> 00:00:53.367
+Control centre staff
+With CECOER’s cognitive system the company reported higher capacity managed per technician compared with SCADA operations.
 
-00:00:30.050 --> 00:00:36.000
-Regulation and disconnection were disabled.
+00:00:53.367 --> 00:01:04.033
+Time to resolution
+The same source reports that average resolution time at the renewable energy control centre fell by half.
 
-00:00:36.650 --> 00:00:42.250
-In August the company announced commissioning.
+00:01:04.033 --> 00:01:15.067
+The same contingency, two controls
+The old control passes 98 of one hundred simulations. Assessing the change would also require checking the severity of each failure.
 
-00:00:42.250 --> 00:00:48.050
-It estimated an extra 239 GWh without specifying a period.
+00:01:15.067 --> 00:01:26.100
+When wind sets the limit
+With eighty MW available both limits give the same output. At one hundred and twenty, the larger corridor allows fifteen extra MW.
 
-00:00:48.050 --> 00:00:54.000
-Measuring the gain requires comparing delivered energy with a baseline.
+00:01:26.100 --> 00:01:37.133
+Four hours to break even
+Fifteen MW recovered at fifty euros per MWh bring in €750 per hour. Four hours cover three thousand euros in operating costs.
 
-00:00:54.650 --> 00:01:00.250
-The Chilean project documents a thermal calculation.
+00:01:37.133 --> 00:01:47.800
+Headroom to recover investment
+Ten hours could recover 150 MWh. After operating costs €4,500 would remain before upfront investment and contract adjustments.
 
-00:01:00.250 --> 00:01:06.050
-The company mentions AI without identifying a trained model.
+00:01:47.800 --> 00:01:58.833
+The price the company captures
+Consolidated output rose 3.9%. Average captured price fell 8.1%. These figures cover the whole company over nine months.
 
-00:01:06.050 --> 00:01:12.000
-In a separate project, WindBrain, it describes machine learning for anomaly detection.
+00:01:58.833 --> 00:02:09.167
+Three readings for one interval
+Matching available generation, grid limits and metered delivery helps identify when the control changed electricity sales.

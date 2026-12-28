@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: astrazeneca-video.jpg
 video_title: AstraZeneca y el diseño de ensayos
 video_summary: Cómo usa AstraZeneca Evinova para diseñar y ejecutar ensayos y qué muestran las comparaciones de visitas y costes.
-video_duration: PT51S
+video_duration: PT132.366667S
 video_captions: astrazeneca-video-visual-text.vtt
 video_transcript: astrazeneca-video-transcript.html
 video_chapters:
-- name: El protocolo fija el trabajo
+- name: "Las visitas previstas dependen del diseño"
   start: 0
-  end: 17
-- name: Dos diseños, dos calendarios
-  start: 17
-  end: 34
-- name: La prueba incluye el retrabajo
-  start: 34
-  end: 51
+  end: 11.033333
+- name: "Qué compara el caso DAPA-MI"
+  start: 11.033333
+  end: 22.066667
+- name: "Del calendario al registro final"
+  start: 22.066667
+  end: 33.1
+- name: "El tamaño de la muestra"
+  start: 33.1
+  end: 44.133333
+- name: "Qué se modifica y qué se puede evitar"
+  start: 44.133333
+  end: 55.166667
+- name: "El tiempo de revisión también cuenta"
+  start: 55.166667
+  end: 66.2
+- name: "Qué volumen cubre el coste"
+  start: 66.2
+  end: 77.2
+- name: "Coste por participante con datos completos"
+  start: 77.2
+  end: 88.233333
+- name: "El peso de los productos"
+  start: 88.233333
+  end: 99.266667
+- name: "La inversión en I+D"
+  start: 99.266667
+  end: 110.3
+- name: "Los primeros nueve meses"
+  start: 110.3
+  end: 121.333333
+- name: "El trabajo que queda en cada centro"
+  start: 121.333333
+  end: 132.366667
 video_takeaways:
   - "El diseño del ensayo determina las visitas previstas."
   - "DAPA-MI preveía cuatro visitas presenciales en dos años y DAPA-HF, diez."

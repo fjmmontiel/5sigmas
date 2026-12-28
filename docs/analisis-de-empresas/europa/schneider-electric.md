@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: schneider-electric-video.jpg
 video_title: Schneider Electric · Cuándo intervenir en un centro de datos y cómo cambiar una línea de producción
 video_summary: Equipos, software y servicio · Compass · Enviar al técnico cuando el equipo lo requiere
-video_duration: PT54S
+video_duration: PT131.7S
 video_captions: schneider-electric-video-visual-text.vtt
 video_transcript: schneider-electric-video-transcript.html
 video_chapters:
-- name: Compass · Intervenir según el estado
+- name: "Una alarma en el centro de datos"
   start: 0
-  end: 18
-- name: Ingeniería · Simular el cambio
-  start: 18
-  end: 36
-- name: Qué medir · Activos y cambios aprobados
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Las dos áreas del grupo"
+  start: 11.033333
+  end: 22.066667
+- name: "El perímetro digital de Schneider"
+  start: 22.066667
+  end: 33.1
+- name: "Qué cambió en Compass"
+  start: 33.1
+  end: 44.133333
+- name: "Cuando vuelve la alarma"
+  start: 44.133333
+  end: 55.166667
+- name: "Qué vale evitar una visita"
+  start: 55.166667
+  end: 66.2
+- name: "Del diseño a la puesta en marcha"
+  start: 66.2
+  end: 77.233333
+- name: "Cuánto cambia la intervención completa"
+  start: 77.233333
+  end: 88.266667
+- name: "El acuerdo de adquisición de PTC"
+  start: 88.266667
+  end: 99.3
+- name: "El calendario de financiación"
+  start: 99.3
+  end: 110.333333
+- name: "La sensibilidad al coste de capital"
+  start: 110.333333
+  end: 121.366667
+- name: "Volver al equipo que avisó"
+  start: 121.366667
+  end: 131.7
 video_takeaways:
   - "Los datos de los sensores ayudan a decidir cuándo enviar a un técnico."
   - "Schneider comunicó un 40 % menos de intervenciones presenciales en el caso de Compass."

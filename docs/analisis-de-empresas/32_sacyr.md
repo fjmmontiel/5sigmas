@@ -10,22 +10,46 @@ video: 32_sacyr-video.mp4
 video_poster: 32_sacyr-video.jpg
 video_title: "Sacyr: del vídeo del colector a la decisión de intervenir"
 video_summary: "Qué separa la cobertura de una cámara, la codificación de daños y un parte de trabajo usable."
-video_duration: PT1M12S
+video_duration: PT130.966667S
 video_captions: 32_sacyr-video-visual-text.vtt
 video_transcript: 32_sacyr-video-transcript.html
 video_chapters:
-- name: "Sacyr · Dentro del colector"
+- name: "Una grieta en el mapa"
   start: 0
-  end: 18
-- name: "Del vídeo al informe"
-  start: 18
-  end: 36
-- name: "Otra campaña en Vitoria"
-  start: 36
-  end: 54
-- name: "El margen de Agua"
-  start: 54
-  end: 72
+  end: 10.5
+- name: "Dos campañas de inspección distintas"
+  start: 10.5
+  end: 21.533333
+- name: "Del marcador al daño real"
+  start: 21.533333
+  end: 32.566667
+- name: "El defecto grave que se escapa"
+  start: 32.566667
+  end: 43.6
+- name: "La precisión de los avisos"
+  start: 43.6
+  end: 54.433333
+- name: "Veinte minutos para revisar"
+  start: 54.433333
+  end: 65.466667
+- name: "El presupuesto de una campaña"
+  start: 65.466667
+  end: 76.5
+- name: "El crecimiento de Agua"
+  start: 76.5
+  end: 87.533333
+- name: "Qué entra en el margen de Agua"
+  start: 87.533333
+  end: 98.566667
+- name: "El EBITDA de la división"
+  start: 98.566667
+  end: 109.6
+- name: "Los contratos en cartera"
+  start: 109.6
+  end: 120.633333
+- name: "El regreso de la cuadrilla"
+  start: 120.633333
+  end: 130.966667
 video_takeaways:
   - "Una grieta puede aparecer en varios fotogramas."
   - "El mapa permite situar cada hallazgo."

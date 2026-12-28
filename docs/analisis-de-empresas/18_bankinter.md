@@ -10,22 +10,46 @@ video: 18_bankinter-video.mp4
 video_poster: 18_bankinter-video.jpg
 video_title: "Bankinter y la IA que prioriza las gestiones de empresa"
 video_summary: "Qué demuestra la función de agentes para empresas de Bankinter y cómo medir su valor en una firma pendiente."
-video_duration: PT1M12S
+video_duration: PT132S
 video_captions: 18_bankinter-video-visual-text.vtt
 video_transcript: 18_bankinter-video-transcript.html
 video_chapters:
-- name: "Bankinter · Una firma pendiente"
+- name: "Falta una firma"
   start: 0
-  end: 18
-- name: "Quién usa la función"
-  start: 18
-  end: 36
-- name: "Qué cuenta el banco"
-  start: 36
-  end: 54
-- name: "La prueba del coste"
-  start: 54
-  end: 72
+  end: 10.833333
+- name: "Quién recibe el aviso"
+  start: 10.833333
+  end: 21.666667
+- name: "Peticiones frente a operaciones"
+  start: 21.666667
+  end: 32.7
+- name: "La ampliación prevista"
+  start: 32.7
+  end: 43.733333
+- name: "Firmas antes del vencimiento"
+  start: 43.733333
+  end: 54.766667
+- name: "El valor de evitar una consulta"
+  start: 54.766667
+  end: 65.8
+- name: "Las consultas que vuelven"
+  start: 65.8
+  end: 76.833333
+- name: "Crédito a empresas"
+  start: 76.833333
+  end: 87.866667
+- name: "El mercado español"
+  start: 87.866667
+  end: 98.9
+- name: "La cuenta del 34,8 %"
+  start: 98.9
+  end: 109.933333
+- name: "Los ritmos del grupo"
+  start: 109.933333
+  end: 120.966667
+- name: "La segunda firma decide"
+  start: 120.966667
+  end: 132
 video_takeaways:
   - "El resumen puede destacar una firma que vence pronto."
   - "Una gestión puede generar varias peticiones."

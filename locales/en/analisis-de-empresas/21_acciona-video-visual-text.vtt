@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-A desalination plant needs early warning of water changes.
+00:00:00.000 --> 00:00:11.033
+Two hours earlier in Tampa Bay
+ACCIONA and SkyTL tested a warning at the desalination plant. The company reports at least two hours of lead time over local instruments.
 
-00:00:06.250 --> 00:00:12.050
-The pilot combines rainfall, flow and image data.
+00:00:11.033 --> 00:00:20.700
+Plant capacity
+The operator puts daily capacity at 25 million US gallons. Actual output depends on the combination of supply sources.
 
-00:00:12.050 --> 00:00:18.000
-The team receives a water quality alert.
+00:00:20.700 --> 00:00:31.733
+Time the shift can use
+Images and river data help anticipate changing turbidity and salinity. Checking the alert and acting use up part of the lead time.
 
-00:00:18.650 --> 00:00:24.250
-ACCIONA reports at least two hours of lead time.
+00:00:31.733 --> 00:00:42.767
+Lowering the threshold
+Over one hundred days, moving from medium to low gains two useful alerts and adds twenty unconfirmed alerts to review.
 
-00:00:24.250 --> 00:00:30.050
-It compares the alert with plant instruments.
+00:00:42.767 --> 00:00:53.767
+Ten confirmed events
+Counting only confirmed events gives the model two extra timely warnings. False alarms on the remaining days still need counting.
 
-00:00:30.050 --> 00:00:36.000
-How often did the decision change?
+00:00:53.767 --> 00:01:04.800
+When an alert changes a decision
+Tooling and review cost €1,500. Each improved decision avoids a €1,000 loss. Two leave €500 to recover the investment.
 
-00:00:36.650 --> 00:00:42.250
-Record the time of each alert.
+00:01:04.800 --> 00:01:15.833
+Six hours at Site C
+ACCIONA reported classifying over eighty thousand documents. Two reports describe pilot accuracy in slightly different ways.
 
-00:00:42.250 --> 00:00:48.050
-Link it to the operator’s response.
+00:01:15.833 --> 00:01:26.167
+Water within Infrastructure
+Water generated €140 million of EBITDA in 2025 against €801 million for Infrastructure. The chart compares revenue.
 
-00:00:48.050 --> 00:00:54.000
-Count events that triggered no alert too.
+00:01:26.167 --> 00:01:37.000
+Where net investment went
+The group invested about one billion euros in nine months. Business amounts are rounded and cover different activities.
 
-00:00:54.650 --> 00:01:00.250
-Assume two better decisions.
+00:01:37.000 --> 00:01:47.500
+Contracts in the backlog
+Of the €22,614 million Infrastructure order book, over twenty billion euros relate to design and construction.
 
-00:01:00.250 --> 00:01:06.050
-If they avoid total losses of €2,000,
+00:01:47.500 --> 00:01:58.333
+Future concession revenue
+The company estimates future revenue attributable to interests in 79 assets. New contracts in Brazil expand the portfolio.
 
-00:01:06.050 --> 00:01:12.000
-€500 remains after €1,500 in costs.
+00:01:58.333 --> 00:02:08.333
+The minute of intervention
+To value an alert, track the warning time, verification and supply change. Lead time matters when it enables action.

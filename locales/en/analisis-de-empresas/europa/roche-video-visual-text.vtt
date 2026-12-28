@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:05.900
-A slide enters the digital reader.
+00:00:00.000 --> 00:00:10.667
+The same slide in two readings
+The scanner assessment compares human readings of digital slides and microscopy against the original signed diagnosis. The image is illustrative.
 
-00:00:05.900 --> 00:00:11.100
-The pathologist reviews the image.
+00:00:10.667 --> 00:00:21.500
+What the DP 200 submission compares
+The review covers 7,562 adjudicated reading pairs with consensus. The count refers to pairs of readings.
 
-00:00:11.100 --> 00:00:17.000
-The report still passes through professional validation.
+00:00:21.500 --> 00:00:32.500
+Agreement in the DP 200 filing
+The digital minus optical difference was −0.61 points. The comparison evaluates human reading methods and leaves the AI contribution open.
 
-00:00:17.650 --> 00:00:22.900
-The assessment analyzed 7,562 adjudicated pairs.
+00:00:32.500 --> 00:00:43.533
+Time spent on further review
+Twenty of every hundred reports need six extra minutes. On average, the initial nine minutes become 10.2 after that review.
 
-00:00:22.900 --> 00:00:28.100
-Digital agreement was 92.00%.
+00:00:43.533 --> 00:00:54.567
+The cost of another review
+When second readings rise from twenty to forty percent, time saved per report falls from 1.8 to 0.6 minutes.
 
-00:00:28.100 --> 00:00:34.000
-Light microscopy agreement was 92.61%.
+00:00:54.567 --> 00:01:05.600
+When time released covers annual cost
+If each report releases 2.70 francs in capacity against 36,000 in annual costs, more than thirteen thousand reports are needed to break even.
 
-00:00:34.650 --> 00:00:39.900
-The DP 600 scanner holds 240 slides.
+00:01:05.600 --> 00:01:16.633
+Where pathology sales are reported
+In the nine months through September Pathology Lab grew 5% in Swiss francs. Each row compares the same scope in both periods.
 
-00:00:39.900 --> 00:00:45.100
-Scanner capacity is an equipment measure.
+00:01:16.633 --> 00:01:26.633
+Sales by division
+Group sales reached CHF 61,516 million. Core research and development investment amounted to CHF 12,200 million.
 
-00:00:45.100 --> 00:00:51.000
-Assisted analysis needs its own outcome comparison.
+00:01:26.633 --> 00:01:37.133
+Announced computing capacity
+Roche announced 2,176 new GPUs and total Blackwell capacity above 3,500 units across its own infrastructure and cloud services.
+
+00:01:37.133 --> 00:01:48.167
+How many GPUs remain unallocated?
+On a rounded base of 3,500 GPUs an eighty percent reservation leaves seven hundred unallocated. Actual utilisation requires separate measurement.
+
+00:01:48.167 --> 00:01:58.667
+The PathAI transaction
+Roche and PathAI began collaborating in 2021 and expanded their work in 2024. The acquisition agreement was announced in May 2026.
+
+00:01:58.667 --> 00:02:09.700
+Milestone payments
+The deal sets out $750 million upfront and up to three hundred million linked to milestones. In November Roche described its joint AISight offering.

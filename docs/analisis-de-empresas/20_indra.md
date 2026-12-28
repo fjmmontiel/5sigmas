@@ -10,22 +10,46 @@ video: 20_indra-video.mp4
 video_poster: 20_indra-video.jpg
 video_title: "Indra. Cómo pasa un vehículo de la carretera a la factura"
 video_summary: "El peaje de la I-485 permite seguir un paso desde la detección hasta el cargo y entender qué parte del resultado puede atribuirse a Indra."
-video_duration: PT1M12S
+video_duration: PT132.366667S
 video_captions: 20_indra-video-visual-text.vtt
 video_transcript: 20_indra-video-transcript.html
 video_chapters:
-- name: "Indra · El paso por el peaje"
+- name: "El coche que pasa dos veces"
   start: 0
-  end: 18
-- name: "Carolina del Norte · Apertura"
-  start: 18
-  end: 36
-- name: "Lo que miden los viajes"
-  start: 36
-  end: 54
-- name: "Una prueba de precisión"
-  start: 54
-  end: 72
+  end: 11.033333
+- name: "Diez entradas posibles"
+  start: 11.033333
+  end: 22.066667
+- name: "El rastro de una reclamación"
+  start: 22.066667
+  end: 33.1
+- name: "La frontera de los 22 pies"
+  start: 33.1
+  end: 44.133333
+- name: "Cuándo ayuda revisar"
+  start: 44.133333
+  end: 55.166667
+- name: "Lo que queda tras corregir"
+  start: 55.166667
+  end: 66.2
+- name: "El techo de inversión por lote"
+  start: 66.2
+  end: 77.233333
+- name: "Más contratos, menos EBIT"
+  start: 77.233333
+  end: 88.266667
+- name: "El peso de Londres"
+  start: 88.266667
+  end: 99.3
+- name: "El coste de entregar"
+  start: 99.3
+  end: 110.333333
+- name: "Años de servicio contratados"
+  start: 110.333333
+  end: 121.366667
+- name: "Un registro por cada entrada"
+  start: 121.366667
+  end: 132.366667
 video_takeaways:
   - "El sistema debe asociar las lecturas con el mismo coche."
   - "La tarifa inicial dependía del trayecto y el horario."

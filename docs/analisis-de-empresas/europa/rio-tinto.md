@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: rio-tinto-video.jpg
 video_title: Rio Tinto · Llevar mineral al puerto y detectar desgaste antes de una parada
 video_summary: Ferrocarril · Acortar el ciclo de transporte · Mantenimiento · Avisar antes de que falle una trituradora
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: rio-tinto-video-visual-text.vtt
 video_transcript: rio-tinto-video-transcript.html
 video_chapters:
-- name: AutoHaul · Transporte de mineral
+- name: "El primer viaje con mineral"
   start: 0
-  end: 18
-- name: Predicta · Una alerta para la trituradora
-  start: 18
-  end: 36
-- name: Qué medir · Toneladas entregadas y paradas
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "El capital aprobado para AutoHaul"
+  start: 11.033333
+  end: 22.066667
+- name: "Qué cambió en el ferrocarril"
+  start: 22.066667
+  end: 33.1
+- name: "El siguiente tren necesita un hueco"
+  start: 33.1
+  end: 44.133333
+- name: "El límite se desplaza al puerto"
+  start: 44.133333
+  end: 55.166667
+- name: "Lo que debe cubrir la capacidad extra"
+  start: 55.166667
+  end: 66.2
+- name: "El segundo caso está en la trituradora"
+  start: 66.2
+  end: 77.2
+- name: "Qué significa perder un 94 % menos de tiempo"
+  start: 77.2
+  end: 88.233333
+- name: "La mezcla que evita bloqueos"
+  start: 88.233333
+  end: 99.266667
+- name: "¿Puede absorberlo el resto de la red?"
+  start: 99.266667
+  end: 110.3
+- name: "El mineral producido y el vendido"
+  start: 110.3
+  end: 121.333333
+- name: "Los resultados del grupo"
+  start: 121.333333
+  end: 132.366667
 video_takeaways:
   - "AutoHaul lleva mineral de la mina al puerto."
   - "Predicta busca señales tempranas de avería en las trituradoras."

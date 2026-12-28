@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: novo-nordisk-video.jpg
 video_title: Novo Nordisk · Medir la IA después de la revisión
 video_summary: Una farmacéutica que también tiene que fabricar a escala · Investigación · De pedir un análisis a revisar una respuesta
-video_duration: PT54S
+video_duration: PT131.2S
 video_captions: novo-nordisk-video-visual-text.vtt
 video_transcript: novo-nordisk-video-transcript.html
 video_chapters:
-- name: Investigación · Consultar datos históricos
+- name: "La última fila de la caja"
   start: 0
-  end: 18
-- name: Fabricación · Comprobar el recuento
-  start: 18
-  end: 36
-- name: Qué medir · Tiempo hasta revisión
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Qué cuentan los proveedores"
+  start: 11.033333
+  end: 22.066667
+- name: "Las cajas que vuelven a revisión"
+  start: 22.066667
+  end: 33.1
+- name: "Dónde se consume el tiempo"
+  start: 33.1
+  end: 44.133333
+- name: "El tiempo liberado en un año"
+  start: 44.133333
+  end: 55.166667
+- name: "El coste de revisar excepciones"
+  start: 55.166667
+  end: 66.2
+- name: "La escala del negocio"
+  start: 66.2
+  end: 77.233333
+- name: "El peso de una categoría"
+  start: 77.233333
+  end: 88.266667
+- name: "La inversión en activos físicos"
+  start: 88.266667
+  end: 99.3
+- name: "Dos lecturas de los nueve meses"
+  start: 99.3
+  end: 110.333333
+- name: "El coste máximo admisible"
+  start: 110.333333
+  end: 121.366667
+- name: "El error que comparten dos lecturas"
+  start: 121.366667
+  end: 131.2
 video_takeaways:
   - "FounData reúne más de 200.000 pacientes-año de seguimiento."
   - "Un especialista revisa los análisis del asistente."

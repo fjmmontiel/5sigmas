@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-A rules system generates alerts.
+00:00:00.000 --> 00:00:11.000
+From rules to an investigated case
+Two illustrative queues hold the same files. Reordering can bring cases requiring attention to an analyst before the shift ends.
 
-00:00:06.250 --> 00:00:12.050
-An analyst checks the flagged cases.
+00:00:11.000 --> 00:00:22.033
+What changed in the comparison
+HSBC reported 60% fewer alerts and two to four times as much suspicious activity identified. The second figure measures detection.
 
-00:00:12.050 --> 00:00:18.000
-A model can change which cases are checked first.
+00:00:22.033 --> 00:00:32.200
+From transaction to report
+The bank reported monitoring around 980 million transactions monthly and filing over 137,000 suspicious activity reports across the full year.
 
-00:00:18.650 --> 00:00:24.250
-HSBC reported 60% fewer alerts.
+00:00:32.200 --> 00:00:43.233
+How long until the first intervention?
+If first intervention takes four minutes, doubling speed brings it down to two. The length of the full investigation remains open.
 
-00:00:24.250 --> 00:00:30.050
-It reported two to four times as much suspicious activity identified.
+00:00:43.233 --> 00:00:54.267
+From alerts to working hours
+Twelve thousand alerts at twenty minutes require four thousand hours. The remaining 4,800 take longer per case and two thousand hours in total.
 
-00:00:30.050 --> 00:00:36.000
-Each number describes a stage of the workflow.
+00:00:54.267 --> 00:01:05.300
+The cost of running the system
+At forty dollars an hour the time released is worth eighty thousand. Service costs sixty thousand and validation another ten thousand per year.
 
-00:00:36.650 --> 00:00:42.250
-The 2026 agreement also covers meeting preparation.
+00:01:05.300 --> 00:01:16.333
+The cost of reviewing fewer alerts
+Five more minutes per alert turn ten thousand dollars of savings into six thousand in extra costs. Volume stays at 4,800 alerts.
 
-00:00:42.250 --> 00:00:48.050
-An assistant can gather information before a meeting.
+00:01:16.333 --> 00:01:26.333
+Preparing for a meeting
+HSBC said its assistant cut meeting preparation and administration from hours to minutes for thousands of users.
 
-00:00:48.050 --> 00:00:54.000
-Include verification time and corrections in the comparison.
+00:01:26.333 --> 00:01:37.367
+The value the bank expects
+The programme targeted over two hundred new uses in two years. HSBC estimated over $100 million in value per high-value initiative.
+
+00:01:37.367 --> 00:01:48.400
+Quarterly results
+Profit before tax grew faster than revenue in the quarterly comparison. The figures cover the entire bank.
+
+00:01:48.400 --> 00:01:59.233
+Nine months of results
+The nine-month figures include notable items and currency effects. Savings from the review system require separate measurement.
+
+00:01:59.233 --> 00:02:09.733
+The end of the shift
+Holding workload and review time constant lets us measure which important files were found and which remained outstanding.

@@ -10,22 +10,46 @@ video: 29_enagas-video.mp4
 video_poster: 29_enagas-video.jpg
 video_title: "Enagás: qué añade una alerta al mantenimiento que ya existía"
 video_summary: "Cómo evaluar las alertas de mantenimiento de Enagás, separar sus resultados de los estudios históricos y medir su valor económico."
-video_duration: PT1M12S
+video_duration: PT132.333333S
 video_captions: 29_enagas-video-visual-text.vtt
 video_transcript: 29_enagas-video-transcript.html
 video_chapters:
-- name: "Enagás · Una señal distinta"
+- name: "La bomba cambia de régimen"
   start: 0
-  end: 18
-- name: "Qué describe Keepler"
-  start: 18
-  end: 36
-- name: "¿Qué cambia tras el aviso?"
-  start: 36
-  end: 54
-- name: "Metano · otra iniciativa"
-  start: 54
-  end: 72
+  end: 11.033333
+- name: "La referencia del fabricante"
+  start: 11.033333
+  end: 22.066667
+- name: "Las muestras pueden solaparse"
+  start: 22.066667
+  end: 33.1
+- name: "Del aviso a la inspección"
+  start: 33.1
+  end: 44.1
+- name: "Tres hallazgos, dos porcentajes"
+  start: 44.1
+  end: 55.133333
+- name: "La fecha de la próxima revisión"
+  start: 55.133333
+  end: 66.166667
+- name: "Los costes del programa"
+  start: 66.166667
+  end: 77.166667
+- name: "El segundo evento cambia el saldo"
+  start: 77.166667
+  end: 88.2
+- name: "Un beneficio menor eleva el umbral"
+  start: 88.2
+  end: 99.233333
+- name: "Dos porcentajes de metano"
+  start: 99.233333
+  end: 110.266667
+- name: "Las cuentas de nueve meses"
+  start: 110.266667
+  end: 121.3
+- name: "La prueba de la alerta"
+  start: 121.3
+  end: 132.333333
 video_takeaways:
   - "Cada bomba tiene un patrón de funcionamiento."
   - "Una desviación requiere interpretación técnica."

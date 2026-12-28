@@ -10,22 +10,46 @@ video: 24_unicaja-video.mp4
 video_poster: 24_unicaja-video.jpg
 video_title: "Unicaja. De la consulta en NICA a la gestión resuelta"
 video_summary: "Qué acredita el uso de NICA y cómo medir el coste de resolver una gestión bancaria con ayuda del asistente."
-video_duration: PT1M12S
+video_duration: PT131.133333S
 video_captions: 24_unicaja-video-visual-text.vtt
 video_transcript: 24_unicaja-video-transcript.html
 video_chapters:
-- name: "Unicaja · Falta una firma"
+- name: "La consulta acaba antes que la orden"
   start: 0
-  end: 18
-- name: "¿Qué hace NICA?"
-  start: 18
-  end: 36
-- name: "¿Qué cuenta el banco?"
-  start: 36
-  end: 54
-- name: "El coste de volver a llamar"
-  start: 54
-  end: 72
+  end: 11.033333
+- name: "Dos unidades de actividad"
+  start: 11.033333
+  end: 21.866667
+- name: "Consultar y firmar"
+  start: 21.866667
+  end: 32.366667
+- name: "La evolución del canal de empresas"
+  start: 32.366667
+  end: 43.4
+- name: "Lo que ocurre en las llamadas"
+  start: 43.4
+  end: 54.433333
+- name: "Quién necesita volver a llamar"
+  start: 54.433333
+  end: 65.466667
+- name: "Los costes que vuelven"
+  start: 65.466667
+  end: 76.5
+- name: "Más barato por intento, ¿y por cierre?"
+  start: 76.5
+  end: 87.533333
+- name: "La inversión adicional"
+  start: 87.533333
+  end: 98.566667
+- name: "La evolución de las cuentas"
+  start: 98.566667
+  end: 109.6
+- name: "La experiencia digital completa"
+  start: 109.6
+  end: 120.1
+- name: "Volver a la orden pendiente"
+  start: 120.1
+  end: 131.133333
 video_takeaways:
   - "Una remesa puede seguir pendiente después de la primera firma."
   - "Una gestión puede requerir varias sesiones."

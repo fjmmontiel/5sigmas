@@ -10,22 +10,46 @@ video: 35_solaria-video.mp4
 video_poster: 35_solaria-video.jpg
 video_title: "Solaria: qué sabemos del retorno de una batería"
 video_summary: "Qué muestra el arbitraje de una planta de Solaria y cómo medir la aportación económica de su optimizador."
-video_duration: PT1M12S
+video_duration: PT132.366667S
 video_captions: 35_solaria-video-visual-text.vtt
 video_transcript: 35_solaria-video-transcript.html
 video_chapters:
-- name: "Solaria · Una batería"
+- name: "Vender al sol o esperar"
   start: 0
-  end: 18
-- name: "Qué software se usó"
-  start: 18
-  end: 36
-- name: "Dos precios de venta"
-  start: 36
-  end: 54
-- name: "La diferencia neta"
-  start: 54
-  end: 72
+  end: 11.033333
+- name: "Cuatro horas de descarga"
+  start: 11.033333
+  end: 22.066667
+- name: "Diez meses de operación"
+  start: 22.066667
+  end: 33.1
+- name: "La inversión de la planta"
+  start: 33.1
+  end: 44.133333
+- name: "Lo que se pierde en el ciclo"
+  start: 44.133333
+  end: 55.166667
+- name: "La prima que paga el software"
+  start: 55.166667
+  end: 66.2
+- name: "El acuerdo con MERLIN"
+  start: 66.2
+  end: 77.233333
+- name: "El volumen adquirido"
+  start: 77.233333
+  end: 88.266667
+- name: "La capacidad que pasa las pruebas"
+  start: 88.266667
+  end: 99.3
+- name: "La producción del grupo"
+  start: 99.3
+  end: 110.333333
+- name: "Las fuentes de ingresos"
+  start: 110.333333
+  end: 121.333333
+- name: "El plan de almacenamiento para 2028"
+  start: 121.333333
+  end: 132.366667
 video_takeaways:
   - "La batería permite cambiar la hora de venta."
   - "El caso económico no identifica qué versión del software tomó las decisiones."
