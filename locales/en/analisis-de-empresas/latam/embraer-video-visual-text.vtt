@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Building an aircraft takes parts that arrive on different dates.
+00:00:00.000 --> 00:00:10.667
+Matching parts
+Assembly needs one of each part. Twelve squares and eight circles make eight complete kits. More squares would leave the same limit.
 
-00:00:06.000 --> 00:00:12.000
-Embraer developed Smart Planning with Aquarela Analytics.
+00:00:10.667 --> 00:00:21.333
+Data behind the purchasing dashboard
+Embraer and Aquarela Analytics spent ten months assessing more than two terabytes of data to integrate information across the supply chain.
 
-00:00:12.000 --> 00:00:18.000
-Its model forecasts material shortages and surpluses.
+00:00:21.333 --> 00:00:32.367
+Thursday delivery
+The team needs ten parts on Thursday. Eight are in stock on Wednesday and the remaining two arrive on Friday, after the scheduled shift.
 
-00:00:18.000 --> 00:00:24.000
-Suppose each aircraft needs one A part and one B part.
+00:00:32.367 --> 00:00:43.200
+The last box
+Bringing box B forward to Thursday saves a day if C is there already. If C arrives the following Monday both routes finish on Monday.
 
-00:00:24.000 --> 00:00:30.000
-There are twelve of the first and eight of the second.
+00:00:43.200 --> 00:00:54.233
+Alerts resolved before assembly
+Closing an alert requires recording a purchasing action and receiving parts in time. Even the best scenario leaves fifteen alerts open.
 
-00:00:30.000 --> 00:00:36.000
-Only eight complete kits can be assembled.
+00:00:54.233 --> 00:01:05.267
+The speed premium
+Express shipping costs an extra 1,200 dollars. At eight hundred dollars per day recovered, it takes two full days to produce a positive balance.
 
-00:00:36.000 --> 00:00:42.000
-The supplier offers early delivery of two parts of one type.
+00:01:05.267 --> 00:01:16.300
+Paying before every part is confirmed
+If the buyer pays for ten express shipments, eight must each save two days to leave an overall surplus of eight hundred dollars.
 
-00:00:42.000 --> 00:00:48.000
-Two extra A parts still leave eight kits.
+00:01:16.300 --> 00:01:26.967
+Delivery mix in 2025
+Embraer delivered 244 aircraft in 2025. Its 155 executive jets represented almost two out of every three deliveries during the year.
 
-00:00:48.000 --> 00:00:54.000
-Two extra B parts let the team prepare ten kits.
+00:01:26.967 --> 00:01:37.800
+One closing balance, two readings
+December net inventory fell from September yet rose from the previous year-end. Choosing the comparison month changes the conclusion.
+
+00:01:37.800 --> 00:01:48.833
+Where inventory grew
+Over a year, raw materials and work in progress together grew by 292.6 million dollars. Advances to suppliers more than doubled.
+
+00:01:48.833 --> 00:01:59.000
+Reported capital expenditure
+Embraer reported 167.9 million dollars in 2025 capital expenditure across its commercial aviation, executive aviation and services and support businesses.
+
+00:01:59.000 --> 00:02:09.833
+Aircraft order backlog
+Backlog reached 35.7 billion dollars at the end of the third quarter of 2026. Commercial aviation accounted for 15.8 billion of that total.

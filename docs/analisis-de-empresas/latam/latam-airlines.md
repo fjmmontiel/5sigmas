@@ -16,19 +16,46 @@ video: latam-airlines-video.mp4
 video_poster: latam-airlines-video.jpg
 video_title: LATAM Airlines · El billete que añade el asistente de IA
 video_summary: Más de 52.000 personas probaron el planificador de LATAM en un mes. El precio al pagar y los billetes adicionales permiten evaluar su valor para la aerolínea.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: latam-airlines-video-visual-text.vtt
 video_transcript: latam-airlines-video-transcript.html
 video_chapters:
-- name: Antes de reservar
+- name: "La última plaza a 200 dólares"
   start: 0
-  end: 18
-- name: La plaza disponible
-  start: 18
-  end: 36
-- name: Qué venta se gana
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Los primeros viajeros del planificador"
+  start: 11.033333
+  end: 22.066667
+- name: "¿Sigue disponible la oferta?"
+  start: 22.066667
+  end: 33.1
+- name: "Una noche más en Lima"
+  start: 33.1
+  end: 44.133333
+- name: "La noche anterior en Lima"
+  start: 44.133333
+  end: 55.166667
+- name: "Dos grupos de cien viajeros"
+  start: 55.166667
+  end: 66.2
+- name: "Qué paga un billete adicional"
+  start: 66.2
+  end: 77.233333
+- name: "El coste de ocupar la última plaza"
+  start: 77.233333
+  end: 88.266667
+- name: "Usuarios que vuelven en treinta días"
+  start: 88.266667
+  end: 99.3
+- name: "Tráfico anual y ocupación trimestral"
+  start: 99.3
+  end: 110.333333
+- name: "Gastos de distribución"
+  start: 110.333333
+  end: 121.366667
+- name: "Altas de software en desarrollo"
+  start: 121.366667
+  end: 132.4
 ---
 
 # LATAM Airlines · El billete que añade el asistente de IA

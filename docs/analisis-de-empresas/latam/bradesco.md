@@ -16,19 +16,46 @@ video: bradesco-video.mp4
 video_poster: bradesco-video.jpg
 video_title: Bradesco · Quince reales, perdón, cincuenta
 video_summary: Bradesco usa IA generativa en su plataforma BIA. Cómo probar si una petición de pago corregida por voz conserva el destinatario y el importe final.
-video_duration: PT54S
+video_duration: PT131.633333S
 video_captions: bradesco-video-visual-text.vtt
 video_transcript: bradesco-video-transcript.html
 video_chapters:
-- name: Una pausa antes de pagar
+- name: "La última instrucción"
   start: 0
-  end: 18
-- name: De la consulta a la operación
-  start: 18
-  end: 36
-- name: Una prueba sin mover dinero
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Cómo evolucionó BIA"
+  start: 11.033333
+  end: 21.866667
+- name: "La actividad acumulada de BIA"
+  start: 21.866667
+  end: 32.7
+- name: "¿Qué ve el cliente al final?"
+  start: 32.7
+  end: 43.733333
+- name: "Una rectificación a medias"
+  start: 43.733333
+  end: 54.766667
+- name: "Cuándo volver a preguntar"
+  start: 54.766667
+  end: 65.8
+- name: "De la actividad al saldo"
+  start: 65.8
+  end: 76.833333
+- name: "Saldo anual de revisar las correcciones"
+  start: 76.833333
+  end: 87.866667
+- name: "Ingresos y gastos por intereses"
+  start: 87.866667
+  end: 98.533333
+- name: "La escala de Bradesco"
+  start: 98.533333
+  end: 109.566667
+- name: "Inversión y amortización de software"
+  start: 109.566667
+  end: 120.6
+- name: "Valor contable al cierre del ejercicio"
+  start: 120.6
+  end: 131.633333
 ---
 
 # Bradesco · Quince reales, perdón, cincuenta

@@ -16,19 +16,46 @@ video: btg-pactual-video.mp4
 video_poster: btg-pactual-video.jpg
 video_title: BTG Pactual · Tesorería y pagos pendientes
 video_summary: BTG Empresas permite consultar recibos con un asistente de IA. Tres facturas ilustran la diferencia entre vencimientos y dinero pendiente de pago.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: btg-pactual-video-visual-text.vtt
 video_transcript: btg-pactual-video-transcript.html
 video_chapters:
-- name: Las facturas del viernes
+- name: "Tres recibos de cien reales"
   start: 0
-  end: 18
-- name: Del calendario a la cuenta
-  start: 18
-  end: 36
-- name: Lo que queda por pagar
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Un asistente conectado a BTG Empresas"
+  start: 11.033333
+  end: 22.066667
+- name: "Qué recibos entran en la suma"
+  start: 22.066667
+  end: 33.1
+- name: "El extracto a las cinco"
+  start: 33.1
+  end: 44.133333
+- name: "Recibos verificados con la fuente"
+  start: 44.133333
+  end: 55.166667
+- name: "El coste de comprobar la lista"
+  start: 55.166667
+  end: 66.2
+- name: "Cuánto debe aportar cada unidad"
+  start: 66.2
+  end: 77.233333
+- name: "Proyección del ahorro anual"
+  start: 77.233333
+  end: 88.266667
+- name: "Ingresos y beneficios del banco"
+  start: 88.266667
+  end: 99.3
+- name: "Crédito corporativo y banca de empresas"
+  start: 99.3
+  end: 110.333333
+- name: "Dos perímetros en la misma fecha"
+  start: 110.333333
+  end: 121.366667
+- name: "Dos partidas de gasto del grupo"
+  start: 121.366667
+  end: 132.4
 ---
 
 # BTG Pactual · Tres recibos vencen el viernes, pero ¿cuántos quedan por pagar?

@@ -16,19 +16,46 @@ video: embraer-video.mp4
 video_poster: embraer-video.jpg
 video_title: Embraer · Qué pieza merece un envío urgente
 video_summary: Smart Planning ayuda a Embraer a prever faltas y excesos de piezas. Qué pedido conviene adelantar cuando dos proveedores condicionan la fecha de montaje.
-video_duration: PT54S
+video_duration: PT131.433333S
 video_captions: embraer-video-visual-text.vtt
 video_transcript: embraer-video-transcript.html
 video_chapters:
-- name: La pieza que falta
+- name: "Piezas que encajan"
   start: 0
-  end: 18
-- name: Un juego por avión
-  start: 18
-  end: 36
-- name: Acelerar una entrega
-  start: 36
-  end: 54
+  end: 11
+- name: "Los datos detrás del panel de compras"
+  start: 11
+  end: 22.033333
+- name: "Una entrega el jueves"
+  start: 22.033333
+  end: 33.066667
+- name: "La última caja"
+  start: 33.066667
+  end: 43.9
+- name: "Alertas resueltas antes del montaje"
+  start: 43.9
+  end: 54.933333
+- name: "La prima por rapidez"
+  start: 54.933333
+  end: 65.966667
+- name: "Pagar antes de saber si llegan todas las piezas"
+  start: 65.966667
+  end: 77
+- name: "La mezcla de entregas en 2025"
+  start: 77
+  end: 87.833333
+- name: "El mismo cierre, dos lecturas"
+  start: 87.833333
+  end: 98.866667
+- name: "Dónde aumentó el inventario"
+  start: 98.866667
+  end: 109.9
+- name: "Inversión de capital declarada"
+  start: 109.9
+  end: 120.4
+- name: "Pedidos pendientes de entregar"
+  start: 120.4
+  end: 131.433333
 ---
 
 # Embraer · Qué pieza merece un envío urgente

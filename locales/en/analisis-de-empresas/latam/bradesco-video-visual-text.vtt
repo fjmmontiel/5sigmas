@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-You ask to send fifteen reais, then correct the amount to fifty.
+00:00:00.000 --> 00:00:11.033
+The last instruction
+A user asks for a draft payment of fifteen reais to A and then corrects the amount to fifty. The draft must keep the recipient as the amount changes.
 
-00:00:06.000 --> 00:00:12.000
-Which amount should appear before confirmation?
+00:00:11.033 --> 00:00:21.533
+How BIA evolved
+BIA launched in 2016 to handle enquiries. In 2025 Bradesco describes its own platform using generative models to serve customers.
 
-00:00:12.000 --> 00:00:18.000
-At Brazil’s Bradesco bank, BIA understands voice and text requests.
+00:00:21.533 --> 00:00:31.700
+Cumulative BIA activity
+In its 2024 report Bradesco disclosed 2.6 billion interactions with BIA since launch. The count includes multiple types of enquiry.
 
-00:00:18.000 --> 00:00:24.000
-Bradesco created its assistant in 2016 to handle customer enquiries.
+00:00:31.700 --> 00:00:42.733
+What does the customer see?
+Three outputs are compared for a draft of fifty reais to A. Only the first keeps both the recipient and the final amount.
 
-00:00:24.000 --> 00:00:30.000
-In 2025 it introduced generative models on its own platform.
+00:00:42.733 --> 00:00:53.767
+Half a correction
+If the voice cuts out after requesting a correction the new amount is missing. The assistant can keep Rosa as recipient and ask how much to send.
 
-00:00:30.000 --> 00:00:36.000
-BIA’s features include sending money via Pix.
+00:00:53.767 --> 00:01:04.800
+When to ask again
+Among a hundred complete requests and ten incomplete corrections, asking once in each uncertain case leaves the rest of the flow intact.
 
-00:00:36.000 --> 00:00:42.000
-We would test the same correction in writing and aloud.
+00:01:04.800 --> 00:01:15.833
+From activity to balance
+At thirty reais per avoided investigation the monthly cost is covered after five hundred. At 640 there is a surplus of 4,200 reais.
 
-00:00:42.000 --> 00:00:48.000
-In both cases we would check the amount and the recipient.
+00:01:15.833 --> 00:01:26.867
+Annual balance of checking corrections
+Sustaining monthly savings of 4,200 reais for a full year leaves 50,400 reais after paying for dialogue review.
 
-00:00:48.000 --> 00:00:54.000
-If anything is unclear, does it ask before preparing the payment?
+00:01:26.867 --> 00:01:36.867
+Interest income and expense
+In 2025 interest and similar income reached 267,113 million reais and the corresponding expenses totalled 193,844 million.
+
+00:01:36.867 --> 00:01:47.900
+Bradesco at scale
+Bradesco reported growth of 8.6% in net interest income and 9.7% in fees and commissions. The amounts are rounded separately.
+
+00:01:47.900 --> 00:01:58.933
+Software investment and amortisation
+Software additions net of reductions rose by about 1,297 million reais. Amortisation increased by 1,003 million over the same period.
+
+00:01:58.933 --> 00:02:08.767
+Year-end carrying amount
+The bank’s software carrying amount reached 12,441 million reais at the end of December. BIA’s share remains unidentified.

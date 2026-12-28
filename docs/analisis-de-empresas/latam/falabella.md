@@ -16,19 +16,46 @@ video: falabella-video.mp4
 video_poster: falabella-video.jpg
 video_title: Falabella · ¿Quién desapareció de la fila?
 video_summary: Falabella Retail utiliza cámaras con IA para avisar de las filas en caja. ¿Cómo contar a quienes abandonan la compra antes de pagar?
-video_duration: PT54S
+video_duration: PT132.033333S
 video_captions: falabella-video-visual-text.vtt
 video_transcript: falabella-video-transcript.html
 video_chapters:
-- name: La fila de las seis
+- name: "La fila del ejemplo"
   start: 0
-  end: 18
-- name: Lo que observa Falabella
-  start: 18
-  end: 36
-- name: El tiempo del cliente
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Cuántos terminaron la compra"
+  start: 11.033333
+  end: 22.066667
+- name: "Ocho turnos y seis recibos de caja"
+  start: 22.066667
+  end: 33.1
+- name: "Qué sucedió después del aviso"
+  start: 33.1
+  end: 44.133333
+- name: "La conexión entre la aplicación y la tienda"
+  start: 44.133333
+  end: 55.166667
+- name: "Ventas atribuidas a las recomendaciones"
+  start: 55.166667
+  end: 65.833333
+- name: "Compras por cada mil sesiones"
+  start: 65.833333
+  end: 76.866667
+- name: "De la actividad al saldo"
+  start: 76.866667
+  end: 87.9
+- name: "Las cifras consolidadas"
+  start: 87.9
+  end: 98.933333
+- name: "El ajuste de valor razonable"
+  start: 98.933333
+  end: 109.966667
+- name: "Planes de inversión de dos ejercicios"
+  start: 109.966667
+  end: 121
+- name: "Pagos de los negocios no bancarios"
+  start: 121
+  end: 132.033333
 ---
 
 # Falabella · ¿Quién desapareció de la fila?

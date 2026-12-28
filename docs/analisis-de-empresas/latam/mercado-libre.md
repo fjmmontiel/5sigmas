@@ -16,19 +16,46 @@ video: mercado-libre-video.mp4
 video_poster: mercado-libre-video.jpg
 video_title: Mercado Libre · La compradora que habría llegado sin el anuncio
 video_summary: Engage+ ayuda a repartir el presupuesto de publicidad de Mercado Libre. Qué revela una prueba con compradores que habrían llegado sin ver el anuncio.
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: mercado-libre-video-visual-text.vtt
 video_transcript: mercado-libre-video-transcript.html
 video_chapters:
-- name: Una venta después del anuncio
+- name: "El mismo clic, dos historias"
   start: 0
-  end: 18
-- name: La audiencia que elige la IA
-  start: 18
-  end: 36
-- name: Un experimento con dos grupos
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Cómo se selecciona la audiencia"
+  start: 11.033333
+  end: 22.066667
+- name: "El historial de compra regional"
+  start: 22.066667
+  end: 32.9
+- name: "¿Cuántas compras de diferencia?"
+  start: 32.9
+  end: 43.933333
+- name: "Compradores nuevos frente al control"
+  start: 43.933333
+  end: 54.966667
+- name: "El destino de diez pedidos"
+  start: 54.966667
+  end: 66
+- name: "Cuándo se paga el anuncio"
+  start: 66
+  end: 77.033333
+- name: "El punto de equilibrio"
+  start: 77.033333
+  end: 88.066667
+- name: "Saldo al repetir la campaña"
+  start: 88.066667
+  end: 99.1
+- name: "Dos aportaciones al crecimiento"
+  start: 99.1
+  end: 110.133333
+- name: "El crecimiento de la publicidad"
+  start: 110.133333
+  end: 121.166667
+- name: "Inversión acumulada hasta septiembre"
+  start: 121.166667
+  end: 132.2
 ---
 
 # Mercado Libre · La compradora que habría llegado sin el anuncio

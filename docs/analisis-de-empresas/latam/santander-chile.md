@@ -16,19 +16,46 @@ video: santander-chile-video.mp4
 video_poster: santander-chile-video.jpg
 video_title: Santander Chile · ¿Quién autorizó los gastos de envío?
 video_summary: Santander y Visa probaron agentes de IA para comprar libros en Chile. ¿Qué ocurre si el envío supera el límite que aprobó el cliente?
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: santander-chile-video-visual-text.vtt
 video_transcript: santander-chile-video-transcript.html
 video_chapters:
-- name: El precio de un libro
+- name: "La cesta del ejemplo"
   start: 0
-  end: 18
-- name: El piloto con Visa
-  start: 18
-  end: 36
-- name: El límite que importa
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "La cesta de cada país"
+  start: 11.033333
+  end: 22.066667
+- name: "Cambia el gasto de transporte"
+  start: 22.066667
+  end: 33.1
+- name: "El botón de reintento"
+  start: 33.1
+  end: 44.133333
+- name: "El efecto para la librería"
+  start: 44.133333
+  end: 55.166667
+- name: "El gasto frente al valor recuperado"
+  start: 55.166667
+  end: 66.2
+- name: "Cuánto se podría reinvertir"
+  start: 66.2
+  end: 77.233333
+- name: "El coste de resolver los errores"
+  start: 77.233333
+  end: 88.266667
+- name: "La actividad del banco chileno"
+  start: 88.266667
+  end: 99.3
+- name: "De cada cien pesos"
+  start: 99.3
+  end: 110.333333
+- name: "Inversión anual en programas"
+  start: 110.333333
+  end: 121.366667
+- name: "Valor neto del software al cierre"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Santander Chile · ¿Quién autorizó los gastos de envío?

@@ -16,19 +16,46 @@ video: weg-video.mp4
 video_poster: weg-video.jpg
 video_title: WEG · ¿Qué hizo vibrar el motor?
 video_summary: Qué cambió en la planta de Honda en Manaos con los sensores de WEG y cómo comprobar si un diagnóstico llega a tiempo para pedir repuestos.
-video_duration: PT54S
+video_duration: PT131.633333S
 video_captions: weg-video-visual-text.vtt
 video_transcript: weg-video-transcript.html
 video_chapters:
-- name: Una inspección en tres turnos
+- name: "Seguir el motor a distancia"
   start: 0
-  end: 18
-- name: Lo que mide el sensor
-  start: 18
-  end: 36
-- name: La prueba en el taller
-  start: 36
-  end: 54
+  end: 10.666667
+- name: "¿Qué acredita cada fuente?"
+  start: 10.666667
+  end: 21.7
+- name: "Qué cambió en la inspección de Honda"
+  start: 21.7
+  end: 32.533333
+- name: "Dos motores sobre el mismo soporte"
+  start: 32.533333
+  end: 43.366667
+- name: "Diez minutos de vibración"
+  start: 43.366667
+  end: 54.4
+- name: "Motores listos para evaluar alertas"
+  start: 54.4
+  end: 65.433333
+- name: "Un diagnóstico a tiempo"
+  start: 65.433333
+  end: 76.466667
+- name: "Cuánto debe aportar cada unidad"
+  start: 76.466667
+  end: 87.5
+- name: "Margen acumulado para instalar sensores"
+  start: 87.5
+  end: 98.533333
+- name: "El tamaño de WEG"
+  start: 98.533333
+  end: 109.566667
+- name: "Inversión del grupo en innovación"
+  start: 109.566667
+  end: 120.6
+- name: "Expansión de la fabricación de generadores"
+  start: 120.6
+  end: 131.633333
 ---
 
 # WEG · ¿Qué hizo vibrar el motor?

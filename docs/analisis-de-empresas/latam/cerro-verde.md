@@ -16,19 +16,46 @@ video: cerro-verde-video.mp4
 video_poster: cerro-verde-video.jpg
 video_title: Cerro Verde · Más mineral y cien kilos menos de cobre
 video_summary: Cerro Verde modeló el equilibrio entre mineral procesado y cobre recuperado. Cómo interpretar el aumento de hasta el 6,5 % que comunicó el equipo.
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: cerro-verde-video-visual-text.vtt
 video_transcript: cerro-verde-video-transcript.html
 video_chapters:
-- name: La trampa de las toneladas
+- name: "El cobre que sale por hora"
   start: 0
-  end: 18
-- name: El cálculo de Cerro Verde
-  start: 18
-  end: 36
-- name: La cuenta final
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "La frecuencia de estimación"
+  start: 11.033333
+  end: 22.066667
+- name: "Las libras por hora del estudio"
+  start: 22.066667
+  end: 33.1
+- name: "Un mismo 88 % con tres mezclas"
+  start: 33.1
+  end: 44.133333
+- name: "Recomendaciones que se pueden comprobar"
+  start: 44.133333
+  end: 55.166667
+- name: "Margen después del coste fijo"
+  start: 55.166667
+  end: 66.2
+- name: "Resultados de la minera"
+  start: 66.2
+  end: 77.233333
+- name: "Concentrado de cobre"
+  start: 77.233333
+  end: 88.266667
+- name: "Inversión de la minera"
+  start: 88.266667
+  end: 99.3
+- name: "La inversión del accionista"
+  start: 99.3
+  end: 110.3
+- name: "Financiación disponible"
+  start: 110.3
+  end: 121.333333
+- name: "La ampliación condicionada de La Enlozada"
+  start: 121.333333
+  end: 132.366667
 ---
 
 # Cerro Verde · Más mineral y cien kilos menos de cobre

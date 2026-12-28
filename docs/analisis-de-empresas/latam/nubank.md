@@ -16,19 +16,46 @@ video: nubank-video.mp4
 video_poster: nubank-video.jpg
 video_title: Nubank · ¿Quién conserva el extracto cuando desconectas la IA?
 video_summary: Qué puede consultar una IA externa en Nubank, cuándo hace falta confirmar un pago Pix y qué ocurre con los datos que ya recibió el proveedor.
-video_duration: PT54S
+video_duration: PT131.633333S
 video_captions: nubank-video-visual-text.vtt
 video_transcript: nubank-video-transcript.html
 video_chapters:
-- name: La última consulta del asistente
+- name: "Qué cambia al retirar el permiso"
   start: 0
-  end: 18
-- name: Lo que permite la conexión
-  start: 18
-  end: 36
-- name: Cuando se corta el acceso
-  start: 36
-  end: 54
+  end: 11
+- name: "Qué autoriza el cliente"
+  start: 11
+  end: 21.333333
+- name: "Dónde queda cada registro"
+  start: 21.333333
+  end: 32.366667
+- name: "El extracto cambia el miércoles"
+  start: 32.366667
+  end: 43.4
+- name: "¿Se entendieron las dos consecuencias?"
+  start: 43.4
+  end: 54.433333
+- name: "Qué parte del coste se recupera"
+  start: 54.433333
+  end: 65.466667
+- name: "Margen anual de los comprobantes"
+  start: 65.466667
+  end: 76.5
+- name: "El negocio de Nu Holdings"
+  start: 76.5
+  end: 87.533333
+- name: "Crecimiento de la base de clientes"
+  start: 87.533333
+  end: 98.566667
+- name: "Uso de agentes dentro de la aplicación"
+  start: 98.566667
+  end: 109.6
+- name: "Valor neto de los intangibles internos"
+  start: 109.6
+  end: 120.633333
+- name: "Gastos de atención y operaciones"
+  start: 120.633333
+  end: 131.633333
 ---
 
 # Nubank · ¿Quién conserva el extracto cuando desconectas la IA?

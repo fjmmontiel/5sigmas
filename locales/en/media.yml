@@ -8263,73 +8263,181 @@ analisis-de-empresas/latam/ambev.md:
   video_poster: ambev-video.jpg
   video_title: Ambev · Two beers, one average and two energy bills
   video_summary: Ambev’s supplier reports a 4% fall in energy use. A comparison per litre shows what else a brewery needs to know to assess the saving.
-  video_duration: PT54S
+  video_duration: PT129.566667S
   video_captions: ambev-video-visual-text.vtt
   video_transcript: ambev-video-transcript.html
   video_chapters:
-  - name: Two beers at the same temperature
+  - name: "Same average, different variation"
     start: 0
-    end: 18
-  - name: AI in the brewery
-    start: 18
-    end: 36
-  - name: How many litres left the brewery?
-    start: 36
-    end: 54
+    end: 10.666667
+  - name: "From software to production equipment"
+    start: 10.666667
+    end: 20.833333
+  - name: "A change at the inlet"
+    start: 20.833333
+    end: 31.666667
+  - name: "Two separate reductions"
+    start: 31.666667
+    end: 42.7
+  - name: "With 96 energy units"
+    start: 42.7
+    end: 53.733333
+  - name: "Two motors, one bill"
+    start: 53.733333
+    end: 64.766667
+  - name: "Adjustments handled by plant staff"
+    start: 64.766667
+    end: 75.8
+  - name: "The break-even point"
+    start: 75.8
+    end: 86.833333
+  - name: "Surplus available to recover setup costs"
+    start: 86.833333
+    end: 97.866667
+  - name: "Litres and sales"
+    start: 97.866667
+    end: 107.7
+  - name: "Group sales and beer in Brazil"
+    start: 107.7
+    end: 118.733333
+  - name: "Tangible and intangible investment"
+    start: 118.733333
+    end: 129.566667
 analisis-de-empresas/latam/america-movil.md:
   video: america-movil-video.mp4
   video_poster: america-movil-video.jpg
   video_title: América Móvil · The missing call during an outage
   video_summary: América Móvil uses AI in digital customer service. How to tell whether an outage notice answered a customer’s question or delayed a call.
-  video_duration: PT54S
+  video_duration: PT131.633333S
   video_captions: america-movil-video-visual-text.vtt
   video_transcript: america-movil-video-transcript.html
   video_chapters:
-  - name: One outage and two messages
+  - name: "The same outage at home"
     start: 0
-    end: 18
-  - name: Before you call
-    start: 18
-    end: 36
-  - name: The second contact
-    start: 36
-    end: 54
+    end: 10.666667
+  - name: "How many households call"
+    start: 10.666667
+    end: 21.666667
+  - name: "Share of unnecessary alerts"
+    start: 21.666667
+    end: 32.7
+  - name: "The time promised to the neighbourhood"
+    start: 32.7
+    end: 43.733333
+  - name: "Share of cost recovered"
+    start: 43.733333
+    end: 54.766667
+  - name: "Resolution over the next 24 hours"
+    start: 54.766667
+    end: 65.8
+  - name: "How online service changed"
+    start: 65.8
+    end: 76.833333
+  - name: "A bill arrives on the phone"
+    start: 76.833333
+    end: 87.5
+  - name: "How much the group grew"
+    start: 87.5
+    end: 98.533333
+  - name: "Mobile share of revenue"
+    start: 98.533333
+    end: 109.566667
+  - name: "Planned and actual capital spending"
+    start: 109.566667
+    end: 120.6
+  - name: "Capital budget for 2026"
+    start: 120.6
+    end: 131.633333
 analisis-de-empresas/latam/arca-continental.md:
   video: arca-continental-video.mp4
   video_poster: arca-continental-video.jpg
   video_title: Arca Continental · What can a cooler camera see?
   video_summary: Arca Continental invested in Sensify. When does a gap in a shop cooler justify changing a sales route, and what happens to other shops?
-  video_duration: PT54S
+  video_duration: PT130.766667S
   video_captions: arca-continental-video-visual-text.vtt
   video_transcript: arca-continental-video-transcript.html
   video_chapters:
-  - name: A gap in the cooler
+  - name: "The missing bottle"
     start: 0
-    end: 18
-  - name: Arca’s investment
-    start: 18
-    end: 36
-  - name: The day’s route
-    start: 36
-    end: 54
+    end: 11
+  - name: "The Sensify investment"
+    start: 11
+    end: 21.833333
+  - name: "Sales along the route"
+    start: 21.833333
+    end: 32.866667
+  - name: "The cost of a detour"
+    start: 32.866667
+    end: 43.9
+  - name: "From activity to balance"
+    start: 43.9
+    end: 54.933333
+  - name: "Shops with comparable sales"
+    start: 54.933333
+    end: 65.966667
+  - name: "A year in the cooler account"
+    start: 65.966667
+    end: 77
+  - name: "Digital orders in the traditional channel"
+    start: 77
+    end: 87.666667
+  - name: "A different finish to the year"
+    start: 87.666667
+    end: 98.7
+  - name: "EBITDA per hundred pesos of sales"
+    start: 98.7
+    end: 109.733333
+  - name: "Third-quarter results"
+    start: 109.733333
+    end: 120.766667
+  - name: "Group investment plan"
+    start: 120.766667
+    end: 130.766667
 analisis-de-empresas/latam/axia-energia.md:
   video: axia-energia-video.mp4
   video_poster: axia-energia-video.jpg
   video_title: AXIA Energia · Four thousand obligations and one date change
   video_summary: AXIA Energia invested R$1.8 million in Sigma to track about 4,000 environmental obligations. How would it spot a new deadline?
-  video_duration: PT54S
+  video_duration: PT132.166667S
   video_captions: axia-energia-video-visual-text.vtt
   video_transcript: axia-energia-video-transcript.html
   video_chapters:
-  - name: A date in an appendix
+  - name: "A visit with a moving deadline"
     start: 0
-    end: 18
-  - name: AXIA’s grid
-    start: 18
-    end: 36
-  - name: A test for Sigma
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "What the appendix establishes"
+    start: 11.033333
+    end: 22.066667
+  - name: "The amendment moving work to the eighth"
+    start: 22.066667
+    end: 33.1
+  - name: "Files ready before the deadline"
+    start: 33.1
+    end: 44.133333
+  - name: "The records Sigma brings together"
+    start: 44.133333
+    end: 55.133333
+  - name: "Two separate budgets"
+    start: 55.133333
+    end: 65.966667
+  - name: "Required contribution per unit"
+    start: 65.966667
+    end: 77
+  - name: "From generation to grid"
+    start: 77
+    end: 88.033333
+  - name: "Drones and sensors over the grid"
+    start: 88.033333
+    end: 99.066667
+  - name: "Transmission gains ground"
+    start: 99.066667
+    end: 110.1
+  - name: "Investment during each period"
+    start: 110.1
+    end: 121.133333
+  - name: "Transmission network outlook"
+    start: 121.133333
+    end: 132.166667
 analisis-de-empresas/latam/banco-de-chile.md:
   video: banco-de-chile-video.mp4
   video_poster: banco-de-chile-video.jpg
@@ -8650,37 +8758,91 @@ analisis-de-empresas/latam/bradesco.md:
   video_poster: bradesco-video.jpg
   video_title: Bradesco · Fifteen reais, sorry, fifty
   video_summary: Bradesco uses generative AI on its BIA platform. How to test whether a spoken payment correction preserves the payee and the final amount.
-  video_duration: PT54S
+  video_duration: PT128.766667S
   video_captions: bradesco-video-visual-text.vtt
   video_transcript: bradesco-video-transcript.html
   video_chapters:
-  - name: A pause before paying
+  - name: "The last instruction"
     start: 0
-    end: 18
-  - name: From question to transaction
-    start: 18
-    end: 36
-  - name: A test without moving money
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "How BIA evolved"
+    start: 11.033333
+    end: 21.533333
+  - name: "Cumulative BIA activity"
+    start: 21.533333
+    end: 31.7
+  - name: "What does the customer see?"
+    start: 31.7
+    end: 42.733333
+  - name: "Half a correction"
+    start: 42.733333
+    end: 53.766667
+  - name: "When to ask again"
+    start: 53.766667
+    end: 64.8
+  - name: "From activity to balance"
+    start: 64.8
+    end: 75.833333
+  - name: "Annual balance of checking corrections"
+    start: 75.833333
+    end: 86.866667
+  - name: "Interest income and expense"
+    start: 86.866667
+    end: 96.866667
+  - name: "Bradesco at scale"
+    start: 96.866667
+    end: 107.9
+  - name: "Software investment and amortisation"
+    start: 107.9
+    end: 118.933333
+  - name: "Year-end carrying amount"
+    start: 118.933333
+    end: 128.766667
 analisis-de-empresas/latam/btg-pactual.md:
   video: btg-pactual-video.mp4
   video_poster: btg-pactual-video.jpg
   video_title: BTG Pactual · Treasury and outstanding payments
   video_summary: BTG Empresas lets businesses query bills through an AI assistant. Three bills illustrate the difference between amounts due and amounts still unpaid.
-  video_duration: PT54S
+  video_duration: PT131.866667S
   video_captions: btg-pactual-video-visual-text.vtt
   video_transcript: btg-pactual-video-transcript.html
   video_chapters:
-  - name: Friday’s bills
+  - name: "Three bills of a hundred reais"
     start: 0
-    end: 18
-  - name: From calendar to account
-    start: 18
-    end: 36
-  - name: What remains to be paid
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "An assistant connected to BTG Empresas"
+    start: 11.033333
+    end: 21.533333
+  - name: "Which bills go into the sum"
+    start: 21.533333
+    end: 32.566667
+  - name: "The five o’clock statement"
+    start: 32.566667
+    end: 43.6
+  - name: "Payment slips checked against the source"
+    start: 43.6
+    end: 54.633333
+  - name: "The cost of checking the list"
+    start: 54.633333
+    end: 65.666667
+  - name: "Required contribution per unit"
+    start: 65.666667
+    end: 76.7
+  - name: "Annual savings projection"
+    start: 76.7
+    end: 87.733333
+  - name: "Bank revenue and earnings"
+    start: 87.733333
+    end: 98.766667
+  - name: "Corporate lending and business banking"
+    start: 98.766667
+    end: 109.8
+  - name: "Two reporting scopes at the same date"
+    start: 109.8
+    end: 120.833333
+  - name: "Two group expense categories"
+    start: 120.833333
+    end: 131.866667
 analisis-de-empresas/apac/catl.md:
   video: catl-video.mp4
   video_poster: catl-video.jpg
@@ -8731,19 +8893,46 @@ analisis-de-empresas/latam/cerro-verde.md:
   video_poster: cerro-verde-video.jpg
   video_title: Cerro Verde · More ore and a hundred kilos less copper
   video_summary: Cerro Verde modelled the trade-off between ore throughput and copper recovery. How should we read the team's reported gain of up to 6.5%?
-  video_duration: PT54S
+  video_duration: PT132S
   video_captions: cerro-verde-video-visual-text.vtt
   video_transcript: cerro-verde-video-transcript.html
   video_chapters:
-  - name: The tonnage trap
+  - name: "Copper out per hour"
     start: 0
-    end: 18
-  - name: Cerro Verde’s calculation
-    start: 18
-    end: 36
-  - name: The final calculation
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Estimation frequency"
+    start: 11.033333
+    end: 22.066667
+  - name: "Pounds per hour in the study"
+    start: 22.066667
+    end: 33.1
+  - name: "The same 88% with three blends"
+    start: 33.1
+    end: 44.133333
+  - name: "Recommendations that can be checked"
+    start: 44.133333
+    end: 55.166667
+  - name: "Margin after fixed cost"
+    start: 55.166667
+    end: 66.2
+  - name: "Mining results"
+    start: 66.2
+    end: 77.233333
+  - name: "Copper concentrate"
+    start: 77.233333
+    end: 88.266667
+  - name: "Investment by the miner"
+    start: 88.266667
+    end: 99.3
+  - name: "The shareholder’s investment"
+    start: 99.3
+    end: 109.966667
+  - name: "Available financing"
+    start: 109.966667
+    end: 120.966667
+  - name: "Conditional expansion of La Enlozada"
+    start: 120.966667
+    end: 132
 analisis-de-empresas/apac/china-construction-bank.md:
   video: china-construction-bank-video.mp4
   video_poster: china-construction-bank-video.jpg
@@ -9019,19 +9208,46 @@ analisis-de-empresas/latam/coca-cola-femsa.md:
   video_poster: coca-cola-femsa-video.jpg
   video_title: Coca-Cola FEMSA · More sales or earlier sales?
   video_summary: Coca-Cola FEMSA uses AI simulations in Brazil, Mexico and Colombia. How much extra volume remains once the promotion ends?
-  video_duration: PT54S
+  video_duration: PT130.066667S
   video_captions: coca-cola-femsa-video-visual-text.vtt
   video_transcript: coca-cola-femsa-video-transcript.html
   video_chapters:
-  - name: A week on promotion
+  - name: "Buying ahead"
     start: 0
-    end: 18
-  - name: The simulation
-    start: 18
-    end: 36
-  - name: The real increase
-    start: 36
-    end: 54
+    end: 10.666667
+  - name: "Reach of the sales assistant"
+    start: 10.666667
+    end: 21.166667
+  - name: "Where promotions are simulated"
+    start: 21.166667
+    end: 31.5
+  - name: "From suggestion to verified sale"
+    start: 31.5
+    end: 42.533333
+  - name: "Money through the till"
+    start: 42.533333
+    end: 53.566667
+  - name: "Revenue still to be recovered"
+    start: 53.566667
+    end: 64.6
+  - name: "Spending versus value recovered"
+    start: 64.6
+    end: 75.633333
+  - name: "The bottler’s accounts"
+    start: 75.633333
+    end: 86.666667
+  - name: "Average revenue per unit case"
+    start: 86.666667
+    end: 97.7
+  - name: "Two figures for investment"
+    start: 97.7
+    end: 108.733333
+  - name: "Timing of 2025 investment"
+    start: 108.733333
+    end: 119.566667
+  - name: "2026 capital spending budget"
+    start: 119.566667
+    end: 130.066667
 analisis-de-empresas/apac/commonwealth-bank.md:
   video: commonwealth-bank-video.mp4
   video_poster: commonwealth-bank-video.jpg
@@ -9082,19 +9298,46 @@ analisis-de-empresas/latam/credicorp.md:
   video_poster: credicorp-video.jpg
   video_title: Credicorp · One pending payment and two enquiries
   video_summary: Credicorp measures the requests BCP and Yape chatbots resolve. What changes if the same customer later calls about the same payment?
-  video_duration: PT54S
+  video_duration: PT129.766667S
   video_captions: credicorp-video-visual-text.vtt
   video_transcript: credicorp-video-transcript.html
   video_chapters:
-  - name: One message on two channels
+  - name: "Two contacts about one payment"
     start: 0
-    end: 18
-  - name: What Credicorp reports
-    start: 18
-    end: 36
-  - name: Seven days later
-    start: 36
-    end: 54
+    end: 11
+  - name: "What the assistants count"
+    start: 11
+    end: 22.033333
+  - name: "After the chat"
+    start: 22.033333
+    end: 33.066667
+  - name: "When both sides call"
+    start: 33.066667
+    end: 44.1
+  - name: "The break-even point"
+    start: 44.1
+    end: 55.133333
+  - name: "Room to finance integration"
+    start: 55.133333
+    end: 66.166667
+  - name: "Who does AI reach?"
+    start: 66.166667
+    end: 76.166667
+  - name: "Interest activity"
+    start: 76.166667
+    end: 87.2
+  - name: "Consolidated intangible investment"
+    start: 87.2
+    end: 97.033333
+  - name: "Breakdown of 2025 additions"
+    start: 97.033333
+    end: 108.066667
+  - name: "Yape quarterly transactions"
+    start: 108.066667
+    end: 119.1
+  - name: "Share of transactions generating revenue"
+    start: 119.1
+    end: 129.766667
 analisis-de-empresas/apac/cxmt.md:
   video: cxmt-video.mp4
   video_poster: cxmt-video.jpg
@@ -9190,37 +9433,91 @@ analisis-de-empresas/latam/ecopetrol.md:
   video_poster: ecopetrol-video.jpg
   video_title: Ecopetrol · How AI returns came to 7%
   video_summary: Ecopetrol reported US$3.5 million in AI benefits in 2025. An oil pump illustrates why it uses five years to measure returns.
-  video_duration: PT54S
+  video_duration: PT131.133333S
   video_captions: ecopetrol-video-visual-text.vtt
   video_transcript: ecopetrol-video-transcript.html
   video_chapters:
-  - name: The AI ledger
+  - name: "What Ecopetrol adds up"
     start: 0
-    end: 18
-  - name: The work of a pump
-    start: 18
-    end: 36
-  - name: Five years in one figure
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "What changed in AI impact"
+    start: 11.033333
+    end: 22.066667
+  - name: "Energy savings reported for Cenit"
+    start: 22.066667
+    end: 32.066667
+  - name: "Same meter, two outcomes"
+    start: 32.066667
+    end: 43.1
+  - name: "Energy saved at the same flow"
+    start: 43.1
+    end: 54.133333
+  - name: "Share of cost recovered"
+    start: 54.133333
+    end: 65.166667
+  - name: "From revenue to gross profit"
+    start: 65.166667
+    end: 76.2
+  - name: "Spending and benefits by year"
+    start: 76.2
+    end: 87.233333
+  - name: "Four years of AI investment"
+    start: 87.233333
+    end: 98.266667
+  - name: "How much of additional sales remains"
+    start: 98.266667
+    end: 109.3
+  - name: "Threshold on incremental sales"
+    start: 109.3
+    end: 120.133333
+  - name: "Two questions for two periods"
+    start: 120.133333
+    end: 131.133333
 analisis-de-empresas/latam/falabella.md:
   video: falabella-video.mp4
   video_poster: falabella-video.jpg
   video_title: Falabella · Who disappeared from the queue?
   video_summary: Falabella Retail uses AI cameras to flag long checkout queues. How do you count the shoppers who leave before reaching the till?
-  video_duration: PT54S
+  video_duration: PT130.433333S
   video_captions: falabella-video-visual-text.vtt
   video_transcript: falabella-video-transcript.html
   video_chapters:
-  - name: The six o’clock queue
+  - name: "The queue in the example"
     start: 0
-    end: 18
-  - name: What Falabella sees
-    start: 18
-    end: 36
-  - name: Time spent waiting
-    start: 36
-    end: 54
+    end: 11
+  - name: "How many completed the purchase"
+    start: 11
+    end: 22.033333
+  - name: "Eight turns and six till receipts"
+    start: 22.033333
+    end: 33.066667
+  - name: "What followed the alert"
+    start: 33.066667
+    end: 44.1
+  - name: "How the app connects to stores"
+    start: 44.1
+    end: 54.433333
+  - name: "Sales attributed to recommendations"
+    start: 54.433333
+    end: 64.933333
+  - name: "Purchases per thousand sessions"
+    start: 64.933333
+    end: 75.966667
+  - name: "From activity to balance"
+    start: 75.966667
+    end: 87
+  - name: "Consolidated figures"
+    start: 87
+    end: 97.333333
+  - name: "The fair value adjustment"
+    start: 97.333333
+    end: 108.366667
+  - name: "Two years of investment plans"
+    start: 108.366667
+    end: 119.4
+  - name: "Payments by non-bank businesses"
+    start: 119.4
+    end: 130.433333
 analisis-de-empresas/apac/fast-retailing.md:
   video: fast-retailing-video.mp4
   video_poster: fast-retailing-video.jpg
@@ -9271,127 +9568,316 @@ analisis-de-empresas/latam/femsa.md:
   video_poster: femsa-video.jpg
   video_title: FEMSA · Who paid for the bottle that changed hands?
   video_summary: How the Grab & Go store OXXO opened in Monterrey works and why inventory can balance even when the wrong customer gets the bill.
-  video_duration: PT54S
+  video_duration: PT129.233333S
   video_captions: femsa-video-visual-text.vtt
   video_transcript: femsa-video-transcript.html
   video_chapters:
-  - name: Two shoppers and one bottle
+  - name: "The bottle changes hands"
     start: 0
-    end: 18
-  - name: The basket the camera sees
-    start: 18
-    end: 36
-  - name: A total that adds up
-    start: 36
-    end: 54
+    end: 10.833333
+  - name: "The shopping trial in Monterrey"
+    start: 10.833333
+    end: 21
+  - name: "Entering Grab & Go"
+    start: 21
+    end: 32.033333
+  - name: "When do you break even?"
+    start: 32.033333
+    end: 43.066667
+  - name: "Two receipts for one bottle"
+    start: 43.066667
+    end: 54.1
+  - name: "The two-account test"
+    start: 54.1
+    end: 65.133333
+  - name: "Purchases with correct receipts and charges"
+    start: 65.133333
+    end: 76.166667
+  - name: "Required contribution per unit"
+    start: 76.166667
+    end: 87.2
+  - name: "Investment covered by the surplus"
+    start: 87.2
+    end: 98.233333
+  - name: "Store network and group"
+    start: 98.233333
+    end: 109.233333
+  - name: "The Proximity Americas network"
+    start: 109.233333
+    end: 119.4
+  - name: "FEMSA capital expenditure"
+    start: 119.4
+    end: 129.233333
 analisis-de-empresas/latam/fresnillo.md:
   video: fresnillo-video.mp4
   video_poster: fresnillo-video.jpg
   video_title: Fresnillo · Who responds to the alert in the cab?
   video_summary: Fresnillo uses AI to detect microsleeps at its mines in Mexico. The time from alert to response offers a way to assess how useful the system is.
-  video_duration: PT54S
+  video_duration: PT129.7S
   video_captions: fresnillo-video-visual-text.vtt
   video_transcript: fresnillo-video-transcript.html
   video_chapters:
-  - name: An alert in the cab
+  - name: "Two opportunities for an alert"
     start: 0
-    end: 18
-  - name: Two different moments
-    start: 18
-    end: 36
-  - name: The response
-    start: 36
-    end: 54
+    end: 10
+  - name: "From an alert to a replacement driver"
+    start: 10
+    end: 21.033333
+  - name: "Counting incidents or hours"
+    start: 21.033333
+    end: 32.066667
+  - name: "Interventions before setting off"
+    start: 32.066667
+    end: 43.1
+  - name: "Following an alert"
+    start: 43.1
+    end: 53.6
+  - name: "What the radio knows before the server"
+    start: 53.6
+    end: 64.633333
+  - name: "Margin after fixed cost"
+    start: 64.633333
+    end: 75.666667
+  - name: "From metal to the income statement"
+    start: 75.666667
+    end: 86.5
+  - name: "Metals behind revenue"
+    start: 86.5
+    end: 97.5
+  - name: "What changed for silver"
+    start: 97.5
+    end: 108.333333
+  - name: "Ore and revenue at Herradura"
+    start: 108.333333
+    end: 118.666667
+  - name: "Investment and year-end commitments"
+    start: 118.666667
+    end: 129.7
 analisis-de-empresas/latam/grupo-bimbo.md:
   video: grupo-bimbo-video.mp4
   video_poster: grupo-bimbo-video.jpg
   video_title: Grupo Bimbo · The rule that changed yesterday
   video_summary: Grupo Bimbo describes an AI agent for policy searches in GB On. A delivery problem tests whether it retrieves the rule currently in force.
-  video_duration: PT54S
+  video_duration: PT131.8S
   video_captions: grupo-bimbo-video-visual-text.vtt
   video_transcript: grupo-bimbo-video-transcript.html
   video_chapters:
-  - name: The rule that changed yesterday
+  - name: "The version in force"
     start: 0
-    end: 18
-  - name: The internal portal
-    start: 18
-    end: 36
-  - name: The version test
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Twelve packs come back"
+    start: 11.033333
+    end: 22.066667
+  - name: "One week, two schedules"
+    start: 22.066667
+    end: 33.1
+  - name: "How two errors disappear"
+    start: 33.1
+    end: 44.1
+  - name: "Answers with correct citation and version"
+    start: 44.1
+    end: 55.133333
+  - name: "Spending versus value recovered"
+    start: 55.133333
+    end: 66.166667
+  - name: "Surplus to prepare the catalogue"
+    start: 66.166667
+    end: 77.2
+  - name: "Digital training at Bimbo"
+    start: 77.2
+    end: 87.866667
+  - name: "Ten years of sales"
+    start: 87.866667
+    end: 98.9
+  - name: "Countries served"
+    start: 98.9
+    end: 109.733333
+  - name: "Azcapotzalco from announcement to opening"
+    start: 109.733333
+    end: 120.766667
+  - name: "Net cash used for investment"
+    start: 120.766667
+    end: 131.8
 analisis-de-empresas/latam/grupo-carso.md:
   video: grupo-carso-video.mp4
   video_poster: grupo-carso-video.jpg
   video_title: Grupo Carso · How many people used the assistant?
   video_summary: Carso launched Coach de Salud in its workplace health programme. How do we distinguish people assessed from those who used the assistant?
-  video_duration: PT54S
+  video_duration: PT129.566667S
   video_captions: grupo-carso-video-visual-text.vtt
   video_transcript: grupo-carso-video-transcript.html
   video_chapters:
-  - name: One number, two questions
+  - name: "Programme reach"
     start: 0
-    end: 18
-  - name: From programme to assistant
-    start: 18
-    end: 36
-  - name: The figure I would request
-    start: 36
-    end: 54
+    end: 10
+  - name: "The launch of Coach de Salud"
+    start: 10
+    end: 20.5
+  - name: "Which year do participants belong to?"
+    start: 20.5
+    end: 31.533333
+  - name: "A site with a hundred participants"
+    start: 31.533333
+    end: 42.566667
+  - name: "The same people in two channels"
+    start: 42.566667
+    end: 53.6
+  - name: "Completed follow-up visits"
+    start: 53.6
+    end: 64.633333
+  - name: "The break-even point"
+    start: 64.633333
+    end: 75.666667
+  - name: "How much the savings could fund"
+    start: 75.666667
+    end: 86.7
+  - name: "Net sales"
+    start: 86.7
+    end: 97.533333
+  - name: "Three group businesses"
+    start: 97.533333
+    end: 108.566667
+  - name: "Fixed assets and software additions"
+    start: 108.566667
+    end: 119.066667
+  - name: "Software carrying value"
+    start: 119.066667
+    end: 129.566667
 analisis-de-empresas/latam/grupo-cibest.md:
   video: grupo-cibest-video.mp4
   video_poster: grupo-cibest-video.jpg
   video_title: Grupo Cibest · The alert nobody saw
   video_summary: Grupo Cibest uses AI to investigate cybersecurity alerts. How can we measure the real incidents that could go missing as the queue shrinks?
-  video_duration: PT54S
+  video_duration: PT130.9S
   video_captions: grupo-cibest-video-visual-text.vtt
   video_transcript: grupo-cibest-video-transcript.html
   video_chapters:
-  - name: A shorter queue
+  - name: "The morning queue"
     start: 0
-    end: 18
-  - name: The banking group’s experience
-    start: 18
-    end: 36
-  - name: What the analyst never sees
-    start: 36
-    end: 54
+    end: 10.833333
+  - name: "Hits among reviewed cases"
+    start: 10.833333
+    end: 21.866667
+  - name: "The tenth incident"
+    start: 21.866667
+    end: 32.9
+  - name: "Chance of finding the missed incident"
+    start: 32.9
+    end: 43.933333
+  - name: "Share of cost recovered"
+    start: 43.933333
+    end: 54.966667
+  - name: "Room after independent checks"
+    start: 54.966667
+    end: 66
+  - name: "The scope of Grupo Cibest"
+    start: 66
+    end: 76.5
+  - name: "Group interest flows"
+    start: 76.5
+    end: 87.533333
+  - name: "Margin on interest-earning assets"
+    start: 87.533333
+    end: 98.366667
+  - name: "The Avista acquisition"
+    start: 98.366667
+    end: 109.2
+  - name: "Assets included in the valuation"
+    start: 109.2
+    end: 120.233333
+  - name: "Net intangible assets excluding goodwill"
+    start: 120.233333
+    end: 130.9
 analisis-de-empresas/latam/grupo-mexico.md:
   video: grupo-mexico-video.mp4
   video_poster: grupo-mexico-video.jpg
   video_title: Grupo México · Rail and terminal dwell time
   video_summary: How Grupo México uses AI to assemble trains and what the average 21.6 hours that wagons spent in terminals in 2025 can tell us.
-  video_duration: PT54S
+  video_duration: PT131.166667S
   video_captions: grupo-mexico-video-visual-text.vtt
   video_transcript: grupo-mexico-video-transcript.html
   video_chapters:
-  - name: From copper to rail
+  - name: "One space for two cars"
     start: 0
-    end: 18
-  - name: The rail yard
-    start: 18
-    end: 36
-  - name: The whole journey
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Six cars and one access point"
+    start: 11.033333
+    end: 22.066667
+  - name: "Which car to send now"
+    start: 22.066667
+    end: 33.1
+  - name: "Waiting in the rest of the yard"
+    start: 33.1
+    end: 44.133333
+  - name: "From activity to balance"
+    start: 44.133333
+    end: 55.166667
+  - name: "Fuel use on matched trips"
+    start: 55.166667
+    end: 66.2
+  - name: "Three readings of the journey"
+    start: 66.2
+    end: 77.233333
+  - name: "Annual transport volume"
+    start: 77.233333
+    end: 87.733333
+  - name: "From the group to copper products"
+    start: 87.733333
+    end: 98.766667
+  - name: "Change in group sales"
+    start: 98.766667
+    end: 109.1
+  - name: "Three sales destinations"
+    start: 109.1
+    end: 120.133333
+  - name: "Rail investment programme"
+    start: 120.133333
+    end: 131.166667
 analisis-de-empresas/latam/grupo-nutresa.md:
   video: grupo-nutresa-video.mp4
   video_poster: grupo-nutresa-video.jpg
   video_title: Grupo Nutresa · What cameras see in 90 delivery vehicles
   video_summary: Grupo Nutresa installed AI cameras in 90 vehicles. Why time behind the wheel changes the interpretation of alerts received by each driver.
-  video_duration: PT54S
+  video_duration: PT129.933333S
   video_captions: grupo-nutresa-video-visual-text.vtt
   video_transcript: grupo-nutresa-video-transcript.html
   video_chapters:
-  - name: The camera in the cab
+  - name: "The camera in the cab"
     start: 0
-    end: 18
-  - name: An alert on the road
-    start: 18
-    end: 36
-  - name: Two hypothetical routes
-    start: 36
-    end: 54
+    end: 10.666667
+  - name: "Which truck comes first"
+    start: 10.666667
+    end: 21.7
+  - name: "A hundred hours at the wheel"
+    start: 21.7
+    end: 32.733333
+  - name: "What the camera could observe"
+    start: 32.733333
+    end: 43.766667
+  - name: "The missing events"
+    start: 43.766667
+    end: 54.8
+  - name: "Confirmed alerts per hundred hours"
+    start: 54.8
+    end: 65.833333
+  - name: "Required contribution per unit"
+    start: 65.833333
+    end: 76.866667
+  - name: "Distance and emissions avoided"
+    start: 76.866667
+    end: 87.366667
+  - name: "Electric trucks for chilled products"
+    start: 87.366667
+    end: 97.866667
+  - name: "Nutresa’s two markets"
+    start: 97.866667
+    end: 107.866667
+  - name: "Operating profit per hundred pesos"
+    start: 107.866667
+    end: 118.9
+  - name: "Property and equipment payments"
+    start: 118.9
+    end: 129.933333
 analisis-de-empresas/apac/hdfc-bank.md:
   video: hdfc-bank-video.mp4
   video_poster: hdfc-bank-video.jpg
@@ -9577,37 +10063,91 @@ analisis-de-empresas/latam/itau-unibanco.md:
   video_poster: itau-unibanco-video.jpg
   video_title: Itaú Unibanco · Did I spend 100 reais on transport or 85?
   video_summary: A refund arriving the following month can change the answer from Itaú’s assistant. How to check every figure against the transactions on the account.
-  video_duration: PT54S
+  video_duration: PT132.4S
   video_captions: itau-unibanco-video-visual-text.vtt
   video_transcript: itau-unibanco-video-transcript.html
   video_chapters:
-  - name: A question about travel
+  - name: "What customers can ask ia.i"
     start: 0
-    end: 18
-  - name: Two charges and a refund
-    start: 18
-    end: 36
-  - name: The numbers behind the reply
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Two November trips"
+    start: 11.033333
+    end: 22.066667
+  - name: "One statement, two questions"
+    start: 22.066667
+    end: 33.1
+  - name: "One ticket, five instalments"
+    start: 33.1
+    end: 44.133333
+  - name: "Work that arrives after the chat"
+    start: 44.133333
+    end: 55.166667
+  - name: "Margin after fixed cost"
+    start: 55.166667
+    end: 66.2
+  - name: "Recoverable investment over twelve months"
+    start: 66.2
+    end: 77.233333
+  - name: "The effect of expected losses"
+    start: 77.233333
+    end: 88.266667
+  - name: "From segments to group revenues"
+    start: 88.266667
+    end: 99.3
+  - name: "Three years of software investment"
+    start: 99.3
+    end: 110.333333
+  - name: "Share developed inside the bank"
+    start: 110.333333
+    end: 121.366667
+  - name: "Initial access and announced target"
+    start: 121.366667
+    end: 132.4
 analisis-de-empresas/latam/itausa.md:
   video: itausa-video.mp4
   video_poster: itausa-video.jpg
   video_title: Itaúsa and the column that stays out of the chat
   video_summary: Itaúsa gave all staff access to AI. Ten ambassadors help teams adopt the tools while its code limits how they can use sensitive data.
-  video_duration: PT54S
+  video_duration: PT129.2S
   video_captions: itausa-video-visual-text.vtt
   video_transcript: itausa-video-transcript.html
   video_chapters:
-  - name: Two versions of one table
+  - name: "The column that sets the boundary"
     start: 0
-    end: 18
-  - name: The tool and the permission
-    start: 18
-    end: 36
-  - name: One word changes the figure
-    start: 36
-    end: 54
+    end: 10.5
+  - name: "What the programme counts"
+    start: 10.5
+    end: 21.5
+  - name: "How long does review take?"
+    start: 21.5
+    end: 32.533333
+  - name: "Spending versus value recovered"
+    start: 32.533333
+    end: 43.566667
+  - name: "Earnings and dividends"
+    start: 43.566667
+    end: 54.6
+  - name: "Earnings from investees"
+    start: 54.6
+    end: 64.933333
+  - name: "Two measures of performance"
+    start: 64.933333
+    end: 74.6
+  - name: "Two versions of 30 September"
+    start: 74.6
+    end: 85.633333
+  - name: "Bank concentration in the portfolio"
+    start: 85.633333
+    end: 96.666667
+  - name: "Effect of rounding the stake"
+    start: 96.666667
+    end: 107.7
+  - name: "The capital contribution to Aegea"
+    start: 107.7
+    end: 118.2
+  - name: "How the Aegea stake is valued"
+    start: 118.2
+    end: 129.2
 analisis-de-empresas/apac/jio-platforms.md:
   video: jio-platforms-video.mp4
   video_poster: jio-platforms-video.jpg
@@ -9748,19 +10288,46 @@ analisis-de-empresas/latam/mercado-libre.md:
   video_poster: mercado-libre-video.jpg
   video_title: Mercado Libre · The shopper who would have arrived without the ad
   video_summary: Engage+ helps allocate advertising budgets on Mercado Libre. What a test can reveal about people who would have bought without seeing the ad.
-  video_duration: PT54S
+  video_duration: PT131.133333S
   video_captions: mercado-libre-video-visual-text.vtt
   video_transcript: mercado-libre-video-transcript.html
   video_chapters:
-  - name: A sale after an ad
+  - name: "One click, two stories"
     start: 0
-    end: 18
-  - name: How AI selects the audience
-    start: 18
-    end: 36
-  - name: A two-group experiment
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "How audiences are selected"
+    start: 11.033333
+    end: 21.7
+  - name: "Regional purchase history"
+    start: 21.7
+    end: 32.033333
+  - name: "How many purchases separate the groups?"
+    start: 32.033333
+    end: 43.066667
+  - name: "New buyers compared with control"
+    start: 43.066667
+    end: 54.1
+  - name: "Where ten orders came from"
+    start: 54.1
+    end: 65.133333
+  - name: "When the ad pays for itself"
+    start: 65.133333
+    end: 76.166667
+  - name: "The break-even point"
+    start: 76.166667
+    end: 87.2
+  - name: "Surplus across repeated campaigns"
+    start: 87.2
+    end: 98.033333
+  - name: "Two contributions to growth"
+    start: 98.033333
+    end: 109.066667
+  - name: "Growth in advertising revenue"
+    start: 109.066667
+    end: 120.1
+  - name: "Capital spending through September"
+    start: 120.1
+    end: 131.133333
 analisis-de-empresas/apac/mufg.md:
   video: mufg-video.mp4
   video_poster: mufg-video.jpg
@@ -9811,37 +10378,91 @@ analisis-de-empresas/latam/nubank.md:
   video_poster: nubank-video.jpg
   video_title: Nubank · Who keeps your statement when you disconnect AI?
   video_summary: What an external assistant can access at Nubank, when a Pix payment needs approval and what happens to data the provider has already received.
-  video_duration: PT54S
+  video_duration: PT131.066667S
   video_captions: nubank-video-visual-text.vtt
   video_transcript: nubank-video-transcript.html
   video_chapters:
-  - name: The assistant’s last request
+  - name: "What changes when access is revoked"
     start: 0
-    end: 18
-  - name: What the connection allows
-    start: 18
-    end: 36
-  - name: When access ends
-    start: 36
-    end: 54
+    end: 11
+  - name: "What customers authorise"
+    start: 11
+    end: 21.5
+  - name: "Where each record sits"
+    start: 21.5
+    end: 32.533333
+  - name: "The statement changes on Wednesday"
+    start: 32.533333
+    end: 43.566667
+  - name: "Did people understand both effects?"
+    start: 43.566667
+    end: 54.6
+  - name: "Share of cost recovered"
+    start: 54.6
+    end: 65.633333
+  - name: "Annual margin from receipts"
+    start: 65.633333
+    end: 76.666667
+  - name: "Nu Holdings at a glance"
+    start: 76.666667
+    end: 87.7
+  - name: "Customer base growth"
+    start: 87.7
+    end: 98.533333
+  - name: "Use of agents inside the app"
+    start: 98.533333
+    end: 109.533333
+  - name: "Carrying value of internal intangibles"
+    start: 109.533333
+    end: 120.566667
+  - name: "Customer support and operating costs"
+    start: 120.566667
+    end: 131.066667
 analisis-de-empresas/latam/petrobras.md:
   video: petrobras-video.mp4
   video_poster: petrobras-video.jpg
   video_title: Petrobras · A picture of the seabed that arrives on Monday
   video_summary: The first phase of the Mero project covered 222 km². How to distinguish a faster image from an earlier decision by the team using it.
-  video_duration: PT54S
+  video_duration: PT130.933333S
   video_captions: petrobras-video-visual-text.vtt
   video_transcript: petrobras-video-transcript.html
   video_chapters:
-  - name: The Petrobras business
+  - name: "A network on the seabed"
     start: 0
-    end: 18
-  - name: The cables at Mero
-    start: 18
-    end: 36
-  - name: In time for a decision
-    start: 36
-    end: 54
+    end: 10.166667
+  - name: "The Mero sensor network"
+    start: 10.166667
+    end: 21.2
+  - name: "Reading signals with UFRJ"
+    start: 21.2
+    end: 32.033333
+  - name: "Two visits to the same ten stations"
+    start: 32.033333
+    end: 43.066667
+  - name: "The same image on two dates"
+    start: 43.066667
+    end: 53.733333
+  - name: "Saving hours and meeting the deadline"
+    start: 53.733333
+    end: 64.766667
+  - name: "Cost of repeating the seismic survey"
+    start: 64.766667
+    end: 75.8
+  - name: "From activity to balance"
+    start: 75.8
+    end: 86.833333
+  - name: "Effect of committed payments"
+    start: 86.833333
+    end: 97.866667
+  - name: "Who holds an interest in Mero?"
+    start: 97.866667
+    end: 108.9
+  - name: "What did foreign sales offset?"
+    start: 108.9
+    end: 119.933333
+  - name: "Two destinations for sales"
+    start: 119.933333
+    end: 130.933333
 analisis-de-empresas/apac/petrochina.md:
   video: petrochina-video.mp4
   video_poster: petrochina-video.jpg
@@ -10027,19 +10648,46 @@ analisis-de-empresas/latam/sabesp.md:
   video_poster: sabesp-video.jpg
   video_title: Sabesp · Two calls about the same leak
   video_summary: Sabesp uses IBM Watson AI in its contact centre. Two calls about one leak illustrate how to measure the service each resident receives.
-  video_duration: PT54S
+  video_duration: PT129.433333S
   video_captions: sabesp-video-visual-text.vtt
   video_transcript: sabesp-video-transcript.html
   video_chapters:
-  - name: The second call
+  - name: "Unit of measurement"
     start: 0
-    end: 18
-  - name: The voice of Sabesp
-    start: 18
-    end: 36
-  - name: Following the case
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Looking for leaks from space"
+    start: 11.033333
+    end: 20.533333
+  - name: "Total time on the phone"
+    start: 20.533333
+    end: 31.566667
+  - name: "Verified closures within a day"
+    start: 31.566667
+    end: 42.6
+  - name: "Required contribution per unit"
+    start: 42.6
+    end: 53.633333
+  - name: "What reaches the São Paulo regulator"
+    start: 53.633333
+    end: 64.666667
+  - name: "The customer view"
+    start: 64.666667
+    end: 75.7
+  - name: "The revenue account"
+    start: 75.7
+    end: 86.7
+  - name: "Two offsetting forces"
+    start: 86.7
+    end: 97.733333
+  - name: "Preliminary infrastructure investment"
+    start: 97.733333
+    end: 107.733333
+  - name: "Investment and contracted work"
+    start: 107.733333
+    end: 118.766667
+  - name: "Scope of the modernisation plan"
+    start: 118.766667
+    end: 129.433333
 analisis-de-empresas/apac/samsung-electronics.md:
   video: samsung-electronics-video.mp4
   video_poster: samsung-electronics-video.jpg
@@ -10090,37 +10738,91 @@ analisis-de-empresas/latam/santander-brasil.md:
   video_poster: santander-brasil-video.jpg
   video_title: Santander Brasil · Which date did the AI see?
   video_summary: Santander Brasil uses AI to draft messages for investors. What happens when a client updates a detail between a call and the next message?
-  video_duration: PT54S
+  video_duration: PT130.9S
   video_captions: santander-brasil-video-visual-text.vtt
   video_transcript: santander-brasil-video-transcript.html
   video_chapters:
-  - name: Friday’s figure
+  - name: "One client at two points in time"
     start: 0
-    end: 18
-  - name: Santander’s draft
-    start: 18
-    end: 36
-  - name: One check before sending
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Tracing the date"
+    start: 11.033333
+    end: 22.066667
+  - name: "Three moments in the update"
+    start: 22.066667
+    end: 33.1
+  - name: "An earlier spending feature"
+    start: 33.1
+    end: 43.1
+  - name: "Four messages with review"
+    start: 43.1
+    end: 54.133333
+  - name: "Margin after fixed cost"
+    start: 54.133333
+    end: 65.166667
+  - name: "Funds for the initial change"
+    start: 65.166667
+    end: 76.2
+  - name: "Scale of planned hiring"
+    start: 76.2
+    end: 86.866667
+  - name: "Sources of revenue"
+    start: 86.866667
+    end: 97.9
+  - name: "Every hundred reais of revenue"
+    start: 97.9
+    end: 108.9
+  - name: "Technology development additions"
+    start: 108.9
+    end: 119.9
+  - name: "Year-end technology balance"
+    start: 119.9
+    end: 130.9
 analisis-de-empresas/latam/santander-chile.md:
   video: santander-chile-video.mp4
   video_poster: santander-chile-video.jpg
   video_title: Santander Chile · Who approved delivery charges?
   video_summary: Santander and Visa tested AI agents buying books in Chile. What happens when shipping takes the total above the customer’s approved limit?
-  video_duration: PT54S
+  video_duration: PT132S
   video_captions: santander-chile-video-visual-text.vtt
   video_transcript: santander-chile-video-transcript.html
   video_chapters:
-  - name: The price of a book
+  - name: "The sample basket"
     start: 0
-    end: 18
-  - name: The Visa pilot
-    start: 18
-    end: 36
-  - name: The limit that matters
-    start: 36
-    end: 54
+    end: 11
+  - name: "What each country bought"
+    start: 11
+    end: 22.033333
+  - name: "Change the delivery charge"
+    start: 22.033333
+    end: 33.066667
+  - name: "The retry button"
+    start: 33.066667
+    end: 44.1
+  - name: "What changes for the bookshop"
+    start: 44.1
+    end: 55.133333
+  - name: "Spending versus value recovered"
+    start: 55.133333
+    end: 66.166667
+  - name: "How much could be reinvested"
+    start: 66.166667
+    end: 77.2
+  - name: "The cost of resolving errors"
+    start: 77.2
+    end: 88.233333
+  - name: "The Chilean bank’s business"
+    start: 88.233333
+    end: 99.266667
+  - name: "Out of every hundred pesos"
+    start: 99.266667
+    end: 110.3
+  - name: "Annual software investment"
+    start: 110.3
+    end: 121.333333
+  - name: "Year-end net software value"
+    start: 121.333333
+    end: 132
 analisis-de-empresas/apac/sk-hynix.md:
   video: sk-hynix-video.mp4
   video_poster: sk-hynix-video.jpg
@@ -10306,19 +11008,46 @@ analisis-de-empresas/latam/telefonica-brasil.md:
   video_poster: telefonica-brasil-video.jpg
   video_title: Telefônica Brasil · Which month is the bill for?
   video_summary: Aura delivers Vivo bills on WhatsApp. A test with two months billed at the same amount checks what the customer actually receives.
-  video_duration: PT54S
+  video_duration: PT131.466667S
   video_captions: telefonica-brasil-video-visual-text.vtt
   video_transcript: telefonica-brasil-video-transcript.html
   video_chapters:
-  - name: Two bills for the same amount
+  - name: "The same amount twice"
     start: 0
-    end: 18
-  - name: Aura’s reply
-    start: 18
-    end: 36
-  - name: A simple test
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "What Aura returns"
+    start: 11.033333
+    end: 22.033333
+  - name: "Three months with two delivery channels"
+    start: 22.033333
+    end: 33.066667
+  - name: "One May bill at three different times"
+    start: 33.066667
+    end: 44.1
+  - name: "Retrieving the right bill"
+    start: 44.1
+    end: 55.133333
+  - name: "From delivery to resolution"
+    start: 55.133333
+    end: 66.166667
+  - name: "The break-even point"
+    start: 66.166667
+    end: 77.2
+  - name: "Investment covered by the savings"
+    start: 77.2
+    end: 88.233333
+  - name: "Vivo’s business"
+    start: 88.233333
+    end: 98.733333
+  - name: "When fibre meets mobile"
+    start: 98.733333
+    end: 109.4
+  - name: "Investment in technology and systems"
+    start: 109.4
+    end: 120.433333
+  - name: "Where 2025 investment went"
+    start: 120.433333
+    end: 131.466667
 analisis-de-empresas/apac/tencent.md:
   video: tencent-video.mp4
   video_poster: tencent-video.jpg
@@ -10459,19 +11188,46 @@ analisis-de-empresas/latam/vale.md:
   video_poster: vale-video.jpg
   video_title: Vale · Three hours for the motor on mill 03
   video_summary: At Vale Day 2026 an assistant linked energy use and motor vibration in Tubarão. What the simulation showed and what still needs measuring.
-  video_duration: PT54S
+  video_duration: PT130.8S
   video_captions: vale-video-visual-text.vtt
   video_transcript: vale-video-transcript.html
   video_chapters:
-  - name: The motor on mill 03
+  - name: "Three clues about the mill"
     start: 0
-    end: 18
-  - name: The vibration clue
-    start: 18
-    end: 36
-  - name: Three hours to intervene
-    start: 36
-    end: 54
+    end: 10.333333
+  - name: "Same output, more power"
+    start: 10.333333
+    end: 21.366667
+  - name: "Two paths to 11.3 kWh per tonne"
+    start: 21.366667
+    end: 32.4
+  - name: "Who acts next?"
+    start: 32.4
+    end: 43.433333
+  - name: "Time to documented inspection"
+    start: 43.433333
+    end: 54.466667
+  - name: "A portion of monthly cost"
+    start: 54.466667
+    end: 65.5
+  - name: "Share of cost recovered"
+    start: 65.5
+    end: 76.533333
+  - name: "Trackside sensors"
+    start: 76.533333
+    end: 86.7
+  - name: "What moved revenue"
+    start: 86.7
+    end: 97.733333
+  - name: "Pellet results"
+    start: 97.733333
+    end: 108.733333
+  - name: "Where quarterly investment went"
+    start: 108.733333
+    end: 119.766667
+  - name: "Growth budget allocation"
+    start: 119.766667
+    end: 130.8
 analisis-de-empresas/latam/walmex.md:
   video: walmex-video.mp4
   video_poster: walmex-video.jpg
@@ -10522,37 +11278,91 @@ analisis-de-empresas/latam/weg.md:
   video_poster: weg-video.jpg
   video_title: WEG · What made the motor shake?
   video_summary: What changed at Honda’s Manaus plant with WEG sensors and how to test whether a diagnosis arrives in time to order spare parts.
-  video_duration: PT54S
+  video_duration: PT128.5S
   video_captions: weg-video-visual-text.vtt
   video_transcript: weg-video-transcript.html
   video_chapters:
-  - name: An inspection across three shifts
+  - name: "Remote monitoring"
     start: 0
-    end: 18
-  - name: What the sensor measures
-    start: 18
-    end: 36
-  - name: The workshop test
-    start: 36
-    end: 54
+    end: 9.133333
+  - name: "What does each source show?"
+    start: 9.133333
+    end: 20.166667
+  - name: "How inspections changed at Honda"
+    start: 20.166667
+    end: 30.333333
+  - name: "Two motors on one frame"
+    start: 30.333333
+    end: 41.166667
+  - name: "Ten minutes of vibration"
+    start: 41.166667
+    end: 52.166667
+  - name: "Motors ready for alert testing"
+    start: 52.166667
+    end: 63.2
+  - name: "A timely diagnosis"
+    start: 63.2
+    end: 74.2
+  - name: "Required contribution per unit"
+    start: 74.2
+    end: 85.233333
+  - name: "Accumulated margin for sensor installation"
+    start: 85.233333
+    end: 96.266667
+  - name: "WEG at a glance"
+    start: 96.266667
+    end: 107.3
+  - name: "Group investment in innovation"
+    start: 107.3
+    end: 117.466667
+  - name: "Generator manufacturing expansion"
+    start: 117.466667
+    end: 128.5
 analisis-de-empresas/latam/ypf.md:
   video: ypf-video.mp4
   video_poster: ypf-video.jpg
   video_title: YPF · When did the engineer find out?
   video_summary: YPF and Corva connect specialists with field crews. An example calculates how much time an earlier warning can save across a whole shift.
-  video_duration: PT54S
+  video_duration: PT130.733333S
   video_captions: ypf-video-visual-text.vtt
   video_transcript: ypf-video-transcript.html
   video_chapters:
-  - name: A well slows down
+  - name: "When information arrives"
     start: 0
-    end: 18
-  - name: YPF’s operations centre
-    start: 18
-    end: 36
-  - name: The timing test
-    start: 36
-    end: 54
+    end: 10.333333
+  - name: "The Torre Madero control room"
+    start: 10.333333
+    end: 20.833333
+  - name: "Minutes after the alert"
+    start: 20.833333
+    end: 31.866667
+  - name: "Eight minutes saved"
+    start: 31.866667
+    end: 42.9
+  - name: "A field measure"
+    start: 42.9
+    end: 53.733333
+  - name: "Ten days shared between two wells"
+    start: 53.733333
+    end: 64.766667
+  - name: "Recommendations for another well"
+    start: 64.766667
+    end: 75.8
+  - name: "Margin after fixed cost"
+    start: 75.8
+    end: 86.833333
+  - name: "Surplus across repeated campaigns"
+    start: 86.833333
+    end: 97.833333
+  - name: "Who buys from YPF"
+    start: 97.833333
+    end: 108.866667
+  - name: "Investment as a non-operator"
+    start: 108.866667
+    end: 119.7
+  - name: "Quarterly and year-to-date investment"
+    start: 119.7
+    end: 130.733333
 
 analisis-de-empresas/latam/b3.md:
   video: b3-video.mp4
@@ -10604,19 +11414,46 @@ analisis-de-empresas/latam/backus.md:
   video_poster: backus-video.jpg
   video_title: Backus · The second that makes a translation useful
   video_summary: Pilsen Callao launched E-nterpreters for deaf players in Peru. What word counts reveal and how to measure whether a message arrives in time to take part.
-  video_duration: PT54S
+  video_duration: PT129.933333S
   video_captions: backus-video-visual-text.vtt
   video_transcript: backus-video-transcript.html
   video_chapters:
-  - name: A conversation among friends
+  - name: "From two voices to visual conversation"
     start: 0
-    end: 18
-  - name: Response time
-    start: 18
-    end: 36
-  - name: What the team understood
-    start: 36
-    end: 54
+    end: 10.333333
+  - name: "The window to contribute"
+    start: 10.333333
+    end: 21.366667
+  - name: "Two voices in one channel"
+    start: 21.366667
+    end: 32.4
+  - name: "Messages with a validated sign"
+    start: 32.4
+    end: 43.433333
+  - name: "Messages that enable action"
+    start: 43.433333
+    end: 54.466667
+  - name: "Six seconds to decide"
+    start: 54.466667
+    end: 65.5
+  - name: "Reach of the 2022 campaign"
+    start: 65.5
+    end: 76.5
+  - name: "The service’s first week"
+    start: 76.5
+    end: 86.333333
+  - name: "Sessions by words per conversation"
+    start: 86.333333
+    end: 97.366667
+  - name: "Cost per returning group"
+    start: 97.366667
+    end: 108.4
+  - name: "Backus sales"
+    start: 108.4
+    end: 118.9
+  - name: "Backus advertising accounts"
+    start: 118.9
+    end: 129.933333
 analisis-de-empresas/apac/bank-of-communications.md:
   video: bank-of-communications-video.mp4
   video_poster: bank-of-communications-video.jpg
@@ -10757,37 +11594,91 @@ analisis-de-empresas/latam/caixa-seguridade.md:
   video_poster: caixa-seguridade-video.jpg
   video_title: Caixa Seguridade · The clause that changes in July
   video_summary: Caixa Vida e Previdência piloted ChatCVP with staff. Contracts signed a day apart show how to test whether AI retrieves the right version.
-  video_duration: PT54S
+  video_duration: PT131.4S
   video_captions: caixa-seguridade-video-visual-text.vtt
   video_transcript: caixa-seguridade-video-transcript.html
   video_chapters:
-  - name: The right procedure
+  - name: "What employees could look up"
     start: 0
-    end: 18
-  - name: Two dates
-    start: 18
-    end: 36
-  - name: Before replying
-    start: 36
-    end: 54
+    end: 10.666667
+  - name: "The decisive date"
+    start: 10.666667
+    end: 21.7
+  - name: "The next-day test"
+    start: 21.7
+    end: 32.7
+  - name: "Two sets of records"
+    start: 32.7
+    end: 43.366667
+  - name: "The document and its version"
+    start: 43.366667
+    end: 54.4
+  - name: "Queries resolved without calling back"
+    start: 54.4
+    end: 65.433333
+  - name: "The cost of calling back"
+    start: 65.433333
+    end: 76.466667
+  - name: "Time released by chat"
+    start: 76.466667
+    end: 87.5
+  - name: "Time available to invest in review"
+    start: 87.5
+    end: 98.533333
+  - name: "Changes in telephone service"
+    start: 98.533333
+    end: 109.366667
+  - name: "Caixa Seguridade figures"
+    start: 109.366667
+    end: 120.4
+  - name: "Dividends over adjusted earnings"
+    start: 120.4
+    end: 131.4
 analisis-de-empresas/latam/cemex.md:
   video: cemex-video.mp4
   video_poster: cemex-video.jpg
   video_title: Cemex · What happened in the Balcones mills
   video_summary: Cemex credits AI with about 93,000 additional tons at Balcones. How to reconcile pilot productivity with electricity per ton and sales.
-  video_duration: PT54S
+  video_duration: PT131.466667S
   video_captions: cemex-video-visual-text.vtt
   video_transcript: cemex-video-transcript.html
   video_chapters:
-  - name: The Texas mills
+  - name: "The New Braunfels mill"
     start: 0
-    end: 18
-  - name: Electricity per ton
-    start: 18
-    end: 36
-  - name: The plant meter
-    start: 36
-    end: 54
+    end: 10.833333
+  - name: "The meter reading"
+    start: 10.833333
+    end: 21.866667
+  - name: "Energy threshold"
+    start: 21.866667
+    end: 32.9
+  - name: "One hundred tonnes leaving the mill"
+    start: 32.9
+    end: 43.933333
+  - name: "Intervals within specification"
+    start: 43.933333
+    end: 54.966667
+  - name: "From mill to dispatch"
+    start: 54.966667
+    end: 65.633333
+  - name: "Where each ton ends up"
+    start: 65.633333
+    end: 76.666667
+  - name: "Replace or sell more"
+    start: 76.666667
+    end: 87.7
+  - name: "Cost of financing inventory"
+    start: 87.7
+    end: 98.733333
+  - name: "What was achieved and what remained"
+    start: 98.733333
+    end: 109.766667
+  - name: "Cement production capacity"
+    start: 109.766667
+    end: 120.433333
+  - name: "Capital spending and commitments"
+    start: 120.433333
+    end: 131.466667
 analisis-de-empresas/apac/china-yangtze-power.md:
   video: china-yangtze-power-video.mp4
   video_poster: china-yangtze-power-video.jpg
@@ -10838,19 +11729,46 @@ analisis-de-empresas/latam/embraer.md:
   video_poster: embraer-video.jpg
   video_title: Embraer · Which part is worth expediting?
   video_summary: Smart Planning helps Embraer forecast shortages and excess parts. Which order to expedite when two suppliers determine the assembly date.
-  video_duration: PT54S
+  video_duration: PT129.833333S
   video_captions: embraer-video-visual-text.vtt
   video_transcript: embraer-video-transcript.html
   video_chapters:
-  - name: The missing part
+  - name: "Matching parts"
     start: 0
-    end: 18
-  - name: One kit per aircraft
-    start: 18
-    end: 36
-  - name: Expediting a delivery
-    start: 36
-    end: 54
+    end: 10.666667
+  - name: "Data behind the purchasing dashboard"
+    start: 10.666667
+    end: 21.333333
+  - name: "Thursday delivery"
+    start: 21.333333
+    end: 32.366667
+  - name: "The last box"
+    start: 32.366667
+    end: 43.2
+  - name: "Alerts resolved before assembly"
+    start: 43.2
+    end: 54.233333
+  - name: "The speed premium"
+    start: 54.233333
+    end: 65.266667
+  - name: "Paying before every part is confirmed"
+    start: 65.266667
+    end: 76.3
+  - name: "Delivery mix in 2025"
+    start: 76.3
+    end: 86.966667
+  - name: "One closing balance, two readings"
+    start: 86.966667
+    end: 97.8
+  - name: "Where inventory grew"
+    start: 97.8
+    end: 108.833333
+  - name: "Reported capital expenditure"
+    start: 108.833333
+    end: 119
+  - name: "Aircraft order backlog"
+    start: 119
+    end: 129.833333
 analisis-de-empresas/apac/foxconn-industrial-internet.md:
   video: foxconn-industrial-internet-video.mp4
   video_poster: foxconn-industrial-internet-video.jpg
@@ -10901,55 +11819,136 @@ analisis-de-empresas/latam/gmexico-transportes.md:
   video_poster: gmexico-transportes-video.jpg
   video_title: GMéxico Transportes · The diesel needed to haul a load
   video_summary: GMXT installed Trip Optimizer on 361 locomotives in two years. How to separate power control from the effect of loading more freight per wagon.
-  video_duration: PT54S
+  video_duration: PT130.466667S
   video_captions: gmexico-transportes-video-visual-text.vtt
   video_transcript: gmexico-transportes-video-transcript.html
   video_chapters:
-  - name: The gradient ahead
+  - name: "Onboard power control"
     start: 0
-    end: 18
-  - name: The weight of freight
-    start: 18
-    end: 36
-  - name: The comparison
-    start: 36
-    end: 54
+    end: 9.666667
+  - name: "Two trains over a hundred kilometres"
+    start: 9.666667
+    end: 20.7
+  - name: "Out and back"
+    start: 20.7
+    end: 31.7
+  - name: "The empty return"
+    start: 31.7
+    end: 42.733333
+  - name: "From installation to use"
+    start: 42.733333
+    end: 53.766667
+  - name: "The same route with active control"
+    start: 53.766667
+    end: 64.8
+  - name: "Contribution from a run"
+    start: 64.8
+    end: 75.833333
+  - name: "Annual savings to cover installation"
+    start: 75.833333
+    end: 86.866667
+  - name: "GMXT’s year"
+    start: 86.866667
+    end: 97.366667
+  - name: "Freight grows faster than revenue"
+    start: 97.366667
+    end: 108.4
+  - name: "Tracing an extra 838.9 million pesos"
+    start: 108.4
+    end: 119.433333
+  - name: "Equipment additions in 2025"
+    start: 119.433333
+    end: 130.466667
 analisis-de-empresas/latam/grupo-aeroportuario-del-pacifico.md:
   video: grupo-aeroportuario-del-pacifico-video.mp4
   video_poster: grupo-aeroportuario-del-pacifico-video.jpg
   video_title: Grupo Aeroportuario del Pacífico · The Tijuana queue
   video_summary: GAP uses 3D sensors at Tijuana. How to test whether a wait forecast allows time to open a lane and which AI features are documented.
-  video_duration: PT54S
+  video_duration: PT131.833333S
   video_captions: grupo-aeroportuario-del-pacifico-video-visual-text.vtt
   video_transcript: grupo-aeroportuario-del-pacifico-video-transcript.html
   video_chapters:
-  - name: The queue in Tijuana
+  - name: "Thirty people ahead"
     start: 0
-    end: 18
-  - name: Thirty people ahead
-    start: 18
-    end: 36
-  - name: Opening another lane
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "When the screen promises ten minutes"
+    start: 11.033333
+    end: 22.066667
+  - name: "When the queue shrinks again"
+    start: 22.066667
+    end: 33.1
+  - name: "Response time"
+    start: 33.1
+    end: 44.133333
+  - name: "The wait that builds up"
+    start: 44.133333
+    end: 55.166667
+  - name: "Extra staffing for the next half hour"
+    start: 55.166667
+    end: 66.2
+  - name: "Both directions across the bridge"
+    start: 66.2
+    end: 77.233333
+  - name: "The share of two airports"
+    start: 77.233333
+    end: 88.233333
+  - name: "Two measures of growth at Tijuana"
+    start: 88.233333
+    end: 99.266667
+  - name: "Improvements to concession assets"
+    start: 99.266667
+    end: 110.3
+  - name: "Investment made in Mexico"
+    start: 110.3
+    end: 120.8
+  - name: "Planned terminal expansion"
+    start: 120.8
+    end: 131.833333
 analisis-de-empresas/latam/inbursa.md:
   video: inbursa-video.mp4
   video_poster: inbursa-video.jpg
   video_title: Inbursa · Who starts the clock on a new account?
   video_summary: Apoint reports a 96% cut in Inbursa opening times. What the supplier measured and how long customers need before they can use their account.
-  video_duration: PT54S
+  video_duration: PT129.766667S
   video_captions: inbursa-video-visual-text.vtt
   video_transcript: inbursa-video-transcript.html
   video_chapters:
-  - name: A new account
+  - name: "What Apoint’s published case measures"
     start: 0
-    end: 18
-  - name: Where the clock starts
-    start: 18
-    end: 36
-  - name: The branch average
-    start: 36
-    end: 54
+    end: 9.833333
+  - name: "Stages of automation"
+    start: 9.833333
+    end: 20.333333
+  - name: "Where timing ends"
+    start: 20.333333
+    end: 31.366667
+  - name: "Three paths to a 96-minute saving"
+    start: 31.366667
+    end: 42.4
+  - name: "Two dates on a bill"
+    start: 42.4
+    end: 53.433333
+  - name: "The slowest file"
+    start: 53.433333
+    end: 64.466667
+  - name: "Those who leave"
+    start: 64.466667
+    end: 75.133333
+  - name: "Time to decide an application"
+    start: 75.133333
+    end: 86.166667
+  - name: "Time freed at the branch"
+    start: 86.166667
+    end: 97.2
+  - name: "Returning to the branch"
+    start: 97.2
+    end: 108.233333
+  - name: "Group loan book and efficiency"
+    start: 108.233333
+    end: 118.733333
+  - name: "Net value of software licences"
+    start: 118.733333
+    end: 129.766667
 analisis-de-empresas/apac/itochu.md:
   video: itochu-video.mp4
   video_poster: itochu-video.jpg
@@ -11045,19 +12044,46 @@ analisis-de-empresas/latam/latam-airlines.md:
   video_poster: latam-airlines-video.jpg
   video_title: LATAM Airlines · The extra ticket an AI assistant sells
   video_summary: Over 52,000 people tried LATAM’s planner in a month. Checkout prices and incremental ticket sales help test its value to the airline.
-  video_duration: PT54S
+  video_duration: PT132.366667S
   video_captions: latam-airlines-video-visual-text.vtt
   video_transcript: latam-airlines-video-transcript.html
   video_chapters:
-  - name: Before booking
+  - name: "The last seat at 200 dollars"
     start: 0
-    end: 18
-  - name: An available seat
-    start: 18
-    end: 36
-  - name: Which sale is new?
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Early users of the trip planner"
+    start: 11.033333
+    end: 22.066667
+  - name: "Is the offer still available?"
+    start: 22.066667
+    end: 33.1
+  - name: "An extra night in Lima"
+    start: 33.1
+    end: 44.133333
+  - name: "The night before in Lima"
+    start: 44.133333
+    end: 55.166667
+  - name: "Two groups of a hundred travellers"
+    start: 55.166667
+    end: 66.2
+  - name: "What one extra ticket can cover"
+    start: 66.2
+    end: 77.233333
+  - name: "The cost of filling the last seat"
+    start: 77.233333
+    end: 88.266667
+  - name: "Users who return within thirty days"
+    start: 88.266667
+    end: 99.3
+  - name: "Annual traffic and quarterly load factor"
+    start: 99.3
+    end: 110.333333
+  - name: "Distribution expenses"
+    start: 110.333333
+    end: 121.333333
+  - name: "Additions to software under development"
+    start: 121.333333
+    end: 132.366667
 analisis-de-empresas/apac/midea.md:
   video: midea-video.mp4
   video_poster: midea-video.jpg
@@ -11243,19 +12269,46 @@ analisis-de-empresas/latam/penoles.md:
   video_poster: penoles-video.jpg
   video_title: Industrias Peñoles · A breakdown and the missing zinc
   video_summary: Peñoles added AI to maintenance. Its 2025 refined zinc decline calls for separating breakdowns, the annual shutdown and lower concentrate receipts.
-  video_duration: PT54S
+  video_duration: PT130.433333S
   video_captions: penoles-video-visual-text.vtt
   video_transcript: penoles-video-transcript.html
   video_chapters:
-  - name: A plant shutdown
+  - name: "From machine condition to a decision"
     start: 0
-    end: 18
-  - name: Refined zinc
-    start: 18
-    end: 36
-  - name: A timely alert
-    start: 36
-    end: 54
+    end: 10.166667
+  - name: "Alerts with a documented decision"
+    start: 10.166667
+    end: 21.2
+  - name: "Pump availability"
+    start: 21.2
+    end: 32.233333
+  - name: "The cost of stopping to check"
+    start: 32.233333
+    end: 43.266667
+  - name: "Margin available to pay for the system"
+    start: 43.266667
+    end: 54.3
+  - name: "How the extra value is shared"
+    start: 54.3
+    end: 65.333333
+  - name: "Metal in the concentrate"
+    start: 65.333333
+    end: 76.366667
+  - name: "Where supply fell"
+    start: 76.366667
+    end: 87.366667
+  - name: "Two different flows"
+    start: 87.366667
+    end: 98.033333
+  - name: "Two scales for the same zinc output"
+    start: 98.033333
+    end: 109.066667
+  - name: "The quarter that narrowed the shortfall"
+    start: 109.066667
+    end: 120.1
+  - name: "Fixed asset investment"
+    start: 120.1
+    end: 130.433333
 analisis-de-empresas/apac/postal-savings-bank-of-china.md:
   video: postal-savings-bank-of-china-video.mp4
   video_poster: postal-savings-bank-of-china-video.jpg
@@ -11306,19 +12359,46 @@ analisis-de-empresas/latam/rede-dor.md:
   video_poster: rede-dor-video.jpg
   video_title: Rede D’Or · Moving an appointment opens another slot
   video_summary: Rede D’Or uses AI to manage missed visits and tests. Two weeks of appointments show when moving a booking forward means more people can be seen.
-  video_duration: PT54S
+  video_duration: PT131.5S
   video_captions: rede-dor-video-visual-text.vtt
   video_transcript: rede-dor-video-transcript.html
   video_chapters:
-  - name: The ten o’clock slot
+  - name: "Two Tuesdays in the diary"
     start: 0
-    end: 18
-  - name: An illustrative schedule
-    start: 18
-    end: 36
-  - name: The second appointment
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Dora connects chat and scheduling"
+    start: 11.033333
+    end: 21.366667
+  - name: "From cancellation to visit"
+    start: 21.366667
+    end: 32.4
+  - name: "Four Tuesdays at ten"
+    start: 32.4
+    end: 43.433333
+  - name: "A calling shift"
+    start: 43.433333
+    end: 54.466667
+  - name: "What happens to released slots"
+    start: 54.466667
+    end: 65.5
+  - name: "The balance after fourteen days"
+    start: 65.5
+    end: 76.533333
+  - name: "Four visits and two weeks of follow-up"
+    start: 76.533333
+    end: 87.566667
+  - name: "Beds in the network"
+    start: 87.566667
+    end: 98.6
+  - name: "Hospital construction projects"
+    start: 98.6
+    end: 109.433333
+  - name: "From construction to opening"
+    start: 109.433333
+    end: 120.466667
+  - name: "Network investment in 2025"
+    start: 120.466667
+    end: 131.5
 analisis-de-empresas/apac/sinopec.md:
   video: sinopec-video.mp4
   video_poster: sinopec-video.jpg
@@ -11369,19 +12449,46 @@ analisis-de-empresas/latam/sqm.md:
   video_poster: sqm-video.jpg
   video_title: SQM · The truck queue that vanishes from the weighbridge
   video_summary: SQM and Migtra brought arrival forecasts to the unloading bay. Four trucks show how to tell time saved from a queue that has moved elsewhere.
-  video_duration: PT54S
+  video_duration: PT130.733333S
   video_captions: sqm-video-visual-text.vtt
   video_transcript: sqm-video-transcript.html
   video_chapters:
-  - name: At the unloading bay
+  - name: "The eight o’clock queue"
     start: 0
-    end: 18
-  - name: Four trucks
-    start: 18
-    end: 36
-  - name: The full shift
-    start: 36
-    end: 54
+    end: 10.666667
+  - name: "Trucks heading to Coya Sur"
+    start: 10.666667
+    end: 21.333333
+  - name: "The announced scope in 2022"
+    start: 21.333333
+    end: 32.366667
+  - name: "The eight o’clock slot"
+    start: 32.366667
+    end: 43.4
+  - name: "The queue moves"
+    start: 43.4
+    end: 54.433333
+  - name: "One hour of waiting, three invoices"
+    start: 54.433333
+    end: 65.466667
+  - name: "Requests checked against loading"
+    start: 65.466667
+    end: 76.5
+  - name: "Ability to fund the service"
+    start: 76.5
+    end: 87.533333
+  - name: "Lithium and derivatives"
+    start: 87.533333
+    end: 98.566667
+  - name: "Revenue through September"
+    start: 98.566667
+    end: 109.233333
+  - name: "Actual capital expenditure"
+    start: 109.233333
+    end: 119.733333
+  - name: "Allocation of planned investment"
+    start: 119.733333
+    end: 130.733333
 analisis-de-empresas/apac/state-bank-of-india.md:
   video: state-bank-of-india-video.mp4
   video_poster: state-bank-of-india-video.jpg
@@ -11432,19 +12539,46 @@ analisis-de-empresas/latam/suzano.md:
   video_poster: suzano-video.jpg
   video_title: Suzano · Who gets fifteen training hours back?
   video_summary: Suzano credits Ana Maria with fifteen fewer hours of pulp cooking training. How savings change when trainees, instructors and mill support are included.
-  video_duration: PT54S
+  video_duration: PT131.5S
   video_captions: suzano-video-visual-text.vtt
   video_transcript: suzano-video-transcript.html
   video_chapters:
-  - name: A mill manual
+  - name: "Training at the pulp mill"
     start: 0
-    end: 18
-  - name: Learning the process
-    start: 18
-    end: 36
-  - name: A class of six
-    start: 36
-    end: 54
+    end: 10.333333
+  - name: "Who gets the hours back"
+    start: 10.333333
+    end: 21.366667
+  - name: "Matching versions"
+    start: 21.366667
+    end: 32.4
+  - name: "Answers with a current source"
+    start: 32.4
+    end: 43.433333
+  - name: "Questions the following week"
+    start: 43.433333
+    end: 54.466667
+  - name: "The instructor’s time balance"
+    start: 54.466667
+    end: 65.5
+  - name: "Support hours by shared question count"
+    start: 65.5
+    end: 76.533333
+  - name: "The practical assessment"
+    start: 76.533333
+    end: 87.566667
+  - name: "Cost of a second rollout"
+    start: 87.566667
+    end: 98.6
+  - name: "When setup costs are recovered"
+    start: 98.6
+    end: 109.633333
+  - name: "Suzano sales volume"
+    start: 109.633333
+    end: 120.466667
+  - name: "Actual investment and budget"
+    start: 120.466667
+    end: 131.5
 analisis-de-empresas/apac/tcs.md:
   video: tcs-video.mp4
   video_poster: tcs-video.jpg

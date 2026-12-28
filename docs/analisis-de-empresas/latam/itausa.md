@@ -16,19 +16,46 @@ video: itausa-video.mp4
 video_poster: itausa-video.jpg
 video_title: Itaúsa y la columna que conviene dejar fuera del chat
 video_summary: Itaúsa abrió la IA a toda su plantilla. Diez embajadores ayudan a distinguir qué datos pueden salir de una hoja de cálculo.
-video_duration: PT54S
+video_duration: PT131.833333S
 video_captions: itausa-video-visual-text.vtt
 video_transcript: itausa-video-transcript.html
 video_chapters:
-- name: Dos versiones de la misma tabla
+- name: "La columna que marca el límite"
   start: 0
-  end: 18
-- name: La herramienta y el permiso
-  start: 18
-  end: 36
-- name: Una palabra que cambia la cifra
-  start: 36
-  end: 54
+  end: 10.833333
+- name: "Qué cuenta el programa"
+  start: 10.833333
+  end: 21.866667
+- name: "Cuánto dura la revisión"
+  start: 21.866667
+  end: 32.9
+- name: "El gasto frente al valor recuperado"
+  start: 32.9
+  end: 43.933333
+- name: "Beneficio y dividendo"
+  start: 43.933333
+  end: 54.966667
+- name: "Resultados de las empresas participadas"
+  start: 54.966667
+  end: 66
+- name: "Dos medidas del resultado"
+  start: 66
+  end: 76.666667
+- name: "Dos versiones del 30 de septiembre"
+  start: 76.666667
+  end: 87.7
+- name: "Concentración de la cartera en el banco"
+  start: 87.7
+  end: 98.733333
+- name: "Qué cambia al redondear la participación"
+  start: 98.733333
+  end: 109.766667
+- name: "La aportación de capital a Aegea"
+  start: 109.766667
+  end: 120.8
+- name: "Cómo se valora la participación en Aegea"
+  start: 120.8
+  end: 131.833333
 ---
 
 # Itaúsa y la columna que conviene dejar fuera del chat

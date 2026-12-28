@@ -16,19 +16,46 @@ video: cemex-video.mp4
 video_poster: cemex-video.jpg
 video_title: Cemex · Qué pasó en los molinos de Balcones
 video_summary: Cemex atribuye unas 93.000 toneladas adicionales a la IA en Balcones. Cómo conciliar la productividad del piloto con la electricidad por tonelada y las ventas.
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: cemex-video-visual-text.vtt
 video_transcript: cemex-video-transcript.html
 video_chapters:
-- name: Los molinos de Texas
+- name: "El molino de New Braunfels"
   start: 0
-  end: 18
-- name: La electricidad por tonelada
-  start: 18
-  end: 36
-- name: El contador de la planta
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "La lectura del contador"
+  start: 11.033333
+  end: 22.066667
+- name: "El umbral de consumo"
+  start: 22.066667
+  end: 33.1
+- name: "Cien toneladas a la salida del molino"
+  start: 33.1
+  end: 44.133333
+- name: "Intervalos dentro de especificación"
+  start: 44.133333
+  end: 55.166667
+- name: "Del molino a la expedición"
+  start: 55.166667
+  end: 66
+- name: "Dónde acaba la tonelada"
+  start: 66
+  end: 77.033333
+- name: "Sustituir o vender más"
+  start: 77.033333
+  end: 88.066667
+- name: "Coste de financiar el inventario"
+  start: 88.066667
+  end: 99.1
+- name: "Lo conseguido y lo que faltaba"
+  start: 99.1
+  end: 110.133333
+- name: "Capacidad de producción de cemento"
+  start: 110.133333
+  end: 121.166667
+- name: "Inversión y compromisos pendientes"
+  start: 121.166667
+  end: 132.2
 ---
 
 # Cemex · Qué pasó en los molinos de Balcones

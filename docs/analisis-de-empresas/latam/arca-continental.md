@@ -16,19 +16,46 @@ video: arca-continental-video.mp4
 video_poster: arca-continental-video.jpg
 video_title: Arca Continental · ¿Qué ve la cámara en la nevera?
 video_summary: Arca Continental invirtió en Sensify. ¿Cuándo compensa cambiar la ruta comercial tras ver un hueco en la nevera de una tienda?
-video_duration: PT54S
+video_duration: PT131.8S
 video_captions: arca-continental-video-visual-text.vtt
 video_transcript: arca-continental-video-transcript.html
 video_chapters:
-- name: El hueco en la nevera
+- name: "La botella que falta"
   start: 0
-  end: 18
-- name: La inversión de Arca
-  start: 18
-  end: 36
-- name: La ruta del día
-  start: 36
-  end: 54
+  end: 10.833333
+- name: "La inversión en Sensify"
+  start: 10.833333
+  end: 21.866667
+- name: "Las ventas de la ruta"
+  start: 21.866667
+  end: 32.9
+- name: "El coste de cambiar de camino"
+  start: 32.9
+  end: 43.933333
+- name: "De la actividad al saldo"
+  start: 43.933333
+  end: 54.966667
+- name: "Tiendas con ventas comparables"
+  start: 54.966667
+  end: 66
+- name: "Un año en la cuenta de refrigeradores"
+  start: 66
+  end: 77.033333
+- name: "Pedidos digitales en el canal tradicional"
+  start: 77.033333
+  end: 88.033333
+- name: "Un cierre distinto al año completo"
+  start: 88.033333
+  end: 99.066667
+- name: "EBITDA por cien pesos de ventas"
+  start: 99.066667
+  end: 110.1
+- name: "Resultados del tercer trimestre"
+  start: 110.1
+  end: 121.133333
+- name: "Plan de inversión del grupo"
+  start: 121.133333
+  end: 131.8
 ---
 
 # Arca Continental · ¿Qué ve la cámara en la nevera?

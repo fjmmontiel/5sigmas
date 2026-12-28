@@ -16,19 +16,46 @@ video: grupo-cibest-video.mp4
 video_poster: grupo-cibest-video.jpg
 video_title: Grupo Cibest · La alerta que nadie vio
 video_summary: Grupo Cibest usa IA para investigar alertas de ciberseguridad. ¿Cómo medir los incidentes reales que podrían perderse al reducir la cola?
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: grupo-cibest-video-visual-text.vtt
 video_transcript: grupo-cibest-video-transcript.html
 video_chapters:
-- name: Una bandeja más corta
+- name: "Los avisos de la mañana"
   start: 0
-  end: 18
-- name: La experiencia del banco
-  start: 18
-  end: 36
-- name: Lo que no llega al analista
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Aciertos entre los casos revisados"
+  start: 11.033333
+  end: 22.066667
+- name: "El décimo incidente"
+  start: 22.066667
+  end: 33.1
+- name: "Probabilidad de localizar el descarte crítico"
+  start: 33.1
+  end: 44.133333
+- name: "Qué parte del coste se recupera"
+  start: 44.133333
+  end: 55.166667
+- name: "Margen después del control independiente"
+  start: 55.166667
+  end: 66.2
+- name: "El alcance de Grupo Cibest"
+  start: 66.2
+  end: 77.233333
+- name: "Los intereses del grupo"
+  start: 77.233333
+  end: 88.266667
+- name: "Margen sobre activos que generan intereses"
+  start: 88.266667
+  end: 99.3
+- name: "La adquisición de Avista"
+  start: 99.3
+  end: 110.333333
+- name: "Activos incluidos en la valoración"
+  start: 110.333333
+  end: 121.366667
+- name: "Intangibles netos sin fondo de comercio"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Grupo Cibest · La alerta que nadie vio

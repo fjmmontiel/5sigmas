@@ -16,19 +16,46 @@ video: backus-video.mp4
 video_poster: backus-video.jpg
 video_title: Backus · El segundo que decide si una traducción sirve
 video_summary: Pilsen Callao lanzó E-nterpreters para jugadores sordos en Perú. Qué revelan las palabras traducidas y cómo medir si el mensaje llega a tiempo para participar.
-video_duration: PT54S
+video_duration: PT131.866667S
 video_captions: backus-video-visual-text.vtt
 video_transcript: backus-video-transcript.html
 video_chapters:
-- name: Una conversación entre amigos
+- name: "De dos voces a una conversación visual"
   start: 0
-  end: 18
-- name: El tiempo de respuesta
-  start: 18
-  end: 36
-- name: Qué entendió el equipo
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "El plazo para intervenir"
+  start: 11.033333
+  end: 22.066667
+- name: "Dos voces en el mismo canal"
+  start: 22.066667
+  end: 33.1
+- name: "Mensajes con una seña validada"
+  start: 33.1
+  end: 44.133333
+- name: "Los mensajes que permiten actuar"
+  start: 44.133333
+  end: 55.166667
+- name: "Seis segundos para decidir"
+  start: 55.166667
+  end: 66.2
+- name: "Alcance de la campaña de 2022"
+  start: 66.2
+  end: 77.233333
+- name: "La primera semana del servicio"
+  start: 77.233333
+  end: 87.733333
+- name: "Sesiones según palabras por conversación"
+  start: 87.733333
+  end: 98.766667
+- name: "Coste por grupo que vuelve"
+  start: 98.766667
+  end: 109.8
+- name: "Las ventas de Backus"
+  start: 109.8
+  end: 120.833333
+- name: "La cuenta de publicidad de Backus"
+  start: 120.833333
+  end: 131.866667
 ---
 
 # Backus · El segundo que decide si una traducción sirve

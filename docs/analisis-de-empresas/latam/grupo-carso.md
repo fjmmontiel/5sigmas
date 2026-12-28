@@ -16,19 +16,46 @@ video: grupo-carso-video.mp4
 video_poster: grupo-carso-video.jpg
 video_title: Grupo Carso · ¿Cuántas personas usaron el asistente?
 video_summary: Carso lanzó Coach de Salud dentro de su programa de salud laboral. ¿Qué distingue a las personas evaluadas de quienes usaron la IA?
-video_duration: PT54S
+video_duration: PT132S
 video_captions: grupo-carso-video-visual-text.vtt
 video_transcript: grupo-carso-video-transcript.html
 video_chapters:
-- name: Un número y dos preguntas
+- name: "Cobertura del programa"
   start: 0
-  end: 18
-- name: Del programa al asistente
-  start: 18
-  end: 36
-- name: El dato que pediría
-  start: 36
-  end: 54
+  end: 11
+- name: "El lanzamiento de Coach de Salud"
+  start: 11
+  end: 21.666667
+- name: "De qué año son los participantes"
+  start: 21.666667
+  end: 32.7
+- name: "Un centro con cien participantes"
+  start: 32.7
+  end: 43.733333
+- name: "Las mismas personas en dos canales"
+  start: 43.733333
+  end: 54.766667
+- name: "Visitas de seguimiento completadas"
+  start: 54.766667
+  end: 65.8
+- name: "El punto de equilibrio"
+  start: 65.8
+  end: 76.833333
+- name: "Cuánto podría financiar el ahorro"
+  start: 76.833333
+  end: 87.866667
+- name: "Ventas netas"
+  start: 87.866667
+  end: 98.9
+- name: "Tres negocios del grupo"
+  start: 98.9
+  end: 109.933333
+- name: "Activo fijo y altas de software"
+  start: 109.933333
+  end: 120.966667
+- name: "Saldo de programas informáticos"
+  start: 120.966667
+  end: 132
 ---
 
 # Grupo Carso · ¿Cuántas personas usaron el asistente?

@@ -16,19 +16,46 @@ video: telefonica-brasil-video.mp4
 video_poster: telefonica-brasil-video.jpg
 video_title: Telefônica Brasil · ¿De qué mes es la factura?
 video_summary: Aura entrega facturas de Vivo por WhatsApp. Una prueba con dos meses del mismo importe permite comprobar qué recibe el cliente.
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: telefonica-brasil-video-visual-text.vtt
 video_transcript: telefonica-brasil-video-transcript.html
 video_chapters:
-- name: Dos facturas por el mismo importe
+- name: "El mismo importe dos veces"
   start: 0
-  end: 18
-- name: La respuesta de Aura
-  start: 18
-  end: 36
-- name: Una prueba sencilla
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Qué devuelve Aura"
+  start: 11.033333
+  end: 21.866667
+- name: "Tres meses con dos vías de entrega"
+  start: 21.866667
+  end: 32.9
+- name: "Una factura de mayo en tres momentos"
+  start: 32.9
+  end: 43.933333
+- name: "Recuperar la factura correcta"
+  start: 43.933333
+  end: 54.966667
+- name: "De entrega a resolución"
+  start: 54.966667
+  end: 66
+- name: "El punto de equilibrio"
+  start: 66
+  end: 77.033333
+- name: "Inversión que cubriría el ahorro"
+  start: 77.033333
+  end: 88.066667
+- name: "El negocio de Vivo"
+  start: 88.066667
+  end: 99.1
+- name: "Cuando se juntan fibra y móvil"
+  start: 99.1
+  end: 110.133333
+- name: "Inversión en tecnología y sistemas"
+  start: 110.133333
+  end: 121.166667
+- name: "Destino de la inversión de 2025"
+  start: 121.166667
+  end: 132.2
 ---
 
 # Telefônica Brasil · ¿De qué mes es la factura?

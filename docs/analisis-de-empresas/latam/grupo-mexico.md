@@ -16,19 +16,46 @@ video: grupo-mexico-video.mp4
 video_poster: grupo-mexico-video.jpg
 video_title: Grupo México · Las 21,6 horas que un vagón pasa en la terminal
 video_summary: Cómo aplica Grupo México la IA a la formación de trenes y qué explican las 21,6 horas que los vagones pasaron de media en las terminales en 2025.
-video_duration: PT54S
+video_duration: PT131.866667S
 video_captions: grupo-mexico-video-visual-text.vtt
 video_transcript: grupo-mexico-video-transcript.html
 video_chapters:
-- name: Del cobre al ferrocarril
+- name: "Un espacio para dos vagones"
   start: 0
-  end: 18
-- name: El patio ferroviario
-  start: 18
-  end: 36
-- name: El recorrido completo
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Seis vagones y un solo acceso"
+  start: 11.033333
+  end: 22.066667
+- name: "Qué vagón enviar ahora"
+  start: 22.066667
+  end: 33.1
+- name: "La espera del resto del patio"
+  start: 33.1
+  end: 44.133333
+- name: "De la actividad al saldo"
+  start: 44.133333
+  end: 55.166667
+- name: "Consumo con la misma carga y ruta"
+  start: 55.166667
+  end: 66.2
+- name: "Tres lecturas del recorrido"
+  start: 66.2
+  end: 77.233333
+- name: "Volumen anual de transporte"
+  start: 77.233333
+  end: 88.266667
+- name: "Del grupo a los productos de cobre"
+  start: 88.266667
+  end: 99.3
+- name: "Evolución de la facturación"
+  start: 99.3
+  end: 109.8
+- name: "Tres destinos de las ventas"
+  start: 109.8
+  end: 120.833333
+- name: "Programa de inversión ferroviaria"
+  start: 120.833333
+  end: 131.866667
 ---
 
 # Grupo México · Las 21,6 horas que un vagón pasa en la terminal

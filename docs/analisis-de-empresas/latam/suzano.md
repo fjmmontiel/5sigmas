@@ -16,19 +16,46 @@ video: suzano-video.mp4
 video_poster: suzano-video.jpg
 video_title: Suzano · Quién recupera quince horas de formación
 video_summary: Suzano atribuye a Ana Maria quince horas menos de formación en cocción de celulosa. Cómo cambia el ahorro al contar alumnos, instructores y apoyo en planta.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: suzano-video-visual-text.vtt
 video_transcript: suzano-video-transcript.html
 video_chapters:
-- name: Un manual en la fábrica
+- name: "Formación en la planta de celulosa"
   start: 0
-  end: 18
-- name: Aprender el proceso
-  start: 18
-  end: 36
-- name: Una clase de seis
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Quién recupera las horas"
+  start: 11.033333
+  end: 22.066667
+- name: "La versión que corresponde"
+  start: 22.066667
+  end: 33.1
+- name: "Respuestas con una fuente vigente"
+  start: 33.1
+  end: 44.133333
+- name: "Las preguntas de la semana siguiente"
+  start: 44.133333
+  end: 55.166667
+- name: "El saldo del instructor"
+  start: 55.166667
+  end: 66.2
+- name: "Horas de apoyo según las dudas compartidas"
+  start: 66.2
+  end: 77.233333
+- name: "La evaluación práctica"
+  start: 77.233333
+  end: 88.266667
+- name: "El coste de otra implantación"
+  start: 88.266667
+  end: 99.3
+- name: "Cuándo se recupera la puesta en marcha"
+  start: 99.3
+  end: 110.333333
+- name: "El volumen de ventas de Suzano"
+  start: 110.333333
+  end: 121.366667
+- name: "Inversión pagada y presupuesto"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Suzano · Quién recupera quince horas de formación

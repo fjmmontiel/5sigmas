@@ -16,19 +16,46 @@ video: ambev-video.mp4
 video_poster: ambev-video.jpg
 video_title: Ambev · Dos cervezas, una media y dos facturas de energía
 video_summary: El proveedor de Ambev comunica una caída del 4 % en consumo energético. Una comparación por litro muestra qué datos hacen falta para valorar el ahorro.
-video_duration: PT54S
+video_duration: PT131.833333S
 video_captions: ambev-video-visual-text.vtt
 video_transcript: ambev-video-transcript.html
 video_chapters:
-- name: Dos cervezas a la misma temperatura
+- name: "La misma media, otra variación"
   start: 0
-  end: 18
-- name: La IA de la cervecería
-  start: 18
-  end: 36
-- name: Los litros que salieron de la planta
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Del programa al equipo industrial"
+  start: 11.033333
+  end: 21.7
+- name: "Un cambio en la entrada"
+  start: 21.7
+  end: 32.733333
+- name: "Dos reducciones distintas"
+  start: 32.733333
+  end: 43.766667
+- name: "Con 96 unidades de energía"
+  start: 43.766667
+  end: 54.8
+- name: "Dos motores, una factura"
+  start: 54.8
+  end: 65.833333
+- name: "Ajustes resueltos en la planta"
+  start: 65.833333
+  end: 76.866667
+- name: "El punto de equilibrio"
+  start: 76.866667
+  end: 87.9
+- name: "Margen para recuperar la instalación"
+  start: 87.9
+  end: 98.933333
+- name: "Litros y ventas"
+  start: 98.933333
+  end: 109.766667
+- name: "Ventas del grupo y cerveza en Brasil"
+  start: 109.766667
+  end: 120.8
+- name: "Inversión material e intangible"
+  start: 120.8
+  end: 131.833333
 ---
 
 # Ambev · Dos cervezas, una media y dos facturas de energía

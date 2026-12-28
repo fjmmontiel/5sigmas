@@ -16,19 +16,46 @@ video: fresnillo-video.mp4
 video_poster: fresnillo-video.jpg
 video_title: Fresnillo · ¿Quién responde al aviso en la cabina?
 video_summary: Fresnillo usa IA para detectar microsueños en las minas de México. El tiempo entre la alerta y la respuesta permite evaluar su utilidad.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: fresnillo-video-visual-text.vtt
 video_transcript: fresnillo-video-transcript.html
 video_chapters:
-- name: Un aviso en la cabina
+- name: "Los dos momentos de la alerta"
   start: 0
-  end: 18
-- name: Dos momentos distintos
-  start: 18
-  end: 36
-- name: La respuesta
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "De la alerta al relevo"
+  start: 11.033333
+  end: 22.066667
+- name: "Contar incidentes u horas"
+  start: 22.066667
+  end: 33.1
+- name: "Intervenciones antes de la marcha"
+  start: 33.1
+  end: 44.133333
+- name: "El rastro de una alerta"
+  start: 44.133333
+  end: 55.166667
+- name: "Lo que la radio sabe antes que el servidor"
+  start: 55.166667
+  end: 66.2
+- name: "Margen después del coste fijo"
+  start: 66.2
+  end: 77.233333
+- name: "Del metal a la cuenta de resultados"
+  start: 77.233333
+  end: 88.266667
+- name: "Los metales que sostienen los ingresos"
+  start: 88.266667
+  end: 99.3
+- name: "Qué cambió en la plata"
+  start: 99.3
+  end: 110.333333
+- name: "Mineral e ingresos de Herradura"
+  start: 110.333333
+  end: 121.366667
+- name: "Inversión y compromisos al cierre"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Fresnillo · ¿Quién responde al aviso en la cabina?

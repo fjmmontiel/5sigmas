@@ -16,19 +16,46 @@ video: grupo-aeroportuario-del-pacifico-video.mp4
 video_poster: grupo-aeroportuario-del-pacifico-video.jpg
 video_title: Grupo Aeroportuario del Pacífico · La fila de Tijuana
 video_summary: GAP utiliza sensores 3D en Tijuana. Cómo medir si una previsión de espera permite abrir otro puesto a tiempo y qué funciones de IA están documentadas.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: grupo-aeroportuario-del-pacifico-video-visual-text.vtt
 video_transcript: grupo-aeroportuario-del-pacifico-video-transcript.html
 video_chapters:
-- name: La fila de Tijuana
+- name: "Treinta personas delante"
   start: 0
-  end: 18
-- name: Treinta personas delante
-  start: 18
-  end: 36
-- name: Abrir otro puesto
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Cuando la pantalla promete diez minutos"
+  start: 11.033333
+  end: 22.066667
+- name: "Cuándo vuelve a bajar la fila"
+  start: 22.066667
+  end: 33.1
+- name: "El tiempo de reacción"
+  start: 33.1
+  end: 44.133333
+- name: "La espera que se acumula"
+  start: 44.133333
+  end: 55.166667
+- name: "Refuerzo para la próxima media hora"
+  start: 55.166667
+  end: 66.2
+- name: "El puente en ambas direcciones"
+  start: 66.2
+  end: 77.233333
+- name: "El peso de dos aeropuertos"
+  start: 77.233333
+  end: 88.266667
+- name: "Dos medidas de crecimiento en Tijuana"
+  start: 88.266667
+  end: 99.3
+- name: "Mejoras de los activos de la concesión"
+  start: 99.3
+  end: 110.333333
+- name: "Inversión ejecutada en México"
+  start: 110.333333
+  end: 121.366667
+- name: "Ampliación prevista de las terminales"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Grupo Aeroportuario del Pacífico · La fila de Tijuana
