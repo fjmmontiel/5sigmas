@@ -1,6 +1,6 @@
 {
   "source": "snippets/ai-accelerator-supply-chain/atlas.html",
-  "source_blob_sha": "8d2f7391291f838ff4449b4321ac9b1080db4ceb",
+  "source_blob_sha": "6f31cbaf4fbe2ec4b3d4a13c67cda4b98b7f8523",
   "replacements": {
     "data-ac-atlas=\"{{ atlas_lang }}\"": "data-ac-atlas=\"en\""
   }
