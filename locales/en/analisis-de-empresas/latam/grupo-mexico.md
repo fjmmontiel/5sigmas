@@ -16,6 +16,8 @@ video_takeaways:
 
 # Grupo México · The 21.6 hours a freight car spends at the terminal
 
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-mexico/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Two freight cars are ready to leave a rail yard. One has been waiting eleven hours and the other has just arrived. The next train has space for only one. If the first stays behind, it can leave two hours later. If the second stays, it will miss a connection and have to wait until tomorrow. Which would you give priority?
@@ -41,6 +43,8 @@ One decision in a rail yard can look small alongside those amounts. Yet it recur
 ### The yard budget and the track budget
 
 In [its second-quarter 2025 presentation](https://gmexico.com/GMDocs/ReportesFinancieros/Presentaciones/2Q25_GM_Presentation_Results.pdf#page=20), Grupo México showed a US&#36;580.3 million investment programme for GMXT. Track and equipment accounted for US&#36;414.5 million. Another US&#36;82.3 million covered yards and terminals and US&#36;83.5 million went to special projects. The list includes sixty locomotives, siding extensions and yard reconfiguration. Several of those purchases can shorten a wait even if planning practices remain unchanged.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-mexico/capital-publicado.html", anim_shell="on") }}
 
 [The third-quarter statement for that year](https://www.gmexico.com/GMDocs/Home/Eng/3th_Quarter_2025_Report.pdf#page=12) distinguishes the programme from actual expenditure. Transportation recorded US&#36;78.1 million of investment between July and September and US&#36;402.3 million in the first nine months. In the corresponding quarter of 2024 it invested US&#36;103.8 million and year to date US&#36;305.8 million. Investment fell in the quarter while rising over nine months. When linking spending to yard dwell the date that matters is the first day the new track could receive a car.
 

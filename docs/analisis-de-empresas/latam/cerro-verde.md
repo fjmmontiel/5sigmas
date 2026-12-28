@@ -33,6 +33,8 @@ video_chapters:
 
 # Cerro Verde · Más mineral y cien kilos menos de cobre
 
+{{ include_html("snippets/analisis-de-empresas/latam/cerro-verde/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una concentradora procesa mil toneladas de mineral en una hora. El cobre representa el 0,5 % del peso, así que entran cinco toneladas de metal. Si la planta recupera el 90 %, en el concentrado acaban 4.500 kilos de cobre.
@@ -63,6 +65,8 @@ Hay tres maneras de encontrar una cifra de inversión junto al nombre de Cerro V
 También en mayo la minera contrató una línea de crédito renovable de 350 millones de dólares a cinco años. En el mismo informe, Freeport indica que al 30 de septiembre Cerro Verde seguía sin disponer de fondos de esa línea. Tener crédito disponible puede reducir la necesidad de guardar efectivo para responder a una reparación urgente. Contabilizar el límite entero como dinero que ha entrado en la fábrica adelantaría tanto la disposición como la compra.
 
 La tercera vía es seguir los pagos de la propia minera. [En 2025 Cerro Verde desembolsó 388,4 millones de dólares en propiedades, planta y equipo](https://www.cerroverde.pe/pdf/Estados-Financieros-2025.pdf#page=13), frente a 345,8 millones en 2024. Capitalizó además costes de desbroce por 381,6 millones, el trabajo de retirar material para acceder al mineral. Ambas partidas absorben recursos. Una cámara, un analizador y la mejora de una bomba competirían con proyectos muy distintos dentro de esas cuentas.
+
+{{ include_html("snippets/analisis-de-empresas/latam/cerro-verde/capital-publicado.html", anim_shell="on") }}
 
 Para estimar lo invertido en el modelo de recuperación abriría el registro de activos por cada concentradora y buscaría las ampliaciones de instrumentación que exigió el proyecto. Añadiría el tiempo de metalurgistas, analistas y operadores que revisaron las pruebas y el coste de mantener el programa una vez terminadas. Si un sensor ya se utilizaba para la marcha habitual, solo cargaría la adaptación correspondiente. Los estados financieros citados dejan abierta esa cifra específica de IA.
 

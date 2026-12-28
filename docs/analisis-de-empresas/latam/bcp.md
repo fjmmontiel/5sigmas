@@ -33,6 +33,8 @@ video_chapters:
 
 # BCP · Cómo encontrar una compra sin conocer el menú del banco
 
+{{ include_html("snippets/analisis-de-empresas/latam/bcp/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Alguien que organiza un viaje con amigos quiere recuperar lo que pagó por el hotel tres meses atrás. Recuerda el importe aproximado y el mes. La primera pregunta que le viene a la cabeza es «¿cuánto me cobraron?». En la web del Banco de Crédito del Perú, la guía que podría ayudarle lleva por título [cómo ver movimientos bancarios antiguos](https://www.viabcp.com/ayuda-bcp/banca-movil/como-ver-movimientos-bancarios-antiguos-app-banca-movil-bcp).
@@ -54,6 +56,8 @@ Las comisiones netas por servicios bancarios sumaron 3.483 millones de soles en 
 ### El dinero que pasó de proyectos a programas en uso
 
 La [nota sobre intangibles de las cuentas individuales del BCP](https://www.smv.gob.pe/ConsultasP8/temp/Informe%20Auditado%20Anual%20BCP%20Individual.pdf#page=49) permite seguir una inversión tecnológica hasta un punto bastante preciso. En 2025 el banco registró adiciones por 648,1 millones de soles en intangibles de vida limitada, frente a 524,1 millones en 2024. De la primera cifra, 626,6 millones entraron en la columna de trabajos en curso y 21,5 en programas y otros desarrollos.
+
+{{ include_html("snippets/analisis-de-empresas/latam/bcp/capital-publicado.html", anim_shell="on") }}
 
 La misma tabla muestra una transferencia de 515,1 millones desde los proyectos en curso a la otra columna. Es una reclasificación. Al sumarla a las altas del año se contaría dos veces parte del trabajo acumulado. Al cierre aún quedaban 482,5 millones en curso y el valor neto del conjunto de estos intangibles alcanzaba 1.848,9 millones de soles.
 

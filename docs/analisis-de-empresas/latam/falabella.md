@@ -33,6 +33,8 @@ video_chapters:
 
 # Falabella · ¿Quién desapareció de la fila?
 
+{{ include_html("snippets/analisis-de-empresas/latam/falabella/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 A las seis de la tarde hay ocho personas esperando en una caja. Una cámara detecta que la fila llega al pasillo. El encargado recibe el aviso y cinco minutos después abre una segunda caja. Para entonces dos clientes han dejado la compra y se han marchado.
@@ -54,6 +56,8 @@ La compañía comunicó un beneficio de 1.485 millones de dólares. Al excluir e
 ### Por qué hay dos cifras para tecnología
 
 Una cifra que se presta a confusión aparece en [el anuncio de inversiones de enero de 2026](https://investors.grupofalabella.com/blog/2026/01/19/grupo-falabella-invertira-us-900-millones-en-la-region-con-foco-en-fortalecer-la-experiencia-en-tiendas-y-malls-e-impulsar-capacidades-tecnologicas/). Falabella programó 900 millones de dólares para el año, frente a los 650 millones del plan anunciado en 2025. En una tienda que estudia instalar un sistema para seguir las filas, parte del coste puede estar en el presupuesto de reforma de la planta, otra en tecnología y otra en las horas del equipo que recibe los avisos.
+
+{{ include_html("snippets/analisis-de-empresas/latam/falabella/capital-publicado.html", anim_shell="on") }}
 
 [La página 34 de la memoria anual de 2025](https://investors.grupofalabella.com/app/uploads/2026/02/MemoriaAnualFalabella2025_Web.pdf#page=34) permite reconstruir la primera cifra. La expansión y transformación de espacios suma 500 millones, las aperturas 113 y la logística 22. En tecnología hay 93 millones de dólares de inversión de capital y 172 millones de gasto operativo. Si se cuentan las dos modalidades, el presupuesto tecnológico asciende a 265 millones. De cada cien dólares previstos para tecnología, unos 65 corresponden a operación.
 

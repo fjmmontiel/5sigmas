@@ -33,6 +33,8 @@ video_chapters:
 
 # AXIA Energia · Cuatro mil obligaciones y una fecha que cambia
 
+{{ include_html("snippets/analisis-de-empresas/latam/axia-energia/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una cuadrilla tiene previsto inspeccionar una subestación el día 12. Un anexo posterior adelanta el plazo al día 8. El contrato de mantenimiento sigue diciendo 12. Los dos documentos existen, las dos fechas son legibles y basta con escoger la equivocada para llegar cuatro días tarde.
@@ -65,6 +67,8 @@ Una subestación en servicio tiene un historial y una lista de compromisos que a
 En [el cierre de 2025](https://axia.com.br/w/informe-resultados-4t25), la empresa comunicó inversiones por 9.600 millones de reales, un 18 % más que un año antes. En [el balance de septiembre de 2026](https://axia.com.br/en/w/axia-energia-amplia-investimentos-em-28-em-2026-e-alcan%C3%A7a-lucro-l%C3%ADquido-ajustado-societ%C3%A1rio-de-r-7-1-bilh%C3%B5es-em-nove-meses) ya había invertido otros 7.300 millones durante los nueve primeros meses, un 28 % más que en el mismo periodo del año anterior. Dentro de ese acumulado, el tercer trimestre aportó 2.900 millones. Los 1.300 millones dedicados a refuerzos y mejoras en transmisión durante el trimestre son una parte del trabajo que requerirá seguimiento.
 
 La misma comunicación identifica 269 grandes proyectos de transmisión en curso, con una inversión estimada de 6.700 millones de reales entre 2026 y 2030. AXIA espera que aporten alrededor de 2.000 millones de reales a su ingreso anual permitido. Son previsiones sobre el desarrollo de la red. Una aplicación que ayuda a mantener al día los documentos de un proyecto participa en una tarea necesaria, pero sería difícil asignarle el ingreso completo que generará la instalación.
+
+{{ include_html("snippets/analisis-de-empresas/latam/axia-energia/capital-publicado.html", anim_shell="on") }}
 
 Para valorar el efecto de Sigma pediría el primer hito que se retrasó en cada obra y el último que impedía ponerla en servicio. Si faltaba entregar una prueba ambiental y la llegada de un transformador todavía requería dos meses, adelantar una semana la entrega del informe puede ahorrar trabajo sin adelantar el ingreso. En otro proyecto terminado a falta de una sola comprobación documental, esa misma semana tendría un valor distinto.
 

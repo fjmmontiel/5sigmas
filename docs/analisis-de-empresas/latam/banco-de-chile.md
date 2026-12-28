@@ -33,6 +33,8 @@ video_chapters:
 
 # Banco de Chile · La prueba de la segunda sucursal
 
+{{ include_html("snippets/analisis-de-empresas/latam/banco-de-chile/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una empleada crea una aplicación que ordena las solicitudes pendientes al abrir la sucursal. Cada mañana ahorra diez minutos a sus compañeros. En la oficina de al lado les interesa, pero clasifican las solicitudes de otra forma y necesitan cambiar los permisos.
@@ -54,6 +56,8 @@ En marzo de 2026 la dirección anunció un plan de inversión cercano a 100 mill
 ### El gasto que seguirá ahí cuando acabe el concurso
 
 La [nota de intangibles de Banco de Chile](https://www.sec.gov/Archives/edgar/data/1161125/000121390026024652/ea028019201ex99-1.pdf#page=394) permite seguir dos años de inversión ya contabilizada. Las adquisiciones pasaron de 57.617 millones de pesos en 2024 a 58.597 millones en 2025. En ese mismo intervalo la amortización anual avanzó de 36.265 a 41.453 millones. El segundo flujo creció bastante más deprisa. Una parte del presupuesto futuro ya está comprometida por decisiones de ejercicios anteriores.
+
+{{ include_html("snippets/analisis-de-empresas/latam/banco-de-chile/capital-publicado.html", anim_shell="on") }}
 
 El saldo neto aumentó en 16.022 millones hasta 174.578 millones. Para reconstruir ese cambio hay que incorporar bajas, traspasos y deterioros. Si un proveedor sustituye una licencia por un servicio mensual, parte del coste de operar puede aparecer en otro lugar de la cuenta de resultados. La evolución de los intangibles por sí sola contaría una historia incompleta de esa migración.
 

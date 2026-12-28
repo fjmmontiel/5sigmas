@@ -16,6 +16,8 @@ video_takeaways:
 
 # Vale · Three hours for the motor on mill 03
 
+{{ include_html("snippets/analisis-de-empresas/latam/vale/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 The mill was hitting its production target. The electricity meter, though, was running 1.3 kilowatt-hours per tonne above budget. Is that enough reason to open the motor at the next maintenance stop?
@@ -50,6 +52,8 @@ In the same filing Vale attributed US&#36;1.169 billion of net operating revenue
 ### The next investment competes with copper
 
 In [the 2026 Vale Day presentation](https://vale.com/documents/d/guest/valeday26-presentation-eng#page=79), the company put planned total 2027 capital expenditure between US&#36;5.3 billion and US&#36;5.7 billion. Its growth budget shows a change of direction. Vale assigns iron ore 80% in the 2022 to 2026 period and 39% in the planned 2027 to 2030 period. Copper goes from 8% to 48%. The shares concern growth and exclude sustaining the installed base.
+
+{{ include_html("snippets/analisis-de-empresas/latam/vale/capital-publicado.html", anim_shell="on") }}
 
 That distinction matters when the mill manager defends a proposal. To replace a motor approaching end of life, the manager will compare alternative replacements with the cost of extending the current motor’s life. To sell more pellets through released capacity, the team will need to establish buyers and room elsewhere in the plant. The same vibration alert may justify a replacement budget well before a case exists for expansion.
 

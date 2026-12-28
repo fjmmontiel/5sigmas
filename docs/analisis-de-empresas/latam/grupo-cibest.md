@@ -33,6 +33,8 @@ video_chapters:
 
 # Grupo Cibest · La alerta que nadie vio
 
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-cibest/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Un lunes por la mañana el equipo de seguridad encuentra veinte avisos en la bandeja. La semana pasada había cien. Antes de celebrar las horas que se ha ahorrado, le pediría al responsable que me enseñara los otros ochenta.
@@ -74,6 +76,8 @@ Las [notas 8 y 8.1 de los estados financieros de septiembre de 2026](https://www
 La valoración reconoció 40.031 millones en software, 56.971 millones en marca y 34.986 millones en cartera de pedidos. Esas tres partidas suman 131.988 millones. Son valores asignados a activos adquiridos dentro de la operación. Añadirlos al precio de compra inflaría el desembolso y presentar el software como presupuesto de IA atribuiría a esa tecnología una finalidad que la nota no especifica.
 
 Entre diciembre de 2025 y septiembre de 2026 los intangibles netos del grupo, excluido el fondo de comercio, pasaron de 589.855 a 769.631 millones. El aumento de 179.776 millones incluye cambios de perímetro. Incluso después de restar las tres partidas de Avista quedarían movimientos de distinta naturaleza. Para aislar la inversión en el asistente harían falta las facturas, horas de desarrollo y licencias asignadas al servicio.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-cibest/capital-publicado.html", anim_shell="on") }}
 
 Para la dirección, la compra plantea una decisión concreta. ¿Es más barato extender a la nueva entidad el servicio de investigación existente o mantener dos equipos especializados? Pediría un presupuesto para operar en paralelo durante una transición y un calendario que indique cuándo se podría retirar cada contrato duplicado sin perder capacidad de revisión local.
 

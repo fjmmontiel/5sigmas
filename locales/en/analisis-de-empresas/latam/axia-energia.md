@@ -16,6 +16,8 @@ video_takeaways:
 
 # AXIA Energia · Four thousand obligations and one date change
 
+{{ include_html("snippets/analisis-de-empresas/latam/axia-energia/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A crew plans to inspect a substation on the 12th. A later appendix brings the deadline forward to the 8th. The maintenance contract still says the 12th. Both documents exist and both dates are legible. Picking the wrong one is enough to arrive four days late.
@@ -48,6 +50,8 @@ An operating substation has a history and a list of commitments already familiar
 At [the close of 2025](https://axia.com.br/w/informe-resultados-4t25), the company reported investment of R&#36;9.6 billion, up 18% from a year earlier. By [the September 2026 report](https://axia.com.br/en/w/axia-energia-amplia-investimentos-em-28-em-2026-e-alcan%C3%A7a-lucro-l%C3%ADquido-ajustado-societ%C3%A1rio-de-r-7-1-bilh%C3%B5es-em-nove-meses) it had invested a further R&#36;7.3 billion during the first nine months, up 28% on the same period of the previous year. Within that cumulative figure the third quarter accounted for R&#36;2.9 billion. The R&#36;1.3 billion devoted to transmission upgrades and improvements during the quarter represents part of the work that will need monitoring.
 
 The same release identifies 269 large transmission projects under way, with estimated investment of R&#36;6.7 billion between 2026 and 2030. AXIA expects them to add about R&#36;2 billion to its permitted annual revenue. These are projections for network development. An application keeping project documents up to date contributes to a necessary task, but it would be difficult to credit it with the entire revenue the installation will generate.
+
+{{ include_html("snippets/analisis-de-empresas/latam/axia-energia/capital-publicado.html", anim_shell="on") }}
 
 To value Sigma’s effect I would request the first milestone delayed on each project and the last one holding up entry into service. If environmental evidence was outstanding while a transformer was still two months away, bringing the report forward a week could save work without advancing revenue. On another project complete except for one document check, the same week would carry a different value.
 

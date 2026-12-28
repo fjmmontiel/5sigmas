@@ -16,6 +16,8 @@ video_takeaways:
 
 # Nubank · Who keeps your statement when you disconnect AI?
 
+{{ include_html("snippets/analisis-de-empresas/latam/nubank/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 On Monday you ask an AI assistant how much you spent on taxis. On Tuesday you withdraw access to your account. On Wednesday you ask it to recall the figure and it gets the answer right. Does that mean it went back into your bank account?
@@ -43,6 +45,8 @@ To count third-party connections I would start with Brazilian customers offered 
 There is an identifiable investment history. In its [annual report](https://www.sec.gov/Archives/edgar/data/1691493/000129281426002166/nuform20f_2025.htm), Nu dates the acquisition of Hyperplane, a specialist in models for personalised financial services, to 31 July 2024. In November 2025 it announced [hiring the dex Labs team](https://international.nubank.com.br/es/compania/nubank-contrata-talentos-de-dex-labs-y-refuerza-su-estrategia-de-datos-e-ia/), experienced in infrastructure and data processing. These decisions document how the bank built capabilities while leaving the cost attributable to this connection open.
 
 Internally developed intangibles recorded USD 285.7 million of additions in 2025. The same year included USD 55.7 million of disposals, 62.5 million of amortisation and a positive exchange effect of 64.6 million. The carrying amount moved from about USD 259.8 million to USD 492 million. Treating the increase in that balance as AI spending would include even the currency movement.
+
+{{ include_html("snippets/analisis-de-empresas/latam/nubank/capital-publicado.html", anim_shell="on") }}
 
 Nu reported USD 651.8 million in support and operations expenses in 2025 against USD 604.6 million a year earlier. The breakdown includes card issuance, credit analysis, collections and infrastructure. To cost a permissions enquiry I would separate the time of the team handling it from expenses the bank would still incur if it withdrew the connection tomorrow.
 

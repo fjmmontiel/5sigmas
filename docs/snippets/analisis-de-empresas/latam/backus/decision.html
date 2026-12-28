@@ -1,43 +1,51 @@
-<div class="backus-decision" data-demo="backus-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<figure id="p8-225-11-es" class="p8-plot" data-anim-fullscreen="on" data-anim-contrast="force" data-nosnippet>
 <style>
-@scope (.backus-decision) {
-
- :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
- h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
- p {margin:.7rem 0;line-height:1.45}
- fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
- legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
- label {cursor:pointer;position:relative;display:flex;max-width:100%}
- label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
- input {position:absolute;width:1px;height:1px;opacity:0}
- input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
- input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
- .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
- .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
-.pair {display:grid;grid-template-columns:52px 1fr auto;align-items:center;font-size:.81rem;gap:7px;margin:1rem 0}
-.pair div {height:29px;background:var(--bg)}
-.pair i {display:block;width:var(--v);background:var(--a);height:100%}
-.pair div:last-of-type i {background:var(--b)}
- fieldset:has(input[value="0"]:checked) .case0 {display:block}
- fieldset:has(input[value="1"]:checked) .case1 {display:block}
- fieldset:has(input[value="2"]:checked) .case2 {display:block}
-}
-[data-md-color-scheme="slate"] .backus-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+#p8-225-11-es{background:#f3f7f6;color:#102c44!important;display:block;margin:0 auto;width:100%;padding:clamp(12px,3vw,30px);box-sizing:border-box;text-align:left;font:normal 16px/1.42 Arial,sans-serif;--anim-content-fg:#102c44;--anim-content-link:#2745a2}
+#p8-225-11-es h3{margin:0 0 12px;color:#102c44!important;font:700 clamp(21px,3.8vw,33px)/1.12 Arial,sans-serif;letter-spacing:-.035em}
+#p8-225-11-es svg{max-width:100%;background:#f3f7f6;overflow:visible}
+#p8-225-11-es .p8-tools{display:flex;align-items:center;gap:12px;margin:12px 0}
+#p8-225-11-es button{font:600 14px/1.3 Arial,sans-serif;color:white!important;background:#203d7b;min-width:94px;padding:10px 12px;border-radius:20px;cursor:pointer}
+#p8-225-11-es input{flex:1;min-width:0;width:100%;accent-color:#007c70;cursor:ew-resize}
+#p8-225-11-es figcaption{font:normal clamp(15px,2.2vw,19px)/1.4 Arial,sans-serif;color:#102c44!important;text-align:left;max-width:none;padding:0;margin:0}
+#p8-225-11-es small{display:block;font:normal 13px/1.4 Arial,sans-serif;color:#40576a!important;margin-top:10px}
+#p8-225-11-es details{border:0;border-top:1px solid #b4c5cd;background:none;color:#20384b!important;box-shadow:none;padding:0;margin:15px 0 0;font:normal 14px/1.55 Arial,sans-serif}
+#p8-225-11-es summary{padding:10px 0;margin:0;background:transparent;color:#20384b!important;font-weight:600;cursor:pointer}
+#p8-225-11-es summary:before,#p8-225-11-es summary:after{display:none}
+#p8-225-11-es :focus-visible{outline:3px solid #b55113;outline-offset:3px}
+#p8-225-11-es details p{font:normal 14px/1.5 Arial,sans-serif;margin:8px 0 12px;color:#102c44!important}
+#p8-225-11-es details a{color:#20449f!important;overflow-wrap:anywhere}
+#p8-225-11-es details[open] summary{font-weight:bold}
+#p8-225-11-es .p8-tools[hidden]{display:none}
+#p8-225-11-es button{border:0}
 </style>
 <h3>La cuenta de publicidad de Backus</h3>
-<p>Elige qué incluir en relaciones públicas y publicidad. Importes en millones de soles.</p>
-<fieldset><legend>Perímetro y columnas</legend>
-<label><input type="radio" name="backus-decision" value="0" checked><span>Sociedad · ventas</span></label>
-<label><input type="radio" name="backus-decision" value="1"><span>Grupo · ventas</span></label>
-<label><input type="radio" name="backus-decision" value="2"><span>Grupo · total</span></label>
-<div class="case case0"><p>Solo venta y distribución.</p>
-<div class="pair"><span>2024</span><div><i style="--v:74.006%"></i></div><b>199,816</b><span>2025</span><div><i style="--v:65.520%"></i></div><b>176,905</b></div>
-<strong>Variación · −22,911</strong></div>
-<div class="case case1"><p>Solo venta y distribución.</p>
-<div class="pair"><span>2024</span><div><i style="--v:91.801%"></i></div><b>247,863</b><span>2025</span><div><i style="--v:92.856%"></i></div><b>250,712</b></div>
-<strong>Variación · +2,849</strong></div>
-<div class="case case2"><p>Incluye coste de ventas, venta y distribución y administración.</p>
-<div class="pair"><span>2024</span><div><i style="--v:97.369%"></i></div><b>262,897</b><span>2025</span><div><i style="--v:97.494%"></i></div><b>263,234</b></div>
-<strong>Variación · +0,337</strong></div>
-</fieldset>
-<p class="source">Estados financieros de 2025, páginas 61 y 63 de los PDF. Servicios de terceros. La escala llega a 270 millones.</p></div>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="La cuenta de publicidad de Backus" viewBox="0 0 680 338" style="font-family:Arial,sans-serif;display:block;width:100%;height:auto"><title>La cuenta de publicidad de Backus</title><text x="30" y="33" font-size="23" fill="#304CB5" text-anchor="start" font-weight="650">2024</text><text x="648" y="33" font-size="23" fill="#007C70" text-anchor="end" font-weight="650">2025</text><text x="340" y="33" font-size="20" fill="#546C7B" text-anchor="middle" font-weight="650">M PEN</text><text x="340" y="76" font-size="23" fill="#102C44" text-anchor="middle" font-weight="650">Sociedad · ventas</text><text x="22" y="76" font-size="24" fill="#304CB5" text-anchor="start" font-weight="650">199,816</text><text x="658" y="76" font-size="24" fill="#007C70" text-anchor="end" font-weight="650">176,905</text><g transform="translate(333 93) scale(-1 1)"><g data-m="bar,0.25,2.6,0" opacity="1"><rect x="0" y="0" width="231.5197884771724" height="21" rx="4" fill="#304CB5" stroke="none" stroke-width="1"/></g></g><g transform="translate(347 93) scale(1)" ><g data-m="bar,0.25,2.6,0" opacity="1"><rect x="0" y="0" width="204.9736166300706" height="21" rx="4" fill="#007C70" stroke="none" stroke-width="1"/></g></g><text x="340" y="167" font-size="23" fill="#102C44" text-anchor="middle" font-weight="650">Grupo · ventas</text><text x="22" y="167" font-size="24" fill="#304CB5" text-anchor="start" font-weight="650">247,863</text><text x="658" y="167" font-size="24" fill="#007C70" text-anchor="end" font-weight="650">250,712</text><g transform="translate(333 184) scale(-1 1)"><g data-m="bar,0.77,3.12,0" opacity="1"><rect x="0" y="0" width="287.19016160526377" height="21" rx="4" fill="#304CB5" stroke="none" stroke-width="1"/></g></g><g transform="translate(347 184) scale(1)" ><g data-m="bar,0.77,3.12,0" opacity="1"><rect x="0" y="0" width="290.4911979455542" height="21" rx="4" fill="#007C70" stroke="none" stroke-width="1"/></g></g><text x="340" y="258" font-size="23" fill="#102C44" text-anchor="middle" font-weight="650">Grupo · total</text><text x="22" y="258" font-size="24" fill="#304CB5" text-anchor="start" font-weight="650">262,897</text><text x="658" y="258" font-size="24" fill="#007C70" text-anchor="end" font-weight="650">263,234</text><g transform="translate(333 275) scale(-1 1)"><g data-m="bar,1.29,3.64,0" opacity="1"><rect x="0" y="0" width="304.609529923946" height="21" rx="4" fill="#304CB5" stroke="none" stroke-width="1"/></g></g><g transform="translate(347 275) scale(1)" ><g data-m="bar,1.29,3.64,0" opacity="1"><rect x="0" y="0" width="305.0" height="21" rx="4" fill="#007C70" stroke="none" stroke-width="1"/></g></g></svg>
+<div class="p8-tools" hidden><button type="button">Reproducir</button><input type="range" min="0" max="6000" value="6000" step="50" aria-label="Tiempo de la animación"></div>
+<figcaption>Al sumar los tres apartados de relaciones públicas y publicidad del grupo, el incremento anual es de 337.000 soles. La columna comercial aislada crece más.<small>Backus · 2025</small></figcaption>
+<details><summary>Datos y supuestos</summary>La cuenta de publicidad de Backus Elige qué incluir en relaciones públicas y publicidad. Importes en millones de soles. Perímetro y columnas Sociedad · ventas Grupo · ventas Grupo · total Solo venta y distribución. 2024 199,816 2025 176,905 Variación · −22,911 Solo venta y distribución. 2024 247,863 2025 250,712 Variación · +2,849 Incluye coste de ventas, venta y distribución y administración. 2024 262,897 2025 263,234 Variación · +0,337 Estados financieros de 2025, páginas 61 y 63 de los PDF. Servicios de terceros. La escala llega a 270 millones. </details>
+<script>
+(()=>{
+function animateDrawing(root,offset=0){
+ return [...root.querySelectorAll('[data-m]')].map(e=>{
+ let [kind,a,b,n]=e.dataset.m.split(',');a=+a;b=+b;
+ let frames={in:{opacity:[0,1]},out:{opacity:[1,0]},x:{transform:['translateX('+n+'px)','translateX(0px)']},y:{transform:['translateY('+n+'px)','translateY(0px)']},bar:{transform:['scaleX(0)','scaleX(1)']},rise:{transform:['scaleY(0)','scaleY(1)']},trace:{strokeDashoffset:[1.001,0]},pop:{transform:['scale(.02)','scale(1)'],opacity:[0,1]},spin:{transform:['rotate('+n+'deg)','rotate(0deg)']}}[kind];
+ if(kind==='trace')e=e.firstElementChild;
+ if(kind==='pop'||kind==='spin'){e.style.transformBox='fill-box';e.style.transformOrigin='center'}
+ let a1=e.animate(frames,{duration:1000*(b-a),delay:offset+1000*a,easing:kind==='x'||kind==='trace'?'linear':'cubic-bezier(.36,.03,.3,1)',fill:'both'});a1.pause();a1.currentTime=0;return a1
+ })
+}
+
+const root=document.currentScript.closest('figure'),tools=root.querySelector('.p8-tools'),button=tools.querySelector('button'),seek=tools.querySelector('input');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,anim=animateDrawing(root);
+let frame=0,t=0,last=0,used=false;
+function draw(ms){t=Math.min(ms,6000);anim.forEach(a=>a.currentTime=t);seek.value=t;seek.setAttribute('aria-valuetext',(t/1000).toFixed(1)+' s')}
+function stop(){cancelAnimationFrame(frame);frame=0;button.textContent=t>=6000?'Repetir':'Reproducir'}
+function tick(now){draw(now-last);if(t>=6000)stop();else frame=requestAnimationFrame(tick)}
+function play(){if(t>=6000)draw(0);last=performance.now()-t;frame=requestAnimationFrame(tick);button.textContent='Pausa'}
+button.onclick=()=>{used=true;frame?stop():play()};
+seek.oninput=()=>{used=true;draw(+seek.value);stop()};
+tools.hidden=false;draw(6000);stop();
+new IntersectionObserver(([e])=>{if(e.isIntersecting&&!used&&!reduced){used=true;play()}else if(!e.isIntersecting&&frame){draw(6000);stop()}},{threshold:.25}).observe(root.querySelector('svg'));
+})()
+</script>
+</figure>

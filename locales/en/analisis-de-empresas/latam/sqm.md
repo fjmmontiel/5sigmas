@@ -16,6 +16,8 @@ video_takeaways:
 
 # SQM · The truck queue that vanishes from the weighbridge
 
+{{ include_html("snippets/analisis-de-empresas/latam/sqm/laboratorio.html", anim_shell="on") }}
+
 Four trucks leave the unloading bay at 8.10, 8.20, 8.30 and 8.40. Departures alone cannot tell us whether the drivers lost an hour between them or went straight in to unload. For that we also need the arrival times.
 
 {{ include_html("snippets/analisis-de-empresas/latam/sqm/turno.html", anim_shell="on") }}
@@ -152,6 +154,8 @@ None of those movements identifies the effect of a voice enquiry. I would look f
 In [its 2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/909037/000090903726000023/sqm-20251231.htm), SQM recorded capital expenditure of US&#36;876.7 million that year and US&#36;971.8 million in the previous one. The difference is US&#36;95.1 million. The company describes capacity expansion across its businesses. To find the cost of ArmonIA I would request integration invoices, usage charges and logistics team time. Some of these costs may be current expenses even when management regards the project as an investment.
 
 In [its September 2026 results](https://www.sec.gov/Archives/edgar/data/909037/000090903726000042/a6-ksqmx3q2026earningsrele.htm), the company estimated about US&#36;3 billion for 2026 through 2028. Roughly 60% was for Novandino and 20% each for the other two divisions. The total already includes about US&#36;300 million a year of sustaining investment. Adding those roughly US&#36;900 million again over the three years would inflate the budget by almost a third.
+
+{{ include_html("snippets/analisis-de-empresas/latam/sqm/capital-publicado.html", anim_shell="on") }}
 
 In the same update SQM reported nine-month revenue of US&#36;6,340.5 million against US&#36;3,252.4 million in the comparable period. A strong sales year can call for more trucks and longer waits even as forecasts improve. In comparing routes I would hold requests for entry per hour constant and separate days when a bay was closed.
 

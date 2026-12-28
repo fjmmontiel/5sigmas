@@ -16,6 +16,8 @@ video_takeaways:
 
 # Itaúsa and the column that stays out of the chat
 
+{{ include_html("snippets/analisis-de-empresas/latam/itausa/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Picture two identical spreadsheets. Both contain a company’s public figures. In the second, someone has added a column with the highest price they would pay for the business. Those few cells mean that asking a public AI assistant to summarise the table would reveal an investment strategy.
@@ -79,6 +81,8 @@ If an analyst stops using the assistant because it takes too long to separate pr
 ### An investment that changes the valuation basis
 
 In [first-quarter 2026 results](https://www.itausa.com.br/conteudo/itausa-lucro-liquido-recorrente-45-bilhoes-1t26-alta-17/), Itaúsa reported completing a BRL 418.1 million capital contribution to Aegea in March. Its stake then reached 13.27% of total capital. This amount represents an investment in a company. The sources on training and access to the assistant leave the parent’s AI programme cost undisclosed.
+
+{{ include_html("snippets/analisis-de-empresas/latam/itausa/capital-publicado.html", anim_shell="on") }}
 
 The methodology note for the [November portfolio](https://ri.itausa.com.br/informacoes-financeiras/valor-do-portfolio-e-desconto/) dates the change of reference for Aegea to the February 2026 monthly calculation. It assigns BRL 5,411 million to voting shares using the capital increase price and adds a BRL 822 million carrying amount for preferred shares as of September. The BRL 6,233 million total combines different instruments and measurement bases.
 

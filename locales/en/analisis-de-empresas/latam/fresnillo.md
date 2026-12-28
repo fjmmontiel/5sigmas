@@ -16,6 +16,8 @@ video_takeaways:
 
 # Fresnillo · Who responds to the alert in the cab?
 
+{{ include_html("snippets/analisis-de-empresas/latam/fresnillo/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Picture two trucks at the same mine. At the start of the shift, a fatigue model flags that the first driver has had little sleep. Halfway through a trip, the second driver’s camera detects signs consistent with a microsleep. Dispatch gets two signals about the same risk with very different amounts of time to respond.
@@ -43,6 +45,8 @@ Silver accounted for 46.5% of adjusted revenue and gold for another 44.6%. For s
 Herradura offers a way to get closer to the trucks while keeping the accounts in view. In [the profile of this open-pit gold mine](https://www.fresnilloplc.com/portfolio/mines-in-operation/herradura/), Fresnillo reports placing 20.035 million tonnes of ore in 2025, down 11.9% from 2024. Adjusted revenue rose 40.3% to US&#36;1.2412 billion over the same period. If the safety manager divided alerts by mine revenue, gold prices would enter the measure even with unchanged working conditions.
 
 The same profile shows US&#36;89.9 million in capital expenditure in 2025. [Note 24 to the annual accounts](https://www.fresnilloplc.com/media/jwggz1pk/fresnillo-annual-report-2025-web.pdf#page=253) records year-end capital commitments of US&#36;19.285 million at Herradura and US&#36;131.347 million across the group. The first amount covers the year. The second and third measure outstanding commitments on one date, with one included in the other. Adding them would misstate the investment available for cabs.
+
+{{ include_html("snippets/analisis-de-empresas/latam/fresnillo/capital-publicado.html", anim_shell="on") }}
 
 To get to the cost of AI I would ask for invoices by vehicle, licence terms and the cost of reviewing events at the control centre. I would separate installing a camera in an unequipped cab from adding risk predictions to a desk already receiving alerts. The second project may reuse some of the first installation. The cited accounts cannot apportion spending between those jobs.
 

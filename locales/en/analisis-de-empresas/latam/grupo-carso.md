@@ -16,6 +16,8 @@ video_takeaways:
 
 # Grupo Carso · How many people used the assistant?
 
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-carso/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 More than 84,000 people received an assessment through Carso’s workplace health programme in 2024. That year the group also launched Coach de Salud, a generative AI assistant. How many of those people did the new tool reach?
@@ -94,6 +96,8 @@ At 2,600 enquiries the surplus is 36,000 pesos. If the directory alone prevents 
 ### What the accounts tell us
 
 The [CEO’s 2025 letter](https://www.carso.com.mx/wp-content/InformesAnuales/GC2025/content/carta_director.html) puts fixed asset investment at 8,163 million Mexican pesos. The [consolidated accounts, page 119](https://www.carso.com.mx/wp-content/uploads/2026/02/Reporte-4o-Trimestre-2025-GCARSO-Dictaminado.pdf#page=119), separately report additions of 31.512 million pesos in computer programs. One figure describes the conglomerate’s investment in fixed assets. The other records additions in one intangible asset category across its businesses.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-carso/capital-publicado.html", anim_shell="on") }}
 
 On [page 74 of those accounts](https://www.carso.com.mx/wp-content/uploads/2026/02/Reporte-4o-Trimestre-2025-GCARSO-Dictaminado.pdf#page=74) the carrying amount of software falls from 110.834 million to 96.439 million pesos. The movement schedule includes amortisation, disposals or transfers and currency translation. There were additions even as the balance declined. None of these figures identifies the Coach bill or whether a third party funded part of development.
 

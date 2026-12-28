@@ -33,6 +33,8 @@ video_chapters:
 
 # Sabesp · Dos llamadas por la misma fuga
 
+{{ include_html("snippets/analisis-de-empresas/latam/sabesp/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una vecina avisa de que sale agua por una grieta en la calle. Tarda un minuto en explicar dónde está. Una hora después vuelve a llamar para saber si hay alguien de camino y le piden otra vez la dirección. El reloj de la centralita registra dos llamadas breves. En la calle sigue habiendo una sola fuga.
@@ -101,6 +103,8 @@ Para valorar el agua conservada pediría el coste de producirla y llevarla hasta
 [Sabesp distingue en su programa de control de pérdidas](https://www.sabesp.com.br/o-que-fazemos/obras-programas/reducao-perdas/controle-perdas) el trabajo sobre fugas visibles del rastreo de las que permanecen ocultas. Entre las actuaciones que describe aparecen la gestión de la presión y la renovación de redes y conexiones deterioradas. Cada una modifica la frecuencia o el caudal de las averías que quedan disponibles para estudiar el rendimiento de la atención telefónica.
 
 En [su explicación de las inversiones previstas hasta 2029](https://www.sabesp.com.br/a-sabesp/mitos-verdades-saneamento), Sabesp cifra en unos 9.000 millones de reales el conjunto de medidas para combatir pérdidas, renovar redes, digitalizar sistemas e incorporar tecnologías. La empresa describe como operativa la combinación de imágenes de satélite e IA para localizar posibles fugas subterráneas. El presupuesto abarca varias líneas de trabajo y deja sin desglosar tanto el coste del análisis de imágenes como la factura de Watson.
+
+{{ include_html("snippets/analisis-de-empresas/latam/sabesp/capital-publicado.html", anim_shell="on") }}
 
 Supongamos que un análisis de imágenes identifica una zona el lunes. El martes llega la llamada que precisa la esquina y el miércoles una cuadrilla confirma la fuga. Para atribuir el adelanto al satélite comprobaría si el lunes ya se había asignado una visita y para qué día. Para valorar la llamada preguntaría si cambió el recorrido, la prioridad o la necesidad de recorrer la calle entera. Los dos equipos pueden aportar información valiosa a una misma reparación.
 

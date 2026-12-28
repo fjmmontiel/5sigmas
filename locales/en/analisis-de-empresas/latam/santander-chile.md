@@ -16,6 +16,8 @@ video_takeaways:
 
 # Santander Chile · Who approved delivery charges?
 
+{{ include_html("snippets/analisis-de-empresas/latam/santander-chile/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 You ask an AI agent to buy a book. The limit is 20,000 Chilean pesos including delivery. It finds a copy for 19,000. At checkout, shipping adds another 2,000. The best sign that the agent understood the assignment would be finding the book still in the basket.
@@ -37,6 +39,8 @@ Net fees accounted for about 21 of every hundred pesos of operating income. They
 ### How much software goes on the books and how much ages
 
 [Note 15 to the financial statements](https://banco.santander.cl/uploads/000/058/714/51632aed-c5ef-4dd5-a04f-7beb1557f447/original/EEFF_Banco_Santander_Chile_122025.pdf#page=113) puts a price on part of the bank’s technical capacity. Santander recorded CLP 52,868 million of software additions in 2025, up from CLP 44,559 million in 2024. Looking only at the carrying amount would show an increase of CLP 2,806 million, from CLP 88,669 million to CLP 91,475 million. The gap between the two measures matters when valuing a new product.
+
+{{ include_html("snippets/analisis-de-empresas/latam/santander-chile/capital-publicado.html", anim_shell="on") }}
 
 The [following page](https://banco.santander.cl/uploads/000/058/714/51632aed-c5ef-4dd5-a04f-7beb1557f447/original/EEFF_Banco_Santander_Chile_122025.pdf#page=114) reports CLP 47,855 million of amortisation in 2025. The bank also recognised impairment on obsolete software. For delegated purchases I would ask how long connections to shops will last. If a bookshop changes payment providers next year, how much integration work will carry over and how much will the bank have to pay for again?
 

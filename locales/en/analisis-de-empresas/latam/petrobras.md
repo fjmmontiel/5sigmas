@@ -16,6 +16,8 @@ video_takeaways:
 
 # Petrobras · A picture of the seabed that arrives on Monday
 
+{{ include_html("snippets/analisis-de-empresas/latam/petrobras/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 On Monday afternoon a team decides which part of a reservoir to study next. On Tuesday morning it receives a new image of the subsurface. The image shows exactly what the team needed to know. What would it have been worth to receive it a day earlier?
@@ -25,6 +27,8 @@ At the Mero field off the Brazilian coast, Petrobras and its partners in the Lib
 {{ include_html("snippets/analisis-de-empresas/latam/petrobras/lunes.html", anim_shell="on") }}
 
 Monday and Tuesday are hypothetical. The $450 million covers the joint monitoring project, including cables, sensors and their installation at sea. The announcement does not assign that amount to developing an algorithm. To understand the return, I would separate the value of observing the same place over time from the additional value of interpreting each observation sooner.
+
+{{ include_html("snippets/analisis-de-empresas/latam/petrobras/capital-publicado.html", anim_shell="on") }}
 
 ## What Petrobras sells and where it sells it
 

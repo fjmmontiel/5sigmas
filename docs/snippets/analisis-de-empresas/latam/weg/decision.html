@@ -1,43 +1,51 @@
-<div class="weg-decision" data-demo="weg-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<figure id="p8-217-4-es" class="p8-plot" data-anim-fullscreen="on" data-anim-contrast="force" data-nosnippet>
 <style>
-@scope (.weg-decision) {
-
- :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
- h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
- p {margin:.7rem 0;line-height:1.45}
- fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
- legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
- label {cursor:pointer;position:relative;display:flex;max-width:100%}
- label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
- input {position:absolute;width:1px;height:1px;opacity:0}
- input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
- input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
- .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
- .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
-.scope {position:relative;margin:20px 10px 0;background:linear-gradient(to right,var(--bg) 36.66%,var(--b) 36.66% 53.33%,var(--bg) 53.33%);height:78px;border-bottom:2px solid currentColor}
-.scope i {position:absolute;top:30px;width:13px;height:13px;border:2px solid var(--paper);border-radius:50%;background:var(--a);transform:translateX(-50%)}
-.scope .hit {background:var(--paper);border-color:var(--ink);box-shadow:0 0 0 2px var(--paper)}
-.ruler {display:flex;justify-content:space-between;font-size:.7rem;margin:4px 0}
- fieldset:has(input[value="0"]:checked) .case0 {display:block}
- fieldset:has(input[value="1"]:checked) .case1 {display:block}
- fieldset:has(input[value="2"]:checked) .case2 {display:block}
-}
-[data-md-color-scheme="slate"] .weg-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+#p8-217-4-es{background:#f3f7f6;color:#102c44!important;display:block;margin:0 auto;width:100%;padding:clamp(12px,3vw,30px);box-sizing:border-box;text-align:left;font:normal 16px/1.42 Arial,sans-serif;--anim-content-fg:#102c44;--anim-content-link:#2745a2}
+#p8-217-4-es h3{margin:0 0 12px;color:#102c44!important;font:700 clamp(21px,3.8vw,33px)/1.12 Arial,sans-serif;letter-spacing:-.035em}
+#p8-217-4-es svg{max-width:100%;background:#f3f7f6;overflow:visible}
+#p8-217-4-es .p8-tools{display:flex;align-items:center;gap:12px;margin:12px 0}
+#p8-217-4-es button{font:600 14px/1.3 Arial,sans-serif;color:white!important;background:#203d7b;min-width:94px;padding:10px 12px;border-radius:20px;cursor:pointer}
+#p8-217-4-es input{flex:1;min-width:0;width:100%;accent-color:#007c70;cursor:ew-resize}
+#p8-217-4-es figcaption{font:normal clamp(15px,2.2vw,19px)/1.4 Arial,sans-serif;color:#102c44!important;text-align:left;max-width:none;padding:0;margin:0}
+#p8-217-4-es small{display:block;font:normal 13px/1.4 Arial,sans-serif;color:#40576a!important;margin-top:10px}
+#p8-217-4-es details{border:0;border-top:1px solid #b4c5cd;background:none;color:#20384b!important;box-shadow:none;padding:0;margin:15px 0 0;font:normal 14px/1.55 Arial,sans-serif}
+#p8-217-4-es summary{padding:10px 0;margin:0;background:transparent;color:#20384b!important;font-weight:600;cursor:pointer}
+#p8-217-4-es summary:before,#p8-217-4-es summary:after{display:none}
+#p8-217-4-es :focus-visible{outline:3px solid #b55113;outline-offset:3px}
+#p8-217-4-es details p{font:normal 14px/1.5 Arial,sans-serif;margin:8px 0 12px;color:#102c44!important}
+#p8-217-4-es details a{color:#20449f!important;overflow-wrap:anywhere}
+#p8-217-4-es details[open] summary{font-weight:bold}
+#p8-217-4-es .p8-tools[hidden]{display:none}
+#p8-217-4-es button{border:0}
 </style>
 <h3>Diez minutos de vibración</h3>
-<p>El episodio dura del minuto 22 al 32. Cambia la separación entre lecturas instantáneas tomadas a partir del minuto cero.</p>
-<fieldset><legend>Intervalo de muestreo</legend>
-<label><input type="radio" name="weg-decision" value="0" checked><span>60 min</span></label>
-<label><input type="radio" name="weg-decision" value="1"><span>15 min</span></label>
-<label><input type="radio" name="weg-decision" value="2"><span>5 min</span></label>
-<div class="case case0"><div class="scope" aria-hidden="true"><i class="out" style="left:0.00%"></i></div>
-<div class="ruler" aria-hidden="true"><span>0</span><span>15</span><span>30</span><span>45</span><span>60</span></div>
-<p>La única lectura llega antes del episodio.</p></div>
-<div class="case case1"><div class="scope" aria-hidden="true"><i class="out" style="left:0.00%"></i><i class="out" style="left:25.00%"></i><i class="hit" style="left:50.00%"></i><i class="out" style="left:75.00%"></i></div>
-<div class="ruler" aria-hidden="true"><span>0</span><span>15</span><span>30</span><span>45</span><span>60</span></div>
-<p>Una de las cuatro lecturas cae dentro, en el minuto 30.</p></div>
-<div class="case case2"><div class="scope" aria-hidden="true"><i class="out" style="left:0.00%"></i><i class="out" style="left:8.33%"></i><i class="out" style="left:16.67%"></i><i class="out" style="left:25.00%"></i><i class="out" style="left:33.33%"></i><i class="hit" style="left:41.67%"></i><i class="hit" style="left:50.00%"></i><i class="out" style="left:58.33%"></i><i class="out" style="left:66.67%"></i><i class="out" style="left:75.00%"></i><i class="out" style="left:83.33%"></i><i class="out" style="left:91.67%"></i></div>
-<div class="ruler" aria-hidden="true"><span>0</span><span>15</span><span>30</span><span>45</span><span>60</span></div>
-<p>Dos de las doce lecturas lo captan, en los minutos 25 y 30.</p></div>
-</fieldset>
-<p class="source">Ejemplo conceptual de 5Sigmas. La duración real de cada captura y su programación dependen del equipo instalado.</p></div>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diez minutos de vibración" viewBox="0 0 680 338" style="font-family:Arial,sans-serif;display:block;width:100%;height:auto"><title>Diez minutos de vibración</title><path d="M24 16L24 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M56 16L56 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M88 16L88 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M120 16L120 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M152 16L152 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M184 16L184 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M216 16L216 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M248 16L248 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M280 16L280 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M312 16L312 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M344 16L344 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M376 16L376 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M408 16L408 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M440 16L440 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M472 16L472 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M504 16L504 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M536 16L536 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M568 16L568 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M600 16L600 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M632 16L632 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M664 16L664 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 20L664 20" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 52L664 52" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 84L664 84" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 116L664 116" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 148L664 148" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 180L664 180" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 212L664 212" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 244L664 244" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 276L664 276" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 308L664 308" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><rect x="268" y="47" width="92" height="190" rx="0" fill="#F9E7D8" stroke="none" stroke-width="1"/><g data-m="trace,0,3,0" opacity="1"><path d="M65 220H268V65H360V220H620" fill="none" stroke="#304CB5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/></g><g data-m="pop,0.0,0.8,0" opacity="1"><circle cx="65" cy="220" r="11" fill="#007C70" stroke="#FFFFFF" stroke-width="3"/><text x="65" y="279" font-size="24" fill="#304CB5" text-anchor="middle" font-weight="650">0</text></g><g data-m="pop,0.9,1.7000000000000002,0" opacity="1"><circle cx="203" cy="220" r="11" fill="#007C70" stroke="#FFFFFF" stroke-width="3"/><text x="203" y="279" font-size="24" fill="#304CB5" text-anchor="middle" font-weight="650">15</text></g><g data-m="pop,1.8,2.6,0" opacity="1"><circle cx="341" cy="65" r="11" fill="#007C70" stroke="#FFFFFF" stroke-width="3"/><text x="341" y="279" font-size="24" fill="#304CB5" text-anchor="middle" font-weight="650">30</text></g><g data-m="pop,2.7,3.5,0" opacity="1"><circle cx="479" cy="220" r="11" fill="#007C70" stroke="#FFFFFF" stroke-width="3"/><text x="479" y="279" font-size="24" fill="#304CB5" text-anchor="middle" font-weight="650">45</text></g><g data-m="pop,3.6,4.4,0" opacity="1"><circle cx="617" cy="220" r="11" fill="#007C70" stroke="#FFFFFF" stroke-width="3"/><text x="617" y="279" font-size="24" fill="#304CB5" text-anchor="middle" font-weight="650">60</text></g><text x="342" y="322" font-size="20" fill="#546C7B" text-anchor="middle" font-weight="650">Minutos</text></svg>
+<div class="p8-tools" hidden><button type="button">Reproducir</button><input type="range" min="0" max="6000" value="6000" step="50" aria-label="Tiempo de la animación"></div>
+<figcaption>Entre los minutos 22 y 32 se produce un episodio de vibración. Si se mide cada quince minutos, la lectura del minuto treinta lo detecta.<small>5sigmas · Simulación hipotética</small></figcaption>
+<details><summary>Datos y supuestos</summary>Diez minutos de vibración El episodio dura del minuto 22 al 32. Cambia la separación entre lecturas instantáneas tomadas a partir del minuto cero. Intervalo de muestreo 60 min 15 min 5 min 0 15 30 45 60 La única lectura llega antes del episodio. 0 15 30 45 60 Una de las cuatro lecturas cae dentro, en el minuto 30. 0 15 30 45 60 Dos de las doce lecturas lo captan, en los minutos 25 y 30. Ejemplo conceptual de 5Sigmas. La duración real de cada captura y su programación dependen del equipo instalado. </details>
+<script>
+(()=>{
+function animateDrawing(root,offset=0){
+ return [...root.querySelectorAll('[data-m]')].map(e=>{
+ let [kind,a,b,n]=e.dataset.m.split(',');a=+a;b=+b;
+ let frames={in:{opacity:[0,1]},out:{opacity:[1,0]},x:{transform:['translateX('+n+'px)','translateX(0px)']},y:{transform:['translateY('+n+'px)','translateY(0px)']},bar:{transform:['scaleX(0)','scaleX(1)']},rise:{transform:['scaleY(0)','scaleY(1)']},trace:{strokeDashoffset:[1.001,0]},pop:{transform:['scale(.02)','scale(1)'],opacity:[0,1]},spin:{transform:['rotate('+n+'deg)','rotate(0deg)']}}[kind];
+ if(kind==='trace')e=e.firstElementChild;
+ if(kind==='pop'||kind==='spin'){e.style.transformBox='fill-box';e.style.transformOrigin='center'}
+ let a1=e.animate(frames,{duration:1000*(b-a),delay:offset+1000*a,easing:kind==='x'||kind==='trace'?'linear':'cubic-bezier(.36,.03,.3,1)',fill:'both'});a1.pause();a1.currentTime=0;return a1
+ })
+}
+
+const root=document.currentScript.closest('figure'),tools=root.querySelector('.p8-tools'),button=tools.querySelector('button'),seek=tools.querySelector('input');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,anim=animateDrawing(root);
+let frame=0,t=0,last=0,used=false;
+function draw(ms){t=Math.min(ms,6000);anim.forEach(a=>a.currentTime=t);seek.value=t;seek.setAttribute('aria-valuetext',(t/1000).toFixed(1)+' s')}
+function stop(){cancelAnimationFrame(frame);frame=0;button.textContent=t>=6000?'Repetir':'Reproducir'}
+function tick(now){draw(now-last);if(t>=6000)stop();else frame=requestAnimationFrame(tick)}
+function play(){if(t>=6000)draw(0);last=performance.now()-t;frame=requestAnimationFrame(tick);button.textContent='Pausa'}
+button.onclick=()=>{used=true;frame?stop():play()};
+seek.oninput=()=>{used=true;draw(+seek.value);stop()};
+tools.hidden=false;draw(6000);stop();
+new IntersectionObserver(([e])=>{if(e.isIntersecting&&!used&&!reduced){used=true;play()}else if(!e.isIntersecting&&frame){draw(6000);stop()}},{threshold:.25}).observe(root.querySelector('svg'));
+})()
+</script>
+</figure>

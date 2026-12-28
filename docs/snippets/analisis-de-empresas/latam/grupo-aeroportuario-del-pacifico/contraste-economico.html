@@ -1,39 +1,51 @@
-<div class="grupo-aeroportuario-del-pacifico-contraste-economico" data-demo="grupo-aeroportuario-del-pacifico-contraste-economico" data-anim-fullscreen="on" data-anim-contrast="force">
+<figure id="p8-209-4-es" class="p8-plot" data-anim-fullscreen="on" data-anim-contrast="force" data-nosnippet>
 <style>
-@scope (.grupo-aeroportuario-del-pacifico-contraste-economico) {
-
- :scope { color:#17263d; background:#f5f8ff; padding:clamp(16px,4vw,36px); border-top:4px solid #163a98; --gain:#08665d; --loss:#964112; --pivot:#163a98; --track:#dae3f5; }
- h3 { margin:0; font-size:clamp(22px,3vw,32px); line-height:1.16; }
- p { margin:.65rem 0; line-height:1.45; }
- fieldset { display:flex; flex-wrap:wrap; gap:.4rem; border:0; padding:0; min-width:0; margin:.9rem 0; }
- legend { font-weight:700; margin-bottom:.45rem; }
- label { position:relative; cursor:pointer; display:flex; }
- input { position:absolute; opacity:0; height:1px; width:1px; }
- label span { border:1px solid currentColor; padding:.45rem .6rem; border-radius:6px; min-height:44px; display:flex; align-items:center; font-size:.8rem; font-weight:600; }
- input:focus-visible + span { outline:3px solid currentColor; outline-offset:3px; }
- input:checked + span { box-shadow:inset 0 -4px 0 var(--pivot); color:var(--pivot); }
- .case { display:none; flex-basis:100%; min-width:0; margin-top:.5rem; }
- .axis { position:relative; height:30px; background:var(--track); margin:.7rem 0 .4rem; }
- .axis::before { display:none; content:""; position:absolute; height:calc(100% + 12px); top:-6px; left:50%; border-left:2px solid currentColor; }
- .axis i { display:block; height:100%; position:absolute; top:0; }
- .scale { display:flex; justify-content:space-between; gap:8px; font-size:.75rem; }
- .scale span:last-child { text-align:right; }
- .result { display:block; text-align:center; font-variant-numeric:tabular-nums; font-size:1.3rem; margin:.6rem 0; }
- .ref { padding-top:.7rem; border-top:1px solid currentColor; font-size:.72rem; }
- @media (prefers-reduced-motion:no-preference) { .axis i { animation:widen .34s ease-out; } }
- @keyframes widen { from { transform:scaleX(0) } }
- fieldset:has(input[value="0"]:checked) .case0 {display:block}
- fieldset:has(input[value="1"]:checked) .case1 {display:block}
- fieldset:has(input[value="2"]:checked) .case2 {display:block}
-}
-[data-md-color-scheme="slate"] .grupo-aeroportuario-del-pacifico-contraste-economico {color:#eef2ff;background:#17263d;--pivot:#b5caff;--track:#364966;--gain:#69dec9;--loss:#ffbe8e}
+#p8-209-4-es{background:#f3f7f6;color:#102c44!important;display:block;margin:0 auto;width:100%;padding:clamp(12px,3vw,30px);box-sizing:border-box;text-align:left;font:normal 16px/1.42 Arial,sans-serif;--anim-content-fg:#102c44;--anim-content-link:#2745a2}
+#p8-209-4-es h3{margin:0 0 12px;color:#102c44!important;font:700 clamp(21px,3.8vw,33px)/1.12 Arial,sans-serif;letter-spacing:-.035em}
+#p8-209-4-es svg{max-width:100%;background:#f3f7f6;overflow:visible}
+#p8-209-4-es .p8-tools{display:flex;align-items:center;gap:12px;margin:12px 0}
+#p8-209-4-es button{font:600 14px/1.3 Arial,sans-serif;color:white!important;background:#203d7b;min-width:94px;padding:10px 12px;border-radius:20px;cursor:pointer}
+#p8-209-4-es input{flex:1;min-width:0;width:100%;accent-color:#007c70;cursor:ew-resize}
+#p8-209-4-es figcaption{font:normal clamp(15px,2.2vw,19px)/1.4 Arial,sans-serif;color:#102c44!important;text-align:left;max-width:none;padding:0;margin:0}
+#p8-209-4-es small{display:block;font:normal 13px/1.4 Arial,sans-serif;color:#40576a!important;margin-top:10px}
+#p8-209-4-es details{border:0;border-top:1px solid #b4c5cd;background:none;color:#20384b!important;box-shadow:none;padding:0;margin:15px 0 0;font:normal 14px/1.55 Arial,sans-serif}
+#p8-209-4-es summary{padding:10px 0;margin:0;background:transparent;color:#20384b!important;font-weight:600;cursor:pointer}
+#p8-209-4-es summary:before,#p8-209-4-es summary:after{display:none}
+#p8-209-4-es :focus-visible{outline:3px solid #b55113;outline-offset:3px}
+#p8-209-4-es details p{font:normal 14px/1.5 Arial,sans-serif;margin:8px 0 12px;color:#102c44!important}
+#p8-209-4-es details a{color:#20449f!important;overflow-wrap:anywhere}
+#p8-209-4-es details[open] summary{font-weight:bold}
+#p8-209-4-es .p8-tools[hidden]{display:none}
+#p8-209-4-es button{border:0}
 </style>
-<h3>La espera que se acumula</h3><p>La fila crece en dos personas por minuto hasta el refuerzo y luego se reduce en una por minuto. Elige cuándo abre el segundo puesto.</p><fieldset><legend>Selecciona la vista</legend>
-<label><input name="grupo-aeroportuario-del-pacifico-contraste-economico" type="radio" value="0" checked><span>2 min</span></label>
-<label><input name="grupo-aeroportuario-del-pacifico-contraste-economico" type="radio" value="1"><span>6 min</span></label>
-<label><input name="grupo-aeroportuario-del-pacifico-contraste-economico" type="radio" value="2"><span>10 min</span></label>
-<div class="case case0"><strong class="result">12 pasajeros × min</strong><div class="axis" style="display:flex;background:transparent" aria-hidden="true"><i style="position:static;background:var(--gain);width:1.333%;border-right:2px solid var(--track)"></i><i style="position:static;background:var(--pivot);width:2.667%;border-right:2px solid var(--track)"></i></div><p style="border-left:6px solid var(--gain);padding-left:.6rem">Antes de abrir <strong>4</strong></p><p style="border-left:6px solid var(--pivot);padding-left:.6rem">Recuperación <strong>8</strong></p><p>La fila alcanza 34 personas y tarda cuatro minutos en volver a treinta.</p></div>
-<div class="case case1"><strong class="result">108 pasajeros × min</strong><div class="axis" style="display:flex;background:transparent" aria-hidden="true"><i style="position:static;background:var(--gain);width:12.000%;border-right:2px solid var(--track)"></i><i style="position:static;background:var(--pivot);width:24.000%;border-right:2px solid var(--track)"></i></div><p style="border-left:6px solid var(--gain);padding-left:.6rem">Antes de abrir <strong>36</strong></p><p style="border-left:6px solid var(--pivot);padding-left:.6rem">Recuperación <strong>72</strong></p><p>La fila alcanza 42 personas. La recuperación lleva doce minutos.</p></div>
-<div class="case case2"><strong class="result">300 pasajeros × min</strong><div class="axis" style="display:flex;background:transparent" aria-hidden="true"><i style="position:static;background:var(--gain);width:33.333%;border-right:2px solid var(--track)"></i><i style="position:static;background:var(--pivot);width:66.667%;border-right:2px solid var(--track)"></i></div><p style="border-left:6px solid var(--gain);padding-left:.6rem">Antes de abrir <strong>100</strong></p><p style="border-left:6px solid var(--pivot);padding-left:.6rem">Recuperación <strong>200</strong></p><p>Dos tercios de la espera adicional ocurren con ambos puestos abiertos.</p></div>
-</fieldset><p class="ref">Cálculo hipotético de 5Sigmas sobre la fila inicial de treinta personas.</p>
-</div>
+<h3>La espera que se acumula</h3>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="La espera que se acumula" viewBox="0 0 680 338" style="font-family:Arial,sans-serif;display:block;width:100%;height:auto"><title>La espera que se acumula</title><text x="20" y="35" font-size="21" fill="#546C7B" text-anchor="start" font-weight="650">pasajero·min</text><rect x="28" y="80" width="30" height="68.66666666666667" rx="0" fill="#304CB5" stroke="none" stroke-width="1"/><g data-m="in,0.0,1.1,0" opacity="1"><path d="M58 80 C215 80 227 73.5 390 73.5V98.5 C227 98.5 215 148.66666666666669 58 148.66666666666669Z" fill="#304CB5" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".88"/></g><g data-m="in,0.8,1.65,0" opacity="1"><text x="408" y="83.0" font-size="20" fill="#546C7B" text-anchor="start" font-weight="650">Antes de abrir</text><text x="408" y="113.0" font-size="27" fill="#304CB5" text-anchor="start" font-weight="650">100</text></g><rect x="28" y="148.66666666666669" width="30" height="137.33333333333334" rx="0" fill="#007C70" stroke="none" stroke-width="1"/><g data-m="in,0.7,1.8,0" opacity="1"><path d="M58 148.66666666666669 C215 148.66666666666669 227 273.0 390 273.0V323.0 C227 323.0 215 286.0 58 286.0Z" fill="#007C70" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".88"/></g><g data-m="in,1.5,2.35,0" opacity="1"><text x="408" y="295.0" font-size="20" fill="#546C7B" text-anchor="start" font-weight="650">Recuperación</text><text x="408" y="325.0" font-size="27" fill="#007C70" text-anchor="start" font-weight="650">200</text></g></svg>
+<div class="p8-tools" hidden><button type="button">Reproducir</button><input type="range" min="0" max="6000" value="6000" step="50" aria-label="Tiempo de la animación"></div>
+<figcaption>Abrir a los diez minutos añade trescientos minutos de espera entre todos los pasajeros. Doscientos se acumulan cuando ambos puestos ya están abiertos.<small>5sigmas · Simulación hipotética</small></figcaption>
+<details><summary>Datos y supuestos</summary>La espera que se acumula La fila crece en dos personas por minuto hasta el refuerzo y luego se reduce en una por minuto. Elige cuándo abre el segundo puesto. Selecciona la vista 2 min 6 min 10 min 12 pasajeros × min Antes de abrir 4 Recuperación 8 La fila alcanza 34 personas y tarda cuatro minutos en volver a treinta. 108 pasajeros × min Antes de abrir 36 Recuperación 72 La fila alcanza 42 personas. La recuperación lleva doce minutos. 300 pasajeros × min Antes de abrir 100 Recuperación 200 Dos tercios de la espera adicional ocurren con ambos puestos abiertos. Cálculo hipotético de 5Sigmas sobre la fila inicial de treinta personas. </details>
+<script>
+(()=>{
+function animateDrawing(root,offset=0){
+ return [...root.querySelectorAll('[data-m]')].map(e=>{
+ let [kind,a,b,n]=e.dataset.m.split(',');a=+a;b=+b;
+ let frames={in:{opacity:[0,1]},out:{opacity:[1,0]},x:{transform:['translateX('+n+'px)','translateX(0px)']},y:{transform:['translateY('+n+'px)','translateY(0px)']},bar:{transform:['scaleX(0)','scaleX(1)']},rise:{transform:['scaleY(0)','scaleY(1)']},trace:{strokeDashoffset:[1.001,0]},pop:{transform:['scale(.02)','scale(1)'],opacity:[0,1]},spin:{transform:['rotate('+n+'deg)','rotate(0deg)']}}[kind];
+ if(kind==='trace')e=e.firstElementChild;
+ if(kind==='pop'||kind==='spin'){e.style.transformBox='fill-box';e.style.transformOrigin='center'}
+ let a1=e.animate(frames,{duration:1000*(b-a),delay:offset+1000*a,easing:kind==='x'||kind==='trace'?'linear':'cubic-bezier(.36,.03,.3,1)',fill:'both'});a1.pause();a1.currentTime=0;return a1
+ })
+}
+
+const root=document.currentScript.closest('figure'),tools=root.querySelector('.p8-tools'),button=tools.querySelector('button'),seek=tools.querySelector('input');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,anim=animateDrawing(root);
+let frame=0,t=0,last=0,used=false;
+function draw(ms){t=Math.min(ms,6000);anim.forEach(a=>a.currentTime=t);seek.value=t;seek.setAttribute('aria-valuetext',(t/1000).toFixed(1)+' s')}
+function stop(){cancelAnimationFrame(frame);frame=0;button.textContent=t>=6000?'Repetir':'Reproducir'}
+function tick(now){draw(now-last);if(t>=6000)stop();else frame=requestAnimationFrame(tick)}
+function play(){if(t>=6000)draw(0);last=performance.now()-t;frame=requestAnimationFrame(tick);button.textContent='Pausa'}
+button.onclick=()=>{used=true;frame?stop():play()};
+seek.oninput=()=>{used=true;draw(+seek.value);stop()};
+tools.hidden=false;draw(6000);stop();
+new IntersectionObserver(([e])=>{if(e.isIntersecting&&!used&&!reduced){used=true;play()}else if(!e.isIntersecting&&frame){draw(6000);stop()}},{threshold:.25}).observe(root.querySelector('svg'));
+})()
+</script>
+</figure>

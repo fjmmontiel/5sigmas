@@ -33,6 +33,8 @@ video_chapters:
 
 # Bradesco · Quince reales, perdón, cincuenta
 
+{{ include_html("snippets/analisis-de-empresas/latam/bradesco/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Pides al asistente del banco que prepare un pago de quince reales. Antes de que termine la frase corriges el importe a cincuenta. El nombre del destinatario sigue siendo el mismo. ¿Qué debería mostrar la pantalla justo antes de pedirte la confirmación?
@@ -54,6 +56,8 @@ El coste de repetir una orden entra por otra vía. Si el cliente abandona la pan
 ### El precio de mantener dos canales
 
 En el [cuadro de intangibles de Bradesco](https://www.sec.gov/Archives/edgar/data/1160330/000129281426001753/bbdform20f_2025.htm), las altas y reducciones de software arrojaron un saldo positivo de unos 4.947 millones de reales en 2025, frente a 3.650 millones en 2024. La amortización del año pasó de 1.789 a 2.792 millones. Al cierre de 2025 quedaban en balance 12.441 millones de software. Son cifras del conjunto del banco, redondeadas al millón.
+
+{{ include_html("snippets/analisis-de-empresas/latam/bradesco/capital-publicado.html", anim_shell="on") }}
 
 La política contable incluida en ese informe exige condiciones para reconocer el desarrollo interno como activo. Después de la puesta en uso, las modificaciones que aumentan los beneficios futuros pueden capitalizarse y otros trabajos pasan a gasto. Para saber lo que cuesta mantener BIA mes a mes pediría también las facturas de procesamiento y las horas dedicadas a investigar reclamaciones de pagos.
 

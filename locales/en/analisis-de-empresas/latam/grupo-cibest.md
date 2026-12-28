@@ -16,6 +16,8 @@ video_takeaways:
 
 # Grupo Cibest · The alert nobody saw
 
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-cibest/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 On Monday morning the security team finds twenty alerts in its queue. Last week there were a hundred. Before celebrating the hours saved, I would ask the manager to show me the other eighty.
@@ -57,6 +59,8 @@ Net interest and valuation income rose 1.35% to COP 19.426 trillion. The margin,
 The valuation recognised 40,031 million in software, 56,971 million in brand and 34,986 million in backlog. Those items add up to 131,988 million. They are values assigned to assets acquired within the transaction. Adding them to the purchase price would inflate expenditure, and treating the software as an AI budget would attribute a purpose the note does not specify.
 
 Between December 2025 and September 2026 group net intangibles excluding goodwill rose from 589,855 million to 769,631 million. The 179,776 million increase includes changes in the consolidation perimeter. Even after subtracting the three Avista items, movements of different kinds would remain. Isolating investment in the assistant would require invoices, development hours and licences allocated to the service.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-cibest/capital-publicado.html", anim_shell="on") }}
 
 For management the purchase raises a practical question. Is extending the existing investigation service to the new entity cheaper than keeping two specialist teams? I would request a budget for parallel operation during the transition and a timetable showing when each overlapping contract could be retired without losing local review capacity.
 

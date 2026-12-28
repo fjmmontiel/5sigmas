@@ -16,6 +16,8 @@ video_takeaways:
 
 # WEG · What made the motor shake?
 
+{{ include_html("snippets/analisis-de-empresas/latam/weg/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Eduardo Sodré, who headed electrical operations at Honda in Manaus, gave a concrete example of what had changed at the factory. His team could perform certain inspections without climbing onto running equipment. In a plant making motorcycles and parts across three shifts, the technician’s location matters as much as the frequency of a reading. [Case published by WEG on 20 December 2025](https://guides.weg.net/institutional/BR/pt/news/produtos-e-solucoes/honda-adota-sensores-weg-para-elevar-eficiencia-e-confiabilidade).
@@ -43,6 +45,8 @@ That distance creates a commercial choice. WEG can train local workshops to reso
 The company reported R&#36;1.4 billion invested in research, development and innovation in 2025. Relative to sales that is about 3.4%. In a portfolio extending from motors to generation equipment, the ratio describes the manufacturer as a whole. Identifying investment in automatic diagnosis would require development hours assigned to the service, data preparation and validation trials.
 
 A separate figure appears in [the plan to expand generator manufacturing in North America](https://developers.weg.net/institutional/BR/pt/news/geral/weg-anuncia-investimento-de-us-165-milhoes-para-ampliar-producao-de-geradores-na-america-do-norte). WEG announced &#36;165 million split between &#36;24 million for an initial phase in Atotonilco de Tula, Mexico, and &#36;141 million to build two facilities in a second stage. The expansion could create equipment to which monitoring can be sold for years. I would wait for that equipment to be delivered and the buyer to activate the service before counting recurring revenue.
+
+{{ include_html("snippets/analisis-de-empresas/latam/weg/capital-publicado.html", anim_shell="on") }}
 
 ## What can renew after sensor installation
 

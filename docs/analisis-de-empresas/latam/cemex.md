@@ -33,6 +33,8 @@ video_chapters:
 
 # Cemex · Qué pasó en los molinos de Balcones
 
+{{ include_html("snippets/analisis-de-empresas/latam/cemex/laboratorio.html", anim_shell="on") }}
+
 Un molino consume menos electricidad por tonelada de cemento y a fin de mes la factura eléctrica sube. Las dos cosas pueden ser ciertas incluso si la tarifa se mantiene. Basta con que el molino pase más horas produciendo o entregue suficiente material adicional.
 
 {{ include_html("snippets/analisis-de-empresas/latam/cemex/contador.html", anim_shell="on") }}
@@ -161,6 +163,8 @@ En [el informe integrado de 2021](https://www.cemex.com/documents/d/cemex/integr
 En abril de 2025, [Cemex Ventures comunicó la firma de un acuerdo de inversión en OPTIMITIVE](https://www.cemexventures.com/deep-dive-optimitive/), empresa española que desarrolla software capaz de actuar sobre el proceso industrial en tiempo real y observar la respuesta para decidir el siguiente ajuste. Existe, por tanto, un acuerdo concreto con un proveedor de esa tecnología. El anuncio deja abiertas la cuantía de la operación y la identidad del software utilizado en Balcones.
 
 Las [cuentas de operaciones continuadas](https://www.sec.gov/Archives/edgar/data/1076378/000119312526177605/d120395d20f.htm) recogen inversiones de capital por 1.380 millones de dólares en 2024 y 1.243 millones en 2025. Al cierre de este último ejercicio quedaban compromisos de inversión por unos 1.100 millones. Las dos primeras cifras corresponden a ejercicios distintos y la tercera mide obligaciones pendientes en una fecha. Ninguna permite calcular cuánto se desembolsó por IA en Texas.
+
+{{ include_html("snippets/analisis-de-empresas/latam/cemex/capital-publicado.html", anim_shell="on") }}
 
 Para seguir el dinero solicitaría el contrato de la licencia de planta, las órdenes de trabajo de instrumentación y el presupuesto del equipo central que atiende consultas después del arranque. Si una licencia cubre varias fábricas, el coste de añadir la siguiente puede ser modesto hasta el día en que se supera el límite del contrato. Pediría a compras el precio de ese salto antes de prometer el mismo plazo de recuperación en toda la red.
 

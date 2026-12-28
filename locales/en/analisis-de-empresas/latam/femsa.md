@@ -16,6 +16,8 @@ video_takeaways:
 
 # FEMSA · Who paid for the bottle that changed hands?
 
+{{ include_html("snippets/analisis-de-empresas/latam/femsa/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Two people enter a shop using separate accounts. One picks up a bottle of water, hands it to the other and walks out empty-handed. The second leaves a minute later with the bottle. Stock falls by one unit and the shop charges for one unit. Everything balances. Which card gets charged?
@@ -49,6 +51,8 @@ In October 2024 [FEMSA reported a SMART store already operating in the architect
 ### Where to look for installation spending
 
 In [its 2025 results](https://www.sec.gov/Archives/edgar/data/1061736/000110465926019414/tm267282d1_ex99-1.htm), FEMSA reported capital expenditure of 45.315 billion Mexican pesos, down 11.3% from 2024. In explaining the change it cited lower capital intensity at Coca-Cola FEMSA and more selective expansion in Proximity Americas, with a focus on Mexico. The number combines decisions ranging from bottling lines to retail expansion.
+
+{{ include_html("snippets/analisis-de-empresas/latam/femsa/capital-publicado.html", anim_shell="on") }}
 
 [The September 2026 table for OXXO Mexico](https://www.femsa.com/wp-content/uploads/2026/10/Esp-PR-3Q26-vf.pdf#page=17) narrows the scope. It records fixed asset investment of 8.638 billion pesos over nine months, against 10.166 billion in the same period of 2025. Quarterly investment was 3.373 billion and the Mexican network reached 24,759 stores. These figures cover stores in Mexico. The 2025 regional count at the start of this article includes other markets.
 

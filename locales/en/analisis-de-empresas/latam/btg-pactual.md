@@ -16,6 +16,8 @@ video_takeaways:
 
 # BTG Pactual · Three bills fall due on Friday, but how many are still unpaid?
 
+{{ include_html("snippets/analisis-de-empresas/latam/btg-pactual/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A small business receives three payment slips for a hundred reais each. All three are due on Friday. One was paid on Monday. If the finance director asks an AI assistant how much falls due this week, the answer can be 300 reais. Ask how much remains unpaid and the expected figure is 200. The difference comes down to a word and an entry in the account.
@@ -41,6 +43,8 @@ Corporate Lending and Business Banking generated 8.4319 billion reais in 2025, e
 [Note 22 to Banco BTG Pactual’s accounts](https://api.mziq.com/mzfilemanager/v2/d/0afe1b62-e299-4dec-a938-763ebc4e2c11/ea142144-e0f1-6897-9e10-6a2e7e48e10c?origin=2#page=63) has two columns headed 31 December 2025. Telecommunications and data processing expenses are about BRL 532 million in the first and BRL 1,798 million in the second. An assistant used to comparing years might explain a spectacular increase. The first column covers the bank and the second the consolidated group.
 
 The same note records about BRL 4,206 million for third-party services and consulting on a consolidated basis. Neither line provides a budget for the MCP server. The portal announcement also dates from October 2026. To evaluate the launch I would request the cost of connecting each product, maintaining queries and providing support since the first businesses joined.
+
+{{ include_html("snippets/analisis-de-empresas/latam/btg-pactual/capital-publicado.html", anim_shell="on") }}
 
 That column mix-up echoes the treasurer’s three bills. The same date and currency appear in different sets. Before hiring a tool to total debts across five subsidiaries I would ask it to reconstruct the public note and explain why adding both processing figures could count the bank’s expense twice.
 

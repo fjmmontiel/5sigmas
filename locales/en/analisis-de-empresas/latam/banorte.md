@@ -16,6 +16,8 @@ video_takeaways:
 
 # Banorte · What is one fewer message worth to Maya?
 
+{{ include_html("snippets/analisis-de-empresas/latam/banorte/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 First you write that you need a statement. Then you specify the month. In your third message you clarify which account you mean. If next month you get the document with a single request, chat activity will have fallen by two thirds. From your perspective, the service has probably improved.
@@ -35,6 +37,8 @@ The business overview records 8.764 billion digital transactions and 956 million
 ### The money behind the channel
 
 On [page 56 of its 2025 report](https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/annual-reports/es/2026/InformeAnual2025_ESP.pdf#page=56), Banorte presents capital investment in two lines. Technology accounts for MXN 4,903 million and the rest for MXN 2,471 million. Roughly two thirds of the combined MXN 7,374 million relates to technology. The table covers service channels, platforms and systems supporting a wide range of group activities.
+
+{{ include_html("snippets/analisis-de-empresas/latam/banorte/capital-publicado.html", anim_shell="on") }}
 
 The [2024 report](https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/annual-reports/es/2025/Informe%20Anual%20Integrado%202024.pdf#page=68) showed technology investment of MXN 3,921 million and a figure of MXN 4,060 million labelled as capex. That edition presents the concepts on separate lines. The MXN 982 million difference between the technology figures deserves a reconciliation of definitions before being interpreted as like-for-like growth. Adding technology to that year’s capex could double count some spending.
 

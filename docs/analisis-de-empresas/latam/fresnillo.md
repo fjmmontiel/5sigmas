@@ -33,6 +33,8 @@ video_chapters:
 
 # Fresnillo · ¿Quién responde al aviso en la cabina?
 
+{{ include_html("snippets/analisis-de-empresas/latam/fresnillo/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Imagina dos camiones en la misma mina. Al empezar el turno, el modelo de fatiga señala que el primer conductor ha dormido poco. A mitad del trayecto, la cámara del segundo detecta señales compatibles con un microsueño. El despacho recibe dos avisos sobre el mismo riesgo, pero dispone de tiempos muy distintos para responder.
@@ -60,6 +62,8 @@ La plata aportó el 46,5 % de los ingresos ajustados y el oro otro 44,6 %. Solo 
 Herradura ofrece una forma de acercarse a los camiones sin perder de vista las cuentas. En [la ficha de esta mina de oro a cielo abierto](https://www.fresnilloplc.com/portfolio/mines-in-operation/herradura/), Fresnillo declara que en 2025 depositó 20,035 millones de toneladas de mineral, un 11,9 % menos que en 2024. Al mismo tiempo sus ingresos ajustados aumentaron un 40,3 %, hasta 1.241,2 millones de dólares. Si el director de seguridad dividiera las alertas por las ventas de la mina, el precio del oro entraría en su indicador sin que hubiera cambiado una sola condición de trabajo.
 
 En la misma ficha aparecen 89,9 millones de dólares de inversión de capital en 2025. En cambio, la [nota 24 de las cuentas anuales](https://www.fresnilloplc.com/media/jwggz1pk/fresnillo-annual-report-2025-web.pdf#page=253) registra al cierre 19,285 millones en compromisos de inversión para Herradura y 131,347 millones para todo el grupo. La primera cantidad describe el ejercicio. La segunda y la tercera son compromisos pendientes en una fecha, y una de ellas está incluida en la otra. Sumarlas daría una idea equivocada de la inversión disponible para las cabinas.
+
+{{ include_html("snippets/analisis-de-empresas/latam/fresnillo/capital-publicado.html", anim_shell="on") }}
 
 Para llegar al coste de la IA pediría las facturas por vehículo, la duración de las licencias y el coste de revisar eventos en el centro de control. Separaría el coste de poner una cámara en una cabina que carecía de ella del de añadir una predicción de riesgo a un puesto que ya recibe avisos. El segundo proyecto puede utilizar una parte de la instalación del primero. Ninguna de las cuentas citadas permite repartir el gasto entre esos trabajos.
 

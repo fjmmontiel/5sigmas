@@ -33,6 +33,8 @@ video_chapters:
 
 # BTG Pactual · Tres recibos vencen el viernes, pero ¿cuántos quedan por pagar?
 
+{{ include_html("snippets/analisis-de-empresas/latam/btg-pactual/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una pequeña empresa recibe tres documentos de cobro por cien reales cada uno. Los tres vencen el viernes. Uno se pagó el lunes. Si el director financiero pregunta a su asistente de IA cuánto vence esta semana, la respuesta puede ser 300 reales. Si pregunta cuánto queda por pagar, espera ver 200. La diferencia es una palabra y un movimiento en la cuenta.
@@ -58,6 +60,8 @@ La división de crédito corporativo y banca de empresas generó 8.431,9 millone
 La [nota 22 de las cuentas de Banco BTG Pactual](https://api.mziq.com/mzfilemanager/v2/d/0afe1b62-e299-4dec-a938-763ebc4e2c11/ea142144-e0f1-6897-9e10-6a2e7e48e10c?origin=2#page=63) tiene dos columnas que encabeza el 31 de diciembre de 2025. En telecomunicaciones y procesamiento de datos se leen unos 532 millones de reales en la primera y 1.798 millones en la segunda. Un asistente acostumbrado a comparar ejercicios podría explicar una subida espectacular. La primera columna recoge el banco y la segunda el consolidado.
 
 La misma nota registra unos 4.206 millones de reales de servicios de terceros y consultoría en el consolidado. Ninguna de las dos partidas permite asignar un presupuesto al servidor MCP. Además, el anuncio del portal es de octubre de 2026. Para valorar el lanzamiento solicitaría el coste de conectar cada producto, el mantenimiento de las consultas y las horas de soporte facturadas desde que entraron las primeras empresas.
+
+{{ include_html("snippets/analisis-de-empresas/latam/btg-pactual/capital-publicado.html", anim_shell="on") }}
 
 La confusión de las dos columnas reproduce un problema del tesorero de los tres recibos. La misma fecha y la misma moneda aparecen en conjuntos diferentes. Antes de contratar una herramienta para sumar las deudas de cinco filiales, le pediría reconstruir esa nota pública y explicar por qué pagar por separado las dos cifras de procesamiento de datos podría contar dos veces el gasto del banco.
 

@@ -33,6 +33,8 @@ video_chapters:
 
 # América Móvil · La llamada que desaparece durante una avería
 
+{{ include_html("snippets/analisis-de-empresas/latam/america-movil/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Son las nueve de la mañana. Se interrumpe una videollamada y el portátil pierde la conexión. Un mensaje en el móvil avisa de que hay una avería en el barrio. Dejas de reiniciar el router y decides esperar. A las once la conexión sigue caída. ¿Qué ha conseguido la operadora con ese mensaje?
@@ -58,6 +60,8 @@ En el [20-F de 2024](https://www.sec.gov/Archives/edgar/data/1129137/00011403612
 La diferencia necesita una conciliación por moneda, país y calendario de proyectos. La empresa señala que las adquisiciones, las renovaciones de concesiones y las necesidades de espectro pueden mover la inversión entre ejercicios. El mismo documento registra 156.300 millones en 2023 y 130.800 millones en 2024. Un importe idéntico durante dos años consecutivos puede corresponder a trabajos muy diferentes.
 
 Para 2026 la compañía presupuestó alrededor de 7.000 millones de dólares, que el informe expresa también como 129.400 millones de pesos. Es una previsión. Los tres ejercicios cerrados y el presupuesto incluyen infraestructura y licencias. Ninguna de esas cifras identifica el coste del sistema que selecciona a los clientes afectados ni el de redactar y entregar una alerta.
+
+{{ include_html("snippets/analisis-de-empresas/latam/america-movil/capital-publicado.html", anim_shell="on") }}
 
 Al aprobar el proyecto distinguiría la inversión que permite detectar la incidencia, el enlace entre la red y las cuentas de los clientes y el servicio de mensajes. La primera partida sirve también para enviar al equipo de reparación. Atribuirla completa al canal de atención podría descartar una mejora barata. Ignorar el coste de mantener actualizada la segunda podría hacer rentable sobre el papel una propuesta inviable.
 

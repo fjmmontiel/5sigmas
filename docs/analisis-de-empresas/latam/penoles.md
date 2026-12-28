@@ -33,6 +33,8 @@ video_chapters:
 
 # Industrias Peñoles · La avería y el zinc que faltó
 
+{{ include_html("snippets/analisis-de-empresas/latam/penoles/laboratorio.html", anim_shell="on") }}
+
 En la misma página de su [informe anual de 2025](https://www3.penoles.com.mx/assets/files/reportes/Anuales/Pen_IA25-ESP.pdf#page=15), Industrias Peñoles cuenta que incorporó inteligencia artificial a la gestión de activos críticos y que el circuito de zinc sufrió fallos de equipo y paradas. Leer las dos noticias juntas invita a juzgar el sistema por la caída de la producción. Falta un dato elemental para hacerlo. ¿Estaba bajo vigilancia la máquina que se averió?
 
 {{ include_html("snippets/analisis-de-empresas/latam/penoles/zinc.html", anim_shell="on") }}
@@ -93,6 +95,8 @@ El responsable de planificación puede repartir esas 13.135 toneladas entre día
 ## Qué comprar con el siguiente peso de mantenimiento
 
 En 2025 Peñoles [invirtió 545 millones de dólares en activos fijos](https://www3.penoles.com.mx/assets/files/reportes/Anuales/Pen_IA25-ESP.pdf#page=11), entre otras cosas en infraestructura y sustitución de activos críticos. Ese presupuesto incluye alternativas al software. Cambiar una máquina que falla a menudo puede mejorar la fiabilidad más que predecir su siguiente avería. También deja un activo más nuevo en el grupo de comparación. Atribuir al modelo la reducción de fallos posterior al reemplazo favorecería dos veces la misma inversión.
+
+{{ include_html("snippets/analisis-de-empresas/latam/penoles/capital-publicado.html", anim_shell="on") }}
 
 Seguiría cada número de serie desde su puesta en marcha hasta su retirada. En el [complejo metalúrgico](https://www.penoles.com.mx/nuestras-operaciones/metales.html) hay varios circuitos y productos. Si una orden beneficia a más de uno, asignaría el tiempo de reparación una sola vez y estimaría en cada línea qué parte de la producción se habría detenido. Un parte contable repetido en dos centros de coste no crea dos averías evitadas.
 

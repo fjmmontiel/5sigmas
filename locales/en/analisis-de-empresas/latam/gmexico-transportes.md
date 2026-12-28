@@ -16,6 +16,8 @@ video_takeaways:
 
 # GMéxico Transportes · The diesel needed to haul a load
 
+{{ include_html("snippets/analisis-de-empresas/latam/gmexico-transportes/laboratorio.html", anim_shell="on") }}
+
 One train burns 200 litres of diesel and another 300 over the same hundred kilometres. The second hauls twice the freight. Which driver used less fuel for the work done? If the first carried 500 tonnes and the second a thousand, the answer changes as soon as fuel is divided by load and distance.
 
 {{ include_html("snippets/analisis-de-empresas/latam/gmexico-transportes/trenes.html", anim_shell="on") }}
@@ -106,6 +108,8 @@ I would request paired trips on the same corridor, in the same direction and loa
 ### What GMXT purchased
 
 At the [2025 year-end close](https://gmxt.mx/wp-content/uploads/2026/04/4TRIM_D_2025_GMXT.pdf#page=56), the property, plant and equipment schedule shows direct additions of 4.14 billion pesos in locomotives and 1.17 billion in telecommunications equipment. In the latter category the gross closing balance ended below the opening balance. Disposals and currency effects outweighed additions. Subtracting the two December balances would hide investment during the year.
+
+{{ include_html("snippets/analisis-de-empresas/latam/gmexico-transportes/capital-publicado.html", anim_shell="on") }}
 
 [Through September 2026](https://gmxt.mx/wp-content/uploads/2026/10/3TRIM2026_GMXT.pdf#page=55) the two categories recorded additions of 731.9 million and 1.45 billion pesos respectively. That compares nine months with a full year. Telecommunications equipment had already exceeded additions for all of 2025. The note also includes 2.78 billion in additions to tracks and structures. All three figures help put competing uses of capital on the network in perspective.
 

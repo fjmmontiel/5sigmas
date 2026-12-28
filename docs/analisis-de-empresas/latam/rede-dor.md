@@ -33,6 +33,8 @@ video_chapters:
 
 # Rede D’Or · La cita que se adelanta deja otro hueco
 
+{{ include_html("snippets/analisis-de-empresas/latam/rede-dor/laboratorio.html", anim_shell="on") }}
+
 Una paciente acepta ir mañana a las diez en lugar de esperar al martes siguiente. El hospital llena un hueco que acaba de quedar libre. Ella gana varios días. Al mirar la agenda del próximo martes aparece otra casilla en blanco. La red ha adelantado una consulta y todavía tiene que demostrar si ha conseguido atender a alguien más.
 
 {{ include_html("snippets/analisis-de-empresas/latam/rede-dor/agenda.html", anim_shell="on") }}
@@ -165,6 +167,8 @@ El indicador económico sería el coste del equipo y de la herramienta por visit
 La expansión física tiene su propio calendario. En [los primeros nueve meses de 2023](https://api.mziq.com/mzfilemanager/v2/d/5ecded6f-d02b-4439-bd60-b78400f01f1e/13d29eb4-1682-c4a3-7856-28de28d7592a?origin=1#page=27) la empresa comunicó inversiones por 2.171 millones de reales excluyendo fusiones y adquisiciones. Entre las obras citaba Novo Barra y otras unidades. La [memoria de 2025, página 63](https://wp.rededorsaoluiz.com.br/wp-content/uploads/2026/05/Rede-D_Or-Relato-Integrado-de-Sustentabilidade-2025.pdf#page=63), ya recoge la inauguración del nuevo Barra D’Or en Río de Janeiro. La capacidad disponible para una agenda puede cambiar con la apertura de instalaciones.
 
 Para el ejercicio completo de 2025, [la inversión con esa exclusión](https://wp.rededorsaoluiz.com.br/wp-content/uploads/2026/05/Rede-D_Or-Relato-Integrado-de-Sustentabilidade-2025.pdf#page=175) alcanzó 3.280 millones de reales en cifras redondeadas, un 3,3 % por encima del ejercicio anterior. La red menciona la compra del inmueble del Hospital e Maternidade São Luiz Anália Franco y las obras de expansión. También comunica 576 millones de mantenimiento. El crecimiento interanual publicado compara dos años completos.
+
+{{ include_html("snippets/analisis-de-empresas/latam/rede-dor/capital-publicado.html", anim_shell="on") }}
 
 Estas cifras dejan sin identificar el gasto específico en predicción de ausencias. Para estimarlo pediría por separado la adaptación de la agenda, el coste de uso del modelo, los contratos de mensajería y las horas adicionales de coordinación. La capacidad del edificio entraría en la decisión solo si abrir una consulta más obliga a contratar espacio o a desplazar otra actividad.
 

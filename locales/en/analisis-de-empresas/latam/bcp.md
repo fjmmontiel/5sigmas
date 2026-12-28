@@ -16,6 +16,8 @@ video_takeaways:
 
 # BCP · Finding an old purchase without knowing the bank’s menu
 
+{{ include_html("snippets/analisis-de-empresas/latam/bcp/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Someone organising a trip with friends wants to look up what they paid for a hotel three months ago. They remember the month and roughly how much it cost. Their first question is “How much did they charge me?” On Banco de Crédito del Perú’s website, the guide that could help is called [how to view past bank transactions](https://www.viabcp.com/ayuda-bcp/banca-movil/como-ver-movimientos-bancarios-antiguos-app-banca-movil-bcp).
@@ -37,6 +39,8 @@ Net banking service fees reached S/3,483 million in 2025. That is a separate lin
 ### Money moving from projects into software
 
 The [intangibles note in BCP’s separate accounts](https://www.smv.gob.pe/ConsultasP8/temp/Informe%20Auditado%20Anual%20BCP%20Individual.pdf#page=49) lets us follow technology investment quite far. In 2025 the bank recorded 648.1 million soles in additions to finite-lived intangibles, up from 524.1 million in 2024. Of the 2025 amount, 626.6 million went into work in progress and 21.5 million into software and other developments.
+
+{{ include_html("snippets/analisis-de-empresas/latam/bcp/capital-publicado.html", anim_shell="on") }}
 
 The same table shows a 515.1 million transfer from work in progress to the other column. That is a reclassification. Adding it to annual additions would double count some of the work accumulated over time. At year end 482.5 million remained in progress and the combined carrying value of these intangibles reached 1,848.9 million soles.
 

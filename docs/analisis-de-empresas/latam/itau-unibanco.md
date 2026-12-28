@@ -33,6 +33,8 @@ video_chapters:
 
 # Itaú Unibanco · ¿Gasté 100 reales en transporte u 85?
 
+{{ include_html("snippets/analisis-de-empresas/latam/itau-unibanco/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Pagaste 40 reales por un viaje y 60 por otro. El segundo trayecto tuvo una incidencia y recibiste un abono de 15. Cuando preguntas al móvil cuánto gastaste en transporte el mes pasado, ¿qué cifra debería aparecer en pantalla?
@@ -62,6 +64,8 @@ Al evaluar una herramienta para particulares, empezaría por la actividad minori
 Los [estados financieros de 2025 de Itaú](https://www.sec.gov/Archives/edgar/data/1132597/000113259726000132/itub-20251231.htm) separan los programas adquiridos del desarrollo interno. Las incorporaciones de software sumaron 5.345 millones de reales en 2025, frente a 4.537 millones en 2024 y 4.086 millones en 2023. El crecimiento se aceleró del 11 % al 17,8 %. Una parte sustancial de esa historia precede al estreno público de ia.i.
 
 De los 5.345 millones, 4.556 correspondieron a programas desarrollados internamente y 789 a adquisiciones externas. Con esas cifras se puede calcular que el desarrollo propio supuso alrededor del 85 % de las altas de software. La proporción habla de cómo construye el banco sus activos. Quedan fuera de esa cuenta preguntas tan sencillas como cuánto paga por procesar un minuto de voz.
+
+{{ include_html("snippets/analisis-de-empresas/latam/itau-unibanco/capital-publicado.html", anim_shell="on") }}
 
 El activo estratégico que investigaría es el registro que permite seguir un pago desde la autorización hasta el último abono. La misma relación entre operaciones sirve para presentar un extracto, contestar una pregunta y preparar una reclamación. Si tres equipos pagan por construirla cada uno por su cuenta, el coste de ofrecer conversación dependerá más de esa duplicación que del precio de redactar una frase.
 

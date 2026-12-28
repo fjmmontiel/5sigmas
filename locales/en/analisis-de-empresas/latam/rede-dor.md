@@ -16,6 +16,8 @@ video_takeaways:
 
 # Rede D’Or · Moving an appointment opens another slot
 
+{{ include_html("snippets/analisis-de-empresas/latam/rede-dor/laboratorio.html", anim_shell="on") }}
+
 A patient agrees to come in at ten tomorrow instead of waiting until next Tuesday. The hospital fills a newly available slot. She gains several days. Open next Tuesday’s schedule and there is now another blank space. The network has brought a visit forward and still needs to establish whether it has seen anyone extra.
 
 {{ include_html("snippets/analisis-de-empresas/latam/rede-dor/agenda.html", anim_shell="on") }}
@@ -148,6 +150,8 @@ The economic measure would be staff and tool costs per additional completed visi
 Physical expansion follows its own schedule. In [the first nine months of 2023](https://api.mziq.com/mzfilemanager/v2/d/5ecded6f-d02b-4439-bd60-b78400f01f1e/13d29eb4-1682-c4a3-7856-28de28d7592a?origin=1#page=27) the company reported investment of 2,171 million reais excluding mergers and acquisitions. Projects included Novo Barra and other sites. The [2025 report, page 63](https://wp.rededorsaoluiz.com.br/wp-content/uploads/2026/05/Rede-D_Or-Relato-Integrado-de-Sustentabilidade-2025.pdf#page=63), records the opening of the new Barra D’Or in Rio de Janeiro. Facilities coming online can change the capacity available to schedulers.
 
 For full-year 2025, [investment on that basis](https://wp.rededorsaoluiz.com.br/wp-content/uploads/2026/05/Rede-D_Or-Relato-Integrado-de-Sustentabilidade-2025.pdf#page=175) reached a rounded 3,280 million reais, up 3.3% on the previous year. The network cites the purchase of the Hospital e Maternidade São Luiz Anália Franco property and expansion work. It also reports 576 million for maintenance. The disclosed annual growth rate compares two complete years.
+
+{{ include_html("snippets/analisis-de-empresas/latam/rede-dor/capital-publicado.html", anim_shell="on") }}
 
 These figures leave spending on missed-visit prediction unidentified. To estimate it I would request scheduling changes, model usage costs, messaging contracts and additional coordination hours separately. Building capacity would enter the decision only where another consultation requires extra space or displaces another activity.
 

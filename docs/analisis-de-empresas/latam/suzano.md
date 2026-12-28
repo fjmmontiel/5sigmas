@@ -33,6 +33,8 @@ video_chapters:
 
 # Suzano · Quién recupera quince horas de formación
 
+{{ include_html("snippets/analisis-de-empresas/latam/suzano/laboratorio.html", anim_shell="on") }}
+
 Una clase de seis personas acaba quince horas antes de lo previsto. En el registro de los alumnos desaparecen noventa horas de formación. En el calendario del instructor se liberan quince. En la fábrica podría no cambiar la hora de inicio del siguiente turno. Para ponerle un valor a la formación hay que abrir los tres calendarios.
 
 {{ include_html("snippets/analisis-de-empresas/latam/suzano/curso.html", anim_shell="on") }}
@@ -171,6 +173,8 @@ Para llevar Ana Maria a otra unidad pediría el coste de revisar los manuales lo
 El [formulario 20-F de Suzano](https://www.sec.gov/Archives/edgar/data/909327/000090932726000045/suz-20251231.htm) permite reconstruir la inversión pagada en 2025. De los 13.298,7 millones de reales, 7.880 millones fueron a mantenimiento industrial y forestal, 4.412,9 millones a expansión, modernización, terrenos, bosques y otras partidas, y 1.005,8 millones al proyecto Cerrado. En 2024 el desembolso total había alcanzado 17.119,8 millones. La comparación recoge años distintos de construcción y explotación.
 
 En el mismo documento el presupuesto aprobado para 2026 asciende a 10.947,4 millones de reales. Otra cifra que merece leerse por separado son los [411,4 millones de financiación aprobada por el BNDES](https://www.suzano.com.br/noticia/bndes-aprova-411-milhoes-para-suzano-ampliar-modernizacao-das-fabricas). El anuncio asigna 280 millones a maquinaria y equipos con conexión y supervisión remota y 131,4 millones a investigación y desarrollo tecnológico. La aprobación de financiación permite saber para qué se puede pedir dinero. El gasto ejecutado se comprobaría en los pagos de los proyectos correspondientes.
+
+{{ include_html("snippets/analisis-de-empresas/latam/suzano/capital-publicado.html", anim_shell="on") }}
 
 Para calcular cuánto cuesta Ana Maria pediría a tecnología la factura incremental del servicio y al responsable de cocción las horas que dedica a validar respuestas y retirar documentos. Una parte del gasto puede reaparecer cada mes aunque nadie compre un activo nuevo. Las cifras de inversión y financiación anteriores dejan sin identificar cuánto corresponde al asistente.
 

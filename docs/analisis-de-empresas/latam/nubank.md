@@ -33,6 +33,8 @@ video_chapters:
 
 # Nubank · ¿Quién conserva el extracto cuando desconectas la IA?
 
+{{ include_html("snippets/analisis-de-empresas/latam/nubank/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 El lunes preguntas a un asistente de IA cuánto gastaste en taxis. El martes le retiras el acceso a tu cuenta. El miércoles le pides que te recuerde la cifra y acierta. ¿Significa que ha vuelto a entrar en el banco?
@@ -60,6 +62,8 @@ Para contar las conexiones con terceros empezaría por los clientes brasileños 
 Hay un antecedente de inversión identificable. En su [informe anual](https://www.sec.gov/Archives/edgar/data/1691493/000129281426002166/nuform20f_2025.htm), Nu fecha el cierre de la adquisición de Hyperplane, especializada en modelos para servicios financieros personalizados, el 31 de julio de 2024. En noviembre de 2025 anunció la [incorporación del equipo de dex Labs](https://international.nubank.com.br/es/compania/nubank-contrata-talentos-de-dex-labs-y-refuerza-su-estrategia-de-datos-e-ia/), con experiencia en infraestructura y tratamiento de datos. Se puede documentar una sucesión de decisiones sobre capacidades sin asignar a esta conexión el coste de todas ellas.
 
 La cuenta de intangibles desarrollados internamente registra altas por 285,7 millones de dólares en 2025. En el mismo año hubo bajas de 55,7 millones, amortización de 62,5 y un efecto positivo por diferencias de cambio de 64,6. El saldo neto pasó de unos 259,8 a 492 millones. Confundir el aumento del saldo con gasto en IA incluiría hasta el movimiento de las divisas.
+
+{{ include_html("snippets/analisis-de-empresas/latam/nubank/capital-publicado.html", anim_shell="on") }}
 
 En gastos de atención y operaciones, Nu comunicó 651,8 millones de dólares en 2025 frente a 604,6 millones el año anterior. El detalle incluye emisión de tarjetas, análisis de crédito, cobro e infraestructura. Para calcular el coste de contestar una pregunta sobre permisos necesitaría separar el tiempo del equipo que la resuelve de los gastos que el banco seguiría teniendo aunque mañana dejara de ofrecer la conexión.
 

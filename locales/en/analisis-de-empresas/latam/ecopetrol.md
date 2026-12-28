@@ -16,6 +16,8 @@ video_takeaways:
 
 # Ecopetrol · How AI returns came to 7%
 
+{{ include_html("snippets/analisis-de-empresas/latam/ecopetrol/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 In 2025 Ecopetrol attributed US&#36;3.50 million in economic benefits to artificial intelligence projects. The investment column for the same year shows US&#36;1.88 million. Subtract the investment and divide the difference by the amount invested and the result is 86%. The Colombian oil company reports 7%. What does the subtraction miss?
@@ -106,6 +108,8 @@ In the [third quarter of 2026](https://files.ecopetrol.com.co/web/esp/informacio
 ### A tempting near match
 
 There is a second way to approach 7% that looks even more persuasive at first sight. The four visible columns from 2022 through 2025 sum to &#36;24.30 million in investments, &#36;20.81 million in extra revenue and &#36;5.06 million in avoided costs. Add the latter two amounts, subtract the investment and divide the difference by it and the result is 6.46%.
+
+{{ include_html("snippets/analisis-de-empresas/latam/ecopetrol/capital-publicado.html", anim_shell="on") }}
 
 The proximity is misleading. The year 2021 is missing and it remains unclear which flows have been adjusted for margin. The treatment of an investment made before the window that still delivers savings inside it also matters. Anyone trying to solve for 2021 from the 7% would have to invent several inputs at once. I would ask the company for a reconciliation of the five years using unrounded amounts.
 

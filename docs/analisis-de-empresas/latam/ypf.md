@@ -33,6 +33,8 @@ video_chapters:
 
 # YPF · ¿A qué hora se enteró el ingeniero?
 
+{{ include_html("snippets/analisis-de-empresas/latam/ypf/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Son las nueve de la mañana y un equipo de perforación avanza más despacio de lo previsto. El ingeniero que reconoce ese patrón está a cientos de kilómetros. Puede ver lo que ocurre ahora o descubrirlo en el informe de fin de pozo. El dato es idéntico. La decisión que todavía puede tomar cambia con la hora.
@@ -167,6 +169,8 @@ En [el 20-F de 2025](https://www.sec.gov/Archives/edgar/data/904851/000119312526
 Esos 639 millones describen la participación económica de YPF. Para saber si la sala de Torre Madero puede prestar servicio a uno de esos activos habría que conocer los derechos de acceso a los datos del operador, la cobertura de su propio centro y el acuerdo para repartir el coste. Una empresa puede financiar parte de un pozo sin elegir el software que verá el especialista del turno.
 
 En [el tercer trimestre de 2026](https://www.sec.gov/Archives/edgar/data/904851/000155485526002241/MainDocument.htm), YPF comunicó una inversión total de 1.287 millones de dólares, de los que 932 millones correspondían a exploración y producción. Para los primeros nueve meses el grupo acumulaba 3.607 millones. El trimestre está incluido en el acumulado. Ninguno de estos importes identifica lo pagado por Corva ni el coste de desarrollar y mantener PYWO.
+
+{{ include_html("snippets/analisis-de-empresas/latam/ypf/capital-publicado.html", anim_shell="on") }}
 
 ## Dos pozos que preguntan a la vez
 

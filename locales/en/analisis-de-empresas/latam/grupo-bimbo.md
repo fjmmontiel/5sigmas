@@ -16,6 +16,8 @@ video_takeaways:
 
 # Grupo Bimbo · The rule that changed yesterday
 
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-bimbo/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A shop receives several packs of bread with damaged wrapping. The driver wants to know how to record the return. The screen offers a clear explanation with every step in order. There is one problem. A new procedure came into force yesterday.
@@ -54,6 +56,8 @@ The last figure in the chart can be checked at the shop. Just ask the retailer t
 In August 2017, when [work began on the Azcapotzalco distribution centre](https://grupobimbo.com/es/prensa/comunicados/productividad/grupo-bimbo-invierte-2300-millones-de-pesos-en-su-nuevo-centro-de), Bimbo put the investment at 2.3 billion pesos. In December 2020, [when the centre opened](https://grupobimbo.com/es/prensa/comunicados/productividad/grupo-bimbo-pone-en-marcha-el-centro-de-distribucion-mas-grande-y?device=c), the figure it reported was 2.72 billion. There are 420 million pesos between the two announcements. The releases alone tell us little about changes in scope, what each estimate covered or when suppliers got paid.
 
 The third point is when cash leaves the business. In [its filing for the Mexican market](https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/reportes-2026/REPORTE%20ANUAL%202025%20OFICIAL%20VF.pdf?VersionId=15by0DzqtOG4m.Gx9OrG7xRJOWMcIk5F#page=143), Bimbo reported using a net 34.652 billion pesos in investing activities across the group in 2025. That was 1.486 billion less than in 2024. Business acquisitions rose by 5.306 billion while investment in fixed assets fell by 6.872 billion. These are two of several movements behind the change.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-bimbo/capital-publicado.html", anim_shell="on") }}
 
 Meanwhile, [Mexico’s Ministry of Economy announced](https://www.gob.mx/presidencia/prensa/plan-mexico-grupo-bimbo-invertira-mas-de-2-mil-millones-de-dolares-en-2025-2028?idiom=es-MX) a programme worth over two billion dollars for 2025 through 2028 across seven Mexican states and jurisdictions. There are two reasons to keep that number separate. The programme spans several years in a single market and some payments could already be in the first year’s accounts. None of these amounts gives us a price for the GB On agent.
 

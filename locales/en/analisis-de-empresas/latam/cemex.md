@@ -16,6 +16,8 @@ video_takeaways:
 
 # Cemex · What happened in the Balcones mills
 
+{{ include_html("snippets/analisis-de-empresas/latam/cemex/laboratorio.html", anim_shell="on") }}
+
 A mill uses less electricity per ton of cement and the monthly power bill goes up. Both can happen even at an unchanged tariff. The mill only needs to run longer or turn out enough extra material.
 
 {{ include_html("snippets/analisis-de-empresas/latam/cemex/contador.html", anim_shell="on") }}
@@ -144,6 +146,8 @@ The [2021 integrated report](https://www.cemex.com/documents/d/cemex/integratedr
 In April 2025, [Cemex Ventures announced that it had signed an investment agreement with OPTIMITIVE](https://www.cemexventures.com/deep-dive-optimitive/), a Spanish company developing software that can act on industrial processes in real time and observe the response to determine its next adjustment. That establishes a specific agreement with a technology provider. The announcement leaves open the size of the transaction and the identity of the software used at Balcones.
 
 The [continuing operations figures](https://www.sec.gov/Archives/edgar/data/1076378/000119312526177605/d120395d20f.htm) show capital expenditure of &#36;1.38 billion in 2024 and &#36;1.243 billion in 2025. Outstanding capital expenditure commitments stood at about &#36;1.1 billion at the end of the latter year. The first two figures relate to separate financial years and the third measures obligations still outstanding on a given date. None establishes how much Cemex paid for AI in Texas.
+
+{{ include_html("snippets/analisis-de-empresas/latam/cemex/capital-publicado.html", anim_shell="on") }}
 
 To trace the money I would request the plant licence agreement, instrumentation work orders and the budget for the central team handling questions after start-up. When one licence covers several plants, the cost of adding another may be modest until the day the contract limit is reached. I would ask procurement to price that step before promising the same payback period across the network.
 

@@ -33,6 +33,8 @@ video_chapters:
 
 # Banorte · ¿Cuánto vale un mensaje menos para Maya?
 
+{{ include_html("snippets/analisis-de-empresas/latam/banorte/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Primero escribes que necesitas un estado de cuenta. Luego indicas el mes. En el tercer mensaje aclaras de qué cuenta se trata. Si al mes siguiente consigues el documento con una sola petición, la actividad del chat habrá caído dos tercios. Para ti, probablemente habrá mejorado.
@@ -52,6 +54,8 @@ En su resumen de actividad, el grupo registra 8.764 millones de transacciones en
 ### Cuánto dinero hay detrás del canal
 
 En la [página 56 de su informe de 2025](https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/annual-reports/es/2026/InformeAnual2025_ESP.pdf#page=56), Banorte presenta la inversión en activos en dos líneas. Tecnología reúne 4.903 millones de pesos y el resto suma 2.471 millones. De los 7.374 millones que resultan de agregar ambas partidas, unos dos tercios corresponden a tecnología. La tabla incluye en esa área canales de atención, plataformas y sistemas que sirven a muchas operaciones del grupo.
+
+{{ include_html("snippets/analisis-de-empresas/latam/banorte/capital-publicado.html", anim_shell="on") }}
 
 El [informe de 2024](https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/annual-reports/es/2025/Informe%20Anual%20Integrado%202024.pdf#page=68) mostraba una inversión en tecnología de 3.921 millones y una cifra de 4.060 millones con la etiqueta de capex. En esa edición los dos conceptos aparecen en líneas separadas. La diferencia de 982 millones entre los importes tecnológicos merece una conciliación de definiciones antes de interpretarla como crecimiento comparable. Sumarlos a la cifra de capex de aquel año arriesgaría contar dos veces parte del gasto.
 

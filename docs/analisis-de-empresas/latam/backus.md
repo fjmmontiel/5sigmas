@@ -33,6 +33,8 @@ video_chapters:
 
 # Backus · El segundo que decide si una traducción sirve
 
+{{ include_html("snippets/analisis-de-empresas/latam/backus/laboratorio.html", anim_shell="on") }}
+
 Dos amigos hablan a la vez durante una partida. Uno pide esperar y el otro avisa de que acaba de llegar. Para un compañero que sigue la conversación en lengua de señas, importa quién dijo cada cosa y en qué orden. Si la primera frase aparece después de que el grupo se haya movido, hasta una traducción fiel llega tarde.
 
 {{ include_html("snippets/analisis-de-empresas/latam/backus/tiempo.html", anim_shell="on") }}
@@ -189,6 +191,8 @@ Para un asistente de procesos, mediría el tiempo para encontrar la instrucción
 ## Qué merece financiación después de la campaña
 
 Imaginemos 60.000 soles para adaptar el vocabulario y mantener la herramienta durante un trimestre. Con 1.500 grupos que regresan al final del periodo, cada grupo recurrente cuesta 40 soles. Con 300, el coste sube a 200. Dividir el mismo gasto entre las palabras del lanzamiento mezclaría periodos y premiaría a quien habla más. El presupuesto es hipotético y sirve para elegir qué registrar desde el primer día.
+
+{{ include_html("snippets/analisis-de-empresas/latam/backus/capital-publicado.html", anim_shell="on") }}
 
 Mantendría el servicio si los grupos vuelven y sus miembros sordos consiguen iniciar tantas decisiones como responderlas. Si los avisos se entienden pero las respuestas llegan tarde, financiaría el canal de vuelta antes de añadir otro juego. Si crece el recuerdo de la marca mientras desaparecen los grupos recurrentes, contabilizaría el logro como resultado de campaña y buscaría un socio con incentivos para sostener el producto después del lanzamiento.
 

@@ -33,6 +33,8 @@ video_chapters:
 
 # Grupo Nutresa · Lo que ven las cámaras de 90 vehículos de reparto
 
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-nutresa/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Un camión reparte café y galletas durante cien horas y su cámara emite diez avisos. Otro circula doscientas horas y registra quince. Si el responsable de la flota ordena los vehículos por número de alertas, el segundo aparece primero. Si los ordena por frecuencia, el primero pasa a encabezar la lista. ¿Qué revisaría antes de llamar a uno de los conductores?
@@ -149,6 +151,8 @@ Se necesitan trescientas horas al año. Si las noventa unidades aportasen por ig
 ### Lo que se puede encontrar en las cuentas
 
 En [los flujos de efectivo consolidados de enero a septiembre de 2025](https://gruponutresa.com/wp-content/uploads/2025/10/3T25-Grupo-Nutresa-EF-Consolidados.pdf#page=8), las compras de propiedades, planta y equipo absorbieron 255.492 millones de pesos colombianos. Un año antes, en los mismos nueve meses, habían supuesto 353.162 millones. Los desembolsos por intangibles y otros activos productivos pasaron de 35.089 a 33.876 millones. La diferencia entre los dos ritmos de caída es importante al decidir dónde buscar un contrato tecnológico.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-nutresa/capital-publicado.html", anim_shell="on") }}
 
 La primera salida de efectivo se redujo cerca del 28 % y la segunda alrededor del 3,5 %. Ambas recogen inversiones del grupo entero. Las cámaras ya figuraban en la memoria del ejercicio anterior. Para reconstruir lo invertido en ellas empezaría por los contratos vigentes en 2024 y comprobaría si los equipos se adquirieron por separado o se incluyeron en una cuota por vehículo conectado.
 

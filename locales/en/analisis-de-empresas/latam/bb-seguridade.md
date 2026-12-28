@@ -16,6 +16,8 @@ video_takeaways:
 
 # BB Seguridade · What reaches the farm from the lab?
 
+{{ include_html("snippets/analisis-de-empresas/latam/bb-seguridade/laboratorio.html", anim_shell="on") }}
+
 Twelve artificial intelligence experiments were consolidated into two projects that moved into development. That is how Brasilseg describes the work of its [new technology hub in 2025](https://assets-bbseguros.cld.brasilseg.com.br/2026-04/Relat%C3%B3rio_Brasilseg_2025_30.04_Final%201.pdf?VersionId=Fp2E_tcEsY6s73psJh155kqdW_rWfzbY#page=30). The key word is “consolidated”. Dividing two by twelve and declaring ten projects failures would assume each experiment was competing to become a separate product.
 
 {{ include_html("snippets/analisis-de-empresas/latam/bb-seguridade/proyectos.html", anim_shell="on") }}
@@ -115,6 +117,8 @@ I would track cost per file through final payment, including appeals and adjustm
 ### Cloud bills alongside property costs
 
 In the [first nine months of 2026](https://www.bbseguridaderi.com.br/docs/bb-seguridade-2026-09-30-mGHjhQkr.pdf#page=20), Brasilseg reported little change in administrative expenses. Third-party services within that total rose BRL 4.8 million with greater cloud usage and spending on digital channels. Premises and operating costs fell BRL 5.9 million, largely because of an intangible asset write-off in the comparison period.
+
+{{ include_html("snippets/analisis-de-empresas/latam/bb-seguridade/capital-publicado.html", anim_shell="on") }}
 
 The aggregate hides two movements in opposite directions. The BRL 4.8 million is an increase covering different uses and leaves the remote inspection bill unidentified. To isolate it I would request imagery contracts, processing usage by area, index validation work and adjuster training. An existing national licence and an urgent image have different incremental prices.
 

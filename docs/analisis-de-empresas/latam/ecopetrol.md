@@ -33,6 +33,8 @@ video_chapters:
 
 # Ecopetrol · Por qué la cuenta de la IA da un 7 %
 
+{{ include_html("snippets/analisis-de-empresas/latam/ecopetrol/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 En 2025, Ecopetrol atribuyó 3,50 millones de dólares de beneficios económicos a sus proyectos de inteligencia artificial. En la columna de inversión del mismo año aparecen 1,88 millones. Quien reste la inversión y divida la diferencia por lo invertido obtendrá un 86 %. La petrolera colombiana publica un 7 %. ¿Qué se pierde en esa resta?
@@ -123,6 +125,8 @@ En el [tercer trimestre de 2026](https://files.ecopetrol.com.co/web/esp/informac
 ### Una coincidencia engañosa
 
 Hay una segunda manera de acercarse al 7 % que resulta aún más persuasiva a primera vista. Las cuatro columnas visibles de 2022 a 2025 suman 24,30 millones de dólares en inversiones, 20,81 millones en ingresos adicionales y 5,06 millones en costes evitados. Si se suman los dos últimos importes, se resta la inversión y se divide la diferencia por ella, el resultado es un 6,46 %.
+
+{{ include_html("snippets/analisis-de-empresas/latam/ecopetrol/capital-publicado.html", anim_shell="on") }}
 
 La proximidad es engañosa. Falta 2021 y sigue sin resolverse qué flujos están ajustados por margen. También interesa el tratamiento de una inversión que se hizo antes de la ventana y sigue dejando ahorros dentro de ella. Quien intentara despejar el valor de 2021 a partir del 7 % tendría que inventarse varios datos a la vez. Pediría a la empresa la conciliación de los cinco ejercicios con los importes sin redondear.
 

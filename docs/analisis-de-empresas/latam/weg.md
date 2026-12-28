@@ -33,6 +33,8 @@ video_chapters:
 
 # WEG · ¿Qué hizo vibrar el motor?
 
+{{ include_html("snippets/analisis-de-empresas/latam/weg/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Eduardo Sodré, responsable del área eléctrica de Honda en Manaos, puso un ejemplo bastante concreto de lo que había cambiado en la fábrica. Su equipo ya podía hacer ciertas inspecciones sin tener que subir a máquinas en funcionamiento. En una planta que produce motocicletas y componentes en tres turnos, importa tanto dónde está el técnico como la frecuencia con que toma una medida. [Caso publicado por WEG el 20 de diciembre de 2025](https://guides.weg.net/institutional/BR/pt/news/produtos-e-solucoes/honda-adota-sensores-weg-para-elevar-eficiencia-e-confiabilidade).
@@ -60,6 +62,8 @@ Hay una decisión comercial en esa distancia. WEG puede formar al taller local p
 La empresa comunicó 1.400 millones de reales invertidos en investigación, desarrollo e innovación en 2025. En relación con la cifra de ventas equivale aproximadamente al 3,4 %. En una cartera que abarca desde motores hasta equipos de generación, esa proporción caracteriza al fabricante en su conjunto. Para identificar la inversión en el diagnóstico automático faltan las horas de desarrollo asignadas al servicio, la preparación de datos y los ensayos de validación.
 
 Otra cifra aparece en [el plan de expansión de la fabricación de generadores en Norteamérica](https://developers.weg.net/institutional/BR/pt/news/geral/weg-anuncia-investimento-de-us-165-milhoes-para-ampliar-producao-de-geradores-na-america-do-norte). WEG anunció 165 millones de dólares repartidos en 24 millones para una primera fase en Atotonilco de Tula, México, y 141 millones para construir dos instalaciones en una segunda etapa. La ampliación puede crear equipos a los que vender seguimiento durante años. Para contar ingresos recurrentes esperaría a que esos equipos se entreguen y el comprador active el servicio.
+
+{{ include_html("snippets/analisis-de-empresas/latam/weg/capital-publicado.html", anim_shell="on") }}
 
 ## Lo que se puede renovar después de instalar el sensor
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # Telefônica Brasil · Which month is the bill for?
 
+{{ include_html("snippets/analisis-de-empresas/latam/telefonica-brasil/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 April, 90 reais. May, another 90. You have already paid the first bill and are looking for the second on WhatsApp. If the reply starts with the amount, you are still in the dark. The detail that settles it is the billing period.
@@ -45,6 +47,8 @@ On [25 February 2018 Telefónica introduced Aura](https://www.telefonica.com/es/
 Today’s economic decision is which part of the question still needs interpretation. A button can deliver the latest bill for a single-service account. A request for the last bill someone paid before moving house requires reconstructing a date and possibly a previous contract. I would ask for those two cases to be counted separately in vendor evaluation.
 
 The [Brazilian 2025 20-F, capital expenditures section](https://www.sec.gov/Archives/edgar/data/1066119/000207097926000018/viv-20251231.htm), distinguishes technology investment from physical rollout. Spending on technology and information systems rose from 1,015.4 million reais in 2023 to 1,055.1 million in 2024 and 1,126.2 million in 2025. In that last year the network accounted for 7,830.6 million and other items for 313.5 million.
+
+{{ include_html("snippets/analisis-de-empresas/latam/telefonica-brasil/capital-publicado.html", anim_shell="on") }}
 
 Of the 2025 total of 9,270.3 million reais, technology and systems represented about 12.1%. The category increased by 71.1 million over 2024. Both calculations concern realised investment. The filing does not assign that 71.1 million to Aura or specify the share related to bill management. Usage-based contracts can also generate operating expenses.
 

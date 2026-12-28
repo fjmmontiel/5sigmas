@@ -16,6 +16,8 @@ video_takeaways:
 
 # Embraer · Which part is worth expediting?
 
+{{ include_html("snippets/analisis-de-empresas/latam/embraer/laboratorio.html", anim_shell="on") }}
+
 A supplier offers to ship two aircraft parts early. The warehouse holds twelve units of part A and eight of part B. If each aircraft needs one of each, choosing A raises inventory without completing a single extra kit. Choosing B lets the team prepare ten kits instead of eight.
 
 {{ include_html("snippets/analisis-de-empresas/latam/embraer/juegos.html", anim_shell="on") }}
@@ -148,6 +150,8 @@ I would match weeks by scheduled assembly positions within a programme. For a fa
 ### Which investment can be linked to Smart Planning?
 
 Embraer reports &#36;167.9 million in 2025 capital expenditure across commercial aviation, executive aviation and services and support in its 20-F. The filing describes how it capitalizes certain product development costs and investments in facilities and equipment. The procurement application has no individual line in that figure. Aquarela and Embraer disclose the duration of the initial work and the volume of information studied.
+
+{{ include_html("snippets/analisis-de-empresas/latam/embraer/capital-publicado.html", anim_shell="on") }}
 
 In its [third-quarter 2026 results](https://embraer.com/media-center/en/?detail=33864&mediatype=Not%C3%ADcias) the company reported &#36;627.7 million of adjusted free cash flow excluding Eve. Among the reasons it cited customer payments before delivery. Linking any improvement in cash management to the dashboard would require separating those receipts from payments to suppliers and tracking which payment dates changed after an accepted recommendation.
 
