@@ -10,6 +10,8 @@ video_date: 2026-12-21
 
 # Aena: observing the turnaround to make earlier decisions
 
+{{ include_html("snippets/analisis-de-empresas/aena/laboratorio.html", anim_shell="on") }}
+
 _Documentary cut-off · 21 December 2026._
 
 ## A decision in Barcelona
@@ -90,6 +92,8 @@ These amounts describe a business that includes international operations and com
 Traffic provides a later update. In December Aena reported 374,834,800 group passengers between January and November, 3.8% more than a year earlier, and 3,181,204 aircraft movements, up 3.5%. Growth may change facility utilisation and the potential volume of turnarounds. Group movements include operations outside the project’s three airports. They also do not equal observed turnarounds. Evaluating the system would require the volume corresponding to its stands and dates of operation. [Aena, November traffic, p. 1][traffic]
 
 The regulatory framework introduces another distinction. In September 2026 the Council of Ministers approved DORA III for the Spanish network over 2027–2031. The document recognises €9,991.1 million of investment associated with airport services and sets the X component of maximum annual revenue per passenger at 0.33% annually. It is a broad infrastructure and services programme. The amount does not represent an allocation to video. [BOE, decision approving DORA III][dora]
+
+{{ include_html("snippets/analisis-de-empresas/aena/inversion.html", anim_shell="on") }}
 
 In June the CNMC had recommended an annual tariff change of −0.59%, against the +3.82% proposed by Aena. The disagreement included assumptions about traffic, operating expenditure and the cost of capital. The June figures belong to the discussion preceding the September agreement. The difference illustrates how much the choice of assumptions can matter when assessing the regulated business. A cost reduction in a specific operation must be assessed within that framework and the applicable agreements before it can be translated into a cash forecast for Aena. [CNMC, June report][cnmc] · [Approved DORA III][dora]
 

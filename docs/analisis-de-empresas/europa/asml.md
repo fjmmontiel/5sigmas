@@ -36,6 +36,8 @@ video_takeaways:
 
 # Cómo usa ASML el aprendizaje automático para medir obleas
 
+{{ include_html("snippets/analisis-de-empresas/europa/asml/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 **Interpretación propia.** Una decisión pequeña ayuda a entender dónde puede crear valor el aprendizaje automático en ASML. Tras medir estructuras grabadas en una oblea, un equipo de fabricación debe decidir si deja avanzar un lote o lo manda a revisión. Una medición más rápida puede liberar capacidad. Una estimación más fiable puede evitar que una desviación pase a la siguiente fase. Ambas mejoras tienen costes y se demuestran de manera distinta. YieldStar 1390 combina cambios en iluminación, procesamiento de señal y aprendizaje automático. ASML explica qué capacidades añade cada cambio, pero no publica una comparación que permita asignar al algoritmo todo el resultado. [Ficha de YieldStar 1390](https://www.asml.com/en/products/metrology-and-inspection-systems/yieldstar-1390)
@@ -136,6 +138,8 @@ Para valorar la capacidad liberada hay que mirar la cola de trabajo. Una revisi�
 ## La alianza con Mistral y el trabajo de ingeniería
 
 ASML y Mistral anunciaron en septiembre de 2025 una asociación estratégica. ASML lideró la Serie C con una inversión de 1.300 millones de euros. El anuncio situó la participación aproximadamente en el 11 % sobre una base totalmente diluida. El informe de 2025 registró un 11,1 % al cierre. La alianza contempla explorar aplicaciones de modelos en la cartera de productos, investigación y operaciones internas. [Acuerdo estratégico](https://www.investor.asml.com/news-releases/news-release-details/asml-mistral-ai-enter-strategic-partnership) · [Informe anual IFRS 2025](https://ourbrand.asml.com/m/6ea363f69344ebd4/original/asml-2025-annual-report-based-on-ifrs.pdf)
+
+{{ include_html("snippets/analisis-de-empresas/europa/asml/inversion.html", anim_shell="on") }}
 
 La inversión y los resultados operativos pertenecen a cuentas distintas. El importe invertido no equivale al presupuesto anual de una herramienta ni al ahorro generado. La participación financiera puede tener valor aunque un proyecto interno no llegue a desplegarse. Para justificar un flujo concreto habría que conocer su alcance, el coste de adaptación, las restricciones sobre los datos y el trabajo humano que permanece después de introducir el modelo.
 

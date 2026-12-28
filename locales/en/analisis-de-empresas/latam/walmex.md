@@ -16,6 +16,8 @@ video_takeaways:
 
 # Walmex · The six bottles that exist only on screen
 
+{{ include_html("snippets/analisis-de-empresas/latam/walmex/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 The system shows twelve bottles left. There are six at the back of the shop. If replenishment kicks in below eight, the order should already be on its way. The screen still shows four to spare. How long before the store discovers it is about to run out?
@@ -39,6 +41,8 @@ General expenses rose 7.7%. The company points to investment in store openings, 
 [Walmex’s fourth-quarter 2025 presentation](https://files.walmex.mx/upload/files/2025/EN/Quarterly/4Q25/Walmex_Overview_4Q25.pdf#page=39) retains a slide headed “Investment Plan 2025”. The bar for 2025 reaches 41.8 billion pesos. Alongside it a chart divides the amount across remodels, new stores, supply chain and technology. Its proximity to year-end might lead a reader to think they are looking at money already invested.
 
 [On page 131 of its annual filing for the Mexican Stock Exchange](https://files.walmex.mx/upload/files/2025/ES/Anual/Walmex_Reporte_Anual_BMV_2025.pdf#page=131), the company puts actual capital expenditure at 39 billion. It explains that spending came in below its announcement because of timing differences in store investment and delays to some technology projects. On the rounded figures the gap is 2.8 billion pesos, about 6.7% of the original programme.
+
+{{ include_html("snippets/analisis-de-empresas/latam/walmex/inversion.html", anim_shell="on") }}
 
 On that slide technology accounted for 11% of the budget and supply chain for 18%. That gives planned amounts of roughly 4.598 billion and 7.524 billion pesos. Applying the same percentages to the 39 billion would assume proportional delays in every area. The company’s explanation gives us a reason to investigate where those delays were concentrated.
 

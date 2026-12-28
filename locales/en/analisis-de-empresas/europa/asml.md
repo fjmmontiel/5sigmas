@@ -16,6 +16,8 @@ video_takeaways:
 
 # How ASML uses machine learning to measure wafers
 
+{{ include_html("snippets/analisis-de-empresas/europa/asml/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **Our interpretation.** A small decision helps explain where machine learning could create value at ASML. After measuring etched structures on a wafer, a manufacturing team must decide whether to let a lot advance or send it for review. A faster measurement can free capacity. A more reliable estimate can prevent a deviation from reaching the next stage. These improvements have costs and require different kinds of evidence. YieldStar 1390 combines changes in illumination, signal processing and machine learning. ASML explains what capabilities the changes add, but it publishes no comparison that assigns the entire result to the algorithm. [YieldStar 1390 product page](https://www.asml.com/en/products/metrology-and-inspection-systems/yieldstar-1390)
@@ -122,6 +124,8 @@ To value freed capacity, examine the work queue. An additional review may finish
 ## The Mistral partnership and engineering work
 
 ASML and Mistral announced a strategic partnership in September 2025. ASML led the Series C with a €1.3 billion investment. The announcement put the stake at approximately 11% on a fully diluted basis. The 2025 report recorded 11.1% at year-end. The partnership includes exploring model applications in the product portfolio, research and internal operations. [Strategic agreement](https://www.investor.asml.com/news-releases/news-release-details/asml-mistral-ai-enter-strategic-partnership) · [2025 IFRS annual report](https://ourbrand.asml.com/m/6ea363f69344ebd4/original/asml-2025-annual-report-based-on-ifrs.pdf)
+
+{{ include_html("snippets/analisis-de-empresas/europa/asml/inversion.html", anim_shell="on") }}
 
 The investment and operational results belong to different accounts. The investment amount does not equal an annual tool budget or savings generated. The financial stake can have value even if an internal project never reaches deployment. To justify a specific workflow, an evaluator would need its scope, adaptation cost, restrictions on data and the human work that remains after introducing the model.
 

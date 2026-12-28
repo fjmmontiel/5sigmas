@@ -31,6 +31,8 @@ video_takeaways:
 
 # Cómo usa Iberdrola la IA en la red eléctrica
 
+{{ include_html("snippets/analisis-de-empresas/iberdrola/laboratorio.html", anim_shell="on") }}
+
 Una responsable de mantenimiento recibe dos avisos sobre una línea de transmisión en Brasil. Uno llega con imágenes recientes y una señal de posible anomalía. El otro procede de una revisión anterior. El equipo tiene una ventana limitada para evaluar ambos y debe decidir qué expediente atender primero. La escena es hipotética. La pregunta económica que plantea tiene una respuesta que se puede medir. Si una herramienta acorta la espera hasta la evaluación, ¿reduce también el trabajo necesario y las interrupciones del servicio?
 
 Iberdrola ofrece una pista concreta. Neoenergia, su filial brasileña, declara que en 2025 amplió el uso conjunto de drones e inteligencia artificial en el mantenimiento de líneas de transmisión y redujo un 75 % el tiempo de respuesta de las inspecciones. El informe menciona menores costes operativos y una detección más precisa. La cifra publicada mide el tiempo de respuesta. El documento no permite saber cuántas horas de trabajo se ahorraron, cuántas inspecciones entraron en la comparación o qué parte del cambio corresponde al algoritmo. [Informe de sostenibilidad de Neoenergia 2025][neo]
@@ -133,6 +135,8 @@ Transferir una herramienta entre filiales añade trabajo. Los historiales de equ
 ## El dinero que aparece en las cuentas
 
 El plan estratégico 2025–2028 contempla 58.000 millones de euros de inversión bruta, incluidos unos 8.000 millones aportados por socios. Iberdrola asigna 37.000 millones a redes y 21.000 millones a generación y clientes. Alrededor de 1.000 millones de innovación y transformación digital quedan sin asignación geográfica dentro del plan. La compañía anuncia asimismo 1.600 millones en I+D hasta 2028. Las categorías pueden solaparse y ninguna constituye un presupuesto exclusivo de IA. [Plan estratégico][plan] · [Presentación del plan][planpdf]
+
+{{ include_html("snippets/analisis-de-empresas/iberdrola/capital-publicado.html", anim_shell="on") }}
 
 Las cuentas consolidadas recogen 425 millones de euros de gastos e inversiones en I+D en 2025, frente a 403 millones en 2024. Son importes de I+D del grupo. Para calcular la rentabilidad de la IA haría falta separar desarrollo, licencias, cómputo, integración, formación y supervisión, junto con los beneficios realizados en cada actividad. El anuncio de 2018 de 4.800 millones para transformación digital entre 2018 y 2022 fue un objetivo de inversión. Tampoco ofrece una cifra de gasto ejecutado exclusivamente en IA. [Cuentas 2025][cuentas] · [Anuncio de transformación digital][digital]
 

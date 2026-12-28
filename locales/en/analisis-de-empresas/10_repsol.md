@@ -10,6 +10,8 @@ video_date: 2026-12-21
 
 # Repsol and AI: from demand forecasting to an order decision
 
+{{ include_html("snippets/analisis-de-empresas/repsol/laboratorio.html", anim_shell="on") }}
+
 **10 · IBEX 35 and artificial intelligence · Evidence cutoff 21 December 2026**
 
 A service station is preparing its fresh-food order for the next few days. The manager receives a proposal for quantities. She knows that a change in the weather may alter traffic and that a late delivery could leave some products unsold before expiry. She can accept the proposal or change the quantities. The decision has two possible costs. Ordering too much increases write-offs, while ordering too little can leave the shelf empty when the customer arrives.
@@ -144,6 +146,8 @@ I would include computing, integration, maintenance and supervision costs. If a 
 ## How much of the return can one order explain?
 
 The most tempting figure to use in a business case for suggested orders covers a much wider operation and an earlier period. In June 2021, when it announced [plans to market its ARiA platform](https://www.repsol.com/content/dam/repsol-corporate/en_gb/sala-de-prensa/documentos-sala-de-prensa/2021/pr29062021-repsol-to-commercialize-aria.pdf#page=2), Repsol reported returns of up to €300 million from its digital programme through 2020. It linked €150 million of that total to data, analytics and artificial intelligence. Adding the two amounts would count the second one twice and produce a misleading €450 million.
+
+{{ include_html("snippets/analisis-de-empresas/repsol/capital-publicado.html", anim_shell="on") }}
 
 Even the €150 million covers businesses that save money in different ways. A station manager can follow the order, delivery, leftovers at closing time and lost margin when stock runs out. At a plant, a [digital twin of a machine](https://www.repsol.com/es/energia-avanzar/innovacion/gemelos-digitales-aplicacion-industria/index.cshtml) lets an operator test a change in configuration. If the crew replaces a part during a planned shutdown, crediting the model with every hour of that shutdown would inflate the saving. The relevant comparison is with the work the crew had already scheduled.
 

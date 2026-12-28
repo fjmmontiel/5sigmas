@@ -33,6 +33,8 @@ video_takeaways:
 
 # Siemens · Cuándo la IA industrial se traduce en menos trabajo o desperdicio
 
+{{ include_html("snippets/analisis-de-empresas/europa/siemens/laboratorio.html", anim_shell="on") }}
+
 Un ingeniero recibe una modificación para una máquina que debe entregarse en dos semanas. El cliente ha cambiado una condición del proyecto y hay que revisar el código antes de aceptar la nueva versión. Un asistente prepara un borrador en pocos minutos. La revisión descubre una excepción que obliga a rehacer parte del trabajo. Esta escena es hipotética y resume una pregunta muy concreta para quien compra software industrial. ¿Cuánto tiempo transcurre hasta que una persona responsable puede aprobar el cambio y cuánto cuesta llegar hasta allí?
 
 Siemens vende herramientas para intervenir precisamente en ese tramo del trabajo. Su estrategia combina software de ingeniería, automatización y servicios con aplicaciones de inteligencia artificial. También ofrece una plataforma para inspeccionar productos mientras avanzan por una línea. En ese segundo negocio, una mejora puede verse en los descartes y en los defectos que llegan al cliente. Los dos usos tienen unidades de medida distintas y comprometen costes diferentes. La evidencia disponible permite seguir ambos recorridos, aunque todavía deja abierta la rentabilidad de cada aplicación. [Industrial Copilot y TIA Portal][copilot] · [Inspección con P&G][pg]
@@ -113,6 +115,8 @@ El plazo de puesta en servicio merece su propia medición. La comparación deber
 ## Erlangen como banco de pruebas
 
 Siemens también utiliza sus propias fábricas para desarrollar y probar tecnología. En octubre de 2026, junto con Nvidia, describió la planta de electrónica de Erlangen, con alrededor de 1.000 empleados. Según el anuncio, más de 100 algoritmos de IA estaban activos en producción, logística, inspección de calidad y mantenimiento. La empresa prevé invertir 500 millones de euros en la transformación del emplazamiento hasta 2030. Esa inversión abarca la transformación del centro y no constituye una cifra de gasto exclusivo en IA. [Siemens y Nvidia, octubre de 2026][nvidia]
+
+{{ include_html("snippets/analisis-de-empresas/europa/siemens/inversion.html", anim_shell="on") }}
 
 Uno de los usos descritos es la planificación de producción. Un agente genera escenarios ante nuevas órdenes y presenta a los planificadores su efecto sobre indicadores definidos. Las propuestas se validan mediante un gemelo digital antes de implantarse. Siemens menciona un ahorro potencial de hasta el 20 % para la planificación basada en agentes. La fuente no demuestra una reducción realizada del 20 % en el coste total de la fábrica.
 

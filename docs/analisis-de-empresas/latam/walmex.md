@@ -33,6 +33,8 @@ video_chapters:
 
 # Walmex · Las seis botellas que solo existen en el ordenador
 
+{{ include_html("snippets/analisis-de-empresas/latam/walmex/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 En el sistema quedan doce botellas. Al fondo de la tienda hay seis. Si la reposición se activa al bajar de ocho, el pedido ya debería estar de camino. En la pantalla todavía sobran cuatro. ¿Cuánto tarda una tienda en descubrir que está a punto de quedarse sin producto?
@@ -56,6 +58,8 @@ Los gastos generales crecieron un 7,7 %. La compañía menciona inversiones en a
 La [presentación de Walmex del cuarto trimestre de 2025](https://files.walmex.mx/upload/files/2025/EN/Quarterly/4Q25/Walmex_Overview_4Q25.pdf#page=39) conserva una diapositiva titulada en inglés «Investment Plan 2025». La barra de 2025 llega a 41.800 millones de pesos. A su lado, un gráfico reparte el importe entre remodelaciones, aperturas, cadena de suministro y tecnología. La proximidad al cierre del año puede hacer pensar al lector que está mirando el dinero ya invertido.
 
 [En la página 131 de su reporte anual para la Bolsa Mexicana de Valores](https://files.walmex.mx/upload/files/2025/ES/Anual/Walmex_Reporte_Anual_BMV_2025.pdf#page=131), la empresa cifra la inversión de capital realizada en 39.000 millones. Explica que quedó por debajo de lo anunciado por un desfase en la inversión de tiendas y por retrasos en algunos proyectos tecnológicos. Con los importes redondeados, la distancia es de 2.800 millones, alrededor del 6,7 % del programa inicial.
+
+{{ include_html("snippets/analisis-de-empresas/latam/walmex/inversion.html", anim_shell="on") }}
 
 En aquella diapositiva correspondían a tecnología el 11 % del presupuesto y a la cadena de suministro el 18 %. Eso arroja importes previstos de unos 4.598 y 7.524 millones de pesos. Aplicar los mismos porcentajes a los 39.000 millones supondría que todas las áreas sufrieron retrasos proporcionales. La explicación que da la empresa invita precisamente a investigar en qué partidas se concentraron.
 

@@ -33,6 +33,8 @@ video_chapters:
 
 # Banco do Brasil · De 40 a 4 minutos para contratar divisas
 
+{{ include_html("snippets/analisis-de-empresas/latam/banco-do-brasil/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una empresa brasileña envía al banco la documentación de una operación de cambio. Al otro lado, alguien tiene que leer los documentos, reunir los datos necesarios y comprobar que la operación se puede formalizar. ¿Dónde se pueden ahorrar 36 minutos?
@@ -52,6 +54,8 @@ La suma de las dos primeras partidas alcanza 137.941 millones de reales. Para pa
 ### La infraestructura y la mesa de divisas
 
 Al explicar [la renovación de la red de oficinas](https://imprensa.bb.com.br/bb-moderniza-conectividade-de-suas-agencias-para-impulsionar-estrategia-figital/), el banco cifró en 43.700 millones de reales el esfuerzo tecnológico acumulado desde 2016, incluidos 6.800 millones en 2025. En la misma comunicación estimó que ya ahorraba unos 3,8 millones al mes con la nueva conectividad. El ahorro tiene un proyecto concreto detrás. Atribuirlo a la lectura de facturas alteraría por completo la cuenta de resultados de la mesa.
+
+{{ include_html("snippets/analisis-de-empresas/latam/banco-do-brasil/inversion.html", anim_shell="on") }}
 
 También esperaba que el ahorro mensual de la red llegara a más del doble. Esa parte requiere otra comprobación cuando termine la implantación. Para el agente de cambio buscaría una divulgación igual de precisa, con los pagos adicionales por procesar expedientes, la reducción de horas extraordinarias ya liquidada en nómina y la previsión de ampliar el horario en tres líneas distintas.
 

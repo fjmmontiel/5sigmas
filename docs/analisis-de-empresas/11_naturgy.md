@@ -30,6 +30,8 @@ video_chapters:
 
 # Naturgy y la IA que orienta las inspecciones
 
+{{ include_html("snippets/analisis-de-empresas/naturgy/laboratorio.html", anim_shell="on") }}
+
 _Corte documental · 21 de diciembre de 2026._
 
 ## La visita que merece hacerse
@@ -140,6 +142,8 @@ En los nueve primeros meses de 2026 Naturgy comunicó 4.380 millones de euros de
 Electricidad España registró 733 millones de euros de EBITDA en ese periodo frente a 565 millones un año antes. Naturgy atribuye la evolución a una mayor base de activos remunerados, al nuevo marco regulatorio de 2026–2031 y a ajustes retroactivos no recurrentes de 126 millones. La tasa de remuneración financiera aumentó cien puntos básicos hasta el 6,58 %. La expansión del resultado tiene así explicaciones financieras y regulatorias explícitas. Las cuentas no aíslan el ahorro de las inspecciones asistidas. [Naturgy, informe 9M26, p. 11][cnmv]
 
 La tabla de inversiones de crecimiento asigna a Electricidad España 85 millones de euros frente a 92 millones en el periodo comparable. Esta cifra excluye otras categorías de inversión. En abril de 2026 UFD anunció un mínimo de 1.218 millones hasta 2029 para reforzar y digitalizar la red española. El plan abarca actuaciones diversas y depende del marco regulatorio. Mezclarlo con el CAPEX de nueve meses produciría una comparación entre un compromiso plurianual y un desembolso de distinto perímetro. [Informe 9M26, inversiones][cnmv] · [Naturgy, plan UFD 2026–2029][plan]
+
+{{ include_html("snippets/analisis-de-empresas/naturgy/capital-publicado.html", anim_shell="on") }}
 
 El plan 2025–2027 había contemplado 6.400 millones de inversión de grupo, de los que 3.300 millones correspondían a redes de distribución. Es una previsión anterior y de alcance diferente al plan español de UFD. Ninguna publicación desglosa licencias, capturas, revisión humana y mantenimiento de modelos. Para valorar cada proyecto hace falta una cuenta propia que distinga inversión inicial de gasto recurrente. [Naturgy, informe 2024, plan de inversión, p. 131][plan24]
 

@@ -33,6 +33,8 @@ video_takeaways:
 
 # NVIDIA · Vender capacidad que el cliente pueda poner a trabajar
 
+{{ include_html("snippets/analisis-de-empresas/sp500/nvidia/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 **Interpretación propia.** NVIDIA puede vender una parte mayor de la instalación al integrar cómputo y redes. El valor para el cliente depende del coste por trabajo aceptado bajo condiciones de servicio comparables.
@@ -123,6 +125,8 @@ El trimestre terminado el 25 de octubre de 2026, tercero del ejercicio fiscal 20
 El margen bruto refleja ingresos menos coste de ventas. No incluye todos los gastos de operación, como investigación y desarrollo. El trimestre registró 7.454 millones de USD de I+D. Una mayor proporción de sistemas integrados puede cambiar tanto los ingresos por instalación como el coste de los componentes vendidos. La evolución del margen debe leerse junto con la mezcla de productos, las provisiones y los costes de fabricación.
 
 La empresa depende de fabricantes externos y de proveedores de componentes. El informe trimestral describe compromisos de suministro y capacidad de 390.000 millones de USD y 8.000 millones de activos prepagados a determinados proveedores. Los compromisos abarcan períodos futuros y no son gasto reconocido en el trimestre. Tampoco equivalen a ingresos de clientes ya asegurados. Si la demanda o el calendario de instalación cambian, pueden surgir costes por inventario o capacidad contratada. [NVIDIA · 10-Q Q3 FY27](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/nvidia/inversion.html", anim_shell="on") }}
 
 NVIDIA también describe acuerdos con proveedores de nube especializados. Algunos compromisos de compra de servicios entran en vigor cuando el proveedor obtiene financiación y la capacidad se despliega y acepta. Las garantías de infraestructura dependen de condiciones de construcción y de cumplimiento de las partes. La exposición máxima anunciada no es una pérdida realizada. Para evaluar el riesgo hay que distinguir importes contractuales, condiciones pendientes y pagos efectivos. [NVIDIA · commitments](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
 

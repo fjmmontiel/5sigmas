@@ -31,6 +31,8 @@ video_takeaways:
 
 # Inditex y la IA: coordinar el negocio, transformar la experiencia
 
+{{ include_html("snippets/analisis-de-empresas/inditex/laboratorio.html", anim_shell="on") }}
+
 **Interpretación propia.** La hipótesis de este análisis es que la IA puede reforzar dos capacidades valiosas para Inditex: coordinar decisiones en un sistema comercial integrado y distribuir visualmente su oferta de formas nuevas. La segunda ya tiene manifestaciones públicas concretas. La primera cuenta con indicios de capacidad técnica y propósito, pero todavía necesita pruebas públicas de uso operativo e impacto. La evidencia disponible no permite calcular un retorno independiente de la IA ni describir una empresa de moda autónoma. Una explicación alternativa sigue abierta: que estemos viendo principalmente eficiencia defensiva y adopción interna más amplia de lo que la compañía detalla.
 
 *Fecha de corte y consulta: 21 de diciembre de 2026. Las etiquetas distinguen hechos reportados, declaraciones corporativas, objetivos anunciados, interpretación y escenarios propios.*
@@ -61,6 +63,8 @@ La decisión es dónde ampliar una aplicación y con qué prueba exigirle retorn
 **Hecho documentado.** En FY2025 el capex comunicado fue de 2.712 millones de euros, incluida inversión extraordinaria. La empresa había asignado 900 millones anuales en FY2024 y FY2025 a un programa extraordinario de ampliación logística. Esa asignación está dentro del contexto de inversión informado: no debe añadirse mecánicamente al capex total ni confundirse con gasto en IA. [Inditex, resultados FY2025, tabla de caja y «Outlook»](https://www.inditex.com/itxcomweb/se/en/press/news-detail/b870d5ec-6b7e-491d-b38e-340cd69036df/fy2025-results).
 
 **Objetivo anunciado.** Para FY2026 la empresa estimó alrededor de 2.300 millones de euros de capex ordinario y cerca de 200 millones de inversión extraordinaria en instalaciones corporativas. [Inditex, resultados H1 2026, «Outlook»](https://www.inditex.com/itxcomweb/km/en/press/news-detail/a2c9b82b-1e27-4582-a7c9-746bc88b744e/interim-half-year-2026-results).
+
+{{ include_html("snippets/analisis-de-empresas/inditex/inversion.html", anim_shell="on") }}
 
 **Hecho documentado.** Para H1 comunicó 1.307 millones de capex, mientras que el informe semestral registró 1.541 millones de altas de activos, principalmente en tiendas, logística y activos corporativos. Son medidas distintas: las altas contables no equivalen automáticamente al capex de caja. [Inditex, resultados H1 2026, tabla de caja y «Outlook»](https://www.inditex.com/itxcomweb/km/en/press/news-detail/a2c9b82b-1e27-4582-a7c9-746bc88b744e/interim-half-year-2026-results) · [CNMV, informe financiero H1 2026, nota 5, p. 11](https://www.cnmv.es/webservices/verdocumento/ver?e=x2nr8h8c2xhhP723fHLUSFzWKkWgDybUdOsLCgb8yTD1xVx9TYwe6nqlQTLZolJy).
 

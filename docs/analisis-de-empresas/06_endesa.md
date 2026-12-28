@@ -30,6 +30,8 @@ video_chapters:
 
 # Endesa y la IA: de la anomalía al diagnóstico de mantenimiento
 
+{{ include_html("snippets/analisis-de-empresas/endesa/laboratorio.html", anim_shell="on") }}
+
 _Corte documental · 21 de diciembre de 2026._
 
 ## Una decisión entre dos explicaciones
@@ -116,6 +118,8 @@ En febrero de 2026 Endesa presentó un plan de inversión de 10.600 millones de 
 {{ include_html("snippets/analisis-de-empresas/endesa/red.html", anim_shell="on") }}
 
 En los nueve primeros meses de 2026, Endesa comunicó inversiones brutas de 1.622 millones de euros, un 19,4 % más que un año antes. Las redes recibieron unos 900 millones, un 42 % más. El negocio de distribución registró EBITDA de 1.747 millones, un 24,8 % más, y margen bruto de 2.196 millones, un 20,2 % más. La compañía atribuyó el crecimiento del margen al nuevo marco regulatorio en vigor desde enero y a regularizaciones de ejercicios anteriores. [Endesa, resultados 9M26][results]
+
+{{ include_html("snippets/analisis-de-empresas/endesa/capital-publicado.html", anim_shell="on") }}
 
 La energía distribuida pasó de 109 a 114 TWh y las pérdidas de red del 9,5 % al 9 %. Son indicadores del negocio de distribución. El comunicado no asigna esos cambios a un modelo de IA. El EBITDA del grupo alcanzó 4.577 millones de euros, un 8,4 % más. Los negocios regulados aportaron cerca de la mitad, frente a aproximadamente el 40 % un año antes. La evolución refleja distintas actividades y efectos regulatorios. No proporciona una estimación del retorno de la investigación sobre mantenimiento.
 

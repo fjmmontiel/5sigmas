@@ -16,6 +16,8 @@ video_takeaways:
 
 # SK hynix · The memory waiting at the next machine
 
+{{ include_html("snippets/analisis-de-empresas/apac/sk-hynix/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A factory can improve productivity at its slowest operation by 31% and deliver just 5% more units to customers. All it takes is for the equipment receiving those parts to have little spare capacity. Speeding up the first operation moves the queue somewhere else.
@@ -41,6 +43,8 @@ Comparing a quarter with a year illustrates scale here. To calculate year-on-yea
 ### What 54 trillion won buys
 
 On 7 August 2026 [SK hynix announced approval for two investments](https://news.skhynix.com/en/fab-facility-investment-2026/). The board allocated 35.2 trillion won to Y2 in Yongin for DRAM and 19.1 trillion to M17 in Cheongju for NAND. The Yongin budget even includes the building that houses staff services. That detail matters to anyone trying to add up worldwide AI spending from manufacturers’ announcements.
+
+{{ include_html("snippets/analisis-de-empresas/apac/sk-hynix/inversion.html", anim_shell="on") }}
 
 I would make two adjustments to that tally. One concerns timing. The board authorised a construction project with payments to follow as work progresses. The other concerns what the money buys. The company may build a fab because it expects stronger demand for AI memory and also procure a quality prediction system for the line. The price of the entire building tells us very little about what the company paid for that system. The published figures do not isolate that bill.
 
