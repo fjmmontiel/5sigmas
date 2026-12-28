@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-09-25",
+  "updated": "2026-12-28",
   "methodology": {
     "weight_memory": "Nominal parameter count × bits per stored weight, plus an explicit editable metadata overhead. Nominal family sizes are approximate rather than exact serialized tensor counts.",
     "kv_cache": "Standard decoder-only attention approximation: layers × 2 (K,V) × KV heads × head dimension × KV bytes × tokens × concurrent sequences.",
@@ -12,7 +12,7 @@
       "organization": "Meta",
       "title": "llama-models · model SKU definitions",
       "url": "https://github.com/meta-llama/llama-models/blob/main/models/sku_list.py",
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-28",
       "notes": "Primary source for Llama 3.1 hidden dimension, layer count, attention-head count, KV-head count and the distinct 405B MP8/MP16 geometries."
     },
     {
@@ -20,7 +20,7 @@
       "organization": "Meta",
       "title": "Llama 3.1 model card",
       "url": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md",
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-28",
       "notes": "Primary source for nominal model sizes, 128k context and use of grouped-query attention."
     },
     {
@@ -28,7 +28,7 @@
       "organization": "vLLM",
       "title": "vLLM configuration and KV-cache capacity",
       "url": "https://docs.vllm.ai/en/latest/api/vllm/config/index.html",
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-28",
       "notes": "Primary serving documentation showing that KV cache is an explicit GPU-memory budget and that capacity is expressed in bytes/tokens."
     },
     {
@@ -36,7 +36,7 @@
       "organization": "Meta",
       "title": "Llama 4 model card",
       "url": "https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md",
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-28",
       "notes": "Primary source confirms Llama 4 Scout/Maverick are MoE, multimodal models with 10M/1M context. They are reviewed but intentionally not encoded as standard dense-decoder presets because this estimator's simple parameter×bits and KV formula does not represent their routed-expert and hybrid/local-attention behavior faithfully."
     }
   ],
@@ -107,7 +107,7 @@
     }
   ],
   "architecture_coverage": {
-    "reviewed_through": "2026-09-25",
+    "reviewed_through": "2026-12-28",
     "included_family": "Llama 3.1 dense-decoder reference geometries",
     "reviewed_not_preset": [
       {
