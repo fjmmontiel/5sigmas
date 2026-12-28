@@ -27,10 +27,10 @@ TITLE_CORRECTIONS = {
 }
 
 
-def verify_protected_media(old, new, allowed):
+def verify_protected_media(old, new, allowed, verified=frozenset()):
     assert old.keys() <= new.keys(), ('removed_english_media', sorted(old.keys() - new.keys()))
     for path, before in old.items():
-        if path.startswith(allowed) or before == new[path]:
+        if path.startswith(allowed) or before == new[path] or path in verified:
             continue
         correction = TITLE_CORRECTIONS.get(path)
         assert (
@@ -122,7 +122,9 @@ def main():
  if a.base_ref:
   rel='locales/en/media.yml';old=yaml.safe_load(subprocess.check_output(['git','show',a.base_ref+':'+rel],cwd=ROOT));new=yaml.safe_load((ROOT/rel).read_text())
   allowed=tuple('series/'+c['series']+'/' for c in m['collections'])+('series/fundamentos-ia-iag/','series/ia-pib-bienestar-energia/')
-  verify_protected_media(old, new, allowed)
+  from company_video_transitions import verified_transitions
+  verified = verified_transitions(ROOT, a.base_ref, old, new)
+  verify_protected_media(old, new, allowed, verified)
   added = new.keys() - old.keys()
   if added:
    series = Path('series/ai-accelerator-supply-chain')
