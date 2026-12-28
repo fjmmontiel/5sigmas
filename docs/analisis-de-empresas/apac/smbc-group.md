@@ -33,6 +33,8 @@ video_chapters:
 
 # SMBC · La nota al pie que puede cambiar la respuesta del banco
 
+{{ include_html("snippets/analisis-de-empresas/apac/smbc-group/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una tabla dice diez días. Al pie, una línea excluye las solicitudes recibidas después de cierta hora. El asistente de IA devuelve el plazo y omite la excepción. La persona de la sucursal tiene dos formas de comprobarlo. Puede abrir el enlace a un manual de doscientas páginas o mirar la imagen de la tabla junto a la respuesta.
@@ -54,6 +56,8 @@ El grupo explica en su [revisión financiera](https://www.smfg.co.jp/english/inv
 El [plan de gestión a medio plazo](https://www.smfg.co.jp/english/company/strategy/) de Sumitomo Mitsui Financial Group prevé un billón de yenes de inversión en tecnología de la información en tres años. La modernización de infraestructura y el paso a la nube comparten el programa con la preparación de equipos para diseñar y desarrollar sistemas. Una parte del trabajo beneficia a cualquier operación que utilice la infraestructura, incluso cuando nadie consulta un manual.
 
 En el [capítulo dedicado a transformación tecnológica](https://www.smfg.co.jp/english/investor/library/annual/fy2025e_f01_pdf/fy2025e_f01_00.pdf#page=54), el grupo da una cifra más próxima a la pregunta. Para IA prevé invertir 100.000 millones de yenes durante el plan y señala que hasta el ejercicio 2025 había aprobado unos setenta proyectos. Entre las iniciativas figuran el apoyo al análisis financiero de clientes empresariales y aplicaciones en banca transaccional. La búsqueda de circulares compite con proyectos que pueden generar negocio directo.
+
+{{ include_html("snippets/analisis-de-empresas/apac/smbc-group/capital-publicado.html", anim_shell="on") }}
 
 El plan de IA equivale en tamaño a una décima parte del tecnológico. Para sumar o repartir ambos presupuestos haría falta conocer las partidas comunes. También sería prematuro dividir el plan de IA entre los setenta proyectos. El recuento incluye aprobaciones anteriores y el presupuesto contempla trabajo que todavía se debe ejecutar. Una plataforma común puede atender a varios proyectos a la vez.
 

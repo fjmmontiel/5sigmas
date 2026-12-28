@@ -33,6 +33,8 @@ video_chapters:
 
 # Mizuho · De un acta más rápida al presupuesto de IA del banco
 
+{{ include_html("snippets/analisis-de-empresas/apac/mizuho/laboratorio.html", anim_shell="on") }}
+
 Imagina que en la reunión con una empresa se habla de ampliar una línea de crédito y el acta dice que la ampliación se ha aprobado. Bastaría un verbo para convertir una conversación en un compromiso aparente. El tiempo que tarda alguien en encontrarlo y corregirlo pertenece al coste de preparar el acta.
 
 Mizuho incluye entre sus herramientas internas **Menki-kun**, que genera registros de reuniones y actas. En su [informe de estrategia digital](https://library.mizuhogroup.com/asset/7610ffdf-9f7c-4eef-b7a7-ee6d53478648/fg-investors-financial-information-annual_data2603_all.pdf#page=53) el grupo japonés comunica una reducción de al menos el 70 % en el tiempo de preparación de actas y más de cuatro horas liberadas por empleado al mes con el uso de sus herramientas. El ejemplo del crédito es nuestro. Sirve para preguntar en qué momento detuvo el banco el cronómetro.
@@ -42,6 +44,8 @@ Mizuho incluye entre sus herramientas internas **Menki-kun**, que genera registr
 ## Qué ha presupuestado Mizuho
 
 La sección de [inversión y capital humano](https://library.mizuhogroup.com/asset/7610ffdf-9f7c-4eef-b7a7-ee6d53478648/fg-investors-financial-information-annual_data2603_all.pdf#page=54) da un intervalo de **50.000 a 100.000 millones de yenes de inversión prevista en IA** durante tres ejercicios a partir del fiscal 2026. Es el importe acumulado del plan. El extremo superior duplica el inferior y la entidad no fija ahí un reparto anual. El programa incluye infraestructura de desarrollo y transformación de procesos en distintas áreas.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mizuho/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/apac/mizuho/plan.html", anim_shell="on") }}
 

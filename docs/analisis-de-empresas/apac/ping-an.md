@@ -33,6 +33,8 @@ video_chapters:
 
 # Ping An · ¿Qué parte del siniestro dura un minuto?
 
+{{ include_html("snippets/analisis-de-empresas/apac/ping-an/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una familia da parte de un siniestro el lunes. El miércoles consigue el último documento y lo envía a la aseguradora. Un minuto después termina la revisión. ¿Cuánto ha tardado el trámite? Para la persona que necesita el dinero, falta todavía la fecha del abono.
@@ -72,6 +74,8 @@ El [criterio de reconocimiento](https://group.pingan.com/resource/pingan/IR-Docs
 ### Qué parte del presupuesto paga el minuto
 
 En sus [respuestas sobre el primer semestre de 2026](https://group.pingan.com/media/perspectives/2026/pingan-2026-interim-results-key-faqs.html), Ping An afirma que invierte más de 10.000 millones de yuanes al año en tecnología. Es una indicación de escala que da la dirección para todo el grupo. La compañía incluye entre sus prioridades los datos, el cómputo, los algoritmos y sus aplicaciones. La cifra deja abierta la asignación a cada negocio y a la IA que revisa siniestros.
+
+{{ include_html("snippets/analisis-de-empresas/apac/ping-an/capital-publicado.html", anim_shell="on") }}
 
 Para estimar lo invertido en el servicio de vida pediría separar el desarrollo que ya se pagó, el funcionamiento de los sistemas compartidos y los contratos que habría que ampliar al incorporar otra prestación. La distinción afecta a la decisión. Un centro de datos ya disponible puede admitir miles de lecturas adicionales mientras cada nueva consulta externa genera una factura desde el primer expediente.
 

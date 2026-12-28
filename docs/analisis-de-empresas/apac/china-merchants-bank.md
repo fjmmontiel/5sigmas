@@ -33,6 +33,8 @@ video_chapters:
 
 # China Merchants Bank · El trabajo que queda después del 99,4 %
 
+{{ include_html("snippets/analisis-de-empresas/apac/china-merchants-bank/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Imagina que una plataforma bancaria recibe diez mil solicitudes y completa 9.940 al primer intento. Al final del día siguen quedando sesenta. Si cada una necesita un minuto de atención, una persona puede resolverlas en una hora. Si cada una requiere veinte minutos, acaban de aparecer veinte horas de trabajo.
@@ -54,6 +56,8 @@ Un servicio capaz de tramitar solicitudes a la primera puede liberar horas inclu
 ### El presupuesto que sostiene las operaciones
 
 La [memoria de 2024](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0325/2025032500888_c.pdf#page=41) sitúa la inversión de la entidad en tecnología de la información en 13.350 millones de yuanes, un 4,38 % de sus ingresos operativos netos. En [2025](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042700894.pdf#page=47) fueron 12.901 millones y un 4,31 %. La inversión bajó en 449 millones, alrededor del 3,4 %. Al mismo tiempo la plantilla de investigación y desarrollo del grupo pasó de 10.900 a 11.051 personas.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-merchants-bank/capital-publicado.html", anim_shell="on") }}
 
 El denominador requiere atención. Dividir los 12.901 millones entre los 337.273 millones de ingresos consolidados de la primera sección da el 3,83 %. El banco calcula su porcentaje sobre los ingresos de la propia entidad. Para comparar la intensidad de inversión con otro banco comprobaría primero si este incluye las filiales financieras tanto en el gasto como en el ingreso.
 

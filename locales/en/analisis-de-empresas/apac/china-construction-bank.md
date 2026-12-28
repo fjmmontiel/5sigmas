@@ -16,6 +16,8 @@ video_takeaways:
 
 # China Construction Bank · A minute for the draft, how long for the loan?
 
+{{ include_html("snippets/analisis-de-empresas/apac/china-construction-bank/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Imagine a factory needs financing to buy materials before Friday. It submits its paperwork on Tuesday. An AI model produces an initial assessment in a minute. By Friday the order is still on hold because nobody has confirmed whether the bank accepts the collateral. At what point did the factory save time?
@@ -41,6 +43,8 @@ Grouping income by source reveals another pattern. Net interest income fell by 1
 ### Investment behind the draft
 
 The [2024 report](https://www.hkexnews.hk/listedco/listconews/sehk/2025/0425/2025042501078_c.pdf#page=89) puts group investment in financial technology at 24.43 billion yuan. The [2025 report for Hong Kong shareholders](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0327/2026032701093_c.pdf#page=87) takes it to 26.72 billion. That is an extra 2.29 billion, roughly 9.4%. Relative to the income measure in each H-share annual report, the share rose from 3.35% to 3.61%.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-construction-bank/capital-publicado.html", anim_shell="on") }}
 
 The [mainland edition](https://wealth.ccb.com/chn/attachDir/2026/04/2026041417035625398.pdf#page=87) offers a useful check. It gives the same 2025 spending figure and a 3.51% share. Copying a percentage from one edition and multiplying by revenue from another obscures the budget. I would track the 26.72 billion in both and keep each percentage with its own income statement.
 

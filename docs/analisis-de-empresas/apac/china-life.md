@@ -33,6 +33,8 @@ video_chapters:
 
 # China Life · ¿Se puede corregir la fecha con la voz?
 
+{{ include_html("snippets/analisis-de-empresas/apac/china-life/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una persona usa la voz para comunicar un siniestro ocurrido el día 30. Al repasar los datos descubre que figura el día 13. El fallo es hipotético. La pregunta es muy concreta. Si ha podido dar el parte hablando, ¿podrá corregirlo sin tocar el teclado?
@@ -54,6 +56,8 @@ Los [ingresos por servicios de seguros](https://www.e-chinalife.com/upload/resou
 Una póliza de vida puede seguir vigente cuando el teléfono en el que se contrató ya se ha sustituido varias veces. La persona que presentó los documentos originales puede ser distinta de quien comunica un siniestro. En un negocio así tiene valor poder reconstruir qué dijo el cliente, qué confirmó la compañía y qué versión del contrato se consultó entonces.
 
 Al presentar los [resultados del primer semestre de 2026](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0827/2026082700466.pdf#page=3), China Life comunicó más de 51 millones de atenciones contabilizadas por pagos de prestaciones y siniestros y un importe superior a 200.000 millones de yuanes en pagos por siniestros. La primera cifra incluye prestaciones y puede contar a la misma persona varias veces. Dividir la segunda por la primera daría un importe de interpretación dudosa.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-life/capital-publicado.html", anim_shell="on") }}
 
 La unidad de trabajo para este análisis es una corrección vinculada a un aviso concreto. Una sola rectificación puede evitar que tres equipos vuelvan a contactar con una familia. También puede servir para localizar una discrepancia que llevaba años en la póliza. Para distinguir esas consecuencias guardaría una referencia común y seguiría por separado cada gestión que se origine a partir de ella.
 
