@@ -12,13 +12,20 @@ for (const line of fs.readFileSync('.github/receipts/international-company-video
   const [hash, path] = line.split('  ');
   media.set(path, 'https://media.5sigmas.com/company-video/' + hash + '/' + path);
 }
-const browser = await chromium.launch({channel: 'chrome'});
-try {
-  const page = await browser.newPage();
-  page.setDefaultTimeout(live ? 45000 : 12000);
-  for (const width of [390, 1440]) {
+const batchSize = 10;
+for (const width of [390, 1440]) {
+  for (let start = 0; start < names.length; start += batchSize) {
+    await verifyBatch(width, names.slice(start, start + batchSize));
+  }
+}
+
+async function verifyBatch(width, batch) {
+  const browser = await chromium.launch({channel: 'chrome'});
+  try {
+    const page = await browser.newPage();
+    page.setDefaultTimeout(live ? 45000 : 12000);
     await page.setViewportSize({width, height: 900});
-    for (const name of names) {
+    for (const name of batch) {
       const slug = 'analisis-de-empresas/' + name;
       assert.equal(media.has(slug + '-video.mp4'), media.has('en/' + slug + '-video.mp4'), name);
       for (const prefix of ['', 'en/']) {
@@ -55,7 +62,7 @@ try {
       }
       console.log('PASS', name, width, 'ES/EN');
     }
+  } finally {
+    await browser.close();
   }
-} finally {
-  await browser.close();
 }
