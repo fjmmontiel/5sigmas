@@ -10,22 +10,46 @@ video: 15_telefonica-video.mp4
 video_poster: 15_telefonica-video.jpg
 video_title: "Telefónica: acelerar el diseño de red deja abierta la fecha de activación"
 video_summary: "Fractal acelera la preparación de proyectos de red en Vivo. Qué miden sus cifras y cómo comprobar el efecto en el coste y la activación."
-video_duration: PT1M12S
+video_duration: PT131.633333S
 video_captions: 15_telefonica-video-visual-text.vtt
 video_transcript: 15_telefonica-video-transcript.html
 video_chapters:
-- name: "Telefónica · Una nueva conexión"
+- name: "La fibra antes de la obra"
   start: 0
-  end: 18
-- name: "El reloj del diseño"
-  start: 18
-  end: 36
-- name: "Autonomía por tarea"
-  start: 36
-  end: 54
-- name: "La prueba del cliente"
-  start: 54
-  end: 72
+  end: 10.666667
+- name: "De sesenta días a una semana"
+  start: 10.666667
+  end: 21.7
+- name: "El reloj de cada tarea"
+  start: 21.7
+  end: 32.733333
+- name: "Qué significa pasar a internet"
+  start: 32.733333
+  end: 43.766667
+- name: "Del plano a la conexión"
+  start: 43.766667
+  end: 54.8
+- name: "La primera revisión de campo"
+  start: 54.8
+  end: 65.833333
+- name: "Priorizar una zona en España"
+  start: 65.833333
+  end: 76.866667
+- name: "Las ventas por cliente"
+  start: 76.866667
+  end: 87.9
+- name: "La intensidad de inversión"
+  start: 87.9
+  end: 98.566667
+- name: "Los gastos de noventa nodos"
+  start: 98.566667
+  end: 109.6
+- name: "El coste de activar cada nodo"
+  start: 109.6
+  end: 120.633333
+- name: "El primer día con tráfico"
+  start: 120.633333
+  end: 131.633333
 ---
 
 # Telefónica: acelerar el diseño de red deja abierta la fecha de activación

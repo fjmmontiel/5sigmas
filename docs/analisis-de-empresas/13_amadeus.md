@@ -10,22 +10,46 @@ video: 13_amadeus-video.mp4
 video_poster: 13_amadeus-video.jpg
 video_title: "Amadeus. ¿Quién ejecuta la reserva cuando el viaje empieza en un chat?"
 video_summary: "Una reserva y un cambio de vuelo permiten seguir qué sistemas usa Amadeus y qué ingresos pueden atribuirse a cada capa."
-video_duration: PT1M12S
+video_duration: PT130.766667S
 video_captions: 13_amadeus-video-visual-text.vtt
 video_transcript: 13_amadeus-video-transcript.html
 video_chapters:
-- name: "Amadeus · Cambiar un viaje"
+- name: "El billete tras la cancelación"
   start: 0
-  end: 18
-- name: "El caso de SkyLink"
-  start: 18
-  end: 36
-- name: "Dos unidades de negocio"
-  start: 36
-  end: 54
-- name: "Quién captura el valor"
-  start: 54
-  end: 72
+  end: 10.5
+- name: "Dos formas de contar un viaje"
+  start: 10.5
+  end: 21.533333
+- name: "El cambio de volumen"
+  start: 21.533333
+  end: 32.566667
+- name: "Lo que midió SkyLink"
+  start: 32.566667
+  end: 43.6
+- name: "Quién responde en el chat"
+  start: 43.6
+  end: 54.433333
+- name: "Los flujos de adquisiciones"
+  start: 54.433333
+  end: 65.266667
+- name: "La confirmación que falta"
+  start: 65.266667
+  end: 76.3
+- name: "Cien solicitudes de cambio"
+  start: 76.3
+  end: 87.333333
+- name: "El coste por cambio correcto"
+  start: 87.333333
+  end: 98.366667
+- name: "El alcance de la investigación"
+  start: 98.366667
+  end: 109.4
+- name: "Otro uso en Finnair"
+  start: 109.4
+  end: 120.433333
+- name: "El vuelo que sí se puede tomar"
+  start: 120.433333
+  end: 130.766667
 ---
 
 # Amadeus. ¿Quién ejecuta la reserva cuando el viaje empieza en un chat?

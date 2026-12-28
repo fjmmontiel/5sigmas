@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-The model schedules production by hour based on demand and constraints.
+00:00:00.000 --> 00:00:10.500
+An hour of headroom in the tank
+PowerOptimizer schedules gas output by hour against demand and constraints. Stored inventory allows the plant to shift production in time.
 
-00:00:06.250 --> 00:00:12.050
-Linde described a pilot in Roethenbach and expansion to other plants.
+00:00:10.500 --> 00:00:20.833
+The weight of electricity
+Linde says energy can reach 80 to 90 percent of production costs in certain air separation units.
 
-00:00:12.050 --> 00:00:18.000
-The case gives no energy consumption per unit.
+00:00:20.833 --> 00:00:30.833
+Pilot expansion
+Linde identifies a pilot at Roethenbach and expansion to other plants. Available flexibility depends on intermediate storage.
 
-00:00:18.650 --> 00:00:24.250
-Tank levels and consumption help forecast when to refill.
+00:00:30.833 --> 00:00:41.000
+Evaluate an energy plan
+Before comparing costs, check that service holds up. An uncertain price calls for reviewing contracts and settlement.
 
-00:00:24.250 --> 00:00:30.050
-Distribution teams use that forecast to schedule deliveries.
+00:00:41.000 --> 00:00:52.033
+Cost at different storage levels
+For one MWh, shifting from a €150 hour to an €80 hour saves up to seventy if the tank covers demand.
 
-00:00:30.050 --> 00:00:36.000
-Linde gives no tank count for this workflow.
+00:00:52.033 --> 00:01:03.067
+Power and delivery on the same shift
+A schedule change saves six hundred euros in electricity. Two extra trips at €350 each would consume all savings plus another hundred.
 
-00:00:36.650 --> 00:00:42.250
-Linde reported $9.404 billion in Q3 2026 sales.
+00:01:03.067 --> 00:01:14.100
+Energy block cost
+For a thousand MWh the reference costs one hundred thousand dollars. The alternative adds $33,000 to the electricity bill for the period.
 
-00:00:42.250 --> 00:00:48.050
-Compare energy per unit under equivalent demand and storage conditions.
+00:01:14.100 --> 00:01:25.133
+Balance by price
+Each dollar less per MWh frees a thousand dollars in this block. At $67 per MWh the two alternatives cost the same.
 
-00:00:48.050 --> 00:00:54.000
-In distribution, track distance, urgent deliveries and stockouts per tank-week.
+00:01:25.133 --> 00:01:35.300
+Group digital projects
+Management cited around 105 model use cases in deployment. The productivity share covers both digitalisation and AI.
+
+00:01:35.300 --> 00:01:45.467
+Annual sales
+Linde reported 2025 sales of $33,986 million. Estimating savings at one plant requires its own prices and volumes.
+
+00:01:45.467 --> 00:01:55.967
+Linde sales
+Reported growth was nine percent in the third quarter of 2026. Underlying sales rose by five percent.
+
+00:01:55.967 --> 00:02:07.000
+One billion dollars in Phoenix
+Announced investment in Phoenix adds two units to the existing three to supply ultra-high-purity gases to semiconductor factories.

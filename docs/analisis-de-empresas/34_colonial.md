@@ -10,22 +10,46 @@ video: 34_colonial-video.mp4
 video_poster: 34_colonial-video.jpg
 video_title: "Colonial SFL · El ahorro al cambiar motores de ventilación"
 video_summary: "La sustitución de motores, el control y la evidencia del ahorro en dos edificios de oficinas."
-video_duration: PT1M12S
+video_duration: PT132.4S
 video_captions: 34_colonial-video-visual-text.vtt
 video_transcript: 34_colonial-video-transcript.html
 video_chapters:
-- name: "Colonial · Dos edificios"
+- name: "La ventilación en dos edificios"
   start: 0
-  end: 18
-- name: "El motor de referencia"
-  start: 18
-  end: 36
-- name: "Aislar la predicción"
-  start: 36
-  end: 54
-- name: "Cuánto vale la diferencia"
-  start: 54
-  end: 72
+  end: 11.033333
+- name: "Cuatro motores medidos por separado"
+  start: 11.033333
+  end: 22.066667
+- name: "El consumo de referencia"
+  start: 22.066667
+  end: 33.1
+- name: "La diferencia frente al variador"
+  start: 33.1
+  end: 44.133333
+- name: "Los edificios modelados en España"
+  start: 44.133333
+  end: 55.166667
+- name: "El alcance de la medición"
+  start: 55.166667
+  end: 66.2
+- name: "Mil horas comparables"
+  start: 66.2
+  end: 77.233333
+- name: "El motor y la predicción"
+  start: 77.233333
+  end: 88.266667
+- name: "Qué tarifa paga el control"
+  start: 88.266667
+  end: 99.3
+- name: "La inversión admisible por motor"
+  start: 99.3
+  end: 110.333333
+- name: "El alquiler de la cartera"
+  start: 110.333333
+  end: 121.366667
+- name: "El aire entregado en cada oficina"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "El piloto cambió motores y controles juntos."
   - "El ahorro depende de qué equipo se use como referencia."

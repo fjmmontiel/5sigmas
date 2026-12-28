@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-A shop needs to replenish stock.
+00:00:00.000 --> 00:00:10.333
+The manager edits the order
+The system forecasts demand and proposes quantities. In this example the manager cuts a three-day order for fresh goods.
 
-00:00:06.250 --> 00:00:12.050
-The system suggests an order.
+00:00:10.333 --> 00:00:20.833
+Accepting an order suggestion
+Repsol reports 85% unchanged and 14% with quantity edits. The rest is unclassified. Actual demand still needs to be measured.
 
-00:00:12.050 --> 00:00:18.000
-The manager can change quantities.
+00:00:20.833 --> 00:00:31.867
+What stays on the shelf
+With no opening stock and demand for thirty, ordering 32 leaves two units. Cutting the order to 24 leaves a shortfall of six.
 
-00:00:18.650 --> 00:00:24.250
-Repsol says 85% are accepted unchanged.
+00:00:31.867 --> 00:00:42.367
+Following a single product
+Record each correction and days out of stock. Sales may understate demand when the product runs out.
 
-00:00:24.250 --> 00:00:30.050
-Another 14% are accepted after quantity changes.
+00:00:42.367 --> 00:00:53.033
+A photo of the delivery note
+At selected stations a tool extracts supplier, date and quantities from a photo. A person validates the output during the trial.
 
-00:00:30.050 --> 00:00:36.000
-The percentages measure decisions on proposals.
+00:00:53.033 --> 00:01:04.067
+What half an hour is worth
+Half an hour at €18 per hour is worth €9. After €5 for technology and review, €4 remains before write-offs.
 
-00:00:36.650 --> 00:00:42.250
-Accepting an order does not prove forecast accuracy.
+00:01:04.067 --> 00:01:14.900
+The digital programme metric
+The metric accounted for 6% of 2025 variable pay. Its reported value combines initiatives and does not isolate suggested orders.
 
-00:00:42.250 --> 00:00:48.050
-We need to check which products sell out.
+00:01:14.900 --> 00:01:25.933
+The part inside the total
+In 2021 Repsol reported up to €300m in programme returns through 2020. That includes €150m from data, analytics and AI.
 
-00:00:48.050 --> 00:00:54.000
-We also need the cost of excess stock.
+00:01:25.933 --> 00:01:36.600
+Three measures of scale
+Digital initiatives have accumulated since 2017. The platform developed with Accenture organises 34 agents into three workflows.
 
-00:00:54.650 --> 00:01:00.250
-In the example, half an hour saved is worth nine euros.
+00:01:36.600 --> 00:01:47.633
+Tarragona’s potential
+In 2018 Repsol and Google Cloud estimated a potential margin gain. Annual value depends on how much crude is processed.
 
-00:01:00.250 --> 00:01:06.050
-Write-offs and technology add eleven euros in costs.
+00:01:47.633 --> 00:01:58.667
+Margins change
+Spain’s refining indicator varies by quarter and covers multiple sites. Its movement cannot establish the impact of the project.
 
-00:01:06.050 --> 00:01:12.000
-The balance is negative before any extra sales.
+00:01:58.667 --> 00:02:08.667
+At closing time
+Compare shortages, write-offs and margin for the same product at comparable stations. That tests whether cutting eight units helped.

@@ -10,22 +10,46 @@ video: 06_endesa-video.mp4
 video_poster: 06_endesa-video.jpg
 video_title: 'Endesa y la IA: de la anomalía al diagnóstico de mantenimiento'
 video_summary: "Qué aportan los estudios de Endesa y Comillas al mantenimiento y cómo medir su valor sin confundirlo con la inversión en redes."
-video_duration: PT1M12S
+video_duration: PT132.2S
 video_captions: 06_endesa-video-visual-text.vtt
 video_transcript: 06_endesa-video-transcript.html
 video_chapters:
-- name: "Endesa · Una lectura anómala"
+- name: "¿Falla el inyector o el sensor?"
   start: 0
-  end: 18
-- name: "Otro estudio, una bomba"
-  start: 18
-  end: 36
-- name: "Una estimación de costes"
-  start: 36
-  end: 54
-- name: "Qué habría que comprobar"
-  start: 54
-  end: 72
+  end: 11.033333
+- name: "Dos muestras distintas"
+  start: 11.033333
+  end: 21.866667
+- name: "Antelación en retrospectiva"
+  start: 21.866667
+  end: 32.9
+- name: "La factura de una intervención"
+  start: 32.9
+  end: 43.933333
+- name: "Del aviso a una decisión distinta"
+  start: 43.933333
+  end: 54.966667
+- name: "Un año de mantenimiento"
+  start: 54.966667
+  end: 66
+- name: "Dos decisiones cubren el coste"
+  start: 66
+  end: 77.033333
+- name: "El peso de la distribución"
+  start: 77.033333
+  end: 88.066667
+- name: "Nueve meses de inversión"
+  start: 88.066667
+  end: 99.1
+- name: "El negocio de distribución"
+  start: 99.1
+  end: 110.133333
+- name: "El daño que habría que evitar"
+  start: 110.133333
+  end: 121.166667
+- name: "La orden de trabajo en Málaga"
+  start: 121.166667
+  end: 132.2
 ---
 
 # Endesa y la IA: de la anomalía al diagnóstico de mantenimiento

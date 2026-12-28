@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-A model scores the risk of an international transfer.
+00:00:00.000 --> 00:00:11.033
+Two transfer counts
+The bank reports fraud in 34% of 160 transfers reviewed. It credits the model with 55 of 365 frauds. The overlap is unknown.
 
-00:00:06.250 --> 00:00:12.050
-The fraud team receives information about the case.
+00:00:11.033 --> 00:00:21.533
+The rounding trap
+Across 160 reviews, both 54 and 55 confirmations round to 34%. A whole percentage hides the difference.
 
-00:00:12.050 --> 00:00:18.000
-The source does not identify who can block the payment.
+00:00:21.533 --> 00:00:32.567
+Ten minutes to review
+Payment A leaves twenty minutes to act before the deadline. The same check finishes five minutes late for B.
 
-00:00:18.650 --> 00:00:24.250
-In the last quarter of 2022 the team reviewed 160 transfers.
+00:00:32.567 --> 00:00:43.567
+Separating rules and model
+Classifying each payment by both signals would reveal overlap and missed fraud. The bank does not publish this matrix.
 
-00:00:24.250 --> 00:00:30.050
-The bank says 34% turned out to be fraudulent.
+00:00:43.567 --> 00:00:54.600
+Additional signals
+If rules already catch 18 of 20 cases, two are unique to the model. With four overlaps, sixteen would be unique.
 
-00:00:30.050 --> 00:00:36.000
-It does not explain how the sample was selected.
+00:00:54.600 --> 00:01:05.633
+A shift of a hundred reviews
+At fixed review capacity, model prioritisation moves confirmations from twelve to fifteen. Missed payments also need measuring.
 
-00:00:36.650 --> 00:00:42.250
-The bank reported detecting 365 fraudulent transfers.
+00:01:05.633 --> 00:01:16.667
+The cost of widening the filter
+A more sensitive review catches more fraud in time. In the most sensitive scenario, seventy legitimate payments are delayed.
 
-00:00:42.250 --> 00:00:48.050
-It credited the model with 55 detections.
+00:01:16.667 --> 00:01:27.333
+The TSB sale
+The sale to Santander UK excluded the Sabadell Digital platform serving TSB. The technology transition had its own timetable.
 
-00:00:48.050 --> 00:00:54.000
-How many were among the 160 reviewed remains unknown.
+00:01:27.333 --> 00:01:38.367
+The cost of a migration
+The 2022 UK fine concerned governance and resilience failings in TSB’s 2018 IT migration. It is separate from the fraud model.
 
-00:00:54.650 --> 00:01:00.250
-We would test the rules and model on the same payments.
+00:01:38.367 --> 00:01:49.200
+Four months of earnings
+Profit excluding TSB’s net operating contribution was €1,297 million. Four months of TSB operations added another €79 million.
 
-00:01:00.250 --> 00:01:06.050
-We would separate cases flagged by both systems.
+00:01:49.200 --> 00:02:00.033
+Net interest income
+Net interest income fell 0.6% year on year. The bank’s figures cover many activities beyond payment reviews.
 
-00:01:06.050 --> 00:01:12.000
-For the same review hours, how much loss is prevented?
+00:02:00.033 --> 00:02:11.067
+Follow each transfer
+Link the alert time, block and final loss. This distinguishes a correct alert from a fraud that could still be stopped.

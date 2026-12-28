@@ -10,22 +10,46 @@ video: 25_merlin-video.mp4
 video_poster: 25_merlin-video.jpg
 video_title: "MERLIN Properties: qué convierte la potencia reservada en renta"
 video_summary: "Cómo la potencia disponible en centros de datos se convierte en renta y qué mide la IA aplicada a edificios."
-video_duration: PT1M12S
+video_duration: PT132.4S
 video_captions: 25_merlin-video-visual-text.vtt
 video_transcript: 25_merlin-video-transcript.html
 video_chapters:
-- name: "MERLIN · ¿Qué se alquila?"
+- name: "Dos edificios, dos fechas"
   start: 0
-  end: 18
-- name: "Dos edificios en Arasur"
-  start: 18
-  end: 36
-- name: "La IA en un centro comercial"
-  start: 36
-  end: 54
-- name: "¿Qué ahorro aporta el control?"
-  start: 54
-  end: 72
+  end: 11.033333
+- name: "La capacidad alquilada"
+  start: 11.033333
+  end: 22.066667
+- name: "Las tres fases del plan"
+  start: 22.066667
+  end: 33.1
+- name: "La inversión prevista por fase"
+  start: 33.1
+  end: 44.133333
+- name: "La renta de los centros de datos"
+  start: 44.133333
+  end: 55.166667
+- name: "La previsión para la primera fase"
+  start: 55.166667
+  end: 66.2
+- name: "La renta que se desplaza"
+  start: 66.2
+  end: 77.233333
+- name: "Un cliente en Barcelona"
+  start: 77.233333
+  end: 88.266667
+- name: "Máquinas trabajando a la vez"
+  start: 88.266667
+  end: 99.3
+- name: "Electricidad comprada a la red"
+  start: 99.3
+  end: 110.333333
+- name: "Separar equipos, horarios y control"
+  start: 110.333333
+  end: 121.366667
+- name: "Lo que queda para el control"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "Los 160 MW alquilados incluyen entregas futuras."
   - "Los dos edificios de Bilbao tienen la misma potencia y distintos plazos."

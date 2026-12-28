@@ -10,19 +10,46 @@ video_date: 2026-12-04
 video_poster: 03_santander-video.jpg
 video_title: Cómo usa Santander la IA en banca
 video_summary: Cómo aplica Santander la IA en banca, qué papel cumple Gravity y qué incluye el valor de Data & AI que el grupo atribuye a sus iniciativas.
-video_duration: PT54S
+video_duration: PT132S
 video_captions: 03_santander-video-visual-text.vtt
 video_transcript: 03_santander-video-transcript.html
 video_chapters:
-- name: Atención · Registrar una llamada
+- name: "El cargo que nadie reconoce"
   start: 0
-  end: 18
-- name: Brasil · Tramitar reclamaciones de tarjeta
-  start: 18
-  end: 36
-- name: Qué medir · Registro y resolución
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Tres medidas con bases distintas"
+  start: 11.033333
+  end: 22.066667
+- name: "Mil reclamaciones en cada grupo"
+  start: 22.066667
+  end: 33.1
+- name: "Gravity prueba dos rutas"
+  start: 33.1
+  end: 43.933333
+- name: "De la llamada al registro"
+  start: 43.933333
+  end: 54.966667
+- name: "Una alerta en Openbank"
+  start: 54.966667
+  end: 66
+- name: "Ingresos que mueven la ratio"
+  start: 66
+  end: 77.033333
+- name: "Lo que el banco atribuye a la IA"
+  start: 77.033333
+  end: 88.066667
+- name: "El presupuesto de transformación"
+  start: 88.066667
+  end: 99.1
+- name: "El objetivo de 2028"
+  start: 99.1
+  end: 110.133333
+- name: "Coste por expediente correcto"
+  start: 110.133333
+  end: 121.166667
+- name: "Cerrar bien a la primera"
+  start: 121.166667
+  end: 132
 video_takeaways:
   - "El sistema completa campos del CRM a partir de las llamadas."
   - "En Brasil, la cifra de rapidez se refiere al trámite de reclamación."

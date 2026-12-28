@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Con el mismo viento, dos parques pueden producir distinto.
+00:00:00.000 --> 00:00:11.033
+El viento sopla, pero baja el precio
+Cuando baja el precio algunos parques reducen su producción. RedEOL estima la respuesta de cada instalación para prever la entrega.
 
-00:00:06.250 --> 00:00:12.050
-Si baja el precio, uno podría reducir su producción.
+00:00:11.033 --> 00:00:22.033
+La red que alimenta la previsión
+Cecre incorporó datos renovables al control eléctrico en 2006. La telemedida actual cubre gran parte de la potencia, excluido el autoconsumo.
 
-00:00:12.050 --> 00:00:18.000
-¿Cuánta potencia llegará a la red?
+00:00:22.033 --> 00:00:33.067
+Dos evaluaciones del pronóstico
+Los autores de CIGRE citan reducciones del error en evaluaciones separadas. Los modelos de aprendizaje profundo entraron en producción en junio de 2025.
 
-00:00:18.650 --> 00:00:24.250
-Red Eléctrica estudia la respuesta de cada instalación.
+00:00:33.067 --> 00:00:44.100
+Tres previsiones de una misma hora
+La medición se mantiene en 220 MWh. Una regla que incorpora programa y precio reduce el error. El modelo gana otros quince MWh.
 
-00:00:24.250 --> 00:00:30.050
-Identifica las que reaccionan al precio.
+00:00:44.100 --> 00:00:55.133
+Dos errores se anulan en el total
+El saldo agregado es cero. Aun así, los dos parques acumulan cuarenta MWh de error absoluto. Mover el excedente puede requerir ajustes.
 
-00:00:30.050 --> 00:00:36.000
-Para cada una estima un umbral.
+00:00:55.133 --> 00:01:06.167
+La misma potencia de partida
+Con 120 MWh de potencial, un límite más estricto reduce la entrega de tres cuartas partes a la mitad.
 
-00:00:36.650 --> 00:00:42.250
-El modelo combina el potencial eólico con el precio diario.
+00:01:06.167 --> 00:01:17.200
+El ajuste que paga el modelo
+Con un coste de 500 euros por episodio, hacen falta 6,25 MWh de ajuste evitado a ochenta euros por MWh para alcanzar el equilibrio.
 
-00:00:42.250 --> 00:00:48.050
-Añade los programas de mercado y los umbrales.
+00:01:17.200 --> 00:01:27.033
+Quién recibe cada importe
+Las restricciones remuneran energía ofertada. El operador recibe una retribución regulada diferente por gestionar el sistema.
 
-00:00:48.050 --> 00:00:54.000
-Una red neuronal estima la generación esperada.
+00:01:27.033 --> 00:01:38.067
+El coste crece más que la energía
+REE relaciona la diferencia con el precio de las ofertas. Los once meses abarcan periodos anteriores y posteriores a la puesta en marcha de RedEOL.
 
-00:00:54.650 --> 00:01:00.250
-Guardemos dos previsiones para la misma hora.
+00:01:38.067 --> 00:01:49.100
+La inversión hasta septiembre
+Red Eléctrica concentró la mayor parte de la inversión de Redeia durante los primeros nueve meses de 2026.
 
-00:01:00.250 --> 00:01:06.050
-Comparemos ambas con la producción medida.
+00:01:49.100 --> 00:02:00.133
+Cuatro años de inversión prevista
+El plan reserva seis mil millones para el operador y transportista. Elewit contempla unos cuarenta millones en innovación y digitalización.
 
-00:01:06.050 --> 00:01:12.000
-Si cambia una decisión, queda calcular cuánto costó.
+00:02:00.133 --> 00:02:11.167
+Del viento al sol
+RedEOL opera desde agosto de 2026. REE trabaja en extender la previsión sensible al precio a la fotovoltaica mediante RedSOLAR.

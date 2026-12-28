@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Una tienda necesita reponer existencias.
+00:00:00.000 --> 00:00:11.000
+El gerente cambia el pedido
+El sistema estima la demanda y propone cantidades. En esta simulación el gerente reduce el pedido de un producto fresco para tres días.
 
-00:00:06.250 --> 00:00:12.050
-El sistema propone un pedido.
+00:00:11.000 --> 00:00:22.033
+Aceptar una propuesta
+Repsol comunica un 85 % sin cambios y un 14 % con ajustes de cantidad. El resto queda sin clasificar. Falta medir la demanda real.
 
-00:00:12.050 --> 00:00:18.000
-La persona responsable puede cambiar cantidades.
+00:00:22.033 --> 00:00:33.067
+Lo que queda en el estante
+Sin existencias iniciales, una demanda de treinta deja dos unidades si se piden 32. Con el ajuste a 24 faltarían seis.
 
-00:00:18.650 --> 00:00:24.250
-Repsol dice que el 85 % se acepta sin cambios.
+00:00:33.067 --> 00:00:44.100
+Seguir una referencia
+Para medir el efecto conviene registrar cada corrección y los días sin producto. Las ventas pueden quedarse cortas cuando se agota el stock.
 
-00:00:24.250 --> 00:00:30.050
-Otro 14 % se acepta tras ajustar cantidades.
+00:00:44.100 --> 00:00:54.267
+La foto del albarán
+En algunas estaciones una herramienta extrae proveedor, fecha y cantidades de una fotografía. Una persona valida el resultado de la prueba.
 
-00:00:30.050 --> 00:00:36.000
-Los porcentajes miden decisiones sobre propuestas.
+00:00:54.267 --> 00:01:05.300
+Lo que vale media hora
+Media hora a 18 euros por hora vale nueve euros. Tras cinco de tecnología y revisión quedan cuatro antes de descontar las bajas.
 
-00:00:36.650 --> 00:00:42.250
-Aceptar un pedido no demuestra que acierte la previsión.
+00:01:05.300 --> 00:01:16.333
+El indicador del programa digital
+La rúbrica pesaba un 6 % en la retribución variable de 2025. El valor alcanzado agrupa iniciativas y deja sin aislar el pedido sugerido.
 
-00:00:42.250 --> 00:00:48.050
-Habría que comprobar qué productos se agotan.
+00:01:16.333 --> 00:01:27.367
+La parte incluida en el total
+En 2021 Repsol atribuyó hasta 300 millones de euros de retorno a su programa hasta 2020. Los 150 de datos, analítica e IA están incluidos.
 
-00:00:48.050 --> 00:00:54.000
-También cuánto se pierde por exceso de existencias.
+00:01:27.367 --> 00:01:38.400
+Tres medidas de escala
+Las iniciativas digitales se acumulan desde 2017. La plataforma desarrollada con Accenture agrupa 34 agentes en tres flujos de trabajo.
 
-00:00:54.650 --> 00:01:00.250
-En el ejemplo, ahorrar media hora vale nueve euros.
+00:01:38.400 --> 00:01:49.433
+El potencial de Tarragona
+En 2018 Repsol y Google Cloud estimaron una mejora potencial de margen. El volumen refinado determina cuánto supondría al año.
 
-00:01:00.250 --> 00:01:06.050
-Las bajas y la tecnología suman once euros adicionales.
+00:01:49.433 --> 00:02:00.467
+Los márgenes cambian
+El indicador español de refino varía entre trimestres y cubre varias instalaciones. Su evolución no permite calcular el efecto del proyecto.
 
-00:01:06.050 --> 00:01:12.000
-El saldo es negativo antes de contar ventas nuevas.
+00:02:00.467 --> 00:02:10.967
+El cierre de la tienda
+Compararíamos faltantes, bajas y margen de la misma referencia en estaciones comparables. Ahí se ve si recortar ocho unidades ayudó.

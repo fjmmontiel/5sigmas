@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:05.900
-Una lámina pasa al lector digital.
+00:00:00.000 --> 00:00:11.000
+La misma lámina en dos lecturas
+La evaluación del escáner compara lecturas humanas de preparaciones digitales y al microscopio con el diagnóstico original firmado. El dibujo es ilustrativo.
 
-00:00:05.900 --> 00:00:11.100
-El patólogo revisa la imagen.
+00:00:11.000 --> 00:00:22.033
+Qué compara el expediente del DP 200
+El expediente reúne 7.562 pares de lecturas adjudicadas con consenso. La unidad que se cuenta es el par de lecturas.
 
-00:00:11.100 --> 00:00:17.000
-El informe sigue pasando por la validación del profesional.
+00:00:22.033 --> 00:00:33.067
+Concordancia en el expediente del DP 200
+La diferencia entre lectura digital y óptica fue de −0,61 puntos. La comparación evalúa modalidades de lectura humana y deja abierta la aportación de la IA.
 
-00:00:17.650 --> 00:00:22.900
-La evaluación analizó 7.562 pares adjudicados.
+00:00:33.067 --> 00:00:44.100
+El tiempo de segunda revisión
+De cada cien informes, veinte requieren seis minutos adicionales. En promedio, los nueve minutos iniciales pasan a 10,2 con esa revisión.
 
-00:00:22.900 --> 00:00:28.100
-La concordancia digital fue del 92,00 %.
+00:00:44.100 --> 00:00:55.133
+El peso de volver a revisar
+Al subir del veinte al cuarenta por ciento las segundas lecturas, el ahorro de tiempo por informe cae de 1,8 a 0,6 minutos.
 
-00:00:28.100 --> 00:00:34.000
-El microscopio óptico obtuvo un 92,61 %.
+00:00:55.133 --> 00:01:06.167
+Cuándo cubre el tiempo el coste anual
+Si cada informe libera 2,70 francos de capacidad frente a 36.000 anuales de coste, se necesitan más de trece mil informes para cubrirlo.
 
-00:00:34.650 --> 00:00:39.900
-El escáner DP 600 admite 240 láminas.
+00:01:06.167 --> 00:01:17.200
+Dónde aparecen las ventas de patología
+En los nueve meses hasta septiembre, Pathology Lab creció un 5 % en francos suizos. Cada fila compara el mismo perímetro en ambos periodos.
 
-00:00:39.900 --> 00:00:45.100
-La carga del escáner es una medida del equipo.
+00:01:17.200 --> 00:01:28.200
+Las ventas por división
+Las ventas del grupo alcanzaron 61.516 millones de francos suizos. La inversión core en investigación y desarrollo ascendió a 12.200 millones.
 
-00:00:45.100 --> 00:00:51.000
-El impacto del análisis asistido requiere su propia comparación.
+00:01:28.200 --> 00:01:39.233
+La capacidad de cálculo anunciada
+Roche anunció 2.176 GPU nuevas y una capacidad Blackwell superior a 3.500 unidades entre equipos propios y servicios en la nube.
+
+00:01:39.233 --> 00:01:50.267
+¿Cuántas GPU quedan por asignar?
+Sobre una base redondeada de 3.500 GPU, una reserva del ochenta por ciento deja setecientas sin asignar. La actividad real requiere otra medida.
+
+00:01:50.267 --> 00:02:01.267
+La operación de PathAI
+Roche y PathAI empezaron a colaborar en 2021 y ampliaron el acuerdo en 2024. En mayo de 2026 anunciaron el acuerdo de adquisición.
+
+00:02:01.267 --> 00:02:12.300
+Los pagos sujetos a hitos
+El acuerdo contempla 750 millones de dólares iniciales y hasta trescientos adicionales sujetos a hitos. En noviembre Roche describió la oferta conjunta AISight.

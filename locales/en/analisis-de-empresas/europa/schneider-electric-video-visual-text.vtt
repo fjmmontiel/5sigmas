@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Sensors send data to the EcoCare service.
+00:00:00.000 --> 00:00:10.833
+An alarm in the data centre
+Sensors in a modular data centre raise an alert. Remote diagnosis helps decide whether to send a technician to check the equipment.
 
-00:00:06.250 --> 00:00:12.050
-Schneider’s team decides what needs an onsite visit.
+00:00:10.833 --> 00:00:21.333
+The group’s two businesses
+Energy Management and Industrial Automation generated €40,152 million in annual revenue. Compass is one service case.
 
-00:00:12.050 --> 00:00:18.000
-The companies reported 40% fewer manual onsite interventions.
+00:00:21.333 --> 00:00:31.500
+Schneider’s digital business
+Digital Flywheel includes connectable equipment and services. The 79% recurring share applies to hardware-independent software.
 
-00:00:18.650 --> 00:00:24.250
-Schneider presented an industrial assistant at Hannover in 2026.
+00:00:31.500 --> 00:00:42.533
+What changed at Compass
+Schneider compares two years of a four-year contract with scheduled maintenance. The reductions are maximum commercial benchmarks.
 
-00:00:24.250 --> 00:00:30.050
-It showed how to simulate and validate automation logic.
+00:00:42.533 --> 00:00:53.567
+When the alarm returns
+If the same alarm returns repeatedly, remote diagnosis can prolong resolution. The reference visit takes four hours.
 
-00:00:30.050 --> 00:00:36.000
-The company reported up to 50% time savings for configuration and documentation.
+00:00:53.567 --> 00:01:04.600
+The value of avoiding a visit
+Forty avoided visits save €40,000. After paying €25,000 for the service, an extra fifteen thousand in losses consumes the savings.
 
-00:00:36.650 --> 00:00:42.250
-Track cost per asset and hours of downtime.
+00:01:04.600 --> 00:01:15.633
+From design to commissioning
+The assistant shown in Hannover combines Azure AI and Automation Expert. A change goes through review and simulation before reaching the line.
 
-00:00:42.250 --> 00:00:48.050
-In engineering, track hours per approved change.
+00:01:15.633 --> 00:01:26.667
+How much total work changes
+Halving forty hours of configuration frees twenty hours. At €75 per hour the recovered capacity is worth €1,500.
 
-00:00:48.050 --> 00:00:54.000
-Count defects after commissioning as well.
+00:01:26.667 --> 00:01:37.700
+The PTC acquisition agreement
+Schneider and PTC announced a $205 cash offer per share. They expected closing in the third quarter of 2027 subject to conditions.
+
+00:01:37.700 --> 00:01:48.733
+The financing timetable
+The October equity increase and bonds were announced in euros. The issue announced in November was denominated in dollars.
+
+00:01:48.733 --> 00:01:59.767
+Sensitivity to the cost of capital
+At €21.1 billion a no-growth perpetuity at 8% would require €1.688 billion in annual after-tax operating free cash flow.
+
+00:01:59.767 --> 00:02:10.100
+Back to the equipment that raised the alert
+To evaluate the service, follow each alert to verified recovery. An avoided visit loses value if the fault returns.

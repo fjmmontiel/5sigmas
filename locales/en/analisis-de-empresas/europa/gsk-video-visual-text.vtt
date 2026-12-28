@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.250
-GSK develops medicines and vaccines.
+00:00:00.000 --> 00:00:11.033
+Two records at age 70
+Three people are the same age. They had twelve, two and eleven visits in three years. Opportunities to record a diagnosis may differ.
 
-00:00:06.250 --> 00:00:11.850
-In 2025 its turnover reached £32.667 billion.
+00:00:11.033 --> 00:00:21.367
+The scale of observation
+GSK reported more than 25 million accumulated patient-years of observation for Zoster 122. The unit combines people and follow-up time.
 
-00:00:11.850 --> 00:00:18.000
-Observation time matters when studying rare events.
+00:00:21.367 --> 00:00:32.400
+Ten years of combined observation
+Ten people observed for one year, five for two years or one for ten years contribute equal follow-up. Group sizes differ.
 
-00:00:18.000 --> 00:00:24.100
-GSK used machine learning models in its Zoster 122 study.
+00:00:32.400 --> 00:00:43.400
+Is there a potential match?
+At a reference of 0.600 a distance of 0.003 falls within a tolerance of 0.005. The alternative at 0.009 falls outside.
 
-00:00:24.100 --> 00:00:29.700
-The data covered more than 25 million patient-years of observation.
+00:00:43.400 --> 00:00:54.433
+The effect of follow-up
+We hold fictional counts at 24 and 30 cases. Reducing the number of people observed changes the frequency per thousand in each group.
 
-00:00:29.700 --> 00:00:36.000
-Researchers studied the link between shingles virus reactivation and dementia.
+00:00:54.433 --> 00:01:05.467
+The three-year observational comparison
+At three years, the study observed a 27% lower risk of dementia diagnosis with two or more RZV doses versus PPSV23. This is an association.
 
-00:00:36.000 --> 00:00:42.350
-An association can have several explanations.
+00:01:05.467 --> 00:01:16.500
+What a relative 27% means
+A 27% relative difference applied to one or two hundred fictional cases per ten thousand people gives differences of 27 or 54 cases.
 
-00:00:42.350 --> 00:00:47.950
-I would compare groups with similar access to care.
+00:01:16.500 --> 00:01:27.533
+How the denominator changes the estimate
+Dividing a difference of forty diagnoses by two, four or eight thousand additional vaccinations changes the result per thousand.
 
-00:00:47.950 --> 00:00:54.000
-Does the signal persist in an independent population and dataset?
+00:01:27.533 --> 00:01:38.200
+Looking for earlier differences
+If a gap between groups was already present twelve months before exposure, it is worth rechecking their comparability.
+
+00:01:38.200 --> 00:01:49.233
+Sales by business
+GSK reported £32,667 million of 2025 sales, up 7% at constant exchange rates. Figures for business areas are rounded.
+
+00:01:49.233 --> 00:01:59.233
+One brand, two denominators
+Around £3,600 million of Shingrix sales represents different shares of the vaccine division and the full group.
+
+00:01:59.233 --> 00:02:10.233
+Growth at constant exchange rates
+Brand growth differs from growth across the division. Assessing an investment would also require costs and future cash flows.

@@ -10,22 +10,46 @@ video: 28_logista-video.mp4
 video_poster: 28_logista-video.jpg
 video_title: "Logista: del código de barras a la ruta de reparto"
 video_summary: "Cómo NACEX pasa del registro del paquete al reparto y qué mide la entrega al primer intento."
-video_duration: PT1M12S
+video_duration: PT131.1S
 video_captions: 28_logista-video-visual-text.vtt
 video_transcript: 28_logista-video-transcript.html
 video_chapters:
-- name: "Logista · ¿Qué parada va primero?"
+- name: "Primero, la tienda que cierra"
   start: 0
-  end: 18
-- name: "Journey · NACEX"
-  start: 18
-  end: 36
-- name: "La primera entrega"
-  start: 36
-  end: 54
-- name: "¿Qué aportó la ruta?"
-  start: 54
-  end: 72
+  end: 11.033333
+- name: "Antes de cargar la furgoneta"
+  start: 11.033333
+  end: 22.066667
+- name: "Un paquete genera varias lecturas"
+  start: 22.066667
+  end: 32.9
+- name: "Cinco entregas más a la primera"
+  start: 32.9
+  end: 43.933333
+- name: "Los paquetes que quedan pendientes"
+  start: 43.933333
+  end: 54.966667
+- name: "La recogida en un punto NACEX.shop"
+  start: 54.966667
+  end: 65.8
+- name: "Una segunda vuelta más corta"
+  start: 65.8
+  end: 76.833333
+- name: "El presupuesto del cambio"
+  start: 76.833333
+  end: 87.866667
+- name: "El tamaño del grupo"
+  start: 87.866667
+  end: 98.533333
+- name: "El beneficio de explotación"
+  start: 98.533333
+  end: 109.033333
+- name: "El mercado español de paquetes"
+  start: 109.033333
+  end: 120.066667
+- name: "Qué cambia al aceptar la ruta"
+  start: 120.066667
+  end: 131.1
 video_takeaways:
   - "El horario de apertura puede cambiar el orden de las paradas."
   - "La entrega premium al primer intento pasó del 89 % al 94 %."

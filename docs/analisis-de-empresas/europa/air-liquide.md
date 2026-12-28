@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: air-liquide-video.jpg
 video_title: Air Liquide · Decidir qué planta produce y cuándo sale el camión
 video_summary: Producción · Repartir la carga entre plantas conectadas · Distribución · Priorizar entregas de gas líquido
-video_duration: PT54S
+video_duration: PT131.7S
 video_captions: air-liquide-video-visual-text.vtt
 video_transcript: air-liquide-video-transcript.html
 video_chapters:
-- name: Jurong Island · Repartir producción
+- name: "Qué coordina el centro de Jurong"
   start: 0
-  end: 18
-- name: Canadá · Priorizar entregas
-  start: 18
-  end: 36
-- name: Qué medir · Toneladas producidas y entregadas
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Cómo coordinar plantas y entregas de gas"
+  start: 11.033333
+  end: 22.066667
+- name: "El límite de la red"
+  start: 22.066667
+  end: 33.1
+- name: "El mismo ahorro físico a tres precios"
+  start: 33.1
+  end: 44.133333
+- name: "Qué estaba conectado en Canadá"
+  start: 44.133333
+  end: 55.166667
+- name: "¿Compensa acortar la ruta?"
+  start: 55.166667
+  end: 66.2
+- name: "La cuenta del grupo"
+  start: 66.2
+  end: 77.233333
+- name: "Dos formas de suministrar gas"
+  start: 77.233333
+  end: 88.266667
+- name: "Eficiencias en dos periodos distintos"
+  start: 88.266667
+  end: 99.3
+- name: "La rentabilidad prevista para 2030"
+  start: 99.3
+  end: 110.333333
+- name: "La inversión que cabría recuperar"
+  start: 110.333333
+  end: 121.366667
+- name: "La decisión del turno"
+  start: 121.366667
+  end: 131.7
 video_takeaways:
   - "En Jurong Island, los ingenieros repartían la producción entre siete plantas."
   - "En Canadá, los datos de los depósitos ayudan a planificar las entregas."

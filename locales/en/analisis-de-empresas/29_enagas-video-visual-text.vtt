@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-A reading stands out from earlier ones.
+00:00:00.000 --> 00:00:11.033
+A pump changes operating mode
+The model learns each cryogenic pump’s pattern. When the signal deviates, a technician checks whether operating conditions changed.
 
-00:00:06.250 --> 00:00:12.050
-The equipment may be running under different conditions.
+00:00:11.033 --> 00:00:22.033
+The manufacturer’s baseline
+A 2013 account already described an initial 100% extension of the service interval. This example starts at ten time units.
 
-00:00:12.050 --> 00:00:18.000
-Does the reading really predict a fault?
+00:00:22.033 --> 00:00:33.067
+Samples may overlap
+The Huelva trial describes three pumps. A later study analyses six years of records from four pumps. Some equipment may appear in both.
 
-00:00:18.650 --> 00:00:24.250
-The provider describes a model for each pump.
+00:00:33.067 --> 00:00:43.233
+From alert to inspection
+Distinguishing a fault from a change in operating mode requires the signal, the technician’s review and the field result.
 
-00:00:24.250 --> 00:00:30.050
-The system flags unusual behaviour.
+00:00:43.233 --> 00:00:54.267
+Three findings, two percentages
+Three findings account for 15% of twenty alerts and 37.5% of eight extra inspections. The percentage depends on the denominator.
 
-00:00:30.050 --> 00:00:36.000
-The technical team assesses the alert.
+00:00:54.267 --> 00:01:05.300
+The next inspection date
+With 16 confirmed alerts in each scenario, either four or twelve precede the routine check depending on its scheduled date.
 
-00:00:36.650 --> 00:00:42.250
-Count the alerts reviewed.
+00:01:05.300 --> 00:01:15.633
+Programme costs
+Twenty initial reviews take ten hours. Eight additional checks and the platform bring annual costs to €6,900.
 
-00:00:42.250 --> 00:00:48.050
-Find out how many decisions change.
+00:01:15.633 --> 00:01:26.667
+The second event turns the balance
+At €5,000 per loss avoided, one event leaves a €1,900 shortfall. Two cover the cost of the programme.
 
-00:00:48.050 --> 00:00:54.000
-Compare outcomes with the previous maintenance approach.
+00:01:26.667 --> 00:01:37.700
+Lower benefits raise the threshold
+At the same cost of €6,900, four events are needed to turn a profit if each one prevents a €2,000 loss.
 
-00:00:54.650 --> 00:01:00.250
-In November 2026 Enagás selected a proposal from MIP.
+00:01:37.700 --> 00:01:48.367
+Two methane percentages
+Methane makes up 20.1% of Scope 1 and 2 emissions. Within methane, uncontrolled continuous leaks account for 20%.
 
-00:01:00.250 --> 00:01:06.050
-The project aims to predict emissions.
+00:01:48.367 --> 00:01:58.533
+Nine-month results
+Regulatory changes cut regulated revenue by €45.1 million. The results include activities beyond pump maintenance.
 
-00:01:06.050 --> 00:01:12.000
-Measuring its impact requires field results.
+00:01:58.533 --> 00:02:09.367
+Testing the alert
+Track each deviation through intervention. To estimate its effect, compare what would have happened under the previous schedule.

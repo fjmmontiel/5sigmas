@@ -1,13 +1,49 @@
 <p>Transcripción del texto visual. Vídeo sin narración.</p>
-<h3>00:00 — Una secuencia de pantallas</h3>
-<p>El estudio de BBVA parte de recorridos en su aplicación móvil.</p>
-<p>El modelo convierte el orden de las pantallas en una representación.</p>
-<p>Un proceso diario genera esas representaciones.</p>
-<h3>00:18 — Cuatro maneras de predecir</h3>
-<p>Los autores compararon cuatro conjuntos de variables en un corte temporal.</p>
-<p>Los datos demográficos y financieros y el tipo de estimador se mantuvieron.</p>
-<p>Decoder-MEAN logró el mayor AUC en esta prueba.</p>
-<h3>00:36 — Del AUC al efecto real</h3>
-<p>El AUC mide la capacidad de ordenar casos por propensión.</p>
-<p>El estudio no estima cuántas contrataciones adicionales causaría una oferta.</p>
-<p>Una prueba con asignación al azar mediría el efecto.</p>
+<h3>00:00 — La secuencia de pantallas</h3>
+<p>El orden en que se visitan las pantallas aporta información al modelo. El ejemplo ilustra una navegación y no identifica a ningún cliente.</p>
+<p>€ · Inicio · Producto · ? · Solicitud</p>
+<p>BBVA · Navegación · Tabla 3</p>
+<h3>00:11 — Cuatro formas de puntuar</h3>
+<p>Decoder-MEAN mejora el AUC en 0,0235 frente a la navegación resumida. Queda por probar si una oferta adicional cambia la contratación.</p>
+<p>Base · 0,8659 · Navegación · 0,8700 · Word2Vec · 0,8797 · Decoder-MEAN · 0,8935 · AUC · 0,86 → 0,90</p>
+<p>BBVA · Navegación · Tabla 3</p>
+<h3>00:22 — Procesamiento a escala</h3>
+<p>El estudio describe un proceso diario con Spark y PyTorch. Las sesiones son eventos. Un usuario puede generar varias en el mismo día.</p>
+<p>≈4 M · Sesiones al día · Spark · Procesamiento · PyTorch · Modelo</p>
+<p>BBVA · Navegación · Tabla 3</p>
+<h3>00:33 — El umbral de 250 contratos</h3>
+<p>En cien mil clientes elegibles, cada contratación aporta 40 euros tras riesgo. Se necesitan 250 para cubrir 10.000 euros de coste adicional.</p>
+<p>Saldo · EUR · Contratos adicionales · 0 · 200 · -2.000 · 250 · 300 · +2.000</p>
+<p>5sigmas · Simulación hipotética</p>
+<h3>00:44 — La rentabilidad del grupo</h3>
+<p>México aportó 5.264 millones de euros de beneficio atribuido por área en 2025. El conjunto de las cuentas incluye muchas decisiones ajenas al modelo.</p>
+<p>10.511 · Beneficio · M€ · 19,3 % · ROTE · 2025 · 38,8 % · Eficiencia</p>
+<p>BBVA · 2025</p>
+<h3>00:55 — La inversión anterior a los asistentes</h3>
+<p>En 2015 BBVA comunicó un promedio anual desde 2011 de unos 800 millones de euros para innovación y tecnología. La IA carece de desglose propio.</p>
+<p>2011 · Inicio · ≈800 M€ · Media anual · 2015 · Informe</p>
+<p>BBVA · 2015</p>
+<h3>01:06 — Dos formas de contar el uso</h3>
+<p>Abril mide uso semanal de la plantilla. Octubre comunica uso recurrente. Las definiciones impiden leer la diferencia como crecimiento medido.</p>
+<p>&gt;50 % · Semanal · 04 → 10 · 2026 · 75 % · Recurrente</p>
+<p>BBVA · 2026</p>
+<h3>01:17 — Registro y resolución</h3>
+<p>BBVA comunicó una reducción del 30 % al resolver reclamaciones en México. El dato de casi el 80 % comunicado después se refiere al registro.</p>
+<p>≈−80 % · Registro · → · Tramitación · −30 % · Resolución MX</p>
+<p>BBVA · 2026</p>
+<h3>01:28 — Media hora para registrar</h3>
+<p>Si registrar una reclamación lleva treinta minutos, una reducción del 80 % deja seis. Hay que sumar las esperas y posibles reaperturas.</p>
+<p>−40 % · 18 min · −60 % · 12 min · −80 % · 6 min</p>
+<p>5sigmas · Simulación hipotética</p>
+<h3>01:39 — Dos asistentes y dos decisiones</h3>
+<p>Blue ayuda al cliente en una operación. AI Banker prepara información para el gestor. En cada ruta una persona decide cómo continuar.</p>
+<p>Blue · Cliente · AI Banker · Gestor</p>
+<p>BBVA · 2026</p>
+<h3>01:50 — El siguiente despliegue de Blue</h3>
+<p>En octubre BBVA describe un acceso inicial a Agentic Blue y anuncia una expansión gradual en España y México durante 2027.</p>
+<p>2026 · Friends &amp; Family · 2027 · Plan gradual · ES + MX · Mercados</p>
+<p>BBVA · 10/2026</p>
+<h3>02:01 — Lo que ocurre tras la oferta</h3>
+<p>Compararíamos grupos elegibles con y sin oferta. El margen tras riesgo y el coste de contacto determinan si conviene seguir.</p>
+<p>€ · Inicio · Producto · ? · Solicitud</p>
+<p>5sigmas · Evaluación propuesta</p>

@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: novartis-video.jpg
 video_title: Novartis y la planificación de ensayos
 video_summary: Planificación y alertas en ensayos
-video_duration: PT54S
+video_duration: PT131.333333S
 video_captions: novartis-video-visual-text.vtt
 video_transcript: novartis-video-transcript.html
 video_chapters:
-- name: Antes de abrir el ensayo
+- name: "Dos momentos para revisar un ensayo"
   start: 0
-  end: 18
-- name: Mientras el estudio está en marcha
-  start: 18
-  end: 36
-- name: Del aviso al valor
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Los sistemas descritos por la empresa"
+  start: 11.033333
+  end: 21.366667
+- name: "La trayectoria de una alerta"
+  start: 21.366667
+  end: 32.4
+- name: "El trabajo detrás de cien alertas"
+  start: 32.4
+  end: 43.433333
+- name: "Los meses que se acumulan"
+  start: 43.433333
+  end: 54.466667
+- name: "Lo que cuesta revisar"
+  start: 54.466667
+  end: 65.5
+- name: "Cuándo se cubre el coste de revisión"
+  start: 65.5
+  end: 76.533333
+- name: "El precio del tiempo"
+  start: 76.533333
+  end: 87.566667
+- name: "El ejercicio completo"
+  start: 87.566667
+  end: 98.233333
+- name: "La evolución del gasto de I+D"
+  start: 98.233333
+  end: 109.266667
+- name: "Del resultado IFRS al resultado core"
+  start: 109.266667
+  end: 120.3
+- name: "La fecha que se pudo adelantar"
+  start: 120.3
+  end: 131.333333
 video_takeaways:
   - "Las simulaciones permiten comparar planes antes de abrir un ensayo."
   - "Una alerta de retraso da al equipo tiempo para intervenir."

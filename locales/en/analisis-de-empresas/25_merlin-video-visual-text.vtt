@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-In November 2026, phase I had 64 MW fitted out and leased.
+00:00:00.000 --> 00:00:11.000
+Two buildings, two dates
+The Arasur buildings have equal capacity. In November MERLIN expected a full year between their handovers.
 
-00:00:06.250 --> 00:00:12.050
-Two further Bilbao buildings accounted for 96 leased MW.
+00:00:11.000 --> 00:00:21.833
+Leased capacity
+The 160 leased MW include future handovers. Reservations and advanced talks carry different levels of commitment.
 
-00:00:12.050 --> 00:00:18.000
-The 160 MW total includes future deliveries.
+00:00:21.833 --> 00:00:32.867
+Three phases of the plan
+The plan totals 704 MW of IT capacity. Each year marks the point at which MERLIN expects that phase to stabilise.
 
-00:00:18.650 --> 00:00:24.250
-Each building accounts for 48 MW of leased capacity.
+00:00:32.867 --> 00:00:43.867
+Planned investment by phase
+The plan puts investment at €7,671 million. Individual phase figures were rounded and their sum differs by one million.
 
-00:00:24.250 --> 00:00:30.050
-MERLIN expected to hand over building 02 in December 2026.
+00:00:43.867 --> 00:00:54.867
+Data centre rent
+Gross data centre rent rose by €27.367 million over nine months. Gross rent across the company reached €442.127 million.
 
-00:00:30.050 --> 00:00:36.000
-It scheduled building 01 for December 2027.
+00:00:54.867 --> 00:01:05.900
+The phase one forecast
+Once the phase stabilises in 2027, projected annual rent of €97 million implies almost €126 per kW per month.
 
-00:00:36.650 --> 00:00:42.250
-In 2023 MERLIN described a climate control trial.
+00:01:05.900 --> 00:01:16.933
+Rent pushed out of the window
+For 10 MW at €120 per kW per month, every month of delay pushes €1.2 million beyond the six-month window.
 
-00:00:42.250 --> 00:00:48.050
-The system received temperature and humidity readings.
+00:01:16.933 --> 00:01:27.967
+A customer in Barcelona
+CoreWeave announced 10,224 H200 GPUs in a 15 MW facility with MERLIN Edged. The configuration describes available hardware.
 
-00:00:48.050 --> 00:00:54.000
-An automated instruction could change how the equipment ran.
+00:01:27.967 --> 00:01:39.000
+Machines active at the same time
+We apply three hypothetical rates to the announced Barcelona configuration. Actual utilisation requires operator records.
 
-00:00:54.650 --> 00:01:00.250
-Compare days with similar weather and footfall.
+00:01:39.000 --> 00:01:50.033
+Electricity bought from the grid
+Of 80,000 kWh generated on the roof, the building uses fifty thousand. Grid purchases fall even with unchanged cooling demand.
 
-00:01:00.250 --> 00:01:06.050
-Separate the effects of equipment upgrades and solar panels.
+00:01:50.033 --> 00:02:01.067
+Separating equipment, timing and control
+Of a 60,000 kWh reduction, equipment accounts for fifty thousand and scheduling for six thousand. Four thousand remain unexplained.
 
-00:01:06.050 --> 00:01:12.000
-Measure energy use and comfort under both controllers.
+00:02:01.067 --> 00:02:12.100
+What remains for control
+At ten cents per kWh, even crediting all remaining savings to control, its cost exceeds recovered value by three hundred euros.

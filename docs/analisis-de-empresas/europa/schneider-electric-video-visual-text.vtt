@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Los sensores envían datos al servicio EcoCare.
+00:00:00.000 --> 00:00:11.033
+Una alarma en el centro de datos
+Los sensores de un centro modular generan un aviso. El diagnóstico remoto ayuda a decidir si conviene enviar a un técnico para comprobar el equipo.
 
-00:00:06.250 --> 00:00:12.050
-El equipo de Schneider decide qué requiere una visita.
+00:00:11.033 --> 00:00:22.067
+Las dos áreas del grupo
+Gestión de la Energía y Automatización Industrial sumaron 40.152 millones de euros de ingresos en el ejercicio. Compass es un caso de servicio.
 
-00:00:12.050 --> 00:00:18.000
-Las empresas declararon un 40 % menos de intervenciones manuales presenciales.
+00:00:22.067 --> 00:00:33.100
+El perímetro digital de Schneider
+Digital Flywheel incluye equipos conectables y servicios. El 79 % recurrente corresponde a la categoría de software independiente del equipo.
 
-00:00:18.650 --> 00:00:24.250
-Schneider presentó un asistente industrial en Hannover en 2026.
+00:00:33.100 --> 00:00:44.133
+Qué cambió en Compass
+Schneider compara dos años de un contrato de cuatro con mantenimiento por calendario. Las reducciones son referencias comerciales máximas.
 
-00:00:24.250 --> 00:00:30.050
-Mostró cómo simular y validar la lógica de automatización.
+00:00:44.133 --> 00:00:55.167
+Cuando vuelve la alarma
+Si la misma alarma reaparece varias veces, el diagnóstico remoto puede alargar la resolución. La visita de referencia dura cuatro horas.
 
-00:00:30.050 --> 00:00:36.000
-Schneider comunicó hasta un 50 % menos de tiempo en configuración y documentación.
+00:00:55.167 --> 00:01:06.200
+Qué vale evitar una visita
+Cuarenta visitas evitadas liberan 40.000 euros. Tras pagar 25.000 por el servicio, quince mil de pérdidas adicionales agotan el ahorro.
 
-00:00:36.650 --> 00:00:42.250
-Mide el coste por activo y las horas de indisponibilidad.
+00:01:06.200 --> 00:01:17.233
+Del diseño a la puesta en marcha
+El asistente presentado en Hannover combina Azure AI y Automation Expert. Una modificación pasa por revisión y simulación antes de llegar a la línea.
 
-00:00:42.250 --> 00:00:48.050
-En ingeniería, mide horas por cambio aprobado.
+00:01:17.233 --> 00:01:28.267
+Cuánto cambia la intervención completa
+Reducir a la mitad cuarenta horas de configuración libera veinte horas. A 75 euros por hora, la capacidad recuperada vale 1.500 euros.
 
-00:00:48.050 --> 00:00:54.000
-Cuenta también defectos tras la puesta en servicio.
+00:01:28.267 --> 00:01:39.300
+El acuerdo de adquisición de PTC
+Schneider y PTC anunciaron una oferta en efectivo de 205 dólares por acción. Preveían el cierre en el tercer trimestre de 2027 sujeto a condiciones.
+
+00:01:39.300 --> 00:01:50.333
+El calendario de financiación
+En octubre la ampliación de capital y los bonos se anunciaron en euros. La emisión anunciada en noviembre se denominó en dólares.
+
+00:01:50.333 --> 00:02:01.367
+La sensibilidad al coste de capital
+Sobre 21.100 millones de euros, una perpetuidad sin crecimiento al 8 % exigiría 1.688 millones anuales de caja operativa libre tras impuestos.
+
+00:02:01.367 --> 00:02:11.700
+Volver al equipo que avisó
+Para evaluar el servicio hay que seguir cada alarma hasta verificar la recuperación. Una visita evitada pierde valor si la avería reaparece.

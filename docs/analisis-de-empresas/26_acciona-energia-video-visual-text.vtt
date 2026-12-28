@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-En el sur de Chile el viento mueve las turbinas.
+00:00:00.000 --> 00:00:11.033
+La línea que limita al parque
+El automatismo ACT opera en dos tramos de 220 kV entre Mulchén, Santa Clara y Charrúa. Una contingencia puede reducir el margen disponible.
 
-00:00:06.250 --> 00:00:12.050
-La electricidad debe atravesar dos tramos de red.
+00:00:11.033 --> 00:00:21.867
+De la prueba al anuncio
+El ensayo de marzo se documentó con la regulación desactivada. La empresa anunció la puesta en marcha en agosto.
 
-00:00:12.050 --> 00:00:18.000
-La temperatura del conductor influye en el límite de transporte.
+00:00:21.867 --> 00:00:32.900
+El alcance de la proyección
+La empresa prevé integrar 239 GWh adicionales. La equivalencia con el consumo anual de cien mil hogares ilustra el volumen. Falta el plazo.
 
-00:00:18.650 --> 00:00:24.250
-El 19 de marzo de 2026 se ensayó la primera etapa.
+00:00:32.900 --> 00:00:43.933
+Dos mecanismos en la misma empresa
+La carta chilena describe un cálculo térmico para la línea. WindBrain emplea aprendizaje automático para detectar anomalías en los aerogeneradores.
 
-00:00:24.250 --> 00:00:30.050
-El sistema calculaba y monitorizaba.
+00:00:43.933 --> 00:00:54.967
+Los técnicos del centro de control
+En el sistema cognitivo de CECOER la compañía comunicó una mayor potencia gestionable por técnico frente a la operación basada en SCADA.
 
-00:00:30.050 --> 00:00:36.000
-La regulación y la desconexión estaban deshabilitadas.
+00:00:54.967 --> 00:01:06.000
+El tiempo de resolución
+La misma fuente describe una caída a la mitad del tiempo medio de resolución en el centro de control de renovables.
 
-00:00:36.650 --> 00:00:42.250
-En agosto la compañía anunció la puesta en marcha.
+00:01:06.000 --> 00:01:17.033
+La misma contingencia, dos controles
+Sobre cien simulaciones, el control anterior supera 98. Para valorar el cambio también habría que estudiar la gravedad de cada fallo.
 
-00:00:42.250 --> 00:00:48.050
-Estimó 239 GWh adicionales sin especificar el periodo.
+00:01:17.033 --> 00:01:28.067
+Cuando manda el viento
+Con ochenta MW disponibles los dos límites dan lo mismo. Con ciento veinte, el corredor de mayor capacidad admite quince MW extra.
 
-00:00:48.050 --> 00:00:54.000
-Para medirlos falta comparar la energía entregada con una referencia.
+00:01:28.067 --> 00:01:39.100
+Las cuatro horas del equilibrio
+Quince MW recuperados a cincuenta euros por MWh aportan 750 euros por hora. En cuatro horas cubren tres mil euros de operación.
 
-00:00:54.650 --> 00:01:00.250
-El proyecto chileno documenta un cálculo térmico.
+00:01:39.100 --> 00:01:50.133
+Margen para recuperar la inversión
+En diez horas se recuperarían 150 MWh. Tras los costes de operación quedarían 4.500 euros antes de la inversión inicial y ajustes contractuales.
 
-00:01:00.250 --> 00:01:06.050
-La empresa habla de IA sin detallar qué modelo entrenó.
+00:01:50.133 --> 00:02:01.167
+El precio que captura la compañía
+La producción consolidada aumentó un 3,9 %. El precio medio capturado bajó un 8,1 %. Son magnitudes de la empresa en nueve meses.
 
-00:01:06.050 --> 00:01:12.000
-En otro proyecto, WindBrain, sí describe aprendizaje automático para detectar anomalías.
+00:02:01.167 --> 00:02:12.200
+Tres registros del mismo intervalo
+Cruzar la producción posible del parque, el límite de red y la energía entregada permite estudiar cuándo el control cambió la venta.

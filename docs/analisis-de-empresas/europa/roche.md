@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: roche-video.jpg
 video_title: Roche y la patología digital
 video_summary: Cómo usa Roche los datos y la IA en investigación farmacéutica y patología digital con evidencias y límites de cada proceso.
-video_duration: PT51S
+video_duration: PT132.3S
 video_captions: roche-video-visual-text.vtt
 video_transcript: roche-video-transcript.html
 video_chapters:
-- name: Primero, digitalizar la lámina
+- name: "La misma lámina en dos lecturas"
   start: 0
-  end: 17
-- name: Medir la concordancia
-  start: 17
-  end: 34
-- name: Más capacidad abre otra pregunta
-  start: 34
-  end: 51
+  end: 11
+- name: "Qué compara el expediente del DP 200"
+  start: 11
+  end: 22.033333
+- name: "Concordancia en el expediente del DP 200"
+  start: 22.033333
+  end: 33.066667
+- name: "El tiempo de segunda revisión"
+  start: 33.066667
+  end: 44.1
+- name: "El peso de volver a revisar"
+  start: 44.1
+  end: 55.133333
+- name: "Cuándo cubre el tiempo el coste anual"
+  start: 55.133333
+  end: 66.166667
+- name: "Dónde aparecen las ventas de patología"
+  start: 66.166667
+  end: 77.2
+- name: "Las ventas por división"
+  start: 77.2
+  end: 88.2
+- name: "La capacidad de cálculo anunciada"
+  start: 88.2
+  end: 99.233333
+- name: "¿Cuántas GPU quedan por asignar?"
+  start: 99.233333
+  end: 110.266667
+- name: "La operación de PathAI"
+  start: 110.266667
+  end: 121.266667
+- name: "Los pagos sujetos a hitos"
+  start: 121.266667
+  end: 132.3
 video_takeaways:
   - "El patólogo valida el informe tras revisar la imagen digital."
   - "La concordancia alcanzó el 92,00 % en digital y el 92,61 % con microscopio óptico."

@@ -10,22 +10,46 @@ video: 30_acerinox-video.mp4
 video_poster: 30_acerinox-video.jpg
 video_title: "Acerinox · Inspección de superficie y calidad predictiva"
 video_summary: "Cómo distinguir volumen de inspección de la calidad predictiva y el retrabajo en la planta."
-video_duration: PT1M12S
+video_duration: PT132.1S
 video_captions: 30_acerinox-video-visual-text.vtt
 video_transcript: 30_acerinox-video-transcript.html
 video_chapters:
-- name: "Acerinox · El Bernabéu"
+- name: "El reflejo de una fachada"
   start: 0
-  end: 18
-- name: "De la imagen a la decisión"
-  start: 18
-  end: 36
-- name: "Otra pregunta en el laboratorio"
-  start: 36
-  end: 54
-- name: "La factura de la calidad"
-  start: 54
-  end: 72
+  end: 11
+- name: "La calidad en frío y en caliente"
+  start: 11
+  end: 22.033333
+- name: "Las 226 muestras del estudio"
+  start: 22.033333
+  end: 32.866667
+- name: "Cómo se repartieron los datos"
+  start: 32.866667
+  end: 43.866667
+- name: "Antes de una segunda pasada"
+  start: 43.866667
+  end: 54.9
+- name: "Cuatro aciertos y trece falsas alarmas más"
+  start: 54.9
+  end: 65.933333
+- name: "El trabajo adicional del inspector"
+  start: 65.933333
+  end: 76.966667
+- name: "Cuántos kilos cubren la revisión"
+  start: 76.966667
+  end: 88
+- name: "Dónde se incluyen los 17 millones"
+  start: 88
+  end: 99.033333
+- name: "El objetivo de mejora recurrente"
+  start: 99.033333
+  end: 110.066667
+- name: "El EBITDA consolidado"
+  start: 110.066667
+  end: 121.1
+- name: "De la marca a la tonelada"
+  start: 121.1
+  end: 132.1
 video_takeaways:
   - "ISR informa de unas 6.000 planchas inspeccionadas."
   - "Una marca en una imagen necesita revisión."

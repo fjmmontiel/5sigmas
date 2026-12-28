@@ -10,22 +10,46 @@ video: 33_rovi-video.mp4
 video_poster: 33_rovi-video.jpg
 video_title: "ROVI: de digitalizar contratos a autorizar el uso de IA"
 video_summary: "Qué acredita ROVI sobre su gestión contractual y el acceso a IA, y cómo medir el valor económico de una revisión asistida."
-video_duration: PT1M12S
+video_duration: PT130.266667S
 video_captions: 33_rovi-video-visual-text.vtt
 video_transcript: 33_rovi-video-transcript.html
 video_chapters:
-- name: "ROVI · Antes de firmar"
+- name: "La cláusula que cambia al final"
   start: 0
-  end: 18
-- name: "Qué cubre el gasto"
-  start: 18
-  end: 36
-- name: "Acceso y uso"
-  start: 36
-  end: 54
-- name: "El coste de comprobar"
-  start: 54
-  end: 72
+  end: 10.333333
+- name: "Las versiones de la plataforma"
+  start: 10.333333
+  end: 21.366667
+- name: "Cómo se habilita el acceso"
+  start: 21.366667
+  end: 31.866667
+- name: "El proceso para usos específicos"
+  start: 31.866667
+  end: 42.533333
+- name: "Cien personas elegibles"
+  start: 42.533333
+  end: 53.566667
+- name: "Cuándo se agota el tiempo ahorrado"
+  start: 53.566667
+  end: 64.6
+- name: "Los costes del primer año"
+  start: 64.6
+  end: 75.633333
+- name: "El expediente que cubre el coste"
+  start: 75.633333
+  end: 86.666667
+- name: "Los ingresos operativos"
+  start: 86.666667
+  end: 97.7
+- name: "Un ingreso excepcional"
+  start: 97.7
+  end: 108.733333
+- name: "La comparación ajustada"
+  start: 108.733333
+  end: 119.766667
+- name: "La versión que recibe la firma"
+  start: 119.766667
+  end: 130.266667
 video_takeaways:
   - "La segunda versión ya digitalizaba contratos."
   - "La IA estaba prevista para la tercera versión."

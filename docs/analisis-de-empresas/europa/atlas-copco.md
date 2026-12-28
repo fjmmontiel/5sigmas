@@ -16,19 +16,46 @@ video: atlas-copco-video.mp4
 video_poster: atlas-copco-video.jpg
 video_title: Atlas Copco · ¿Cuánto cuesta el aire al final de la línea?
 video_summary: Atlas Copco ofrece predicción por suscripción para coordinar compresores. Cómo medir el ahorro por metro cúbico sin perder presión en la última herramienta.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: atlas-copco-video-visual-text.vtt
 video_transcript: atlas-copco-video-transcript.html
 video_chapters:
-- name: Demanda de aire
+- name: "La sala de aire comprimido"
   start: 0
-  end: 18
-- name: Coordinar compresores
-  start: 18
-  end: 36
-- name: Medir energía y presión
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "La presión depende de dónde se mide"
+  start: 11.033333
+  end: 22.066667
+- name: "Cuando se retrasa el primer pedido"
+  start: 22.066667
+  end: 33.1
+- name: "Menos electricidad, más por metro cúbico"
+  start: 33.1
+  end: 44.133333
+- name: "¿Cuánto baja la punta de potencia de la sala?"
+  start: 44.133333
+  end: 55.166667
+- name: "El máximo que fija la factura"
+  start: 55.166667
+  end: 66.2
+- name: "Hasta cuánto pagar al año"
+  start: 66.2
+  end: 77.233333
+- name: "El peso de la compresión"
+  start: 77.233333
+  end: 88.266667
+- name: "La contribución al resultado operativo"
+  start: 88.266667
+  end: 99.3
+- name: "Dos escalas en General Motors"
+  start: 99.3
+  end: 110.333333
+- name: "Cuándo se produciría el ahorro"
+  start: 110.333333
+  end: 121.366667
+- name: "La presión al final de la línea"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Atlas Copco · ¿Cuánto cuesta el aire al final de la línea?

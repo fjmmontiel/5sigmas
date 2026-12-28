@@ -10,22 +10,46 @@ video: 21_acciona-video.mp4
 video_poster: 21_acciona-video.jpg
 video_title: "ACCIONA · ¿Qué puede hacer una desaladora con dos horas de aviso?"
 video_summary: "Qué significa la antelación que ACCIONA atribuye al aviso de floraciones algales y cómo valorar el resultado económico del piloto."
-video_duration: PT1M12S
+video_duration: PT131.466667S
 video_captions: 21_acciona-video-visual-text.vtt
 video_transcript: 21_acciona-video-transcript.html
 video_chapters:
-- name: "ACCIONA · Agua en Tampa Bay"
+- name: "Dos horas antes en Tampa Bay"
   start: 0
-  end: 18
-- name: "Dos horas de margen"
-  start: 18
-  end: 36
-- name: "Qué habría que registrar"
-  start: 36
-  end: 54
-- name: "El valor de actuar antes"
-  start: 54
-  end: 72
+  end: 11.033333
+- name: "La capacidad de la planta"
+  start: 11.033333
+  end: 21.533333
+- name: "El tiempo útil del turno"
+  start: 21.533333
+  end: 32.566667
+- name: "El precio de bajar el umbral"
+  start: 32.566667
+  end: 43.6
+- name: "Diez episodios confirmados"
+  start: 43.6
+  end: 54.633333
+- name: "Cuando el aviso cambia la decisión"
+  start: 54.633333
+  end: 65.666667
+- name: "Seis horas en Site C"
+  start: 65.666667
+  end: 76.7
+- name: "El peso de Agua dentro del negocio"
+  start: 76.7
+  end: 87.733333
+- name: "El destino de la inversión neta"
+  start: 87.733333
+  end: 98.766667
+- name: "Los contratos en cartera"
+  start: 98.766667
+  end: 109.766667
+- name: "Los ingresos futuros de las concesiones"
+  start: 109.766667
+  end: 120.8
+- name: "El minuto de la intervención"
+  start: 120.8
+  end: 131.466667
 video_takeaways:
   - "El aviso usa datos de la bahía antes de que el cambio llegue a la planta."
   - "El piloto comunicó al menos dos horas de adelanto frente a los instrumentos."

@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: sanofi-video.jpg
 video_title: Sanofi · Mejorar el rendimiento de fabricación y recuperar tiempo de oficina
 video_summary: Fabricación · Comparar el rendimiento de los lotes · Trabajo interno · Consultar información y preparar una tarea
-video_duration: PT54S
+video_duration: PT132.033333S
 video_captions: sanofi-video-visual-text.vtt
 video_transcript: sanofi-video-transcript.html
 video_chapters:
-- name: Fabricación · Comparar resultados de lotes
+- name: "Dos proyectos y dos formas de medir"
   start: 0
-  end: 18
-- name: Concierge · De la consulta al borrador
-  start: 18
-  end: 36
-- name: Qué medir · Lotes conformes y trabajo revisado
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "El alcance de SimpLY"
+  start: 11.033333
+  end: 22.066667
+- name: "La diferencia en unidades aceptadas"
+  start: 22.066667
+  end: 33.1
+- name: "El efecto de la fecha de corte"
+  start: 33.1
+  end: 44.133333
+- name: "Cuándo se agota el ahorro"
+  start: 44.133333
+  end: 55.166667
+- name: "El plazo para recuperar la inversión"
+  start: 55.166667
+  end: 66.2
+- name: "Tres formas de contar el uso"
+  start: 66.2
+  end: 77.233333
+- name: "De las horas al gasto"
+  start: 77.233333
+  end: 88.266667
+- name: "Ventas y coste de ventas"
+  start: 88.266667
+  end: 99.3
+- name: "El peso del tercer trimestre"
+  start: 99.3
+  end: 110.333333
+- name: "El efecto del tipo de cambio"
+  start: 110.333333
+  end: 121.366667
+- name: "Del registro al gasto evitado"
+  start: 121.366667
+  end: 132.033333
 video_takeaways:
   - "SimpLY compara los resultados de distintos lotes."
   - "Sanofi estimó unos 10 millones de euros de ahorro anual en el caso industrial."

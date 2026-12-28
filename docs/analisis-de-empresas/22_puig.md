@@ -10,22 +10,46 @@ video: 22_puig-video.mp4
 video_poster: 22_puig-video.jpg
 video_title: "Puig: qué compra el cliente después de una recomendación"
 video_summary: "Qué mide el 98 % publicado por Charlotte Tilbury y dónde acaba una recomendación de fragancia."
-video_duration: PT1M12S
+video_duration: PT131.433333S
 video_captions: 22_puig-video-visual-text.vtt
 video_transcript: 22_puig-video-transcript.html
 video_chapters:
-- name: "Puig · Elegir un tono"
+- name: "¿A quién representa el 98 %?"
   start: 0
-  end: 18
-- name: "¿A quién incluye el 98 %?"
-  start: 18
-  end: 36
-- name: "Dos tiendas imaginarias"
-  start: 36
-  end: 54
-- name: "¿Y si es un perfume?"
-  start: 54
-  end: 72
+  end: 10.833333
+- name: "La base del indicador"
+  start: 10.833333
+  end: 21.666667
+- name: "Quién llega a evaluar el tono"
+  start: 21.666667
+  end: 32.7
+- name: "Dos tiendas con el mismo 98 %"
+  start: 32.7
+  end: 43.733333
+- name: "La escala de ScentXP"
+  start: 43.733333
+  end: 54.766667
+- name: "La vida de una muestra"
+  start: 54.766667
+  end: 65.766667
+- name: "Cuando el perfume es un regalo"
+  start: 65.766667
+  end: 76.8
+- name: "Pedidos que cambian de canal"
+  start: 76.8
+  end: 87.833333
+- name: "Las ventas de maquillaje"
+  start: 87.833333
+  end: 98.333333
+- name: "La venta digital gana un punto"
+  start: 98.333333
+  end: 109.366667
+- name: "El negocio antes de Artessence"
+  start: 109.366667
+  end: 120.4
+- name: "El calendario de la adquisición"
+  start: 120.4
+  end: 131.433333
 video_takeaways:
   - "La foto y las respuestas orientan la elección del tono."
   - "El 98 % publicado se refiere a clientes que compran."

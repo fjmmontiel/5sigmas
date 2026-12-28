@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-A camera captures images of circuit breakers.
+00:00:00.000 --> 00:00:09.833
+One unit under the camera
+A camera watches circuit breakers on the Italian line. Local analysis identifies the unit that needs a second look.
 
-00:00:06.250 --> 00:00:12.050
-The system flags a unit for removal from the line.
+00:00:09.833 --> 00:00:20.500
+What happens in Frosinone
+Lighting and position affect image quality. The industrial computer must signal before the unit moves past the diversion point.
 
-00:00:12.050 --> 00:00:18.000
-ABB reported 20–40% less manual inspection time in this case.
+00:00:20.500 --> 00:00:31.533
+Manual inspection time
+ABB reported a twenty to forty percent reduction in manual inspection time. The proof of concept took one quarter.
 
-00:00:18.650 --> 00:00:24.250
-ABB studied 30 pumps over 30 months at a customer site.
+00:00:31.533 --> 00:00:42.567
+A race against the line
+In the third scenario analysis takes twice the available time. A correct classification arriving late can miss its opportunity.
 
-00:00:24.250 --> 00:00:30.050
-The model used vibration data to forecast condition indicators.
+00:00:42.567 --> 00:00:53.600
+What 100 more reviews mean
+Among ten thousand breakers one hundred have defects. Five more are detected alongside 95 more false alarms. That adds one hundred reviews.
 
-00:00:30.050 --> 00:00:36.000
-In the pilot, ABB reported up to two weeks of lead time.
+00:00:53.600 --> 00:01:04.633
+What remains for the system
+Preventing five escapes is worth $2,500. Extra reviews consume three hundred and false alarms another 760 before paying for the system.
 
-00:00:36.650 --> 00:00:42.250
-ABB reported $33.22 billion in 2025 revenue.
+00:01:04.633 --> 00:01:15.667
+The value of catching five more defects
+A cost of $1,200 would leave 240 in savings per ten thousand parts. Break-even comes at $1,440 of additional spending.
 
-00:00:42.250 --> 00:00:48.050
-Compare escaped defects per thousand units.
+00:01:15.667 --> 00:01:26.667
+From the sensor to the fan
+A sensor in Tamil Nadu flagged high temperature. Staff found a worn fan and temperature returned to normal after replacement.
 
-00:00:48.050 --> 00:00:54.000
-For maintenance, track downtime per asset and the cost of checking false alerts.
+00:01:26.667 --> 00:01:36.500
+Continuing operations
+Continuing operations cover Electrification, Motion and Automation. Operational EBITA margin reached 19% for the year.
+
+00:01:36.500 --> 00:01:47.533
+Third quarter orders
+Operational EBITA margin rose from 19.2 to 20.8%. Orders grew faster than revenue in the year-on-year quarterly comparison.
+
+00:01:47.533 --> 00:01:57.367
+The Robotics deal
+The SoftBank agreement valued Robotics at $5,375 million. Following the decision on the Chinese business, discussions continued.
+
+00:01:57.367 --> 00:02:06.867
+What happened after the camera
+Following each part through review lets us count missed defects, good units held back and additional labour time.

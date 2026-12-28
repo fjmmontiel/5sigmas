@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-STAR modernizó la medida y la gestión remota en distribución.
+00:00:00.000 --> 00:00:10.667
+La línea bajo el dron
+Una cámara recoge imágenes de la línea. El análisis ayuda a elegir qué revisar. La cuadrilla todavía debe comprobar el hallazgo.
 
-00:00:06.250 --> 00:00:12.050
-Iberdrola comunicó 10,7 millones de contadores al cierre del proyecto en España.
+00:00:10.667 --> 00:00:21.700
+La red que se hizo visible
+STAR conectó contadores y centros de transformación en España. La inversión cubre toda la digitalización del proyecto.
 
-00:00:12.050 --> 00:00:18.000
-La lectura remota amplió la información disponible para operar la red.
+00:00:21.700 --> 00:00:32.733
+Dos historias que se cruzan
+MeteoFlow ya usaba redes neuronales para prever generación antes del cierre de STAR. La previsión se adapta a cada parque.
 
-00:00:18.650 --> 00:00:24.250
-MeteoFlow empezó en 2004 y usó redes neuronales desde 2005, según Iberdrola.
+00:00:32.733 --> 00:00:43.767
+Brasil responde antes
+Neoenergia comunicó un 75 % menos de tiempo de respuesta. Su informe menciona menores costes sin cuantificar cuánto bajaron.
 
-00:00:24.250 --> 00:00:30.050
-Adapta la previsión meteorológica a cada parque para estimar la generación.
+00:00:43.767 --> 00:00:54.800
+Ocho horas hasta la evaluación
+Con una espera inicial de ocho horas, ahorrar un 75 % deja dos. El tiempo sin suministro podría seguir igual.
 
-00:00:30.050 --> 00:00:36.000
-Para medir la mejora, habría que comparar errores por horizonte.
+00:00:54.800 --> 00:01:05.833
+El coste de volver
+En cien inspecciones, tecnología y revisión absorben los 2.000 € ahorrados en trabajo. Cada visita adicional suma 80 €.
 
-00:00:36.650 --> 00:00:42.250
-Neoenergia amplió el uso conjunto de drones e IA en transmisión en Brasil.
+00:01:05.833 --> 00:01:16.867
+Un caso puede usar varios agentes
+La cifra de agentes incluye desarrollos en curso. Contar casos y agentes en fechas distintas impide medir adopción por diferencia.
 
-00:00:42.250 --> 00:00:48.050
-En 2025 comunicó un 75 % menos de tiempo de respuesta de inspección.
+00:01:16.867 --> 00:01:27.900
+El destino de la inversión
+El plan incluye unos 8.000 millones de euros de socios. El resto del presupuesto tras redes corresponde a generación y clientes.
 
-00:00:48.050 --> 00:00:54.000
-El informe no separa el efecto de la IA del resto del proceso.
+00:01:27.900 --> 00:01:38.900
+La partida de investigación
+El grupo anuncia 1.600 millones de euros para I+D hasta 2028. Las cuentas anuales mezclan gastos e inversiones de investigación.
+
+00:01:38.900 --> 00:01:49.933
+La base y el flujo de inversión
+La inversión mide lo destinado a redes en nueve meses. La base regulada mide activos acumulados y creció un 14 %.
+
+00:01:49.933 --> 00:02:00.967
+Una cuadrilla para dos avisos
+Priorizar un aviso retrasa el otro. Para evaluar el triaje compararíamos daños evitados, esperas y fallos que quedaron sin revisar.
+
+00:02:00.967 --> 00:02:11.967
+La prueba termina en la línea
+Seguiríamos cada imagen hasta la reparación y la continuidad del servicio. Con esos datos se podría separar rapidez de ahorro.

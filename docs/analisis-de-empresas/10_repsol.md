@@ -10,22 +10,46 @@ video: 10_repsol-video.mp4
 video_poster: 10_repsol-video.jpg
 video_title: 'Repsol y la IA: de prever la demanda a decidir un pedido'
 video_summary: Cómo Repsol lleva previsión y optimización al pedido de tienda y qué evidencia hay de la intervención humana y del impacto económico.
-video_duration: PT1M12S
+video_duration: PT130.966667S
 video_captions: 10_repsol-video-visual-text.vtt
 video_transcript: 10_repsol-video-transcript.html
 video_chapters:
-- name: "Repsol · El pedido de la tienda"
+- name: "El gerente cambia el pedido"
   start: 0
-  end: 18
-- name: "Qué significa el 85 %"
-  start: 18
-  end: 36
-- name: "Después del pedido"
-  start: 36
-  end: 54
-- name: "El valor de media hora"
-  start: 54
-  end: 72
+  end: 11
+- name: "Aceptar una propuesta"
+  start: 11
+  end: 22.033333
+- name: "Lo que queda en el estante"
+  start: 22.033333
+  end: 33.066667
+- name: "Seguir una referencia"
+  start: 33.066667
+  end: 44.1
+- name: "La foto del albarán"
+  start: 44.1
+  end: 54.266667
+- name: "Lo que vale media hora"
+  start: 54.266667
+  end: 65.3
+- name: "El indicador del programa digital"
+  start: 65.3
+  end: 76.333333
+- name: "La parte incluida en el total"
+  start: 76.333333
+  end: 87.366667
+- name: "Tres medidas de escala"
+  start: 87.366667
+  end: 98.4
+- name: "El potencial de Tarragona"
+  start: 98.4
+  end: 109.433333
+- name: "Los márgenes cambian"
+  start: 109.433333
+  end: 120.466667
+- name: "El cierre de la tienda"
+  start: 120.466667
+  end: 130.966667
 ---
 
 # Repsol y la IA: de prever la demanda a decidir un pedido

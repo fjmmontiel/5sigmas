@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: linde-video.jpg
 video_title: Linde · Cómo aplica la IA
 video_summary: Programar la producción de una unidad de separación de aire · Anticipar cuándo reponer depósitos de clientes
-video_duration: PT54S
+video_duration: PT131.8S
 video_captions: linde-video-visual-text.vtt
 video_transcript: linde-video-transcript.html
 video_chapters:
-- name: PowerOptimizer · Programar la producción
+- name: "Una hora de margen en el depósito"
   start: 0
-  end: 18
-- name: ForeSight · Anticipar la reposición
-  start: 18
-  end: 36
-- name: Qué medir · Energía y reparto
-  start: 36
-  end: 54
+  end: 10.833333
+- name: "El peso de la electricidad"
+  start: 10.833333
+  end: 21.866667
+- name: "La expansión del piloto"
+  start: 21.866667
+  end: 32.866667
+- name: "Evaluar un plan energético"
+  start: 32.866667
+  end: 43.533333
+- name: "El coste según la reserva disponible"
+  start: 43.533333
+  end: 54.566667
+- name: "Electricidad y reparto en el mismo turno"
+  start: 54.566667
+  end: 65.6
+- name: "Coste del bloque energético"
+  start: 65.6
+  end: 76.633333
+- name: "Saldo según precio"
+  start: 76.633333
+  end: 87.666667
+- name: "Los proyectos digitales del grupo"
+  start: 87.666667
+  end: 98.7
+- name: "Las ventas anuales"
+  start: 98.7
+  end: 109.733333
+- name: "Ventas de Linde"
+  start: 109.733333
+  end: 120.766667
+- name: "Mil millones de dólares en Phoenix"
+  start: 120.766667
+  end: 131.8
 video_takeaways:
   - "La demanda y las restricciones condicionan el plan horario."
   - "El nivel del depósito y el consumo ayudan a programar una entrega."

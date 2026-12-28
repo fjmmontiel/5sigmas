@@ -16,19 +16,46 @@ video: gsk-video.mp4
 video_poster: gsk-video.jpg
 video_title: GSK · La IA que busca con quién comparar a cada paciente
 video_summary: GSK utilizó aprendizaje automático en Zoster 122. Qué significan 25 millones de años de observación y cómo influye la elección del grupo de referencia.
-video_duration: PT54S
+video_duration: PT131.633333S
 video_captions: gsk-video-visual-text.vtt
 video_transcript: gsk-video-transcript.html
 video_chapters:
-- name: Medicamentos y vacunas
+- name: "Dos historiales a los 70 años"
   start: 0
-  end: 18
-- name: Cómo formar las parejas
-  start: 18
-  end: 36
-- name: Qué comprobar en una réplica
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "El alcance de la observación"
+  start: 11.033333
+  end: 22.033333
+- name: "Diez años de observación acumulada"
+  start: 22.033333
+  end: 33.066667
+- name: "¿Hay una pareja posible?"
+  start: 33.066667
+  end: 43.733333
+- name: "El efecto del seguimiento"
+  start: 43.733333
+  end: 54.766667
+- name: "La comparación observacional a tres años"
+  start: 54.766667
+  end: 65.8
+- name: "Qué significa un 27 % relativo"
+  start: 65.8
+  end: 76.833333
+- name: "El efecto de cambiar el denominador"
+  start: 76.833333
+  end: 87.866667
+- name: "Buscar diferencias antes del hecho"
+  start: 87.866667
+  end: 98.9
+- name: "La distribución de las ventas"
+  start: 98.9
+  end: 109.933333
+- name: "Una marca, dos denominadores"
+  start: 109.933333
+  end: 120.6
+- name: "El crecimiento a tipos constantes"
+  start: 120.6
+  end: 131.633333
 ---
 
 # GSK · La persona que falta al otro lado de la comparación

@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Comillas y Endesa estudiaron cuatro turbinas.
+00:00:00.000 --> 00:00:11.033
+¿Falla el inyector o el sensor?
+T16 y T17 apuntan al inyector de la cámara 3. La lectura alta y aislada de T6 lleva a comprobar el propio termopar.
 
-00:00:06.250 --> 00:00:12.050
-Una lectura extraña puede proceder del sensor.
+00:00:11.033 --> 00:00:21.867
+Dos muestras distintas
+La Cátedra estudió señales de cuatro turbinas. Otro equipo reconstruyó el historial de una sola bomba de alimentación.
 
-00:00:12.050 --> 00:00:18.000
-¿Qué confirma la revisión?
+00:00:21.867 --> 00:00:32.900
+Antelación en retrospectiva
+El estudio detecta dos fallos con cuatro a cinco meses de antelación al reconstruir el pasado. Queda por probar qué paradas se evitaron.
 
-00:00:18.650 --> 00:00:24.250
-Un segundo trabajo revisó el historial de una bomba.
+00:00:32.900 --> 00:00:43.933
+La factura de una intervención
+El estudio compara una acción preventiva con dos escenarios correctivos. Ambos suponen redundancia suficiente para mantener la producción.
 
-00:00:24.250 --> 00:00:30.050
-Los autores identificaron dos fallos con antelación.
+00:00:43.933 --> 00:00:54.967
+Del aviso a una decisión distinta
+De diez hallazgos confirmados, seis ya estaban cubiertos por el programa habitual. Solo cuatro permiten investigar un cambio adicional.
 
-00:00:30.050 --> 00:00:36.000
-La ventaja retrospectiva fue de cuatro a cinco meses.
+00:00:54.967 --> 00:01:06.000
+Un año de mantenimiento
+Revisar cuarenta avisos cuesta mil euros. Seis comprobaciones y el soporte elevan el coste incremental a 7.800 euros al año.
 
-00:00:36.650 --> 00:00:42.250
-El artículo plantea escenarios de mantenimiento.
+00:01:06.000 --> 00:01:17.033
+Dos decisiones cubren el coste
+Si cada decisión evita 5.000 euros de gasto, una sola deja un déficit de 2.800 euros. Dos llevan el saldo a positivo.
 
-00:00:42.250 --> 00:00:48.050
-El coste depende del número y tipo de incidencias.
+00:01:17.033 --> 00:01:28.067
+El peso de la distribución
+Endesa condicionó parte de la inversión en distribución a la regulación. El plan abarca el conjunto de la red, incluidos sus activos físicos.
 
-00:00:48.050 --> 00:00:54.000
-Una proyección no acredita ahorro realizado.
+00:01:28.067 --> 00:01:39.100
+Nueve meses de inversión
+La inversión bruta aumentó un 19,4 %. Unos 900 millones de euros fueron a redes. La variación incluye el efecto del marco regulatorio.
 
-00:00:54.650 --> 00:01:00.250
-Registremos los avisos antes de conocer el resultado.
+00:01:39.100 --> 00:01:50.133
+El negocio de distribución
+El volumen distribuido aumentó mientras bajaron las pérdidas de red. Las cuentas dejan abierta la contribución específica de la IA.
 
-00:01:00.250 --> 00:01:06.050
-Comparemos las decisiones con el proceso habitual.
+00:01:50.133 --> 00:02:01.167
+El daño que habría que evitar
+Cada actuación cuesta 180 euros en este ejemplo. Con cien euros de daño evitable, el saldo ya es negativo antes de sumar falsas alarmas.
 
-00:01:06.050 --> 00:01:12.000
-Incluyamos revisiones adicionales y fallos omitidos.
+00:02:01.167 --> 00:02:12.200
+La orden de trabajo en Málaga
+PASTORA combina sensores y análisis de red. Seguiríamos cada aviso hasta la orden y comprobaríamos si el activo ya tenía una visita prevista.

@@ -10,22 +10,46 @@ video: 27_grifols-video.mp4
 video_poster: 27_grifols-video.jpg
 video_title: "Grifols. Qué ahorra la IA cuando controla la climatización de una planta"
 video_summary: "Qué consumo de climatización se midió en Parets y qué queda por comprobar tras la extensión a Clayton."
-video_duration: PT1M12S
+video_duration: PT129.7S
 video_captions: 27_grifols-video-visual-text.vtt
 video_transcript: 27_grifols-video-transcript.html
 video_chapters:
-- name: "Grifols · ¿Qué mide el contador?"
+- name: "El contador de las salas de Parets"
   start: 0
-  end: 18
-- name: "Dos cifras publicadas"
-  start: 18
-  end: 36
-- name: "De Parets a Clayton"
-  start: 36
-  end: 54
-- name: "¿Qué cambiaría la conclusión?"
-  start: 54
-  end: 72
+  end: 10.333333
+- name: "Dos publicaciones del ahorro"
+  start: 10.333333
+  end: 21.366667
+- name: "La extensión a Clayton"
+  start: 21.366667
+  end: 32.2
+- name: "Dos consumos en direcciones distintas"
+  start: 32.2
+  end: 43.233333
+- name: "Cuando aumenta la producción"
+  start: 43.233333
+  end: 54.233333
+- name: "El objetivo para 2030"
+  start: 54.233333
+  end: 64.9
+- name: "Las horas fuera de intervalo"
+  start: 64.9
+  end: 75.933333
+- name: "El edificio de referencia"
+  start: 75.933333
+  end: 86.966667
+- name: "El ahorro que queda por explicar"
+  start: 86.966667
+  end: 97.8
+- name: "El precio de cada kWh"
+  start: 97.8
+  end: 108.833333
+- name: "Cuánto queda para invertir"
+  start: 108.833333
+  end: 119.866667
+- name: "Cómo comprobar otro edificio"
+  start: 119.866667
+  end: 129.7
 video_takeaways:
   - "El ahorro declarado en Parets se refiere a climatización."
   - "Las dos cifras publicadas no tienen periodos comparables."
