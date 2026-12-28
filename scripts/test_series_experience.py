@@ -1,6 +1,6 @@
 """Verify the bilingual human-navigation redesign while preserving prior GOLDEN visuals."""
 from __future__ import annotations
-import argparse, json
+import argparse, json, sys
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from bs4 import BeautifulSoup
@@ -8,16 +8,27 @@ from bs4 import BeautifulSoup
 VISUAL_SELECTOR = '.anim-brand-shell, .aix-loop, .aix-eval, .aix-sec, .s5v'
 
 def check_lessons(site, locale):
-    specs = Path(__file__).resolve().parents[1] / 'hooks' / 'lesson_figures.json'
+    hooks = Path(__file__).resolve().parents[1] / 'hooks'
+    sys.path.insert(0, str(hooks))
+    from locale_alternates import _tool_route_pairs
+    specs = hooks / 'lesson_figures.json'
+    localized = _tool_route_pairs('en') if locale else {}
     lang = int(locale == 'en/')
     count = 0
     for src, examples in json.loads(specs.read_text(encoding='utf-8')).items():
-        path = site / locale / Path(src).with_suffix('') / 'index.html'
+        path = site / locale / Path(localized.get(src, src)).with_suffix('') / 'index.html'
         article = BeautifulSoup(path.read_text(encoding='utf-8'), 'lxml')
         figures = article.select('[data-anim-shell][data-anim-fullscreen="on"] .lesson-diagram')
         assert len(figures) == len(examples), path
         assert not article.select('blockquote .lesson-diagram'), path
-        if src.startswith('series/'):
+        if src.startswith('videos/'):
+            assert article.select_one('.s5-video-watch__player video'), path
+            assert article.select_one('.s5-video-watch__player ~ .anim-brand-shell + .s5-video-watch__summary'), path
+        elif src.startswith('herramientas/'):
+            assert article.select_one('.s5-tool-workbench + .anim-brand-shell'), path
+        elif src.endswith('/00_presentacion_serie.md'):
+            assert article.select_one('.s5-reader-context'), path
+        elif src.startswith('series/'):
             assert article.select_one('.s5-reading-meta'), path
         assert any(fig.select_one('input[type="radio"]') for fig in figures), path
         for fig, spec in zip(figures, examples):
