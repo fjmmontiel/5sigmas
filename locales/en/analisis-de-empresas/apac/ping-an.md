@@ -16,6 +16,8 @@ video_takeaways:
 
 # Ping An · Which part of a claim takes one minute?
 
+{{ include_html("snippets/analisis-de-empresas/apac/ping-an/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A family reports a claim on Monday. On Wednesday it obtains the last document and sends it to the insurer. A minute later the review ends. How long has the process taken? For the person who needs the money, the date of payment is still missing.
@@ -55,6 +57,8 @@ The [recognition policy](https://group.pingan.com/resource/pingan/IR-Docs/2026/p
 ### How much of the budget pays for that minute
 
 In its [first-half 2026 answers](https://group.pingan.com/media/perspectives/2026/pingan-2026-interim-results-key-faqs.html), Ping An says it invests more than 10 billion yuan a year in technology. This is management’s indication of scale across the group. The company identifies data, computing power, algorithms and applications among its priorities. The figure leaves the allocation to each business and to AI reviewing claims open.
+
+{{ include_html("snippets/analisis-de-empresas/apac/ping-an/capital-publicado.html", anim_shell="on") }}
 
 To estimate investment in the life service I would separate development already paid for, the running cost of shared systems and contracts that would need expanding to cover another benefit. The distinction affects the decision. An existing data centre may handle thousands of additional readings while each new external enquiry generates a charge from the very first file.
 

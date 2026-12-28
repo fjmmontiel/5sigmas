@@ -33,6 +33,8 @@ video_chapters:
 
 # Commonwealth Bank · La compra que sí era tuya
 
+{{ include_html("snippets/analisis-de-empresas/apac/commonwealth-bank/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 La persona que espera en la caja sabe algo que el banco todavía intenta averiguar. Está delante del comercio, lleva su tarjeta y quiere pagar. Si una alerta interrumpe la compra, la primera medida de calidad del sistema será cuánto tarda en poder terminarla.
@@ -52,6 +54,8 @@ En la columna contigua del mismo cuadro figura otra cantidad, 30.224 millones de
 ### Dónde buscar el dinero de la siguiente regla
 
 La [tabla de inversiones del grupo](https://www.commbank.com.au/content/dam/commbank-assets/about-us/us-investors/2026-Full-Year-US-Profit-Announcement.pdf#page=42) presenta un tercer total que interesa al equipo de fraude. CommBank destinó 2.428 millones de dólares australianos a iniciativas de inversión en el ejercicio 2026, frente a 2.297 millones en 2025 y 2.010 millones en 2024. Las cifras se refieren a operaciones continuadas. La tabla permite descomponer el último aumento de 131 millones según el destino del dinero y su tratamiento contable.
+
+{{ include_html("snippets/analisis-de-empresas/apac/commonwealth-bank/capital-publicado.html", anim_shell="on") }}
 
 Por destino, productividad y crecimiento absorbieron 1.138 millones, riesgo y cumplimiento 695 e infraestructura y renovación de sucursales 595. La primera partida aumentó en 115 millones y la segunda en quince. Aun así, el peso de riesgo y cumplimiento pasó de cerca del 30 % al 29 %. Una cuota que baja dentro de un presupuesto que crece puede acompañar a una mayor inversión absoluta.
 

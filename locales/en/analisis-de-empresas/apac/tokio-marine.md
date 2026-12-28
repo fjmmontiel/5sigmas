@@ -16,6 +16,8 @@ video_takeaways:
 
 # Tokio Marine · Two claims with the same photograph
 
+{{ include_html("snippets/analisis-de-empresas/apac/tokio-marine/laboratorio.html", anim_shell="on") }}
+
 After a building fire, two neighbours send their insurer the same photograph of the roof. One obtained the image from the building manager. The match is exact and the explanation may be legitimate. What should the claims handler do with the alert?
 
 This example tests two capabilities [Shift Technology describes in its work with Tokio Marine & Nichido in Japan](https://www.shift-technology.com/resources/news/tokio-marine-expands-use-of-shift-ai-to-detect-ai-manipulated-images-in-insurance-claims). Since September 2026, according to the supplier, the insurer has looked for signs of AI generation or alteration and compared images against earlier claim information. In fire insurance, an authentic photograph may belong to a different file while a repeated photograph may document shared damage.
@@ -86,6 +88,8 @@ A premium written in March may cover damage the following year and a payment mad
 ### Group purchases, development and targets
 
 [Note 15 on intangible assets](https://www.tokiomarinehd.com/en/ir/download/Integrated_Report_2026_e_separate_volume_Print.pdf#page=75) records software acquisitions of 26,120 million yen and internal developments of 82,048 million in the year ended March 2026. A year earlier the figures were 26,613 million and 72,780 million. A separate line covers software entering the group through business combinations, with 3,214 million in the latest year.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tokio-marine/capital-publicado.html", anim_shell="on") }}
 
 The first two lines totalled 108,168 million, up from 99,393 million a year earlier. The increase came from internal development, up 9,268 million while acquisitions fell by 493 million. These are additions to software assets across the group. Licence costs expensed in the period may fall outside those additions and the document identifies no portion attributable to the detector.
 

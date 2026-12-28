@@ -16,6 +16,8 @@ video_takeaways:
 
 # Bank of China · The code still in use a month later
 
+{{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A developer accepts an AI suggestion for displaying a transfer amount. The screen works in yuan. When the team tests another currency, it finds that the app rounds a figure it should have kept. The suggestion already counts as accepted. Who records the minutes spent finding and fixing the mistake?
@@ -51,6 +53,8 @@ Group operating income reached 659.866 billion yuan in 2025, up from 632.771 bil
 {{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/ingresos.html", anim_shell="on") }}
 
 Financial technology investment reached 25.001 billion yuan under the definitions used by regulators in mainland China. The report also lists 19,987 employees working in technology and digital operations management. Those numbers span projects, teams and functions well beyond the coding assistant. Dividing the entire investment by the assistant’s users would overstate the cost attributable to the product. [Technology investment and staffing scope](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=94).
+
+{{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/capital-publicado.html", anim_shell="on") }}
 
 ### What changed in the budget since 2024
 

@@ -33,6 +33,8 @@ video_chapters:
 
 # Bank of China · El código que sigue en pie un mes después
 
+{{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una programadora acepta una sugerencia de IA para mostrar el importe de una transferencia. La pantalla funciona en yuanes. Al probar otra moneda, el equipo descubre que la aplicación redondea una cifra que debía conservar. La sugerencia ya cuenta como aceptada. ¿En qué cuenta aparecen los minutos de quien encontró y corrigió el error?
@@ -68,6 +70,8 @@ El conjunto del grupo registró ingresos operativos de 659.866 millones de yuane
 {{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/ingresos.html", anim_shell="on") }}
 
 La inversión en tecnología financiera ascendió a 25.001 millones de yuanes con el criterio de los reguladores de China continental. El informe también recoge 19.987 empleados dedicados a tecnología y gestión de operaciones digitales. Esas dos cifras cubren proyectos, equipos y funciones que van mucho más allá del asistente de programación. Dividir la inversión total entre sus usuarios inflaría el coste que corresponde al producto. [Perímetro del gasto tecnológico y personal](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=94).
+
+{{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/capital-publicado.html", anim_shell="on") }}
 
 ### Qué cambió en el presupuesto desde 2024
 

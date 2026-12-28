@@ -33,6 +33,8 @@ video_chapters:
 
 # ICBC · Qué significa hacer el trabajo anual de 55.000 personas
 
+{{ include_html("snippets/analisis-de-empresas/apac/icbc/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una empleada de banca recibe la documentación de una empresa. Antes dedicaba unos minutos a localizar la norma aplicable y otros tantos a comprobar si faltaba algún documento. Ahora un asistente encuentra la norma y señala dos posibles omisiones. La empleada confirma una, descarta la otra y llama al cliente. ¿Cuánto trabajo hizo la IA y cuánto tiempo ganó la oficina?
@@ -66,6 +68,8 @@ Tampoco se puede atribuir a los asistentes la caída de 5.401 personas. Dos ofic
 ### Una inversión casi plana con más aplicaciones
 
 En [2024 ICBC declaró](https://v.icbc.com.cn/userfiles/resources/icbcltd/download/2025/Announcement20250425_1.pdf#page=51) una inversión de 28.518 millones de yuanes en tecnología financiera, con unas 36.000 personas dedicadas a esa área. La [cifra de inversión de 2025](https://v.icbc.com.cn/userfiles/resources/icbcltd/download/2026/2025AnnualReport.pdf#page=54) fue de 28.588 millones. Son 70 millones más, alrededor de un 0,25 %. Como proporción de los ingresos operativos, esa inversión pasó aproximadamente del 3,63 % al 3,57 %.
+
+{{ include_html("snippets/analisis-de-empresas/apac/icbc/capital-publicado.html", anim_shell="on") }}
 
 La categoría incluye mucho más que modelos de lenguaje. Sostiene la actividad digital de un banco que procesa pagos y mantiene aplicaciones para particulares, empresas y sus propios equipos. Dividir los 28.588 millones entre 55.000 daría unos 520.000 yuanes por persona equivalente. La operación cargaría al asistente sistemas que la entidad seguiría necesitando aunque mañana volviese a buscar las normas a mano.
 

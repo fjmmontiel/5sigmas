@@ -33,6 +33,8 @@ video_chapters:
 
 # Bank of Communications · El disco que cambió de nombre
 
+{{ include_html("snippets/analisis-de-empresas/apac/bank-of-communications/laboratorio.html", anim_shell="on") }}
+
 «¿Qué le pasaba ayer?» Para contestar a esa pregunta en el centro de operaciones de un banco hace falta recordar qué disco se estaba investigando, a qué hora empezó la incidencia y si el equipo sigue ocupando la misma posición. Si durante la noche sustituyeron el disco, la consulta de hoy puede devolver un historial impecable del componente equivocado.
 
 Es un caso de prueba para DataMaster, el asistente de operaciones de almacenamiento que [Huawei describe en su colaboración con Bank of Communications](https://e.huawei.com/au/case-studies/solutions/storage/bank-of-communications). El proveedor comunica más del 90 % de precisión en preguntas de un turno y más del 85 % en comprensión e integración del diálogo de varios turnos. La diferencia entre los dos enunciados importa tanto como los porcentajes.
@@ -52,6 +54,8 @@ Para conectar el almacenamiento con el negocio seguiría las solicitudes de clie
 ### La cifra que sí pertenece al banco
 
 La [memoria de 2025 para los accionistas de Hong Kong](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042700612.pdf#page=45) recoge 12.342 millones de yuanes invertidos por el banco en tecnología financiera. Al cierre, el grupo tenía 9.782 empleados en esa especialidad, un 9,99 % de la plantilla. Aquí ya estamos en el lado de quien compra y desarrolla tecnología. Queda bastante distancia hasta saber qué costó ayudar a los especialistas de almacenamiento durante una avería.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bank-of-communications/capital-publicado.html", anim_shell="on") }}
 
 Hay un detalle al reconstruir la serie. La [memoria de 2024](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0424/2025042400430.pdf#page=56) situaba la inversión en 11.433 millones. Comparar directamente ambos importes da una subida de 909 millones, el 7,95 %. El [anuncio de resultados de 2025](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0327/2026032700674.pdf#page=70) publica un crecimiento interanual del 6,81 %, la misma tasa que recoge la nueva memoria. Para producir ese porcentaje, la base tendría que rondar los 11.555 millones.
 

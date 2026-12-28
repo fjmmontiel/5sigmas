@@ -16,6 +16,8 @@ video_takeaways:
 
 # State Bank of India · The payment that is still pending
 
+{{ include_html("snippets/analisis-de-empresas/apac/state-bank-of-india/laboratorio.html", anim_shell="on") }}
+
 “I submitted the payment and my supplier still hasn’t received it.” That message might arrive at eleven at night from a company with two authorised signatories. A quick reply helps if it explains the next step. It can cause a second problem if it prompts someone to repeat an order already in progress.
 
 At its [7 August 2026 analyst meeting, transcribed on QuarterMark](https://quartermark.in/companies/SBIN/earnings-calls/Q1-FY27/transcript?doc=transcript), State Bank of India described YONO Ji as a round-the-clock AI assistant on YONO Business. The bank also discussed integrating trade finance services and using AI in trade processing. These initiatives sit alongside one another in business banking. The announcement does not establish that the assistant can sign off payments for an authorised user.
@@ -39,6 +41,8 @@ Two companies with three users in total illustrate the problem. One might have a
 In the [YONO Business section](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=101), SBI says the year’s upgrade enabled over 350 journeys to move from the previous system to a microservices platform. The [analytics chapter](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=109) also describes AskSBI for employees. A late-night enquiry may draw on functions the bank had already built for its portal and knowledge an employee previously looked up.
 
 [Schedule 10 of the standalone accounts](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=207) records additions to other fixed assets, including furniture and fixtures, of about 6,714.49 crore rupees for the year against 4,786.56 crore in the previous one. This broad category excludes premises reported separately. Its increase of 1,927.93 crore leaves the amount devoted to AI and specifically YONO Ji undetermined.
+
+{{ include_html("snippets/analisis-de-empresas/apac/state-bank-of-india/capital-publicado.html", anim_shell="on") }}
 
 The [depreciation policy](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=220) assigns three years to software and development costs. To assess a future extension of the assistant I would separate assets already serving the whole portal, the cost of checking an order and human coverage needed for an incident. Only the part that changes when adding conversation belongs in the expansion decision.
 

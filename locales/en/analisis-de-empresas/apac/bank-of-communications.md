@@ -16,6 +16,8 @@ video_takeaways:
 
 # Bank of Communications · The drive that changed its name
 
+{{ include_html("snippets/analisis-de-empresas/apac/bank-of-communications/laboratorio.html", anim_shell="on") }}
+
 “What was wrong with it yesterday?” Answering that question in a bank operations centre requires remembering which drive was under investigation, when the incident started and whether the same device still occupies that slot. If a replacement went in overnight, today’s query might return a flawless history for the wrong component.
 
 This is a test case for DataMaster, the storage operations assistant [Huawei describes in its work with Bank of Communications](https://e.huawei.com/au/case-studies/solutions/storage/bank-of-communications). The supplier reports over 90% accuracy for single-turn questions and over 85% for understanding and integrating multi-turn dialogue. The wording of the two measures matters as much as the percentages.
@@ -35,6 +37,8 @@ To connect storage with the business I would track customer requests completed l
 ### The figure that belongs to the bank
 
 The [2025 report for Hong Kong shareholders](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042700612.pdf#page=45) records 12.34 billion yuan of investment by the bank in financial technology. At year-end the group had 9,782 employees in that field, 9.99% of its workforce. We are now looking at the buyer and developer of technology. It is still a long way to the cost of helping storage specialists during an incident.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bank-of-communications/capital-publicado.html", anim_shell="on") }}
 
 A wrinkle appears when reconstructing the series. The [2024 report](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0424/2025042400430.pdf#page=56) put investment at 11.433 billion yuan. Comparing the two amounts directly gives an increase of 909 million, or 7.95%. The [2025 results announcement](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0327/2026032700674.pdf#page=70) reports 6.81% year-on-year growth, the same rate as the new annual report. Producing that rate would require a base near 11.555 billion yuan.
 

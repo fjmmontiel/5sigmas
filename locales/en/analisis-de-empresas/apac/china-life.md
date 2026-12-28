@@ -16,6 +16,8 @@ video_takeaways:
 
 # China Life · Can you correct a date by voice?
 
+{{ include_html("snippets/analisis-de-empresas/apac/china-life/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Someone uses voice input to report an incident that happened on the 30th. On checking the details they discover the record says the 13th. The error is hypothetical. The question is very specific. If they could report the incident by speaking, can they correct the record without touching a keyboard?
@@ -37,6 +39,8 @@ China Life offers life, health and accident insurance alongside annuities. It al
 A life policy can still be active several phones after the one used to take it out. The person who submitted the original documents may differ from the one reporting a claim. In a business like this it matters whether staff can reconstruct what the customer said, what the company confirmed and which contract version was consulted at the time.
 
 In its [first-half 2026 results](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0827/2026082700466.pdf#page=3), China Life reported more than 51 million instances of benefit and claim payments and over 200 billion yuan in claim payments. The first figure includes benefits and can count the same person several times. Dividing the second by the first would produce an amount of uncertain meaning.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-life/capital-publicado.html", anim_shell="on") }}
 
 The unit of work here is a correction tied to a particular report. A single amendment may save three teams from contacting a family again. It may also uncover a discrepancy that has been in the policy for years. To distinguish those outcomes I would keep a shared reference and separately track each task arising from it.
 

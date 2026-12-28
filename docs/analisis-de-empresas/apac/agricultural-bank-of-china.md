@@ -33,6 +33,8 @@ video_chapters:
 
 # Agricultural Bank of China · Una tarjeta perdida y una llamada mal dirigida
 
+{{ include_html("snippets/analisis-de-empresas/apac/agricultural-bank-of-china/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 «Llamo por mi tarjeta». Una persona quiere renovar la suya antes de un viaje. Otra acaba de dejar la cartera en un taxi. Las dos han pronunciado la misma frase, pero cada minuto que la segunda pase en la cola de renovaciones será un minuto de retraso en atender una posible urgencia. ¿Qué debería preguntar el banco antes de pasar la llamada?
@@ -56,6 +58,8 @@ El margen de interés neto pasó del 1,42 % al 1,28 %. La relación entre costes
 ### La inversión que comparte una llamada con el resto del banco
 
 El banco situó su inversión en tecnología de la información en [24.970 millones de yuanes en 2024](https://www.abchina.com.cn/cn/AboutABC/investor_relations/report/am/202503/P020250328665385605035.pdf#page=61) y [25.647 millones en 2025](https://www.abchina.com/zt/aboutabc/investor_relations/report/am/202603/P020260330775691624018.pdf#page=61). La diferencia es de 677 millones, alrededor de un 2,7 %. En ese conjunto conviven sistemas que necesita la entidad para operar todos los días y aplicaciones nuevas que compiten por capacidad y presupuesto. El teléfono aprovecha sistemas que también consulta la oficina.
+
+{{ include_html("snippets/analisis-de-empresas/apac/agricultural-bank-of-china/capital-publicado.html", anim_shell="on") }}
 
 Para la atención por voz distinguiría tres costes. El primero es interpretar la frase y elegir destino. El segundo es mantener al día la información que necesitan tanto el asistente como la persona que recibe la llamada. El tercero es disponer de un especialista libre cuando llega una urgencia. Si crece la demanda, los tres costes pueden moverse en direcciones distintas.
 

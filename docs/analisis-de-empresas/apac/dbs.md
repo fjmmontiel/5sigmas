@@ -33,6 +33,8 @@ video_chapters:
 
 # DBS · Dos facturas iguales y una sola transferencia
 
+{{ include_html("snippets/analisis-de-empresas/apac/dbs/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una empresa compra al mismo proveedor dos veces en una semana. Las facturas A y B tienen el mismo importe. En el extracto aparece una transferencia y el proveedor pregunta por la factura B. ¿Qué tiene que encontrar el asistente del banco para poder decir que esa factura está pagada?
@@ -48,6 +50,8 @@ DBS presta servicios a particulares y empresas y gestiona patrimonios. En sus [c
 {{ include_html("snippets/analisis-de-empresas/apac/dbs/cuentas.html", anim_shell="on") }}
 
 De los 603 millones de aumento, 527 millones llegaron de los ingresos distintos de intereses. Un cambio en las comisiones de gestión de patrimonios o en los ingresos de mercado puede mover esa cifra. Para aislar la aportación de un asistente en banca de empresas necesitamos medir qué tarea ha cambiado.
+
+{{ include_html("snippets/analisis-de-empresas/apac/dbs/capital-publicado.html", anim_shell="on") }}
 
 ### El trabajo que empieza al otro lado de la transferencia
 

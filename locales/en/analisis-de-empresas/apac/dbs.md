@@ -16,6 +16,8 @@ video_takeaways:
 
 # DBS · Two identical invoices and a single transfer
 
+{{ include_html("snippets/analisis-de-empresas/apac/dbs/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A business buys from the same supplier twice in a week. Invoices A and B have identical amounts. The statement shows one transfer and the supplier asks about invoice B. What does the bank’s assistant need to find before it can say that particular invoice has been paid?
@@ -31,6 +33,8 @@ DBS serves individuals and businesses and manages wealth. Its [2025 consolidated
 {{ include_html("snippets/analisis-de-empresas/apac/dbs/cuentas.html", anim_shell="on") }}
 
 Of the S&#36;603 million increase, S&#36;527 million came from non-interest income. Changes in wealth management fees or markets income can move that figure. Isolating the contribution of a corporate banking assistant requires looking at the task that changed.
+
+{{ include_html("snippets/analisis-de-empresas/apac/dbs/capital-publicado.html", anim_shell="on") }}
 
 ### The work that begins at the other end of the transfer
 
