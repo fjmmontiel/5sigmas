@@ -10,22 +10,46 @@ video: 12_acs-video.mp4
 video_poster: 12_acs-video.jpg
 video_title: "ACS: construir para la IA y usarla en obra"
 video_summary: "Qué mide la cartera de centros de datos y cómo usa Turner IA para preparar una decisión de obra."
-video_duration: PT1M12S
+video_duration: PT132.3S
 video_captions: 12_acs-video-visual-text.vtt
 video_transcript: 12_acs-video-transcript.html
 video_chapters:
-- name: "ACS · ¿Qué se ha contratado?"
+- name: "Cinco edificios, dos compromisos"
   start: 0
-  end: 18
-- name: "De la obra a la renta"
-  start: 18
-  end: 36
-- name: "¿Hace falta un permiso?"
-  start: 36
-  end: 54
-- name: "¿Qué cambió en obra?"
-  start: 54
-  end: 72
+  end: 11
+- name: "Ejercer el derecho de ampliación"
+  start: 11
+  end: 22.033333
+- name: "¿Cuántos MW tienen suministro?"
+  start: 22.033333
+  end: 33.066667
+- name: "La inversión financiera"
+  start: 33.066667
+  end: 44.1
+- name: "De ventas a previsiones"
+  start: 44.1
+  end: 55.133333
+- name: "El trabajo aún pendiente"
+  start: 55.133333
+  end: 66.166667
+- name: "El nuevo trabajo adjudicado"
+  start: 66.166667
+  end: 77.166667
+- name: "La meta para 2030"
+  start: 77.166667
+  end: 88.2
+- name: "La capacidad del campus de Meta"
+  start: 88.2
+  end: 99.233333
+- name: "Una consulta en la obra"
+  start: 99.233333
+  end: 110.266667
+- name: "Dónde termina la evidencia"
+  start: 110.266667
+  end: 121.3
+- name: "Del contrato al servicio"
+  start: 121.3
+  end: 132.3
 ---
 
 # ACS: construir para la IA y usarla en obra

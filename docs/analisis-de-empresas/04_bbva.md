@@ -11,19 +11,46 @@ video_date: 2026-12-04
 video_poster: 04_bbva-video.jpg
 video_title: 'BBVA: de digitalizar canales a reorganizar el trabajo alrededor de IA'
 video_summary: La estrategia de IA de BBVA, desde los canales digitales y la plataforma de datos hasta la reorganización de procesos y el despliegue de agentes.
-video_duration: PT54S
+video_duration: PT132S
 video_captions: 04_bbva-video-visual-text.vtt
 video_transcript: 04_bbva-video-transcript.html
 video_chapters:
-- name: Una secuencia de pantallas
+- name: "La secuencia de pantallas"
   start: 0
-  end: 18
-- name: Cuatro maneras de predecir
-  start: 18
-  end: 36
-- name: Del AUC al efecto real
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Cuatro formas de puntuar"
+  start: 11.033333
+  end: 22.066667
+- name: "Procesamiento a escala"
+  start: 22.066667
+  end: 33.1
+- name: "El umbral de 250 contratos"
+  start: 33.1
+  end: 44.133333
+- name: "La rentabilidad del grupo"
+  start: 44.133333
+  end: 55.166667
+- name: "La inversión anterior a los asistentes"
+  start: 55.166667
+  end: 66.2
+- name: "Dos formas de contar el uso"
+  start: 66.2
+  end: 77.233333
+- name: "Registro y resolución"
+  start: 77.233333
+  end: 88.266667
+- name: "Media hora para registrar"
+  start: 88.266667
+  end: 99.3
+- name: "Dos asistentes y dos decisiones"
+  start: 99.3
+  end: 110.133333
+- name: "El siguiente despliegue de Blue"
+  start: 110.133333
+  end: 121.166667
+- name: "Lo que ocurre tras la oferta"
+  start: 121.166667
+  end: 132
 video_takeaways:
   - "El orden de las pantallas aporta información al modelo."
   - "Decoder-MEAN obtuvo un AUC de 0,8935, el mayor de las tres alternativas."

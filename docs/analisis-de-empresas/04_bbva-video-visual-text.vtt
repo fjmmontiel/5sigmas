@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-El estudio de BBVA parte de recorridos en su aplicación móvil.
+00:00:00.000 --> 00:00:11.033
+La secuencia de pantallas
+El orden en que se visitan las pantallas aporta información al modelo. El ejemplo ilustra una navegación y no identifica a ningún cliente.
 
-00:00:06.250 --> 00:00:12.050
-El modelo convierte el orden de las pantallas en una representación.
+00:00:11.033 --> 00:00:22.067
+Cuatro formas de puntuar
+Decoder-MEAN mejora el AUC en 0,0235 frente a la navegación resumida. Queda por probar si una oferta adicional cambia la contratación.
 
-00:00:12.050 --> 00:00:18.000
-Un proceso diario genera esas representaciones.
+00:00:22.067 --> 00:00:33.100
+Procesamiento a escala
+El estudio describe un proceso diario con Spark y PyTorch. Las sesiones son eventos. Un usuario puede generar varias en el mismo día.
 
-00:00:18.650 --> 00:00:24.250
-Los autores compararon cuatro conjuntos de variables en un corte temporal.
+00:00:33.100 --> 00:00:44.133
+El umbral de 250 contratos
+En cien mil clientes elegibles, cada contratación aporta 40 euros tras riesgo. Se necesitan 250 para cubrir 10.000 euros de coste adicional.
 
-00:00:24.250 --> 00:00:30.050
-Los datos demográficos y financieros y el tipo de estimador se mantuvieron.
+00:00:44.133 --> 00:00:55.167
+La rentabilidad del grupo
+México aportó 5.264 millones de euros de beneficio atribuido por área en 2025. El conjunto de las cuentas incluye muchas decisiones ajenas al modelo.
 
-00:00:30.050 --> 00:00:36.000
-Decoder-MEAN logró el mayor AUC en esta prueba.
+00:00:55.167 --> 00:01:06.200
+La inversión anterior a los asistentes
+En 2015 BBVA comunicó un promedio anual desde 2011 de unos 800 millones de euros para innovación y tecnología. La IA carece de desglose propio.
 
-00:00:36.650 --> 00:00:42.250
-El AUC mide la capacidad de ordenar casos por propensión.
+00:01:06.200 --> 00:01:17.233
+Dos formas de contar el uso
+Abril mide uso semanal de la plantilla. Octubre comunica uso recurrente. Las definiciones impiden leer la diferencia como crecimiento medido.
 
-00:00:42.250 --> 00:00:48.050
-El estudio no estima cuántas contrataciones adicionales causaría una oferta.
+00:01:17.233 --> 00:01:28.267
+Registro y resolución
+BBVA comunicó una reducción del 30 % al resolver reclamaciones en México. El dato de casi el 80 % comunicado después se refiere al registro.
 
-00:00:48.050 --> 00:00:54.000
-Una prueba con asignación al azar mediría el efecto.
+00:01:28.267 --> 00:01:39.300
+Media hora para registrar
+Si registrar una reclamación lleva treinta minutos, una reducción del 80 % deja seis. Hay que sumar las esperas y posibles reaperturas.
+
+00:01:39.300 --> 00:01:50.133
+Dos asistentes y dos decisiones
+Blue ayuda al cliente en una operación. AI Banker prepara información para el gestor. En cada ruta una persona decide cómo continuar.
+
+00:01:50.133 --> 00:02:01.167
+El siguiente despliegue de Blue
+En octubre BBVA describe un acceso inicial a Agentic Blue y anuncia una expansión gradual en España y México durante 2027.
+
+00:02:01.167 --> 00:02:12.000
+Lo que ocurre tras la oferta
+Compararíamos grupos elegibles con y sin oferta. El margen tras riesgo y el coste de contacto determinan si conviene seguir.

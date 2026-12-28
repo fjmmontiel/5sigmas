@@ -10,22 +10,46 @@ video: 09_ferrovial-video.mp4
 video_poster: 09_ferrovial-video.jpg
 video_title: "Ferrovial N.V. y la IA que ajusta un peaje"
 video_summary: "Cómo Cintra añade una corrección temporal de peaje a la tarificación dinámica y qué se puede atribuir a los modelos."
-video_duration: PT1M12S
+video_duration: PT131.8S
 video_captions: 09_ferrovial-video-visual-text.vtt
 video_transcript: 09_ferrovial-video-transcript.html
 video_chapters:
-- name: "Ferrovial · Elegir carril"
+- name: "Dos rutas sobre el mismo asfalto"
   start: 0
-  end: 18
-- name: "Un ajuste temporal"
-  start: 18
-  end: 36
-- name: "Qué mide LBJ"
-  start: 36
-  end: 54
-- name: "Cómo aislar el efecto"
-  start: 54
-  end: 72
+  end: 11.033333
+- name: "El ajuste es temporal"
+  start: 11.033333
+  end: 21.533333
+- name: "Mil conductores elegibles"
+  start: 21.533333
+  end: 32.566667
+- name: "Menos viajes y más ingreso unitario"
+  start: 32.566667
+  end: 43.6
+- name: "La escala de LBJ"
+  start: 43.6
+  end: 54.633333
+- name: "Lo que publica la ficha de RTPF"
+  start: 54.633333
+  end: 65.666667
+- name: "El flujo anual necesario"
+  start: 65.666667
+  end: 76.666667
+- name: "El efecto de unos centavos"
+  start: 76.666667
+  end: 87.7
+- name: "Cuándo se recupera la inversión"
+  start: 87.7
+  end: 98.733333
+- name: "La parte del tráfico expuesta"
+  start: 98.733333
+  end: 109.766667
+- name: "Una comparación por intervalo"
+  start: 109.766667
+  end: 120.766667
+- name: "Regresar a los carriles"
+  start: 120.766667
+  end: 131.8
 ---
 
 # Ferrovial N.V. y la IA que ajusta un peaje

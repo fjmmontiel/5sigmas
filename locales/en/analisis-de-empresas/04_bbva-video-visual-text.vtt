@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-BBVA’s study starts with journeys through its mobile app.
+00:00:00.000 --> 00:00:10.500
+A sequence of screens
+The order of screen visits informs the model. This example illustrates a browsing sequence and identifies no customer.
 
-00:00:06.250 --> 00:00:12.050
-The model turns screen order into a representation.
+00:00:10.500 --> 00:00:21.533
+Four ways to score
+Decoder-MEAN improves AUC by 0.0235 over summarised navigation. Whether another offer changes take-up remains to be tested.
 
-00:00:12.050 --> 00:00:18.000
-A daily pipeline generates those representations.
+00:00:21.533 --> 00:00:32.533
+Processing at scale
+The study describes daily processing with Spark and PyTorch. Sessions are events. One user can generate several in a day.
 
-00:00:18.650 --> 00:00:24.250
-The authors compared four sets of inputs on a time-based holdout.
+00:00:32.533 --> 00:00:43.567
+The 250-contract threshold
+Across 100,000 eligible customers, each contract contributes €40 after risk. It takes 250 to cover €10,000 in additional costs.
 
-00:00:24.250 --> 00:00:30.050
-Demographic and financial inputs and the estimator type stayed the same.
+00:00:43.567 --> 00:00:54.233
+Group profitability
+Mexico contributed €5,264 million in attributable profit by business area in 2025. Group accounts reflect many decisions beyond the model.
 
-00:00:30.050 --> 00:00:36.000
-Decoder-MEAN had the highest AUC in this test.
+00:00:54.233 --> 00:01:05.067
+Investment before assistants
+In 2015 BBVA reported an annual average of around €800 million since 2011 for innovation and technology. AI had no separate breakdown.
 
-00:00:36.650 --> 00:00:42.250
-AUC measures how well the model ranks cases by propensity.
+00:01:05.067 --> 00:01:16.100
+Two definitions of usage
+April measures weekly employee use. October reports recurring use. The change in definitions rules out interpreting the gap as measured growth.
 
-00:00:42.250 --> 00:00:48.050
-The study does not estimate how many additional sign-ups an offer would cause.
+00:01:16.100 --> 00:01:26.933
+Registration and resolution
+BBVA reported a 30% cut in complaint resolution time in Mexico. A later figure of nearly 80% refers to registration.
 
-00:00:48.050 --> 00:00:54.000
-A randomised comparison could measure that effect.
+00:01:26.933 --> 00:01:37.967
+Half an hour to register
+If registration takes thirty minutes, an 80% cut leaves six. Waiting time and any reopenings still count.
+
+00:01:37.967 --> 00:01:48.800
+Two assistants, two decisions
+Blue helps a customer with a transaction. AI Banker prepares information for a banker. In each path a person decides how to proceed.
+
+00:01:48.800 --> 00:01:59.833
+The next Blue rollout
+In October BBVA described early access to Agentic Blue and announced a gradual expansion in Spain and Mexico during 2027.
+
+00:01:59.833 --> 00:02:10.000
+What happens after an offer
+Compare eligible groups with and without the offer. Risk-adjusted margin and contact costs determine whether to continue.

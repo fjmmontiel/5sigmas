@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Comillas and Endesa studied four turbines.
+00:00:00.000 --> 00:00:11.033
+Injector fault or sensor fault?
+T16 and T17 point to the injector in chamber 3. A high reading from T6 alone prompts a check of the thermocouple itself.
 
-00:00:06.250 --> 00:00:12.050
-An unusual reading can come from the sensor.
+00:00:11.033 --> 00:00:22.033
+Two different samples
+The research chair analysed signals from four turbines. A separate team reconstructed the history of a single feedwater pump.
 
-00:00:12.050 --> 00:00:18.000
-What does the review confirm?
+00:00:22.033 --> 00:00:33.067
+Lead time in hindsight
+The study finds two failures four to five months earlier in historical data. Proving which outages were avoided requires further evidence.
 
-00:00:18.650 --> 00:00:24.250
-A separate paper reviewed one pump’s history.
+00:00:33.067 --> 00:00:44.100
+The cost of an intervention
+The study compares preventive work with two corrective scenarios. Both assume enough redundancy to keep production running.
 
-00:00:24.250 --> 00:00:30.050
-The authors identified two failures earlier.
+00:00:44.100 --> 00:00:55.133
+From alert to a changed decision
+Six of ten confirmed findings were already covered by routine work. Only four warrant investigating an additional change.
 
-00:00:30.050 --> 00:00:36.000
-The retrospective lead was four to five months.
+00:00:55.133 --> 00:01:05.967
+One year of maintenance
+Reviewing forty alerts costs €1,000. Six extra checks and platform support bring annual incremental costs to €7,800.
 
-00:00:36.650 --> 00:00:42.250
-The paper models maintenance scenarios.
+00:01:05.967 --> 00:01:17.000
+Two decisions cover the cost
+If each decision saves €5,000, one leaves a €2,800 deficit. Two bring the balance above zero.
 
-00:00:42.250 --> 00:00:48.050
-Cost depends on the number and type of incidents.
+00:01:17.000 --> 00:01:27.167
+Distribution’s share
+Endesa made some distribution investment conditional on regulation. The plan covers the wider network, including physical assets.
 
-00:00:48.050 --> 00:00:54.000
-A projection does not establish realised savings.
+00:01:27.167 --> 00:01:37.167
+Nine months of investment
+Gross investment rose 19.4%. Around €900 million went to networks. The regulatory framework also affected the business.
 
-00:00:54.650 --> 00:01:00.250
-Record alerts before the outcome is known.
+00:01:37.167 --> 00:01:48.200
+The distribution business
+Distributed volume increased as network losses fell. The accounts leave the specific contribution of AI open.
 
-00:01:00.250 --> 00:01:06.050
-Compare decisions with the usual process.
+00:01:48.200 --> 00:01:59.233
+Damage that would need to be avoided
+Each intervention costs €180 in this example. At €100 in avoidable damage, the balance is negative even before including false alarms.
 
-00:01:06.050 --> 00:01:12.000
-Include additional reviews and missed failures.
+00:01:59.233 --> 00:02:10.267
+The work order in Málaga
+PASTORA combines sensors and grid analysis. Track each alert to its work order and check if a visit was already planned.

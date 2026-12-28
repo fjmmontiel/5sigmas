@@ -10,22 +10,46 @@ video: 05_caixabank-video.mp4
 video_poster: 05_caixabank-video.jpg
 video_title: 'CaixaBank: de la oficina conectada a la contratación asistida'
 video_summary: Cómo CaixaBank lleva la IA a la elección y contratación de productos y qué límites marcan sus flujos y sus datos.
-video_duration: PT1M12S
+video_duration: PT131.966667S
 video_captions: 05_caixabank-video-visual-text.vtt
 video_transcript: 05_caixabank-video-transcript.html
 video_chapters:
-- name: "CaixaBank · Elegir una tarjeta"
+- name: "Dónde termina cada conversación"
   start: 0
-  end: 18
-- name: "Una duda en la aplicación"
-  start: 18
-  end: 36
-- name: "Quién termina el trámite"
-  start: 36
-  end: 54
-- name: "La prueba pendiente"
-  start: 54
-  end: 72
+  end: 11.033333
+- name: "De la oficina a internet"
+  start: 11.033333
+  end: 22.066667
+- name: "La escala del primer despliegue"
+  start: 22.066667
+  end: 33.1
+- name: "Tres tareas y tres resultados"
+  start: 33.1
+  end: 44.1
+- name: "La carga del especialista"
+  start: 44.1
+  end: 55.133333
+- name: "El trabajo que queda por pagar"
+  start: 55.133333
+  end: 66.166667
+- name: "La cuenta tecnológica"
+  start: 66.166667
+  end: 77.2
+- name: "El horizonte de Cosmos"
+  start: 77.2
+  end: 88.2
+- name: "El resultado de explotación"
+  start: 88.2
+  end: 99.233333
+- name: "El coste frente al margen"
+  start: 99.233333
+  end: 110.266667
+- name: "Las ventas por chat"
+  start: 110.266667
+  end: 121.3
+- name: "El último paso del cliente"
+  start: 121.3
+  end: 131.966667
 video_takeaways:
   - "Consultar una tarjeta en el catálogo es el primer paso. Solicitarla requiere otra gestión."
   - "El préstamo que aparece en el ejemplo ya estaba preconcedido."

@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-STAR modernised metering and remote management in distribution.
+00:00:00.000 --> 00:00:10.500
+A drone above the line
+A camera records the line. Analysis helps prioritise what to review. A crew still has to check the finding.
 
-00:00:06.250 --> 00:00:12.050
-Iberdrola reported 10.7 million meters at the end of the project in Spain.
+00:00:10.500 --> 00:00:21.167
+A grid that became visible
+STAR connected meters and transformer stations in Spain. The investment covers the whole digitalisation project.
 
-00:00:12.050 --> 00:00:18.000
-Remote readings gave operators more information about the grid.
+00:00:21.167 --> 00:00:32.200
+Two overlapping histories
+MeteoFlow already used neural networks to forecast output before STAR was completed. Forecasts are tailored to each site.
 
-00:00:18.650 --> 00:00:24.250
-Iberdrola dates MeteoFlow to 2004 and its neural networks to 2005.
+00:00:32.200 --> 00:00:43.233
+Faster responses in Brazil
+Neoenergia reported a 75% reduction in response time. Its report mentions lower costs without quantifying the decrease.
 
-00:00:24.250 --> 00:00:30.050
-It adapts the weather forecast to each site to estimate generation.
+00:00:43.233 --> 00:00:54.267
+Eight hours to assessment
+Starting at eight hours, a 75% reduction leaves two. The duration of the power outage could stay the same.
 
-00:00:30.050 --> 00:00:36.000
-A fair test would compare forecast error by horizon.
+00:00:54.267 --> 00:01:05.300
+The cost of a return visit
+Across 100 inspections, technology and review absorb €2,000 in labour savings. Each additional visit costs €80.
 
-00:00:36.650 --> 00:00:42.250
-Neoenergia expanded its use of drones and AI for transmission in Brazil.
+00:01:05.300 --> 00:01:16.333
+One use case can use several agents
+The agent count includes work in progress. Comparing use cases and agents at different dates cannot measure adoption.
 
-00:00:42.250 --> 00:00:48.050
-In 2025 it reported a 75% reduction in inspection response time.
+00:01:16.333 --> 00:01:27.167
+Where the investment goes
+The plan includes about €8 billion from partners. The remaining allocation after networks goes to generation and customers.
 
-00:00:48.050 --> 00:00:54.000
-The report does not isolate AI’s contribution to the change.
+00:01:27.167 --> 00:01:37.333
+The research budget
+The group announced €1.6 billion for R&amp;D through 2028. The annual figures combine research expenses and investments.
+
+00:01:37.333 --> 00:01:48.367
+The asset base and investment flow
+Investment tracks spending on networks over nine months. The regulated base measures accumulated assets and grew 14%.
+
+00:01:48.367 --> 00:01:59.400
+One crew for two alerts
+Prioritising one alert delays the other. To assess triage we would compare damage avoided, waiting times and missed faults.
+
+00:01:59.400 --> 00:02:10.233
+The test ends at the power line
+Follow each image through to repair and service continuity. That evidence could distinguish faster responses from cost savings.

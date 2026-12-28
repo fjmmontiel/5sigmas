@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-A driver weighs the toll against time saved.
+00:00:00.000 --> 00:00:10.667
+Two routes along one highway
+On TEXpress lanes the reference price already responds to traffic. RTPF can adjust it during a specific interval.
 
-00:00:06.250 --> 00:00:12.050
-The price already varied with traffic.
+00:00:10.667 --> 00:00:21.000
+A temporary adjustment
+The reference algorithm keeps running. The relevant comparison is the price it would have set over the same interval.
 
-00:00:12.050 --> 00:00:18.000
-What does the model add?
+00:00:21.000 --> 00:00:32.033
+A thousand eligible drivers
+The reference captures 300 trips. With the adjustment, demand may drop to 260 or rise to 340. Lane speed still needs checking.
 
-00:00:18.650 --> 00:00:24.250
-RTPF looks for changes in toll lane choice.
+00:00:32.033 --> 00:00:43.067
+Fewer trips and higher unit revenue
+At NTE and NTE 35W, transactions fell while revenue per transaction rose. Both measures increased at LBJ.
 
-00:00:24.250 --> 00:00:30.050
-Cintra describes upward or downward adjustments.
+00:00:43.067 --> 00:00:54.100
+The scale of LBJ
+Revenue at the asset rose from $181 million to $211 million. These figures cover the entire concession and multiple traffic and pricing factors.
 
-00:00:30.050 --> 00:00:36.000
-The usual algorithm then takes back control.
+00:00:54.100 --> 00:01:05.100
+What the RTPF brief reports
+Ferrovial reports a $1.5 million investment and two to four years to payback. The underlying cash flows are undisclosed.
 
-00:00:36.650 --> 00:00:42.250
-LBJ recorded 36.1 million transactions in nine months.
+00:01:05.100 --> 00:01:16.133
+Annual cash flow required
+Dividing the initial outlay by the payback period gives an annual reference. This assumes steady cash flows before discounting and tax.
 
-00:00:42.250 --> 00:00:48.050
-Average revenue reached $5.80 per transaction.
+00:01:16.133 --> 00:01:27.167
+A few cents make a difference
+At a million exposed trips and $150,000 in annual costs, net value changes with the extra revenue per trip.
 
-00:00:48.050 --> 00:00:54.000
-Heavy traffic mix and vehicle classification also changed.
+00:01:27.167 --> 00:01:38.167
+When investment pays back
+Twenty additional cents imply thirty years. Sixty imply about 3.3 years. Both calculations assume the same trip volume.
 
-00:00:54.650 --> 00:01:00.250
-Compare periods with similar demand.
+00:01:38.167 --> 00:01:49.167
+The share of traffic exposed
+If only half the trips receive the adjustment, holding the gain at sixty cents per trip halves incremental revenue.
 
-00:01:00.250 --> 00:01:06.050
-Identify when RTPF intervened.
+00:01:49.167 --> 00:01:59.333
+Comparing each interval
+To evaluate the system, record traffic, capacity constraints and the reference price alongside the price charged.
 
-00:01:06.050 --> 00:01:12.000
-Measure extra revenue and the service drivers received.
+00:01:59.333 --> 00:02:10.000
+Back to the lanes
+The final test is whether net revenue improves in the affected intervals while maintaining the speed required by contract.
