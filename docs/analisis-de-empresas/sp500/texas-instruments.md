@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: texas-instruments-video.jpg
 video_title: Texas Instruments · Cómo aplica la IA
 video_summary: Detectar posibles fallos que escapan a las pruebas · Prever rendimiento al transferir fabricación
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: texas-instruments-video-visual-text.vtt
 video_transcript: texas-instruments-video-transcript.html
 video_chapters:
-- name: Buscar patrones de fallo en pruebas
+- name: "Una señal antes de salir de fábrica"
   start: 0
-  end: 18
-- name: Prever el rendimiento en otra fábrica
-  start: 18
-  end: 36
-- name: Comprobar en lotes posteriores
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Dos resultados de investigación"
+  start: 11.033333
+  end: 22.066667
+- name: "Cuántas señales llegan a tiempo"
+  start: 22.066667
+  end: 33.1
+- name: "La posibilidad de pasar por alto un fallo"
+  start: 33.1
+  end: 44.133333
+- name: "El precio de dos errores"
+  start: 44.133333
+  end: 55.166667
+- name: "Cómo cambia el error en otra planta"
+  start: 55.166667
+  end: 66.2
+- name: "Una transferencia hipotética"
+  start: 66.2
+  end: 77.233333
+- name: "El plazo que cubre la transferencia"
+  start: 77.233333
+  end: 88.266667
+- name: "La escala de las cuentas"
+  start: 88.266667
+  end: 99.3
+- name: "La previsión anual de inversión"
+  start: 99.3
+  end: 110.333333
+- name: "El inicio de producción en Sherman"
+  start: 110.333333
+  end: 121.366667
+- name: "La dimensión del proyecto completo"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "TI y UT Dallas estudiaron patrones atípicos en más de 24.000 dispositivos."
   - "En otro estudio, seleccionar variables redujo el error relativo de previsión un 12 % y un 17 % en dos fábricas."

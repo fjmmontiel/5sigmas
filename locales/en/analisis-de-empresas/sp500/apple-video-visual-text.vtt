@@ -1,46 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.600
-An app receives a task.
+00:00:00.000 --> 00:00:10.167
+Three execution choices
+A short note can be summarised offline on a supported device. When attachments arrive the application checks available context and permissions.
 
-00:00:06.600 --> 00:00:12.550
-It can use a local model.
+00:00:10.167 --> 00:00:21.200
+Who decides where a note is processed
+If the local model cannot handle the task the app can split it or use an authorised server. Sensitive data may require human review.
 
-00:00:12.550 --> 00:00:19.000
-It can also request more capacity from a server.
+00:00:21.200 --> 00:00:32.233
+What fits in each context window
+Documentation describes four to eight thousand tokens for Core, eight thousand for Core Advanced and thirty-two thousand for AFM Cloud. Limits can vary.
 
-00:00:19.650 --> 00:00:25.600
-A short summary can run offline.
+00:00:32.233 --> 00:00:42.733
+From text to a verifiable task
+One meeting sentence becomes three fields. To accept the summary, the responsible person, commitment and deadline must match the note.
 
-00:00:25.600 --> 00:00:31.550
-A long synthesis may need more context.
+00:00:42.733 --> 00:00:53.767
+Summaries accepted offline
+Out of eighty short notes, 68 offline summaries are accepted. With attachments, 44 are accepted from the same total. Task difficulty has changed.
 
-00:00:31.550 --> 00:00:38.000
-The app decides whether to split the work or use a server.
+00:00:53.767 --> 00:01:04.800
+From response to accepted task
+Out of ten thousand monthly requests the local route completes eight thousand and the mixed route nine thousand. Both must meet the same acceptance standard.
 
-00:00:38.650 --> 00:00:44.600
-Apple documents software attestation.
+00:01:04.800 --> 00:01:15.833
+When the mixed route pays off
+The mixed route avoids a thousand failures per month at €3,600 more in fixed cost. Break-even occurs when each manual correction costs €3.60.
 
-00:00:44.600 --> 00:00:50.550
-It publishes system software for inspection.
+00:01:15.833 --> 00:01:26.867
+Recoverable mixed-route investment
+At four euros per correction, four hundred euros of monthly margin would recover €4,800 of integration spending over twelve months before discounting.
 
-00:00:50.550 --> 00:00:57.000
-Another provider has its own controls.
+00:01:26.867 --> 00:01:37.533
+Where sales are concentrated
+Of $478,834 million in net sales iPhone contributed 53.1% and Services another 25.8%. Other categories supplied the remainder.
 
-00:00:57.650 --> 00:01:03.600
-Apple recorded $478.834 billion in FY2026 sales.
+00:01:37.533 --> 00:01:48.567
+Growth of the two largest categories
+For the year ended in September sales rose by $62,673 million. The iPhone added $44,512 million and Services contributed another $14,143 million.
 
-00:01:03.600 --> 00:01:09.550
-iPhone accounted for 53.1%. Services accounted for 25.8%.
+00:01:48.567 --> 00:01:59.600
+Research and development spending
+Apple spent $45,765 million on research and development, an increase of $11,215 million. The figure covers projects across the entire group.
 
-00:01:09.550 --> 00:01:16.000
-AI-related upgrade rates require cohort data.
-
-00:01:16.650 --> 00:01:22.600
-Use the same input, language and quality criterion.
-
-00:01:22.600 --> 00:01:28.550
-Measure completion and how long each task takes.
-
-00:01:28.550 --> 00:01:35.000
-Include corrections and cost per completed task.
+00:01:59.600 --> 00:02:09.600
+Cash generation
+Cash generated from operations rose by $33,615 million. The accounts leave the specific contribution of built-in models open.

@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: alphabet-video.jpg
 video_title: Alphabet y los clics en búsqueda
 video_summary: Cómo cambian la búsqueda, los enlaces y los costes de Alphabet al incorporar funciones generativas.
-video_duration: PT51S
+video_duration: PT132.4S
 video_captions: alphabet-video-visual-text.vtt
 video_transcript: alphabet-video-transcript.html
 video_chapters:
-- name: La búsqueda tiene más rutas
+- name: "Clic en un resultado tradicional"
   start: 0
-  end: 17
-- name: Observar el siguiente clic
-  start: 17
-  end: 34
-- name: Medir para el usuario y el editor
-  start: 34
-  end: 51
+  end: 11.033333
+- name: "Clics según la presencia de resumen"
+  start: 11.033333
+  end: 22.066667
+- name: "El segundo destino del clic"
+  start: 22.066667
+  end: 33.1
+- name: "Una visita que termina en suscripción"
+  start: 33.1
+  end: 44.133333
+- name: "La escala de la búsqueda conversacional"
+  start: 44.133333
+  end: 55.166667
+- name: "Search & other en las cuentas"
+  start: 55.166667
+  end: 66.2
+- name: "Cuánto pesa la búsqueda en Alphabet"
+  start: 66.2
+  end: 77.233333
+- name: "El resultado de Google Services"
+  start: 77.233333
+  end: 88.266667
+- name: "Los costes compartidos entre productos"
+  start: 88.266667
+  end: 99.3
+- name: "La inversión de capital hasta septiembre"
+  start: 99.3
+  end: 110.333333
+- name: "Coste por tarea resuelta"
+  start: 110.333333
+  end: 121.366667
+- name: "Cuándo compensa generar"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "Pew observó clics tradicionales en el 8 % de las búsquedas con resumen y el 15 % de las búsquedas sin él."
   - "Las consultas de ambos grupos eran distintas."

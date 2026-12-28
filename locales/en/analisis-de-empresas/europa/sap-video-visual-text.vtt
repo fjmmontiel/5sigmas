@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-SAP Cash Application suggests matching a payment to an open item.
+00:00:00.000 --> 00:00:11.000
+From input to accepted output
+After rules run, Cash Application proposes an open item for each outstanding payment. A person can accept or reject the match.
 
-00:00:06.250 --> 00:00:12.050
-A person can accept or reject the suggestion.
+00:00:11.000 --> 00:00:22.033
+Two readings of the Accenture case
+The Accenture case uses two expressions. From a hypothetical 10% base, tripling gives 30% while growing by 300% gives 40%.
 
-00:00:12.050 --> 00:00:18.000
-The Accenture case reported a 300% relative increase in its automatic matching rate.
+00:00:22.033 --> 00:00:33.067
+The remaining reconciliation queue
+A thousand payments remain after the rules run. Each automatically accepted match reduces the work that reaches the finance team.
 
-00:00:18.650 --> 00:00:24.250
-Joule can explain ABAP code and use supporting documentation.
+00:00:33.067 --> 00:00:44.100
+When assisted matching stops paying off
+For ten thousand payments at ten minutes per exception, a 22.5% rate frees 125 hours. At forty euros per hour that covers the €5,000 cost.
 
-00:00:24.250 --> 00:00:30.050
-A consultant verifies which logic to preserve in a migration.
+00:00:44.100 --> 00:00:54.767
+Business logic that must survive a move
+Joule can explain ABAP code during a migration. The consultant identifies which rules must be preserved and verifies the result in the new system.
 
-00:00:30.050 --> 00:00:36.000
-Count hours per migrated object and downstream defects.
+00:00:54.767 --> 00:01:05.800
+Work added back during migration
+Migrating one hundred objects with verification frees one hundred hours. Twenty corrections at two hours each reduce the advantage to sixty hours.
 
-00:00:36.650 --> 00:00:42.250
-SAP said more than two-thirds of Q4 2025 cloud order entry included business AI.
+00:01:05.800 --> 00:01:16.833
+Migration break-even point
+At sixty euros an hour and four thousand euros of investment each correction cuts the margin by €120. Correction seventeen turns it negative.
 
-00:00:42.250 --> 00:00:48.050
-This is a measure of what customers ordered.
+00:01:16.833 --> 00:01:27.867
+Cloud share of revenue
+SAP launched S/4HANA in 2015. Six years later cloud accounted for 32.3% of revenue. In 2025 it represented more than half of total revenue.
 
-00:00:48.050 --> 00:00:54.000
-Payments and migration have separate outcomes to measure.
+00:01:27.867 --> 00:01:38.900
+Growth in both revenue measures
+Cloud revenue rose from €8,701 million to €21,023 million in four years. Group revenue reached €36,800 million in the latest year shown.
+
+00:01:38.900 --> 00:01:49.933
+What cloud orders include
+Over two thirds of cloud order entry included AI in the last quarter of 2025. The figure measures orders. Actual usage requires separate evidence.
+
+00:01:49.933 --> 00:02:00.967
+SAP cloud revenue
+Between the two third quarters cloud revenue grew by a nominal 26%. Total group revenue rose from €9,076 million to €10,270 million.
+
+00:02:00.967 --> 00:02:11.800
+Recognised and contracted revenue
+Current cloud backlog measures contracted future revenue under SAP’s definition. Revenue is recognised as services are provided.

@@ -2194,25 +2194,46 @@ analisis-de-empresas/sp500/apple.md:
   video_poster: apple-video.jpg
   video_title: How Apple applies AI
   video_summary: How apps choose where Foundation Models tasks run, what Private Cloud Compute protects and how to measure the impact.
-  video_duration: PT1M35S
+  video_duration: PT129.6S
   video_captions: apple-video-visual-text.vtt
   video_transcript: apple-video-transcript.html
   video_chapters:
-  - name: Where does an app’s AI run?
+  - name: "Three execution choices"
     start: 0
-    end: 19
-  - name: Context can change the choice
-    start: 19
-    end: 38
-  - name: What Private Cloud Compute covers
-    start: 38
-    end: 57
-  - name: Where the business sits
-    start: 57
-    end: 76
-  - name: Measure the completed task
-    start: 76
-    end: 95
+    end: 10.166667
+  - name: "Who decides where a note is processed"
+    start: 10.166667
+    end: 21.2
+  - name: "What fits in each context window"
+    start: 21.2
+    end: 32.233333
+  - name: "From text to a verifiable task"
+    start: 32.233333
+    end: 42.733333
+  - name: "Summaries accepted offline"
+    start: 42.733333
+    end: 53.766667
+  - name: "From response to accepted task"
+    start: 53.766667
+    end: 64.8
+  - name: "When the mixed route pays off"
+    start: 64.8
+    end: 75.833333
+  - name: "Recoverable mixed-route investment"
+    start: 75.833333
+    end: 86.866667
+  - name: "Where sales are concentrated"
+    start: 86.866667
+    end: 97.533333
+  - name: "Growth of the two largest categories"
+    start: 97.533333
+    end: 108.566667
+  - name: "Research and development spending"
+    start: 108.566667
+    end: 119.6
+  - name: "Cash generation"
+    start: 119.6
+    end: 129.6
 
 analisis-de-empresas/europa/roche.md:
   video: roche-video.mp4
@@ -2357,19 +2378,46 @@ analisis-de-empresas/sp500/alphabet.md:
   video_poster: alphabet-video.jpg
   video_title: Alphabet and search clicks
   video_summary: How search, referrals and Alphabet’s costs change as generative features are introduced.
-  video_duration: PT51S
+  video_duration: PT131.3S
   video_captions: alphabet-video-visual-text.vtt
   video_transcript: alphabet-video-transcript.html
   video_chapters:
-  - name: Search adds more paths
+  - name: "Clicks on traditional results"
     start: 0
-    end: 17
-  - name: Observe the next click
-    start: 17
-    end: 34
-  - name: Measure for user and publisher
-    start: 34
-    end: 51
+    end: 11.033333
+  - name: "Clicks by summary presence"
+    start: 11.033333
+    end: 22.066667
+  - name: "Another destination for the click"
+    start: 22.066667
+    end: 32.566667
+  - name: "A visit that ends in a subscription"
+    start: 32.566667
+    end: 43.6
+  - name: "Scale of conversational search"
+    start: 43.6
+    end: 54.633333
+  - name: "Search & other in the accounts"
+    start: 54.633333
+    end: 65.666667
+  - name: "Search within Alphabet"
+    start: 65.666667
+    end: 76.7
+  - name: "Google Services operating income"
+    start: 76.7
+    end: 87.366667
+  - name: "Costs shared across products"
+    start: 87.366667
+    end: 98.4
+  - name: "Capital spending through September"
+    start: 98.4
+    end: 109.233333
+  - name: "Cost per resolved task"
+    start: 109.233333
+    end: 120.266667
+  - name: "When generation pays"
+    start: 120.266667
+    end: 131.3
 
 analisis-de-empresas/europa/hsbc.md:
   video: hsbc-video.mp4
@@ -2422,19 +2470,46 @@ analisis-de-empresas/sp500/microsoft.md:
   video_poster: microsoft-video.jpg
   video_title: From Copilot seats to accepted work
   video_summary: Copilot, Foundry and measurable use
-  video_duration: PT54S
+  video_duration: PT131.7S
   video_captions: microsoft-video-visual-text.vtt
   video_transcript: microsoft-video-transcript.html
   video_chapters:
-  - name: A license opens a door
+  - name: "From seats to a verified task"
     start: 0
-    end: 18
-  - name: A team can choose a model
-    start: 18
-    end: 36
-  - name: Contracts and use are different stages
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Three adoption measures"
+    start: 11.033333
+    end: 22.066667
+  - name: "From licence to accepted work"
+    start: 22.066667
+    end: 33.1
+  - name: "How many tasks pass review"
+    start: 33.1
+    end: 44.133333
+  - name: "When a hundred seats cover their cost"
+    start: 44.133333
+    end: 55.166667
+  - name: "The effect of corrections"
+    start: 55.166667
+    end: 66.2
+  - name: "Investment the team could fund"
+    start: 66.2
+    end: 77.233333
+  - name: "Three routes for the same question"
+    start: 77.233333
+    end: 88.266667
+  - name: "Each growth rate has its own base"
+    start: 88.266667
+    end: 99.3
+  - name: "Revenue and obligations"
+    start: 99.3
+    end: 110.333333
+  - name: "Contracted work still outstanding"
+    start: 110.333333
+    end: 121.366667
+  - name: "Expected recognition schedule"
+    start: 121.366667
+    end: 131.7
 
 analisis-de-empresas/europa/novartis.md:
   video: novartis-video.mp4
@@ -2487,57 +2562,138 @@ analisis-de-empresas/sp500/amazon.md:
   video_poster: amazon-video.jpg
   video_title: Amazon and two units of value
   video_summary: Shopping with Alexa and AWS infrastructure
-  video_duration: PT54S
+  video_duration: PT132.2S
   video_captions: amazon-video-visual-text.vtt
   video_transcript: amazon-video-transcript.html
   video_chapters:
-  - name: A purchase through a conversation
+  - name: "Two workflows with different outcomes"
     start: 0
-    end: 18
-  - name: A workload on AWS
-    start: 18
-    end: 36
-  - name: Two units of value
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Three measures of the assistant"
+    start: 11.033333
+    end: 22.066667
+  - name: "Amazon’s published comparison"
+    start: 22.066667
+    end: 32.9
+  - name: "Orders remaining after thirty days"
+    start: 32.9
+    end: 43.933333
+  - name: "The threshold for an extra purchase"
+    start: 43.933333
+    end: 54.966667
+  - name: "Annual contribution from AWS"
+    start: 54.966667
+    end: 66
+  - name: "AWS grows in sales and income"
+    start: 66
+    end: 77.033333
+  - name: "Group performance in the quarter"
+    start: 77.033333
+    end: 88.066667
+  - name: "What Amazon credits to custom chips"
+    start: 88.066667
+    end: 99.1
+  - name: "When a migration pays back"
+    start: 99.1
+    end: 110.133333
+  - name: "Quarterly and year-to-date investment"
+    start: 110.133333
+    end: 121.166667
+  - name: "Investment recoverable in one year"
+    start: 121.166667
+    end: 132.2
 
 analisis-de-empresas/europa/shell.md:
   video: shell-video.mp4
   video_poster: shell-video.jpg
   video_title: Shell and the decision to inspect
   video_summary: Predictive maintenance and seismic interpretation
-  video_duration: PT54S
+  video_duration: PT130.766667S
   video_captions: shell-video-visual-text.vtt
   video_transcript: shell-video-transcript.html
   video_chapters:
-  - name: First, a signal
+  - name: "From an alert to an intervention"
     start: 0
-    end: 18
-  - name: Then, the scope
-    start: 18
-    end: 36
-  - name: Sharing information
-    start: 36
-    end: 54
+    end: 10.333333
+  - name: "What Shell’s supplier counts"
+    start: 10.333333
+    end: 21.366667
+  - name: "Confirmed alerts per hundred"
+    start: 21.366667
+    end: 32.4
+  - name: "From 100 alerts to ten interventions"
+    start: 32.4
+    end: 43.433333
+  - name: "The value of preventing a seventh outage"
+    start: 43.433333
+    end: 54.466667
+  - name: "A shared seismic section"
+    start: 54.466667
+    end: 64.633333
+  - name: "What remains after checking the work"
+    start: 64.633333
+    end: 75.666667
+  - name: "Budget for twenty projects"
+    start: 75.666667
+    end: 86.666667
+  - name: "Group research spending"
+    start: 86.666667
+    end: 97.666667
+  - name: "Operating cash flow and investment"
+    start: 97.666667
+    end: 108.7
+  - name: "Where Shell invested"
+    start: 108.7
+    end: 119.733333
+  - name: "Nine months to September"
+    start: 119.733333
+    end: 130.766667
 
 analisis-de-empresas/europa/sap.md:
   video: sap-video.mp4
   video_poster: sap-video.jpg
   video_title: SAP and payment matching
   video_summary: Payment reconciliation and ERP modernization
-  video_duration: PT54S
+  video_duration: PT131.8S
   video_captions: sap-video-visual-text.vtt
   video_transcript: sap-video-transcript.html
   video_chapters:
-  - name: An incoming payment
+  - name: "From input to accepted output"
     start: 0
-    end: 18
-  - name: Read code before changing it
-    start: 18
-    end: 36
-  - name: Orders and usage
-    start: 36
-    end: 54
+    end: 11
+  - name: "Two readings of the Accenture case"
+    start: 11
+    end: 22.033333
+  - name: "The remaining reconciliation queue"
+    start: 22.033333
+    end: 33.066667
+  - name: "When assisted matching stops paying off"
+    start: 33.066667
+    end: 44.1
+  - name: "Business logic that must survive a move"
+    start: 44.1
+    end: 54.766667
+  - name: "Work added back during migration"
+    start: 54.766667
+    end: 65.8
+  - name: "Migration break-even point"
+    start: 65.8
+    end: 76.833333
+  - name: "Cloud share of revenue"
+    start: 76.833333
+    end: 87.866667
+  - name: "Growth in both revenue measures"
+    start: 87.866667
+    end: 98.9
+  - name: "What cloud orders include"
+    start: 98.9
+    end: 109.933333
+  - name: "SAP cloud revenue"
+    start: 109.933333
+    end: 120.966667
+  - name: "Recognised and contracted revenue"
+    start: 120.966667
+    end: 131.8
 
 analisis-de-empresas/sp500/tesla.md:
   video: tesla-video.mp4
@@ -2563,57 +2719,138 @@ analisis-de-empresas/sp500/meta.md:
   video_poster: meta-video.jpg
   video_title: Meta and measuring ads and service
   video_summary: Ad retrieval and customer service
-  video_duration: PT54S
+  video_duration: PT131.833333S
   video_captions: meta-video-visual-text.vtt
   video_transcript: meta-video-transcript.html
   video_chapters:
-  - name: Select candidates
+  - name: "Two workflows with their own measures"
     start: 0
-    end: 18
-  - name: Resolve a question
-    start: 18
-    end: 36
-  - name: Separate financial figures
-    start: 36
-    end: 54
+    end: 11
+  - name: "Three measures with different scopes"
+    start: 11
+    end: 22.033333
+  - name: "The candidate shortlist"
+    start: 22.033333
+    end: 33.066667
+  - name: "The balance of a campaign"
+    start: 33.066667
+    end: 44.1
+  - name: "From conversation to appointment"
+    start: 44.1
+    end: 54.6
+  - name: "When cost per resolution falls"
+    start: 54.6
+    end: 65.633333
+  - name: "Budget at a fixed unit cost"
+    start: 65.633333
+    end: 76.666667
+  - name: "Daily reach across apps"
+    start: 76.666667
+    end: 87.7
+  - name: "Advertising within the group"
+    start: 87.7
+    end: 98.733333
+  - name: "Impact of the legal charge"
+    start: 98.733333
+    end: 109.766667
+  - name: "Group capital spending outlook"
+    start: 109.766667
+    end: 120.8
+  - name: "From spending to capacity in use"
+    start: 120.8
+    end: 131.833333
 
 analisis-de-empresas/europa/nestle.md:
   video: nestle-video.mp4
   video_poster: nestle-video.jpg
   video_title: Nestlé and reusing work
   video_summary: Finance and product digital twins
-  video_duration: PT54S
+  video_duration: PT131.633333S
   video_captions: nestle-video-visual-text.vtt
   video_transcript: nestle-video-transcript.html
   video_chapters:
-  - name: Finance · Data before the report
+  - name: "Two ways to reuse work"
     start: 0
-    end: 18
-  - name: Marketing · A reusable representation
-    start: 18
-    end: 36
-  - name: Work checked in each market
-    start: 36
-    end: 54
+    end: 11
+  - name: "How the digital image is made"
+    start: 11
+    end: 21.666667
+  - name: "What the digital catalogue promises"
+    start: 21.666667
+    end: 32.7
+  - name: "Savings reported by Nestlé"
+    start: 32.7
+    end: 43.366667
+  - name: "Time to approve a package"
+    start: 43.366667
+    end: 54.4
+  - name: "Three ways to create twelve assets"
+    start: 54.4
+    end: 65.433333
+  - name: "When assistance pays for itself"
+    start: 65.433333
+    end: 76.466667
+  - name: "How much review does the close need?"
+    start: 76.466667
+    end: 87.5
+  - name: "The scale of Nestlé’s business"
+    start: 87.5
+    end: 98.533333
+  - name: "The first six months of 2026"
+    start: 98.533333
+    end: 109.566667
+  - name: "Drivers of organic growth"
+    start: 109.566667
+    end: 120.6
+  - name: "The quarter and the year to date"
+    start: 120.6
+    end: 131.633333
 
 analisis-de-empresas/europa/lvmh.md:
   video: lvmh-video.mp4
   video_poster: lvmh-video.jpg
   video_title: How LVMH uses AI in retail service
   video_summary: Tiffany, Sephora and assisted service
-  video_duration: PT54S
+  video_duration: PT130.066667S
   video_captions: lvmh-video-visual-text.vtt
   video_transcript: lvmh-video-transcript.html
   video_chapters:
-  - name: Tiffany · Preparing a conversation
+  - name: "Two customer journeys"
     start: 0
-    end: 18
-  - name: Sephora · Finding options
-    start: 18
-    end: 36
-  - name: Measure progress by channel
-    start: 36
-    end: 54
+    end: 10.5
+  - name: "How the group is organised"
+    start: 10.5
+    end: 20.833333
+  - name: "Sephora’s share of the network"
+    start: 20.833333
+    end: 31.866667
+  - name: "From group to store"
+    start: 31.866667
+    end: 42.9
+  - name: "Tiffany · Preparation time"
+    start: 42.9
+    end: 53.933333
+  - name: "Scope of the pilot"
+    start: 53.933333
+    end: 64.766667
+  - name: "Before showing a recommendation"
+    start: 64.766667
+    end: 75.8
+  - name: "Programme reach and actual tool use"
+    start: 75.8
+    end: 86.833333
+  - name: "Sephora · How many more purchases are needed?"
+    start: 86.833333
+    end: 97.866667
+  - name: "LVMH revenue and earnings"
+    start: 97.866667
+    end: 108.533333
+  - name: "First-half margin"
+    start: 108.533333
+    end: 119.033333
+  - name: "Different growth rates through September"
+    start: 119.033333
+    end: 130.066667
 
 analisis-de-empresas/sp500/eli-lilly.md:
   video: eli-lilly-video.mp4
@@ -2639,38 +2876,92 @@ analisis-de-empresas/sp500/broadcom.md:
   video_poster: broadcom-video.jpg
   video_title: Broadcom and performance per workload
   video_summary: Accelerators and private inference
-  video_duration: PT54S
+  video_duration: PT129.866667S
   video_captions: broadcom-video-visual-text.vtt
   video_transcript: broadcom-video-transcript.html
   video_chapters:
-  - name: The chip starts with the workload
+  - name: "Two infrastructure decisions"
     start: 0
-    end: 18
-  - name: One benchmark configuration
-    start: 18
-    end: 36
-  - name: Teams manage where it runs
-    start: 36
-    end: 54
+    end: 10.166667
+  - name: "Accelerator deployment timeline"
+    start: 10.166667
+    end: 21.2
+  - name: "What the benchmark measures"
+    start: 21.2
+    end: 32.233333
+  - name: "Power ratings used in the comparison"
+    start: 32.233333
+    end: 42.9
+  - name: "How many requests meet the threshold?"
+    start: 42.9
+    end: 53.933333
+  - name: "Utilisation changes cost"
+    start: 53.933333
+    end: 64.933333
+  - name: "When expansion pays"
+    start: 64.933333
+    end: 75.966667
+  - name: "An application in the newsroom"
+    start: 75.966667
+    end: 86.466667
+  - name: "Two businesses in the accounts"
+    start: 86.466667
+    end: 97.5
+  - name: "Annual software contribution"
+    start: 97.5
+    end: 108.5
+  - name: "Guarantees on rack leases"
+    start: 108.5
+    end: 119.533333
+  - name: "Financing the equipment"
+    start: 119.533333
+    end: 129.866667
 
 analisis-de-empresas/europa/loreal.md:
   video: loreal-video.mp4
   video_poster: loreal-video.jpg
   video_title: L’Oréal on content and virtual try-on
   video_summary: Business scale and the cost of reaching a customer · Content · From the brand workshop to an approved asset
-  video_duration: PT54S
+  video_duration: PT131.2S
   video_captions: loreal-video-visual-text.vtt
   video_transcript: loreal-video-transcript.html
   video_chapters:
-  - name: CreAItech · From variant to approved asset
+  - name: "How brand content reaches the market"
     start: 0
-    end: 18
-  - name: Maybelline · Try makeup through chat
-    start: 18
-    end: 36
-  - name: What to measure · Approval and purchase
-    start: 36
-    end: 54
+    end: 10.666667
+  - name: "The lab’s early adopters"
+    start: 10.666667
+    end: 21.7
+  - name: "What CreAItech counts"
+    start: 21.7
+    end: 32.733333
+  - name: "Rounds from design to publication"
+    start: 32.733333
+    end: 43.766667
+  - name: "Cost per approved asset"
+    start: 43.766667
+    end: 54.6
+  - name: "Reported reach of Beauty Genius"
+    start: 54.6
+    end: 65.633333
+  - name: "From orders to retained purchases"
+    start: 65.633333
+    end: 76.666667
+  - name: "Which purchases cover the channel cost?"
+    start: 76.666667
+    end: 87.7
+  - name: "Operating profit on sales"
+    start: 87.7
+    end: 98.533333
+  - name: "Advertising and promotion spending"
+    start: 98.533333
+    end: 109.2
+  - name: "First-half investment"
+    start: 109.2
+    end: 120.2
+  - name: "Sales growth through September"
+    start: 120.2
+    end: 131.2
 
 analisis-de-empresas/europa/siemens.md:
   video: siemens-video.mp4
@@ -2761,57 +3052,138 @@ analisis-de-empresas/sp500/amd.md:
   video_poster: amd-video.jpg
   video_title: AMD and the cost of orders and capacity
   video_summary: Answer order scheduling inquiries · Expand memory for engineering
-  video_duration: PT54S
+  video_duration: PT131.666667S
   video_captions: amd-video-visual-text.vtt
   video_transcript: amd-video-transcript.html
   video_chapters:
-  - name: Looking up an order date
+  - name: "Delivery dates and engineering capacity"
     start: 0
-    end: 18
-  - name: Expanding memory for engineering
-    start: 18
-    end: 36
-  - name: Different budgets and units
-    start: 36
-    end: 54
+    end: 10.5
+  - name: "What AMD IT reported"
+    start: 10.5
+    end: 21.533333
+  - name: "Time to confirm an order"
+    start: 21.533333
+    end: 32.566667
+  - name: "Assistant versus form"
+    start: 32.566667
+    end: 43.6
+  - name: "Expanding memory for engineering"
+    start: 43.6
+    end: 54.633333
+  - name: "The initial server deployment"
+    start: 54.633333
+    end: 65.666667
+  - name: "AMD’s purchase estimate"
+    start: 65.666667
+    end: 76.5
+  - name: "Expansion and total cost"
+    start: 76.5
+    end: 87.533333
+  - name: "The cost of losing speed"
+    start: 87.533333
+    end: 98.566667
+  - name: "Data Center in the accounts"
+    start: 98.566667
+    end: 109.6
+  - name: "Data Center within AMD"
+    start: 109.6
+    end: 120.633333
+  - name: "Projected savings from MEXT"
+    start: 120.633333
+    end: 131.666667
 
 analisis-de-empresas/europa/totalenergies.md:
   video: totalenergies-video.mp4
   video_poster: totalenergies-video.jpg
   video_title: TotalEnergies and monitoring equipment
   video_summary: The cost of keeping an asset available · Predictive maintenance · From a signal to a work order
-  video_duration: PT54S
+  video_duration: PT130.766667S
   video_captions: totalenergies-video-visual-text.vtt
   video_transcript: totalenergies-video-transcript.html
   video_chapters:
-  - name: Which signals the team reviews
+  - name: "From sensor signal to leak location"
     start: 0
-    end: 18
-  - name: From sensor to decision
-    start: 18
-    end: 36
-  - name: What to measure · Uptime and repair
-    start: 36
-    end: 54
+    end: 10.5
+  - name: "Three TotalEnergies counts"
+    start: 10.5
+    end: 21.333333
+  - name: "Methane emissions from operated assets"
+    start: 21.333333
+    end: 32.333333
+  - name: "Targets relative to 2020"
+    start: 32.333333
+    end: 43.366667
+  - name: "Time to a verified repair"
+    start: 43.366667
+    end: 54.4
+  - name: "An earlier repair"
+    start: 54.4
+    end: 65.433333
+  - name: "Direct repair economics"
+    start: 65.433333
+    end: 75.6
+  - name: "The value of anticipating a breakdown"
+    start: 75.6
+    end: 86.633333
+  - name: "Could production have been recovered?"
+    start: 86.633333
+    end: 97.666667
+  - name: "Budget by production preserved"
+    start: 97.666667
+    end: 108.7
+  - name: "Group investment and cash generation"
+    start: 108.7
+    end: 119.733333
+  - name: "Working capital in the quarter"
+    start: 119.733333
+    end: 130.766667
 
 analisis-de-empresas/europa/allianz.md:
   video: allianz-video.mp4
   video_poster: allianz-video.jpg
   video_title: Allianz and cases that require review
   video_summary: Claims · Reading, checking and escalating · Office work · From a one-off query to a shared tool
-  video_duration: PT54S
+  video_duration: PT130.2S
   video_captions: allianz-video-visual-text.vtt
   video_transcript: allianz-video-transcript.html
   video_chapters:
-  - name: Claims · Read and route
+  - name: "Two work queues at the insurer"
     start: 0
-    end: 18
-  - name: AllianzGPT · Office work
-    start: 18
-    end: 36
-  - name: What to measure · Resolution and review
-    start: 36
-    end: 54
+    end: 10.666667
+  - name: "Claims handled from start to finish"
+    start: 10.666667
+    end: 20.833333
+  - name: "A different Australian food claim"
+    start: 20.833333
+    end: 31.866667
+  - name: "How many families are finished?"
+    start: 31.866667
+    end: 42.9
+  - name: "From 5,000 to 3,600 hours"
+    start: 42.9
+    end: 53.933333
+  - name: "The cost of reopening a claim"
+    start: 53.933333
+    end: 64.966667
+  - name: "Budget by share of hours put to use"
+    start: 64.966667
+    end: 76
+  - name: "Two versions of AllianzGPT"
+    start: 76
+    end: 87.033333
+  - name: "Group scale in 2025"
+    start: 87.033333
+    end: 97.866667
+  - name: "Two full years of results"
+    start: 97.866667
+    end: 108.7
+  - name: "Business through September"
+    start: 108.7
+    end: 119.533333
+  - name: "Group operating profit"
+    start: 119.533333
+    end: 130.2
 
 analisis-de-empresas/sp500/jpmorgan.md:
   video: jpmorgan-video.mp4
@@ -2837,19 +3209,46 @@ analisis-de-empresas/europa/ab-inbev.md:
   video_poster: ab-inbev-video.jpg
   video_title: AB InBev · How it uses AI
   video_summary: What the group sells and what goes through BEES · BEES Force · From taking orders to preparing the visit
-  video_duration: PT54S
+  video_duration: PT130.933333S
   video_captions: ab-inbev-video-visual-text.vtt
   video_transcript: ab-inbev-video-transcript.html
   video_chapters:
-  - name: BEES Force · Prepare the visit
+  - name: "The sales visit route"
     start: 0
-    end: 18
-  - name: Factory · Measure each system
-    start: 18
-    end: 36
-  - name: What to measure · Margin and consumption
-    start: 36
-    end: 54
+    end: 10.666667
+  - name: "Visiting before stock runs out"
+    start: 10.666667
+    end: 21.7
+  - name: "The cost of planning a hundred visits"
+    start: 21.7
+    end: 32.733333
+  - name: "The digital channel at year-end 2025"
+    start: 32.733333
+    end: 43.766667
+  - name: "Three views of the digital channel"
+    start: 43.766667
+    end: 54.6
+  - name: "How much passes through BEES"
+    start: 54.6
+    end: 65.633333
+  - name: "The brewer’s full-year accounts"
+    start: 65.633333
+    end: 76.666667
+  - name: "January through September"
+    start: 76.666667
+    end: 87.7
+  - name: "From the store to the brewery"
+    start: 87.7
+    end: 98.2
+  - name: "Two separate energy baselines"
+    start: 98.2
+    end: 108.866667
+  - name: "The fixed portion of electricity use"
+    start: 108.866667
+    end: 119.9
+  - name: "Investment covered by energy savings"
+    start: 119.9
+    end: 130.933333
 
 analisis-de-empresas/europa/abb.md:
   video: abb-video.mp4
@@ -2948,19 +3347,46 @@ analisis-de-empresas/europa/airbus.md:
   video_poster: airbus-video.jpg
   video_title: Airbus · How it uses AI
   video_summary: Maintenance · From alert to workshop · Inspection · Recording damage on the final assembly line
-  video_duration: PT54S
+  video_duration: PT131.433333S
   video_captions: airbus-video-visual-text.vtt
   video_transcript: airbus-video-transcript.html
   video_chapters:
-  - name: Skywise · From alert to maintenance
+  - name: "A warning before the next flight"
     start: 0
-    end: 18
-  - name: IKSANA · Inspection in final assembly
-    start: 18
-    end: 36
-  - name: What to measure · Flights and reinspection
-    start: 36
-    end: 54
+    end: 10.833333
+  - name: "The initial easyJet contract"
+    start: 10.833333
+    end: 21.833333
+  - name: "easyJet · Which events count?"
+    start: 21.833333
+    end: 32.866667
+  - name: "What the second count includes"
+    start: 32.866667
+    end: 43.9
+  - name: "Product and platform"
+    start: 43.9
+    end: 54.933333
+  - name: "The cost of acting on an alert"
+    start: 54.933333
+    end: 65.966667
+  - name: "What changed across one hundred flights"
+    start: 65.966667
+    end: 77
+  - name: "A mark on the fuselage"
+    start: 77
+    end: 87.333333
+  - name: "Reinspecting an aircraft"
+    start: 87.333333
+    end: 98.366667
+  - name: "Share of commercial aircraft"
+    start: 98.366667
+    end: 109.4
+  - name: "Deliveries through September"
+    start: 109.4
+    end: 120.4
+  - name: "Cash flow for the first nine months"
+    start: 120.4
+    end: 131.433333
 
 analisis-de-empresas/sp500/bank-of-america.md:
   video: bank-of-america-video.mp4
@@ -3005,19 +3431,46 @@ analisis-de-empresas/europa/british-american-tobacco.md:
   video_poster: british-american-tobacco-video.jpg
   video_title: British American Tobacco · How it uses AI
   video_summary: What affects business results · SAP testing · Preparing the first script
-  video_duration: PT54S
+  video_duration: PT132.166667S
   video_captions: british-american-tobacco-video-visual-text.vtt
   video_transcript: british-american-tobacco-video-transcript.html
   video_chapters:
-  - name: SAP testing · From manual step to draft
+  - name: "Preparing the SAP tests"
     start: 0
-    end: 18
-  - name: Factory · A signal for maintenance
-    start: 18
-    end: 36
-  - name: What to measure · Testing and production
-    start: 36
-    end: 54
+    end: 11
+  - name: "What the SAP pilot counts"
+    start: 11
+    end: 22.033333
+  - name: "Steps that pass the test"
+    start: 22.033333
+    end: 33.066667
+  - name: "From drafting to approval"
+    start: 33.066667
+    end: 44.1
+  - name: "Review workload changes the economics"
+    start: 44.1
+    end: 55.133333
+  - name: "Spending supported by saved hours"
+    start: 55.133333
+    end: 66.166667
+  - name: "The cost of a plant intervention"
+    start: 66.166667
+    end: 77.2
+  - name: "The BAT income statement"
+    start: 77.2
+    end: 88.033333
+  - name: "Effect of the Canadian provision"
+    start: 88.033333
+    end: 99.066667
+  - name: "Two first-half operating profit measures"
+    start: 99.066667
+    end: 110.1
+  - name: "The BAT transformation target"
+    start: 110.1
+    end: 121.133333
+  - name: "Expected Fit2Win one-off costs"
+    start: 121.133333
+    end: 132.166667
 
 analisis-de-empresas/sp500/costco.md:
   video: costco-video.mp4
@@ -3043,19 +3496,46 @@ analisis-de-empresas/europa/deutsche-telekom.md:
   video_poster: deutsche-telekom-video.jpg
   video_title: Deutsche Telekom · How it uses AI
   video_summary: An operator with service revenue and ongoing investment · Customer service · From hearing the question to resolving it
-  video_duration: PT54S
+  video_duration: PT131.466667S
   video_captions: deutsche-telekom-video-visual-text.vtt
   video_transcript: deutsche-telekom-video-transcript.html
   video_chapters:
-  - name: Frag Magenta · Resolve or route
+  - name: "The cost of resolving a telecoms enquiry"
     start: 0
-    end: 18
-  - name: Mobile network · Respond to congestion
-    start: 18
-    end: 36
-  - name: What to measure · Customer service
-    start: 36
-    end: 54
+    end: 10.166667
+  - name: "What Frag Magenta counts"
+    start: 10.166667
+    end: 21.2
+  - name: "The cost of resolving an enquiry"
+    start: 21.2
+    end: 32.233333
+  - name: "What each team takes over"
+    start: 32.233333
+    end: 43.266667
+  - name: "Response time reported for RAN Guardian"
+    start: 43.266667
+    end: 54.3
+  - name: "Customer minutes affected"
+    start: 54.3
+    end: 65.333333
+  - name: "Budget by value per minute"
+    start: 65.333333
+    end: 76.366667
+  - name: "How much comes from services"
+    start: 76.366667
+    end: 87.4
+  - name: "Investment in networks and operations"
+    start: 87.4
+    end: 98.4
+  - name: "Why the baseline changed"
+    start: 98.4
+    end: 109.433333
+  - name: "Comparable service revenue"
+    start: 109.433333
+    end: 120.433333
+  - name: "The period through September"
+    start: 120.433333
+    end: 131.466667
 
 analisis-de-empresas/sp500/goldman-sachs.md:
   video: goldman-sachs-video.mp4
@@ -3081,19 +3561,46 @@ analisis-de-empresas/europa/hermes.md:
   video_poster: hermes-video.jpg
   video_title: Hermès · How it uses AI
   video_summary: The business behind those workflows · Internal control · Flagging transactions that deviate from procedures
-  video_duration: PT54S
+  video_duration: PT131.266667S
   video_captions: hermes-video-visual-text.vtt
   video_transcript: hermes-video-transcript.html
   video_chapters:
-  - name: Internal control · A transaction to review
+  - name: "A transaction outside the usual pattern"
     start: 0
-    end: 18
-  - name: Logistics · Prepare a decision
-    start: 18
-    end: 36
-  - name: What to measure · Controls and replenishment
-    start: 36
-    end: 54
+    end: 10.333333
+  - name: "Rolling out the audit tool"
+    start: 10.333333
+    end: 21.366667
+  - name: "How many flags the team confirms"
+    start: 21.366667
+    end: 32.4
+  - name: "The rate behind the count"
+    start: 32.4
+    end: 43.433333
+  - name: "When reviewing more cases pays off"
+    start: 43.433333
+    end: 54.466667
+  - name: "The economics of a thousand shipments"
+    start: 54.466667
+    end: 65.133333
+  - name: "How much delivery improvements can cost"
+    start: 65.133333
+    end: 76.166667
+  - name: "Capacity in the repair service"
+    start: 76.166667
+    end: 87.166667
+  - name: "Sales and income at Hermès"
+    start: 87.166667
+    end: 98.166667
+  - name: "Comparing six-month periods"
+    start: 98.166667
+    end: 109.2
+  - name: "Two periods, the same margin"
+    start: 109.2
+    end: 120.233333
+  - name: "How exchange rates affect growth"
+    start: 120.233333
+    end: 131.266667
 
 analisis-de-empresas/sp500/home-depot.md:
   video: home-depot-video.mp4
@@ -3138,19 +3645,46 @@ analisis-de-empresas/europa/investor-ab.md:
   video_poster: investor-ab-video.jpg
   video_title: Investor AB · How it uses AI
   video_summary: Portfolio value and the size of the parent company · Parent · Setting priorities and monitoring progress
-  video_duration: PT54S
+  video_duration: PT131.7S
   video_captions: investor-ab-video-visual-text.vtt
   video_transcript: investor-ab-video-transcript.html
   video_chapters:
-  - name: Piab · Prioritize sales leads
+  - name: "Decisions at the parent company and at Piab"
     start: 0
-    end: 18
-  - name: Sarnova · Handle inquiries
-    start: 18
-    end: 36
-  - name: Parent company · Oversight and portfolio value
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Net value of the portfolio"
+    start: 11.033333
+    end: 22.066667
+  - name: "Adjusted net asset value per share"
+    start: 22.066667
+    end: 33.1
+  - name: "Three investment areas"
+    start: 33.1
+    end: 44.133333
+  - name: "Three measures over nine months"
+    start: 44.133333
+    end: 55.166667
+  - name: "How the Piab sales queue changes"
+    start: 55.166667
+    end: 66.2
+  - name: "Piab · The fifth extra sale decides the outcome"
+    start: 66.2
+    end: 77.233333
+  - name: "What Sarnova reported"
+    start: 77.233333
+    end: 87.566667
+  - name: "Time to deliver a checked answer"
+    start: 87.566667
+    end: 98.6
+  - name: "Sarnova · Cost of 10,000 enquiries"
+    start: 98.6
+    end: 109.633333
+  - name: "Available budget at Sarnova"
+    start: 109.633333
+    end: 120.666667
+  - name: "From operating company to shareholder"
+    start: 120.666667
+    end: 131.7
 
 analisis-de-empresas/sp500/johnson-johnson.md:
   video: johnson-johnson-video.mp4
@@ -3233,38 +3767,92 @@ analisis-de-empresas/sp500/oracle.md:
   video_poster: oracle-video.jpg
   video_title: Oracle · How it uses AI
   video_summary: Record and substantiate expenses · Classify and route support requests
-  video_duration: PT54S
+  video_duration: PT129.1S
   video_captions: oracle-video-visual-text.vtt
   video_transcript: oracle-video-transcript.html
   video_chapters:
-  - name: From receipt to expense line
+  - name: "From receipt to expense line"
     start: 0
-    end: 18
-  - name: Getting a request to the right team
-    start: 18
-    end: 36
-  - name: Finance, support and cloud
-    start: 36
-    end: 54
+    end: 9.833333
+  - name: "What each figure measures"
+    start: 9.833333
+    end: 20.866667
+  - name: "Invoice capture"
+    start: 20.866667
+    end: 30.7
+  - name: "Time to approve or block payment"
+    start: 30.7
+    end: 41.733333
+  - name: "When the feature pays"
+    start: 41.733333
+    end: 52.766667
+  - name: "Which team receives the request?"
+    start: 52.766667
+    end: 63.8
+  - name: "Correct first assignment"
+    start: 63.8
+    end: 74.133333
+  - name: "Resources available to invest"
+    start: 74.133333
+    end: 85.166667
+  - name: "Cloud in the accounts"
+    start: 85.166667
+    end: 96.2
+  - name: "Different rates of growth"
+    start: 96.2
+    end: 107.233333
+  - name: "Investment and cash flow"
+    start: 107.233333
+    end: 118.266667
+  - name: "Remaining performance obligations"
+    start: 118.266667
+    end: 129.1
 
 analisis-de-empresas/sp500/palo-alto-networks.md:
   video: palo-alto-networks-video.mp4
   video_poster: palo-alto-networks-video.jpg
   video_title: Palo Alto Networks · How it uses AI
   video_summary: Assisting a customer support agent · Giving the internal help desk a useful signal
-  video_duration: PT54S
+  video_duration: PT132.366667S
   video_captions: palo-alto-networks-video-visual-text.vtt
   video_transcript: palo-alto-networks-video-transcript.html
   video_chapters:
-  - name: A signal for the help desk
+  - name: "Customer support and internal diagnosis"
     start: 0
-    end: 18
-  - name: Assistance for support staff
-    start: 18
-    end: 36
-  - name: Support quality and cost
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Resolution time at the internal desk"
+    start: 11.033333
+    end: 22.066667
+  - name: "The NetSec case assistant"
+    start: 22.066667
+    end: 33.1
+  - name: "What the agent needs to confirm"
+    start: 33.1
+    end: 44.133333
+  - name: "Which suggestions pass review?"
+    start: 44.133333
+    end: 55.166667
+  - name: "How many interruptions occurred?"
+    start: 55.166667
+    end: 66.2
+  - name: "Closures without reopening"
+    start: 66.2
+    end: 77.2
+  - name: "Reopenings change the balance"
+    start: 77.2
+    end: 88.233333
+  - name: "Total cost of the two routes"
+    start: 88.233333
+    end: 99.266667
+  - name: "Budget with 30-minute reopenings"
+    start: 99.266667
+    end: 110.3
+  - name: "Quarterly revenue"
+    start: 110.3
+    end: 121.333333
+  - name: "Share of subscriptions and support"
+    start: 121.333333
+    end: 132.366667
 
 analisis-de-empresas/sp500/procter-gamble.md:
   video: procter-gamble-video.mp4
@@ -3336,19 +3924,46 @@ analisis-de-empresas/europa/rolls-royce.md:
   video_poster: rolls-royce-video.jpg
   video_title: Rolls-Royce · How it uses AI
   video_summary: Detecting signals while an engine is in service · Scheduling a visit a workshop can carry out
-  video_duration: PT54S
+  video_duration: PT131.333333S
   video_captions: rolls-royce-video-visual-text.vtt
   video_transcript: rolls-royce-video-transcript.html
   video_chapters:
-  - name: Civil aviation · Assess an alert
+  - name: "When an engine can enter the shop"
     start: 0
-    end: 18
-  - name: Optimiser · Find a shop slot
-    start: 18
-    end: 36
-  - name: What to measure · Time in the shop
-    start: 36
-    end: 54
+    end: 10.333333
+  - name: "Two ways to count engines"
+    start: 10.333333
+    end: 21.366667
+  - name: "From telemetry to maintenance"
+    start: 21.366667
+    end: 32.4
+  - name: "What the Microsoft case establishes"
+    start: 32.4
+    end: 43.433333
+  - name: "A date the shop can confirm"
+    start: 43.433333
+    end: 54.466667
+  - name: "Shop visits and major overhauls"
+    start: 54.466667
+    end: 65.5
+  - name: "One less day per engine"
+    start: 65.5
+    end: 76.533333
+  - name: "The value of a day in the shop"
+    start: 76.533333
+    end: 87.566667
+  - name: "Who carries maintenance risk"
+    start: 87.566667
+    end: 98.6
+  - name: "Civil Aerospace in 2025"
+    start: 98.6
+    end: 109.633333
+  - name: "Changes in operating margin"
+    start: 109.633333
+    end: 120.3
+  - name: "Group and civil half-year results"
+    start: 120.3
+    end: 131.333333
 
 analisis-de-empresas/sp500/rtx.md:
   video: rtx-video.mp4
@@ -3374,19 +3989,46 @@ analisis-de-empresas/europa/safran.md:
   video_poster: safran-video.jpg
   video_title: Safran · How it uses AI
   video_summary: CFM · From an engine signal to a recommendation · Landing Systems · Plan an equipment intervention
-  video_duration: PT54S
+  video_duration: PT130.2S
   video_captions: safran-video-visual-text.vtt
   video_transcript: safran-video-transcript.html
   video_chapters:
-  - name: LEAP · Assess a civil engine alert
+  - name: "Two monitoring points on the aircraft"
     start: 0
-    end: 18
-  - name: FleetLife · Plan landing system maintenance
-    start: 18
-    end: 36
-  - name: What to measure · Plans and events
-    start: 36
-    end: 54
+    end: 10.333333
+  - name: "Where engine signals come from"
+    start: 10.333333
+    end: 21
+  - name: "What CFM compares over a decade"
+    start: 21
+    end: 32.033333
+  - name: "Days left after an alert"
+    start: 32.033333
+    end: 43.066667
+  - name: "FleetLife · Experience and contract"
+    start: 43.066667
+    end: 54.1
+  - name: "Aircraft included in the contract"
+    start: 54.1
+    end: 65.133333
+  - name: "From alert to useful decision"
+    start: 65.133333
+    end: 76.133333
+  - name: "Which decisions return an aircraft to service?"
+    start: 76.133333
+    end: 87.166667
+  - name: "Budget remaining after review"
+    start: 87.166667
+    end: 98.2
+  - name: "The shop investment plan"
+    start: 98.2
+    end: 109.2
+  - name: "First-half revenue"
+    start: 109.2
+    end: 120.2
+  - name: "Recurring operating income"
+    start: 120.2
+    end: 130.2
 
 analisis-de-empresas/europa/sanofi.md:
   video: sanofi-video.mp4
@@ -3439,228 +4081,552 @@ analisis-de-empresas/europa/ubs.md:
   video_poster: ubs-video.jpg
   video_title: UBS · How it uses AI
   video_summary: Red · From searching documents to verifying a response · Payments · Clearing lower-risk alerts
-  video_duration: PT54S
+  video_duration: PT132S
   video_captions: ubs-video-visual-text.vtt
   video_transcript: ubs-video-transcript.html
   video_chapters:
-  - name: Red · Find the reference
+  - name: "Checking whether an answer is current"
     start: 0
-    end: 18
-  - name: Payments · Review the case
-    start: 18
-    end: 36
-  - name: What to measure · Verified work
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Who can use Red?"
+    start: 11.033333
+    end: 22.066667
+  - name: "Time spent checking the draft"
+    start: 22.066667
+    end: 33.1
+  - name: "What difference does one more minute make?"
+    start: 33.1
+    end: 44.133333
+  - name: "Alerts released in the published case"
+    start: 44.133333
+    end: 55.133333
+  - name: "CORISC economics"
+    start: 55.133333
+    end: 65.8
+  - name: "Work shifting to audit"
+    start: 65.8
+    end: 76.833333
+  - name: "Allocating a hundred reviews"
+    start: 76.833333
+    end: 87.866667
+  - name: "Interpreting the review"
+    start: 87.866667
+    end: 98.9
+  - name: "UBS results in 2025"
+    start: 98.9
+    end: 109.933333
+  - name: "Two views of the third quarter"
+    start: 109.933333
+    end: 120.966667
+  - name: "How much of the portfolio is live"
+    start: 120.966667
+    end: 132
 
 analisis-de-empresas/europa/arm.md:
   video: arm-video.mp4
   video_poster: arm-video.jpg
   video_title: Arm and AI · Performance per chip and per server rack
   video_summary: What the Arm AGI CPU test against AMD EPYC 9755 measures, how memory affects the comparison and how much a customer must save to recover migration costs.
-  video_duration: PT55S
+  video_duration: PT132.166667S
   video_captions: arm-video-visual-text.vtt
   video_transcript: arm-video-transcript.html
   video_chapters:
-  - name: Licences and royalties
+  - name: "The lead changes hands"
     start: 0
-    end: 18
-  - name: What the CPU does
-    start: 18
-    end: 37
-  - name: From benchmarks to cost per task
-    start: 37
-    end: 55
+    end: 11.033333
+  - name: "Workload mix changes the result"
+    start: 11.033333
+    end: 22.066667
+  - name: "Four workloads in the same model"
+    start: 22.066667
+    end: 33.1
+  - name: "Memory changes density"
+    start: 33.1
+    end: 44.133333
+  - name: "What if CPU time halves?"
+    start: 44.133333
+    end: 55.166667
+  - name: "The cost of being late"
+    start: 55.166667
+    end: 66.2
+  - name: "Work required to migrate"
+    start: 66.2
+    end: 77.233333
+  - name: "How much of the bill goes away?"
+    start: 77.233333
+    end: 88.266667
+  - name: "Two views of the same growth"
+    start: 88.266667
+    end: 99.3
+  - name: "Where additional revenue comes from"
+    start: 99.3
+    end: 110.133333
+  - name: "A closer look at licensing"
+    start: 110.133333
+    end: 121.133333
+  - name: "Arm’s CPU outlook"
+    start: 121.133333
+    end: 132.166667
 
 analisis-de-empresas/europa/chubb.md:
   video: chubb-video.mp4
   video_poster: chubb-video.jpg
   video_title: Chubb and AI · The cost of getting cover wrong
   video_summary: How ChubbLLM recommends coverage, what the combined ratio tells us and how a missed exclusion can absorb the savings from automated underwriting.
-  video_duration: PT54S
+  video_duration: PT129.5S
   video_captions: chubb-video-visual-text.vtt
   video_transcript: chubb-video-transcript.html
   video_chapters:
-  - name: Premiums and earnings
+  - name: "The missing line in a quote"
     start: 0
-    end: 18
-  - name: What ChubbLLM recommends
-    start: 18
-    end: 36
-  - name: Cover in the final policy
-    start: 36
-    end: 54
+    end: 11
+  - name: "Introducing ChubbLLM"
+    start: 11
+    end: 21.333333
+  - name: "Who keeps the premium"
+    start: 21.333333
+    end: 32.366667
+  - name: "How $100 is divided"
+    start: 32.366667
+    end: 43.4
+  - name: "The weight of earlier claims"
+    start: 43.4
+    end: 54.433333
+  - name: "The share of California wildfires"
+    start: 54.433333
+    end: 65.266667
+  - name: "Two sites facing one risk"
+    start: 65.266667
+    end: 76.3
+  - name: "Counting documents"
+    start: 76.3
+    end: 85.6
+  - name: "Ten documents to review"
+    start: 85.6
+    end: 96.6
+  - name: "Proposals that need correction"
+    start: 96.6
+    end: 107.633333
+  - name: "How much saved time is useful?"
+    start: 107.633333
+    end: 118.666667
+  - name: "The cost of missing a condition"
+    start: 118.666667
+    end: 129.5
 
 analisis-de-empresas/europa/accenture.md:
   video: accenture-video.mp4
   video_poster: accenture-video.jpg
   video_title: Accenture and AI · How much time does a faster bid save?
   video_summary: What Accenture’s reported 50% productivity gain on first drafts means and how to check whether the time saving survives technical and legal review.
-  video_duration: PT55S
+  video_duration: PT132.4S
   video_captions: accenture-video-visual-text.vtt
   video_transcript: accenture-video-transcript.html
   video_chapters:
-  - name: Sales at scale
+  - name: "Which site is missing from the attachment?"
     start: 0
-    end: 18
-  - name: The first response to a tender
-    start: 18
-    end: 37
-  - name: The cost of delivering the bid
-    start: 37
-    end: 55
+    end: 11.033333
+  - name: "How Accenture organises proposals"
+    start: 11.033333
+    end: 22.066667
+  - name: "Divide one hour into drafts"
+    start: 22.066667
+    end: 33.1
+  - name: "Who gets the two hours back?"
+    start: 33.1
+    end: 44.133333
+  - name: "Where work builds up in a proposal"
+    start: 44.133333
+    end: 55.166667
+  - name: "Changing the sales process"
+    start: 55.166667
+    end: 66.2
+  - name: "When a sale becomes revenue"
+    start: 66.2
+    end: 77.233333
+  - name: "Revenue by type of work"
+    start: 77.233333
+    end: 88.266667
+  - name: "Did the sales bill fall?"
+    start: 88.266667
+    end: 99.3
+  - name: "The following quarter"
+    start: 99.3
+    end: 110.333333
+  - name: "Two wins, three staffing options"
+    start: 110.333333
+    end: 121.366667
+  - name: "Spending room across a hundred proposals"
+    start: 121.366667
+    end: 132.4
 
 analisis-de-empresas/europa/spotify.md:
   video: spotify-video.mp4
   video_poster: spotify-video.jpg
   video_title: Spotify and AI · How much listening time does DJ add?
   video_summary: What DJ’s 25% share of listening measures, how to separate the voice from the song choices and what usage can tell us about Premium renewals.
-  video_duration: PT54S
+  video_duration: PT131.866667S
   video_captions: spotify-video-visual-text.vtt
   video_transcript: spotify-video-transcript.html
   video_chapters:
-  - name: Spotify’s business
+  - name: "The same hour of DJ"
     start: 0
-    end: 18
-  - name: Music, commentary and voice
-    start: 18
-    end: 36
-  - name: The full week
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Where did the extra hour come from?"
+    start: 11.033333
+    end: 22.066667
+  - name: "What does each percentage count?"
+    start: 22.066667
+    end: 33.1
+  - name: "How spoken time changes"
+    start: 33.1
+    end: 44.133333
+  - name: "A hundred discoveries, different distributions"
+    start: 44.133333
+    end: 55.166667
+  - name: "The podcast recommendation test"
+    start: 55.166667
+    end: 66.2
+  - name: "Who funds the platform"
+    start: 66.2
+    end: 76.7
+  - name: "What remains of revenue"
+    start: 76.7
+    end: 87.733333
+  - name: "Active users and subscribers"
+    start: 87.733333
+    end: 98.766667
+  - name: "From 453 to 495 cents"
+    start: 98.766667
+    end: 109.8
+  - name: "Revenue for the quarter"
+    start: 109.8
+    end: 120.833333
+  - name: "Margin available to fund recommendations"
+    start: 120.833333
+    end: 131.866667
 
 analisis-de-empresas/europa/siemens-energy.md:
   video: siemens-energy-video.mp4
   video_poster: siemens-energy-video.jpg
   video_title: Omterra and Siemens Energy · AI during a power outage
   video_summary: How to test the Orlando grid lab and when the order of repairs changes. Orders, revenue and margins at Siemens Energy in fiscal 2026.
-  video_duration: PT54S
+  video_duration: PT132.4S
   video_captions: siemens-energy-video-visual-text.vtt
   video_transcript: siemens-energy-video-transcript.html
   video_chapters:
-  - name: The Siemens Energy business
+  - name: "How long each neighbourhood waits"
     start: 0
-    end: 18
-  - name: The Orlando laboratory
-    start: 18
-    end: 36
-  - name: Minutes of interruption avoided
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "The cost of changing the order"
+    start: 11.033333
+    end: 22.066667
+  - name: "The break-even point"
+    start: 22.066667
+    end: 33.1
+  - name: "Reconstructing damage to the grid"
+    start: 33.1
+    end: 44.133333
+  - name: "The picture that had yet to arrive"
+    start: 44.133333
+    end: 55.166667
+  - name: "Time left after a warning"
+    start: 55.166667
+    end: 66.2
+  - name: "When the backup supply fails"
+    start: 66.2
+    end: 77.233333
+  - name: "Which businesses grew?"
+    start: 77.233333
+    end: 88.266667
+  - name: "How much growth came from the grid"
+    start: 88.266667
+    end: 99.3
+  - name: "Work still to deliver"
+    start: 99.3
+    end: 110.333333
+  - name: "Profitability at Grid Technologies"
+    start: 110.333333
+    end: 121.366667
+  - name: "Group backlog outlook"
+    start: 121.366667
+    end: 132.4
 
 analisis-de-empresas/europa/zurich.md:
   video: zurich-video.mp4
   video_poster: zurich-video.jpg
   video_title: Zurich and AI · How much sooner does the quote arrive?
   video_summary: Zurich reports a 78% processing time reduction in UK commercial underwriting. How to check what the broker and customer actually gain.
-  video_duration: PT54S
+  video_duration: PT131.966667S
   video_captions: zurich-video-visual-text.vtt
   video_transcript: zurich-video-transcript.html
   video_chapters:
-  - name: Property and casualty insurance
+  - name: "Which day is the email read?"
     start: 0
-    end: 18
-  - name: The underwriting workbench
-    start: 18
-    end: 37
-  - name: The broker’s wait
-    start: 37
-    end: 54
+    end: 11.033333
+  - name: "The 78% reduction reported by Zurich"
+    start: 11.033333
+    end: 22.033333
+  - name: "When the 39 minutes fade away"
+    start: 22.033333
+    end: 33.066667
+  - name: "The share of exceptions"
+    start: 33.066667
+    end: 44.1
+  - name: "Capacity, submissions and contracts"
+    start: 44.1
+    end: 55.1
+  - name: "The effect on conversion"
+    start: 55.1
+    end: 66.133333
+  - name: "The volume that pays for integration"
+    start: 66.133333
+    end: 77.166667
+  - name: "Two results for one division"
+    start: 77.166667
+    end: 88.2
+  - name: "Two opposing movements"
+    start: 88.2
+    end: 99.233333
+  - name: "Group results"
+    start: 99.233333
+    end: 109.9
+  - name: "Nine-month performance"
+    start: 109.9
+    end: 120.933333
+  - name: "When the customer gets an answer"
+    start: 120.933333
+    end: 131.966667
 
 analisis-de-empresas/europa/bp.md:
   video: bp-video.mp4
   video_poster: bp-video.jpg
   video_title: BP and PlantPulse · When a warning prevents downtime
   video_summary: What BP’s AI looks for in equipment histories and how to distinguish upstream plant reliability from hours of downtime actually avoided.
-  video_duration: PT55S
+  video_duration: PT130.766667S
   video_captions: bp-video-visual-text.vtt
   video_transcript: bp-video-transcript.html
   video_chapters:
-  - name: BP’s business
+  - name: "A valve that must arrive on time"
     start: 0
-    end: 19
-  - name: What PlantPulse looks for
-    start: 19
-    end: 37
-  - name: Evidence of intervention
-    start: 37
-    end: 55
+    end: 10.166667
+  - name: "The part and the clock"
+    start: 10.166667
+    end: 21.2
+  - name: "Time to approve a work order"
+    start: 21.2
+    end: 32.233333
+  - name: "How much production would be recovered later?"
+    start: 32.233333
+    end: 43.266667
+  - name: "The displaced job has a cost too"
+    start: 43.266667
+    end: 54.3
+  - name: "The well production case"
+    start: 54.3
+    end: 64.8
+  - name: "Upstream plant reliability"
+    start: 64.8
+    end: 75.833333
+  - name: "Production and availability"
+    start: 75.833333
+    end: 86.866667
+  - name: "Two movements in opposite directions"
+    start: 86.866667
+    end: 97.866667
+  - name: "Sources of operating revenue"
+    start: 97.866667
+    end: 108.7
+  - name: "What BP sold to customers"
+    start: 108.7
+    end: 119.733333
+  - name: "From $12.642 billion to $55 million"
+    start: 119.733333
+    end: 130.766667
 
 analisis-de-empresas/europa/bnp-paribas.md:
   video: bnp-paribas-video.mp4
   video_poster: bnp-paribas-video.jpg
   video_title: BNP Paribas and AI · Five days off a mortgage application
   video_summary: What Doc Factory checks in France and how to distinguish half an hour of adviser work from five fewer days spent waiting for a mortgage.
-  video_duration: PT54S
+  video_duration: PT132S
   video_captions: bnp-paribas-video-visual-text.vtt
   video_transcript: bnp-paribas-video-transcript.html
   video_chapters:
-  - name: The bank’s business
+  - name: "A mortgage with one missing detail"
     start: 0
-    end: 18
-  - name: Checking the documents
-    start: 18
-    end: 36
-  - name: The customer’s wait
-    start: 36
-    end: 54
+    end: 11
+  - name: "An accurate reading and an open question"
+    start: 11
+    end: 22.033333
+  - name: "Are we counting files or fields?"
+    start: 22.033333
+    end: 33.066667
+  - name: "Which clock is running?"
+    start: 33.066667
+    end: 44.1
+  - name: "Scope of the target"
+    start: 44.1
+    end: 54.766667
+  - name: "Avoiding a five-day delay"
+    start: 54.766667
+    end: 65.8
+  - name: "What remains after review"
+    start: 65.8
+    end: 76.833333
+  - name: "What determines signing day"
+    start: 76.833333
+    end: 87.866667
+  - name: "Net interest and fee income"
+    start: 87.866667
+    end: 98.9
+  - name: "When funding costs fall"
+    start: 98.9
+    end: 109.933333
+  - name: "Business in France"
+    start: 109.933333
+    end: 120.966667
+  - name: "Budget at different volumes"
+    start: 120.966667
+    end: 132
 
 analisis-de-empresas/europa/enel.md:
   video: enel-video.mp4
   video_poster: enel-video.jpg
   video_title: Enel and AI · What an hour of wind is worth
   video_summary: How to assess Enel Green Power’s control room assistant in Spain using available wind, grid constraints and electricity measured at the delivery point.
-  video_duration: PT54S
+  video_duration: PT129.066667S
   video_captions: enel-video-visual-text.vtt
   video_transcript: enel-video-transcript.html
   video_chapters:
-  - name: The electricity business
+  - name: "The same hour of downtime"
     start: 0
-    end: 18
-  - name: The control room assistant
-    start: 18
-    end: 36
-  - name: Energy delivered to the grid
-    start: 36
-    end: 54
+    end: 10.5
+  - name: "The predictive maintenance network"
+    start: 10.5
+    end: 21.533333
+  - name: "From turbine to control room"
+    start: 21.533333
+    end: 31.2
+  - name: "The farm can deliver only 10 MW"
+    start: 31.2
+    end: 42.233333
+  - name: "One wind farm, three settlements"
+    start: 42.233333
+    end: 53.266667
+  - name: "What the meter records"
+    start: 53.266667
+    end: 64.3
+  - name: "The cost of a visit"
+    start: 64.3
+    end: 75.333333
+  - name: "Iberian wind by quarter"
+    start: 75.333333
+    end: 86.366667
+  - name: "Why revenue grew"
+    start: 86.366667
+    end: 97.4
+  - name: "Who buys inside the group?"
+    start: 97.4
+    end: 108.233333
+  - name: "From divisions to group revenue"
+    start: 108.233333
+    end: 119.066667
+  - name: "Planned capacity through 2028"
+    start: 119.066667
+    end: 129.066667
 
 analisis-de-empresas/europa/intesa-sanpaolo.md:
   video: intesa-sanpaolo-video.mp4
   video_poster: intesa-sanpaolo-video.jpg
   video_title: Intesa Sanpaolo · Which calls should AI transfer?
   video_summary: The bank aims to automate over 80% of Digital Branch requests by 2029. How to check whether customers have to call again about the same issue.
-  video_duration: PT54S
+  video_duration: PT132.4S
   video_captions: intesa-sanpaolo-video-visual-text.vtt
   video_transcript: intesa-sanpaolo-video-transcript.html
   video_chapters:
-  - name: The bank’s business
+  - name: "The valuation is in. Can we sign?"
     start: 0
-    end: 18
-  - name: The Digital Branch
-    start: 18
-    end: 36
-  - name: Resolving the reason for contact
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Reach of the Digital Branch"
+    start: 11.033333
+    end: 22.066667
+  - name: "The distance to 2029"
+    start: 22.066667
+    end: 33.1
+  - name: "How much work returns as repeat contact?"
+    start: 33.1
+    end: 44.133333
+  - name: "Change the call mix"
+    start: 44.133333
+    end: 55.166667
+  - name: "The second call changes the result"
+    start: 55.166667
+    end: 66.2
+  - name: "The cost of calling again"
+    start: 66.2
+    end: 77.233333
+  - name: "What offset lower interest income?"
+    start: 77.233333
+    end: 88.266667
+  - name: "From income to group profit"
+    start: 88.266667
+    end: 99.3
+  - name: "The denominator effect"
+    start: 99.3
+    end: 110.333333
+  - name: "Where the improvement came from"
+    start: 110.333333
+    end: 121.366667
+  - name: "Spending covered by time saved"
+    start: 121.366667
+    end: 132.4
 
 analisis-de-empresas/europa/axa.md:
   video: axa-video.mp4
   video_poster: axa-video.jpg
   video_title: AXA · The email that takes longer to check than to write
   video_summary: AXA is bringing AI into Outlook, Word and Teams. A travel policy shows how much time a draft can save once the reviewer checks which terms applied.
-  video_duration: PT54S
+  video_duration: PT132.4S
   video_captions: axa-video-visual-text.vtt
   video_transcript: axa-video-transcript.html
   video_chapters:
-  - name: The scale of AXA
+  - name: "What did the assistant read?"
     start: 0
-    end: 19
-  - name: From Secure GPT to Copilot
-    start: 19
-    end: 36
-  - name: What it costs to check a draft
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Moving the date changes the answer"
+    start: 11.033333
+    end: 22.066667
+  - name: "The first Secure GPT rollout"
+    start: 22.066667
+    end: 33.1
+  - name: "Assistance moves into the inbox"
+    start: 33.1
+    end: 44.133333
+  - name: "Five entities share infrastructure"
+    start: 44.133333
+    end: 55.166667
+  - name: "Two businesses of similar size"
+    start: 55.166667
+    end: 66.2
+  - name: "Why the earnings measure matters"
+    start: 66.2
+    end: 77.233333
+  - name: "The first nine months of 2026"
+    start: 77.233333
+    end: 88.266667
+  - name: "The cost of each check"
+    start: 88.266667
+    end: 99.3
+  - name: "When the time saving runs out"
+    start: 99.3
+    end: 110.333333
+  - name: "When corrections use up the saving"
+    start: 110.333333
+    end: 121.366667
+  - name: "Time available to reinvest"
+    start: 121.366667
+    end: 132.4
 
 analisis-de-empresas/europa/gsk.md:
   video: gsk-video.mp4
@@ -3713,19 +4679,46 @@ analisis-de-empresas/europa/equinor.md:
   video_poster: equinor-video.jpg
   video_title: Equinor · Who gets the $130 million?
   video_summary: Equinor uses AI in maintenance, well planning and seismic interpretation. Johan Sverdrup illustrates the gap between partner savings and the operator’s share.
-  video_duration: PT55S
+  video_duration: PT130.3S
   video_captions: equinor-video-visual-text.vtt
   video_transcript: equinor-video-transcript.html
   video_chapters:
-  - name: Machines and sensors
+  - name: "Eight wells beneath the sea"
     start: 0
-    end: 18
-  - name: Spotting possible failures
-    start: 18
-    end: 36
-  - name: Sharing value among partners
-    start: 36
-    end: 55
+    end: 10.333333
+  - name: "Investment and planned start-up"
+    start: 10.333333
+    end: 21.366667
+  - name: "An alternative in the planning process"
+    start: 21.366667
+    end: 32.4
+  - name: "Johan Sverdrup · Hypothetical split"
+    start: 32.4
+    end: 43.433333
+  - name: "Three overlapping figures"
+    start: 43.433333
+    end: 54.466667
+  - name: "A rotating machine’s signal"
+    start: 54.466667
+    end: 64.133333
+  - name: "Would the spare arrive in time?"
+    start: 64.133333
+    end: 75.166667
+  - name: "The cost of an uncertain shutdown"
+    start: 75.166667
+    end: 86.2
+  - name: "The balance of operating days"
+    start: 86.2
+    end: 97.233333
+  - name: "Two days released, two different bills"
+    start: 97.233333
+    end: 108.266667
+  - name: "Higher revenue and lower income"
+    start: 108.266667
+    end: 119.3
+  - name: "Norway’s share of adjusted earnings"
+    start: 119.3
+    end: 130.3
 
 analisis-de-empresas/europa/atlas-copco.md:
   video: atlas-copco-video.mp4
@@ -3778,19 +4771,46 @@ analisis-de-empresas/europa/unilever.md:
   video_poster: unilever-video.jpg
   video_title: Unilever · How it uses AI
   video_summary: Measuring the business after the Ice Cream demerger · TRESemmé Thailand · Reusing the product image
-  video_duration: PT54S
+  video_duration: PT131.633333S
   video_captions: unilever-video-visual-text.vtt
   video_transcript: unilever-video-transcript.html
   video_chapters:
-  - name: TRESemmé · A reusable image
+  - name: "One digital package for many campaigns"
     start: 0
-    end: 18
-  - name: Raeford · Anticipate a bottleneck
-    start: 18
-    end: 36
-  - name: What to measure · Assets and conforming units
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Results reported in Thailand"
+    start: 11.033333
+    end: 22.066667
+  - name: "When the replica pays for itself"
+    start: 22.066667
+    end: 33.1
+  - name: "One change across twenty images"
+    start: 33.1
+    end: 44.133333
+  - name: "Twenty uses of a replica"
+    start: 44.133333
+    end: 55.166667
+  - name: "The forecast behind production"
+    start: 55.166667
+    end: 66.2
+  - name: "Three measures at Raeford"
+    start: 66.2
+    end: 77.233333
+  - name: "The same output with less material"
+    start: 77.233333
+    end: 88.233333
+  - name: "Which businesses enter the comparison"
+    start: 88.233333
+    end: 99.266667
+  - name: "Two reporting bases for 2025"
+    start: 99.266667
+    end: 110.266667
+  - name: "Two measures of operating profit"
+    start: 110.266667
+    end: 120.6
+  - name: "The planned business mix"
+    start: 120.6
+    end: 131.633333
 
 analisis-de-empresas/sp500/unitedhealth-group.md:
   video: unitedhealth-group-video.mp4
@@ -3881,19 +4901,46 @@ analisis-de-empresas/sp500/micron.md:
   video_poster: micron-video.jpg
   video_title: Micron · How it uses AI
   video_summary: From classifying images to investigating the process · Preparing memory for a customer platform
-  video_duration: PT54S
+  video_duration: PT130.333333S
   video_captions: micron-video-visual-text.vtt
   video_transcript: micron-video-transcript.html
   video_chapters:
-  - name: A wafer and its defects
+  - name: "Tracing a wafer defect"
     start: 0
-    end: 18
-  - name: Memory ships from the factory
-    start: 18
-    end: 36
-  - name: Two different outcomes
-    start: 36
-    end: 54
+    end: 9.5
+  - name: "Three Singapore site results"
+    start: 9.5
+    end: 20.533333
+  - name: "How many marks are confirmed per lot?"
+    start: 20.533333
+    end: 31.566667
+  - name: "The inspection threshold"
+    start: 31.566667
+    end: 42.6
+  - name: "Twelve layers beside the accelerator"
+    start: 42.6
+    end: 53.633333
+  - name: "Packaging acceptance"
+    start: 53.633333
+    end: 64.666667
+  - name: "The new Singapore facility"
+    start: 64.666667
+    end: 75.166667
+  - name: "Growth over the fiscal year"
+    start: 75.166667
+    end: 86.2
+  - name: "Revenue and gross profit"
+    start: 86.2
+    end: 97.233333
+  - name: "Memory families"
+    start: 97.233333
+    end: 108.266667
+  - name: "Cash flow funding expansion"
+    start: 108.266667
+    end: 119.3
+  - name: "When new capacity could arrive"
+    start: 119.3
+    end: 130.333333
 
 analisis-de-empresas/europa/novo-nordisk.md:
   video: novo-nordisk-video.mp4
@@ -3946,19 +4993,46 @@ analisis-de-empresas/europa/richemont.md:
   video_poster: richemont-video.jpg
   video_title: Richemont · How it uses AI
   video_summary: The boutique in the group accounts · Cartier · Finding a model from a photo
-  video_duration: PT54S
+  video_duration: PT131.633333S
   video_captions: richemont-video-visual-text.vtt
   video_transcript: richemont-video-transcript.html
   video_chapters:
-  - name: Cartier · Find a watch from a photo
+  - name: "From Cartier’s catalogue to the sales counter"
     start: 0
-    end: 18
-  - name: Appointments · Prepare an invitation
-    start: 18
-    end: 36
-  - name: What to measure · Identification and appointments
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "What Cartier’s search results establish"
+    start: 11.033333
+    end: 22.066667
+  - name: "How a photograph changes similarity"
+    start: 22.066667
+    end: 33.1
+  - name: "The value of identifying the watch sooner"
+    start: 33.1
+    end: 44.133333
+  - name: "From ten extra appointments to four purchases"
+    start: 44.133333
+    end: 55.166667
+  - name: "Spending supported by extra purchases"
+    start: 55.166667
+    end: 66.2
+  - name: "Boutiques in the accounts"
+    start: 66.2
+    end: 77.233333
+  - name: "Sales in directly operated stores"
+    start: 77.233333
+    end: 88.066667
+  - name: "Full-year results"
+    start: 88.066667
+    end: 98.733333
+  - name: "Growth at different exchange rates"
+    start: 98.733333
+    end: 109.566667
+  - name: "Six months to September"
+    start: 109.566667
+    end: 120.6
+  - name: "A second look at the margin"
+    start: 120.6
+    end: 131.633333
 
 analisis-de-empresas/03_santander.md:
   video: 03_santander-video.mp4
@@ -4057,19 +5131,46 @@ analisis-de-empresas/europa/unicredit.md:
   video_poster: unicredit-video.jpg
   video_title: UniCredit · How it uses AI
   video_summary: DealSync · Finding counterparties for mid-sized businesses · Cheques · Reducing the work in a repetitive process
-  video_duration: PT54S
+  video_duration: PT130.266667S
   video_captions: unicredit-video-visual-text.vtt
   video_transcript: unicredit-video-transcript.html
   video_chapters:
-  - name: DealSync · Suggest counterparties
+  - name: "Finding a counterparty"
     start: 0
-    end: 18
-  - name: Cheques · Automate part of processing
-    start: 18
-    end: 36
-  - name: What to measure · Mandates and cheques
-    start: 36
-    end: 54
+    end: 9.833333
+  - name: "Who the service reaches"
+    start: 9.833333
+    end: 20.866667
+  - name: "What DealSync counts"
+    start: 20.866667
+    end: 31.9
+  - name: "How work shifts within a mandate"
+    start: 31.9
+    end: 42.933333
+  - name: "Two deals change the economics"
+    start: 42.933333
+    end: 53.966667
+  - name: "UniCredit’s second workflow"
+    start: 53.966667
+    end: 64.633333
+  - name: "Cheques per day"
+    start: 64.633333
+    end: 75.633333
+  - name: "How many exceptions can the process absorb?"
+    start: 75.633333
+    end: 86.666667
+  - name: "How much the system can cost"
+    start: 86.666667
+    end: 97.7
+  - name: "The bank in 2025"
+    start: 97.7
+    end: 108.733333
+  - name: "Two measures of profit"
+    start: 108.733333
+    end: 119.233333
+  - name: "The quarter within the year"
+    start: 119.233333
+    end: 130.266667
 
 analisis-de-empresas/sp500/amgen.md:
   video: amgen-video.mp4
@@ -4198,19 +5299,46 @@ analisis-de-empresas/sp500/cisco.md:
   video_poster: cisco-video.jpg
   video_title: Cisco · How it uses AI
   video_summary: Review the sales pipeline · Resolve and escalate support issues
-  video_duration: PT54S
+  video_duration: PT131.3S
   video_captions: cisco-video-visual-text.vtt
   video_transcript: cisco-video-transcript.html
   video_chapters:
-  - name: Updating a sales opportunity
+  - name: "Sales follow-up and incident escalation"
     start: 0
-    end: 18
-  - name: Escalating with context
-    start: 18
-    end: 36
-  - name: From activity to cost
-    start: 36
-    end: 54
+    end: 10.5
+  - name: "Three stages of internal assistance"
+    start: 10.5
+    end: 21.333333
+  - name: "Three measures of adoption"
+    start: 21.333333
+    end: 32.366667
+  - name: "Time spent confirming permissions"
+    start: 32.366667
+    end: 43.4
+  - name: "Sales review threshold"
+    start: 43.4
+    end: 54.433333
+  - name: "Support inside the product"
+    start: 54.433333
+    end: 65.1
+  - name: "The cost of requesting more information"
+    start: 65.1
+    end: 76.133333
+  - name: "How many reopenings use up the savings?"
+    start: 76.133333
+    end: 87.166667
+  - name: "What the workflow can afford"
+    start: 87.166667
+    end: 98.2
+  - name: "Revenue and GAAP net income"
+    start: 98.2
+    end: 109.233333
+  - name: "Where revenue grew fastest"
+    start: 109.233333
+    end: 120.266667
+  - name: "Group gross margin"
+    start: 120.266667
+    end: 131.3
 
 analisis-de-empresas/sp500/coca-cola.md:
   video: coca-cola-video.mp4
@@ -4320,38 +5448,92 @@ analisis-de-empresas/sp500/intel.md:
   video_poster: intel-video.jpg
   video_title: Intel · How it uses AI
   video_summary: Detect defects during wafer thinning · Prepare failure mode analysis
-  video_duration: PT54S
+  video_duration: PT129.066667S
   video_captions: intel-video-visual-text.vtt
   video_transcript: intel-video-transcript.html
   video_chapters:
-  - name: An inspection during manufacturing
+  - name: "Manufacturing defects and failure analysis"
     start: 0
-    end: 18
-  - name: Grouping signs of failure
-    start: 18
-    end: 36
-  - name: The alert and the confirmation
-    start: 36
-    end: 54
+    end: 9.666667
+  - name: "Problems spotted earlier"
+    start: 9.666667
+    end: 19.5
+  - name: "How to handle a wafer signal"
+    start: 19.5
+    end: 30.533333
+  - name: "Changing the detection threshold"
+    start: 30.533333
+    end: 41.566667
+  - name: "The value of wafer recovery"
+    start: 41.566667
+    end: 52.6
+  - name: "Final simulated losses"
+    start: 52.6
+    end: 63.6
+  - name: "Six months of manufacturing records"
+    start: 63.6
+    end: 74.633333
+  - name: "What changes when entire lots are held out"
+    start: 74.633333
+    end: 85.666667
+  - name: "Intel consolidated revenue"
+    start: 85.666667
+    end: 96.333333
+  - name: "Internal Foundry revenue"
+    start: 96.333333
+    end: 107.366667
+  - name: "Investment announced in Ireland"
+    start: 107.366667
+    end: 118.033333
+  - name: "Room for false alarms"
+    start: 118.033333
+    end: 129.066667
 
 analisis-de-empresas/sp500/lam-research.md:
   video: lam-research-video.mp4
   video_poster: lam-research-video.jpg
   video_title: Lam Research · How it uses AI
   video_summary: Predictive troubleshooting with EI-DA easy · Physical maintenance with Dextro
-  video_duration: PT54S
+  video_duration: PT132.2S
   video_captions: lam-research-video-visual-text.vtt
   video_transcript: lam-research-video-transcript.html
   video_chapters:
-  - name: EI-DA easy · Investigate a signal
+  - name: "A deviation in the Lam fleet"
     start: 0
-    end: 18
-  - name: Dextro · Assist maintenance
-    start: 18
-    end: 36
-  - name: What to measure · Diagnostics and maintenance
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Diagnostic threshold"
+    start: 11.033333
+    end: 22.066667
+  - name: "The operator and the Dextro robot"
+    start: 22.066667
+    end: 32.9
+  - name: "Three levels of evidence"
+    start: 32.9
+    end: 43.933333
+  - name: "Tasks completed by the robot"
+    start: 43.933333
+    end: 54.966667
+  - name: "A customer ramp-up case"
+    start: 54.966667
+    end: 66
+  - name: "Value of recovered time"
+    start: 66
+    end: 77.033333
+  - name: "How many tasks justify the expense?"
+    start: 77.033333
+    end: 88.066667
+  - name: "Service within the annual business"
+    start: 88.066667
+    end: 99.1
+  - name: "Revenue by category"
+    start: 99.1
+    end: 110.133333
+  - name: "Growth over the quarter"
+    start: 110.133333
+    end: 121.166667
+  - name: "Experimental capacity indexed to 100"
+    start: 121.166667
+    end: 132.2
 
 analisis-de-empresas/sp500/abbvie.md:
   video: abbvie-video.mp4
@@ -4453,19 +5635,46 @@ analisis-de-empresas/sp500/applied-materials.md:
   video_poster: applied-materials-video.jpg
   video_title: Applied Materials · How it uses AI
   video_summary: Inspection at the Tampines factory · Installed-base diagnostics with AIx
-  video_duration: PT54S
+  video_duration: PT131.166667S
   video_captions: applied-materials-video-visual-text.vtt
   video_transcript: applied-materials-video-transcript.html
   video_chapters:
-  - name: Inspecting equipment in Tampines
+  - name: "Following a part through Tampines"
     start: 0
-    end: 18
-  - name: Monitoring installed equipment with AIx
-    start: 18
-    end: 36
-  - name: What to measure in manufacturing and service
-    start: 36
-    end: 54
+    end: 10
+  - name: "Investment in Singapore"
+    start: 10
+    end: 21.033333
+  - name: "Which signals warrant intervention?"
+    start: 21.033333
+    end: 32.066667
+  - name: "From a clue to process conditions"
+    start: 32.066667
+    end: 42.9
+  - name: "How to review a recommendation"
+    start: 42.9
+    end: 53.933333
+  - name: "The reach of remote diagnostics"
+    start: 53.933333
+    end: 64.966667
+  - name: "Connection month matters"
+    start: 64.966667
+    end: 76
+  - name: "Total simulated downtime"
+    start: 76
+    end: 87.033333
+  - name: "How many hours must be recovered"
+    start: 87.033333
+    end: 98.066667
+  - name: "Budget per process chamber"
+    start: 98.066667
+    end: 109.1
+  - name: "Applied revenue by segment"
+    start: 109.1
+    end: 120.133333
+  - name: "Annual contribution from services"
+    start: 120.133333
+    end: 131.166667
 
 analisis-de-empresas/sp500/crowdstrike.md:
   video: crowdstrike-video.mp4
@@ -4537,38 +5746,92 @@ analisis-de-empresas/sp500/palantir.md:
   video_poster: palantir-video.jpg
   video_title: Palantir · How it uses AI
   video_summary: Review logistics decisions at General Mills · Classify food service records at Aramark
-  video_duration: PT54S
+  video_duration: PT131.3S
   video_captions: palantir-video-visual-text.vtt
   video_transcript: palantir-video-transcript.html
   video_chapters:
-  - name: Reviewing orders at General Mills
+  - name: "How General Mills chooses a route"
     start: 0
-    end: 18
-  - name: Classifying food-service records
-    start: 18
-    end: 36
-  - name: Where the benefit accrues
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Three units of work"
+    start: 11.033333
+    end: 22.066667
+  - name: "Savings reported by the customer"
+    start: 22.066667
+    end: 33.1
+  - name: "Capacity left after the proposal"
+    start: 33.1
+    end: 44.133333
+  - name: "Logistics acceptance threshold"
+    start: 44.133333
+    end: 55.166667
+  - name: "The cost of a correction"
+    start: 55.166667
+    end: 66.2
+  - name: "Food classification at Aramark"
+    start: 66.2
+    end: 76.533333
+  - name: "Additional classification errors"
+    start: 76.533333
+    end: 87.566667
+  - name: "From food to semiconductors"
+    start: 87.566667
+    end: 98.233333
+  - name: "Q3 2026 revenue"
+    start: 98.233333
+    end: 109.266667
+  - name: "Annual growth at Palantir"
+    start: 109.266667
+    end: 120.266667
+  - name: "The first nine months"
+    start: 120.266667
+    end: 131.3
 
 analisis-de-empresas/sp500/texas-instruments.md:
   video: texas-instruments-video.mp4
   video_poster: texas-instruments-video.jpg
   video_title: Texas Instruments · How it uses AI
   video_summary: Identify possible test escapes · Forecast yield during manufacturing transfer
-  video_duration: PT54S
+  video_duration: PT132.333333S
   video_captions: texas-instruments-video-visual-text.vtt
   video_transcript: texas-instruments-video-transcript.html
   video_chapters:
-  - name: Finding failure patterns in test data
+  - name: "A signal before leaving the factory"
     start: 0
-    end: 18
-  - name: Forecasting yield in another fab
-    start: 18
-    end: 36
-  - name: Testing on later lots
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "Two research results"
+    start: 11.033333
+    end: 22.066667
+  - name: "How many signals arrive in time?"
+    start: 22.066667
+    end: 33.1
+  - name: "The chance of missing failures"
+    start: 33.1
+    end: 44.133333
+  - name: "The cost of two errors"
+    start: 44.133333
+    end: 55.166667
+  - name: "How error changes in another plant"
+    start: 55.166667
+    end: 66.2
+  - name: "A hypothetical transfer"
+    start: 66.2
+    end: 77.233333
+  - name: "Time saving needed to cover transfer"
+    start: 77.233333
+    end: 88.266667
+  - name: "The scale of the accounts"
+    start: 88.266667
+    end: 99.3
+  - name: "Annual investment outlook"
+    start: 99.3
+    end: 110.3
+  - name: "Start of production in Sherman"
+    start: 110.3
+    end: 121.3
+  - name: "Scale of the full project"
+    start: 121.3
+    end: 132.333333
 
 analisis-de-empresas/12_acs.md:
   video: 12_acs-video.mp4

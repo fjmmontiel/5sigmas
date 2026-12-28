@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-OpenAI and Broadcom introduced Jalapeño for inference.
+00:00:00.000 --> 00:00:10.167
+Two infrastructure decisions
+Jalapeño runs inference calculations. Switches connect the equipment. The collaboration between OpenAI and Broadcom covers both parts of the system.
 
-00:00:06.250 --> 00:00:12.050
-The work combines model requirements, silicon and integration.
+00:00:10.167 --> 00:00:21.200
+Accelerator deployment timeline
+The partners announced a target of ten gigawatts by the end of 2029. In June 2026 engineering samples were running in the laboratory.
 
-00:00:12.050 --> 00:00:18.000
-The final economic unit is a task with measurable quality and cost.
+00:00:21.200 --> 00:00:32.233
+What the benchmark measures
+On GPT-OSS 120B, OpenAI reported peak throughput of 1.9 times the mixed tokens per second per nominal chip kW compared with GB200.
 
-00:00:18.650 --> 00:00:24.250
-OpenAI reported a peak of about 1.9× versus GB200.
+00:00:32.233 --> 00:00:42.900
+Power ratings used in the comparison
+The test normalises by rated power. Measuring electricity consumption across the installation would require including servers and cooling.
 
-00:00:24.250 --> 00:00:30.050
-The test measures mixed tokens per second per kW of nominal chip power.
+00:00:42.900 --> 00:00:53.933
+How many requests meet the threshold?
+Out of a hundred requests only valid responses delivered on time count. A drop from 96 to 82 calls for locating the queue.
 
-00:00:30.050 --> 00:00:36.000
-Utilization and rack costs need separate measurements.
+00:00:53.933 --> 00:01:04.933
+Utilisation changes cost
+At eighty thousand tasks, the smaller system costs $1.60 per task. The larger one spreads its costs over the same volume of work.
 
-00:00:36.650 --> 00:00:42.250
-VMware AI Factory automates provisioning private infrastructure.
+00:01:04.933 --> 00:01:15.967
+When expansion pays
+At 140,000 tasks the smaller site sends forty thousand outside. At 85 cents per outsourced task the two options both cost $164,000.
 
-00:00:42.250 --> 00:00:48.050
-Teams retain operational and review tasks.
+00:01:15.967 --> 00:01:26.467
+An application in the newsroom
+Malayala Manorama described plans to reuse its existing VMware installation to prepare summaries and headlines under editorial supervision.
 
-00:00:48.050 --> 00:00:54.000
-Track accepted outputs and the cost of operating the environment.
+00:01:26.467 --> 00:01:37.500
+Two businesses in the accounts
+Of $35,442 million in quarterly revenue, $26,534 million comes from semiconductors. Within this segment AI chips account for $22,300 million.
+
+00:01:37.500 --> 00:01:48.500
+Annual software contribution
+Broadcom ended the year with revenue of $106,531 million. Infrastructure software contributed close to thirty percent of the total.
+
+00:01:48.500 --> 00:01:59.533
+Guarantees on rack leases
+One residual value guarantee agreement had a limit of $29 billion. Potential exposure at the end of the year stood at $1.5 billion.
+
+00:01:59.533 --> 00:02:09.867
+Financing the equipment
+The group also disclosed a loan commitment of up to $15.7 billion to help finance a customer’s purchases of computing racks.

@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: british-american-tobacco-video.jpg
 video_title: British American Tobacco · Probar cambios de software y vigilar equipos en fábrica
 video_summary: Qué pesa en los resultados del negocio · Pruebas de SAP · Preparar el primer guion
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: british-american-tobacco-video-visual-text.vtt
 video_transcript: british-american-tobacco-video-transcript.html
 video_chapters:
-- name: Pruebas SAP · Del paso manual al borrador
+- name: "Cómo se preparan las pruebas de SAP"
   start: 0
-  end: 18
-- name: Fábrica · Una señal para mantenimiento
-  start: 18
-  end: 36
-- name: Qué medir · Pruebas y producción
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Qué cuenta el piloto de SAP"
+  start: 11.033333
+  end: 22.066667
+- name: "Los pasos que superan la prueba"
+  start: 22.066667
+  end: 33.1
+- name: "De preparar a aprobar"
+  start: 33.1
+  end: 44.133333
+- name: "La carga de revisión cambia la cuenta"
+  start: 44.133333
+  end: 55.166667
+- name: "Inversión cubierta por las horas disponibles"
+  start: 55.166667
+  end: 66.2
+- name: "El coste de intervenir en la fábrica"
+  start: 66.2
+  end: 77.233333
+- name: "La cuenta de resultados de BAT"
+  start: 77.233333
+  end: 88.266667
+- name: "El efecto de la provisión canadiense"
+  start: 88.266667
+  end: 99.3
+- name: "Los dos resultados operativos del semestre"
+  start: 99.3
+  end: 110.333333
+- name: "El objetivo de transformación de BAT"
+  start: 110.333333
+  end: 121.366667
+- name: "Los costes únicos previstos de Fit2Win"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "La prueba de software de BAT incluyó 423 pasos en 12 escenarios."
   - "Los especialistas revisaron los guiones generados."

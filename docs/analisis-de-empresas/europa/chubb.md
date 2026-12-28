@@ -16,19 +16,46 @@ video: chubb-video.mp4
 video_poster: chubb-video.jpg
 video_title: Chubb y la IA · El coste de un error de cobertura
 video_summary: Cómo recomienda coberturas ChubbLLM, por qué importa el ratio combinado y cuánto ahorro puede perder un suscriptor al pasar por alto una exclusión.
-video_duration: PT54S
+video_duration: PT131.7S
 video_captions: chubb-video-visual-text.vtt
 video_transcript: chubb-video-transcript.html
 video_chapters:
-- name: Primas y beneficio
+- name: "La línea que falta en la oferta"
   start: 0
-  end: 18
-- name: Qué recomienda ChubbLLM
-  start: 18
-  end: 36
-- name: La cobertura que llega a la póliza
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "La introducción de ChubbLLM"
+  start: 11.033333
+  end: 22.066667
+- name: "Quién se queda con la prima"
+  start: 22.066667
+  end: 33.1
+- name: "El reparto de 100 dólares"
+  start: 33.1
+  end: 44.133333
+- name: "El peso de los siniestros antiguos"
+  start: 44.133333
+  end: 55.166667
+- name: "El peso de los incendios de California"
+  start: 55.166667
+  end: 66.2
+- name: "Dos locales expuestos al mismo riesgo"
+  start: 66.2
+  end: 77.233333
+- name: "El recuento de documentos"
+  start: 77.233333
+  end: 87.566667
+- name: "Diez documentos por revisar"
+  start: 87.566667
+  end: 98.6
+- name: "Las propuestas que se corrigen"
+  start: 98.6
+  end: 109.633333
+- name: "¿Cuánto tiempo se aprovecha?"
+  start: 109.633333
+  end: 120.666667
+- name: "El coste de omitir una condición"
+  start: 120.666667
+  end: 131.7
 ---
 
 # Chubb · La exclusión que el suscriptor dejó pasar

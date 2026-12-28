@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-El campus de Singapur fabrica equipos en volumen.
+00:00:00.000 --> 00:00:11.000
+El recorrido de una pieza en Tampines
+En Tampines, los robots mueven componentes y la inspección visual señala anomalías. Un técnico contrasta la marca con las tolerancias de fabricación.
 
-00:00:06.250 --> 00:00:12.050
-Applied usa inspección de calidad asistida por IA.
+00:00:11.000 --> 00:00:22.033
+La inversión en Singapur
+En junio de 2026 Applied anunció la producción en volumen. Con 500 millones de dólares duplicó con creces la capacidad avanzada de sala limpia.
 
-00:00:12.050 --> 00:00:18.000
-La cobertura y el retrabajo evitado siguen abiertos.
+00:00:22.033 --> 00:00:33.067
+Qué señales justifican intervenir
+En cien unidades, pasar de seis a veinte señales eleva las intervenciones validadas de cinco a nueve. El resto de avisos requiere revisión.
 
-00:00:18.650 --> 00:00:24.250
-Applied Global Services conecta cámaras de proceso de clientes.
+00:00:33.067 --> 00:00:44.100
+Del indicio a las condiciones de proceso
+AIx combina información del proceso, sensores y metrología. Ante una desviación, el equipo puede cruzar la imagen con las condiciones del equipo.
 
-00:00:24.250 --> 00:00:30.050
-AIx usa esos datos para monitorizar y diagnosticar.
+00:00:44.100 --> 00:00:55.133
+Cómo revisar una recomendación
+Si una señal aparece después del mantenimiento, el técnico contrasta la intervención con los registros anteriores. Los datos incompletos obligan a repetir la lectura.
 
-00:00:30.050 --> 00:00:36.000
-Applied comunicó más de 37.000 cámaras conectadas en su Q3 fiscal de 2026.
+00:00:55.133 --> 00:01:06.167
+El alcance del diagnóstico remoto
+La dirección comunicó más de 35.000 cámaras de proceso conectadas en el segundo trimestre fiscal y más de 37.000 en el tercero.
 
-00:00:36.650 --> 00:00:42.250
-En fábrica, mide defectos omitidos y minutos por inspección.
+00:01:06.167 --> 00:01:17.200
+El mes de conexión importa
+Veinte cámaras están conectadas todo el año y otras veinte se suman en enero, julio u octubre. El total al cierre coincide, pero las horas observables cambian.
 
-00:00:42.250 --> 00:00:48.050
-En servicio, mide paradas y coste por cámara y mes.
+00:01:17.200 --> 00:01:28.233
+Parada total en la simulación
+En cien cámaras, el seguimiento reduce las paradas de doscientas a ciento cincuenta horas mensuales. El total incluye las intervenciones programadas.
 
-00:00:48.050 --> 00:00:54.000
-La base conectada muestra el alcance de la infraestructura.
+00:01:28.233 --> 00:01:39.267
+Cuántas horas deben recuperarse
+A quinientos euros por hora, recuperar cuarenta y seis horas cubre 23.000 euros de seguimiento mensual. Con cincuenta se ganan dos mil euros.
+
+00:01:39.267 --> 00:01:50.300
+El presupuesto por cámara de proceso
+Con cincuenta horas recuperadas, el presupuesto máximo es de 25.000 euros al mes. Repartido entre cien cámaras son 250 euros por equipo.
+
+00:01:50.300 --> 00:02:01.333
+Ingresos de Applied por segmento
+Semiconductor Systems aportó 26.142 millones de dólares de los 34.446 millones del ejercicio. Applied Global Services incluye servicio, repuestos y software.
+
+00:02:01.333 --> 00:02:12.367
+El peso anual de los servicios
+Applied Global Services ingresó 6.901 millones de dólares, alrededor de una quinta parte del grupo. Los diagnósticos conectados forman parte de una oferta más amplia.

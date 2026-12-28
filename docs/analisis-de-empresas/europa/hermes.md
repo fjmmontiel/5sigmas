@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: hermes-video.jpg
 video_title: Hermès · Dónde entra la IA en una casa artesanal
 video_summary: El negocio que organiza esos flujos · Control interno · Señalar operaciones que se desvían del procedimiento
-video_duration: PT54S
+video_duration: PT131.166667S
 video_captions: hermes-video-visual-text.vtt
 video_transcript: hermes-video-transcript.html
 video_chapters:
-- name: Control interno · Una operación para revisar
+- name: "Una operación fuera de lo habitual"
   start: 0
-  end: 18
-- name: Logística · Preparar una decisión
-  start: 18
-  end: 36
-- name: Qué medir · Control y reposición
-  start: 36
-  end: 54
+  end: 10.5
+- name: "El despliegue de la herramienta de auditoría"
+  start: 10.5
+  end: 21.533333
+- name: "Cuántas señales confirma el equipo"
+  start: 21.533333
+  end: 32.566667
+- name: "La tasa detrás del recuento"
+  start: 32.566667
+  end: 43.6
+- name: "Cuándo compensa revisar más casos"
+  start: 43.6
+  end: 54.633333
+- name: "La cuenta de mil envíos"
+  start: 54.633333
+  end: 64.966667
+- name: "Lo que se puede invertir en entregas"
+  start: 64.966667
+  end: 76
+- name: "La capacidad del servicio de reparación"
+  start: 76
+  end: 87.033333
+- name: "Las ventas y el resultado de Hermès"
+  start: 87.033333
+  end: 98.066667
+- name: "La comparación entre semestres"
+  start: 98.066667
+  end: 109.1
+- name: "Dos periodos, el mismo margen"
+  start: 109.1
+  end: 120.133333
+- name: "Cómo influye el tipo de cambio"
+  start: 120.133333
+  end: 131.166667
 video_takeaways:
   - "Hermès desarrolla herramientas para detectar desvíos de procedimiento."
   - "La empresa no detalló el volumen que revisa la IA."

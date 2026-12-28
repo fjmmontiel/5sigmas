@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: unilever-video.jpg
 video_title: Unilever · Qué ahorra un gemelo digital en un anuncio y en una fábrica
 video_summary: Cómo se mide el negocio tras separar Helados · TRESemmé Tailandia · Reutilizar la imagen del producto
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: unilever-video-visual-text.vtt
 video_transcript: unilever-video-transcript.html
 video_chapters:
-- name: TRESemmé · Una imagen reutilizable
+- name: "Un envase digital para varias campañas"
   start: 0
-  end: 18
-- name: Raeford · Anticipar un cuello de botella
-  start: 18
-  end: 36
-- name: Qué medir · Piezas y unidades conformes
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Los resultados comunicados en Tailandia"
+  start: 11.033333
+  end: 22.066667
+- name: "Cuándo se amortiza la réplica"
+  start: 22.066667
+  end: 33.1
+- name: "Una modificación en veinte imágenes"
+  start: 33.1
+  end: 44.133333
+- name: "Veinte usos de una réplica"
+  start: 44.133333
+  end: 55.166667
+- name: "La previsión que guía a la fábrica"
+  start: 55.166667
+  end: 66.2
+- name: "Tres medidas en Raeford"
+  start: 66.2
+  end: 77.233333
+- name: "La misma producción con menos material"
+  start: 77.233333
+  end: 88.266667
+- name: "Qué negocios entran en la comparación"
+  start: 88.266667
+  end: 99.3
+- name: "Las dos bases de 2025"
+  start: 99.3
+  end: 110.333333
+- name: "Dos formas de medir el resultado operativo"
+  start: 110.333333
+  end: 121.366667
+- name: "La composición del negocio previsto"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "Una réplica digital permite reutilizar un envase en varias imágenes."
   - "En Tailandia, Unilever comunicó un 87 % menos de coste de creación."

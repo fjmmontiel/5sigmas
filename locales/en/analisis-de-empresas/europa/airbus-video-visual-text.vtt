@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Skywise analyzes technical data from easyJet’s fleet.
+00:00:00.000 --> 00:00:10.833
+A warning before the next flight
+Skywise brings together technical signals from the aircraft. An anomaly can prompt a check before the next flight. The team decides whether to intervene.
 
-00:00:06.250 --> 00:00:12.050
-The maintenance team decides how to respond.
+00:00:10.833 --> 00:00:21.833
+The initial easyJet contract
+After several years of testing easyJet signed a five-year contract in March 2018 to extend predictive maintenance across its fleet.
 
-00:00:12.050 --> 00:00:18.000
-Airbus attributed 44 avoided cancellations in July 2024 to the service.
+00:00:21.833 --> 00:00:32.867
+easyJet · Which events count?
+Airbus credited the programme with preventing 44 cancellations in July 2024 and 35 in August. Computing a rate requires the number of exposed flights.
 
-00:00:18.650 --> 00:00:24.250
-Airbus designed IKSANA to assist with surface inspection.
+00:00:32.867 --> 00:00:43.900
+What the second count includes
+The 2026 presentation repeats the 2025 counts. It includes air turnbacks and lists five hundred delays mitigated without specifying the period.
 
-00:00:24.250 --> 00:00:30.050
-Machine vision locates, measures, and records damage.
+00:00:43.900 --> 00:00:54.933
+Product and platform
+Fleet Performance+ covered around 1,500 aircraft in 2024. The later count for the entire Skywise platform spans different products and manufacturers.
 
-00:00:30.050 --> 00:00:36.000
-Quality review determines what to do with a finding.
+00:00:54.933 --> 00:01:05.967
+The cost of acting on an alert
+Across one thousand flights four extra interventions cost six thousand euros and the service another five thousand. Avoiding one cancellation covers both.
 
-00:00:36.650 --> 00:00:42.250
-Compare equivalent fleets and assembly stations.
+00:01:05.967 --> 00:01:17.000
+What changed across one hundred flights
+Each group contains a hundred flights with five disruptions in the baseline. Interpreting the difference requires checking the routes and aircraft.
 
-00:00:42.250 --> 00:00:48.050
-Track cancellations per thousand flights and reinspections per aircraft.
+00:01:17.000 --> 00:01:27.333
+A mark on the fuselage
+IKSANA uses computer vision to locate surface damage during final assembly. The record allows the inspection team to check the affected area.
 
-00:00:48.050 --> 00:00:54.000
-Include maintenance and quality review costs.
+00:01:27.333 --> 00:01:38.367
+Reinspecting an aircraft
+If repeat inspections drop from twelve to eight per hundred aircraft, twelve thousand euros are saved. The system costs nine thousand, leaving three thousand.
+
+00:01:38.367 --> 00:01:49.400
+Share of commercial aircraft
+Airbus delivered 793 commercial aircraft in 2025. The division contributed €52,577 million to the group’s €73,420 million of consolidated revenue.
+
+00:01:49.400 --> 00:02:00.400
+Deliveries through September
+Over the nine months through September 2026 Airbus delivered forty more aircraft. Group revenue grew 7% and adjusted EBIT rose 8%.
+
+00:02:00.400 --> 00:02:11.433
+Cash flow for the first nine months
+The group reported revenue of €50,600 million and negative free cash flow before customer financing of €1,300 million in the nine-month period.

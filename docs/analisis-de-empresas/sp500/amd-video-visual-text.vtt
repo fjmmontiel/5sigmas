@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Antes intervenía un especialista para verificar disponibilidad.
+00:00:00.000 --> 00:00:11.033
+Fechas de entrega y capacidad de ingeniería
+Una consulta de pedido cruza asignaciones y existencias en SAP. El equipo de operaciones utiliza el asistente para comprobar la fecha de entrega.
 
-00:00:06.250 --> 00:00:12.050
-El asistente de AMD IT consulta el ERP.
+00:00:11.033 --> 00:00:22.067
+Qué publicó AMD IT
+AMD IT partió de consultas de veinte a treinta minutos y fijó un objetivo inferior a dos. Estimó un ahorro anual de tres mil horas de trabajo.
 
-00:00:12.050 --> 00:00:18.000
-El objetivo de TI era pasar de 20–30 minutos a menos de dos.
+00:00:22.067 --> 00:00:33.100
+Tiempo hasta confirmar el pedido
+Con inventario estable, consultar y validar lleva tres minutos. Las discrepancias entre registros alargan el proceso a dieciséis antes de comprometer una fecha.
 
-00:00:18.650 --> 00:00:24.250
-Los servidores de ingeniería necesitan más memoria utilizable.
+00:00:33.100 --> 00:00:44.133
+Asistente frente al formulario
+Diez mil consultas al año a 35 dólares por hora exigen ahorrar unos 6,86 minutos adicionales por consulta para cubrir cuarenta mil dólares.
 
-00:00:24.250 --> 00:00:30.050
-MEXT anticipa qué páginas harán falta y usa almacenamiento flash.
+00:00:44.133 --> 00:00:55.167
+Cómo se amplía la memoria de ingeniería
+En los servidores de ingeniería, MEXT utiliza almacenamiento flash para ampliar memoria. Un modelo anticipa qué páginas necesitará la aplicación.
 
-00:00:30.050 --> 00:00:36.000
-AMD IT comunicó un 20 % más de memoria utilizable en el caso.
+00:00:55.167 --> 00:01:06.200
+Los servidores del despliegue inicial
+AMD comunicó unos 58 terabytes adicionales sobre 86 servidores desde septiembre de 2026. La memoria utilizable creció un veinte por ciento.
 
-00:00:36.650 --> 00:00:42.250
-En pedidos, mide minutos y correcciones por consulta.
+00:01:06.200 --> 00:01:17.233
+La estimación de compra de AMD
+El caso estima un coste de ampliación un 82 % inferior y un ahorro inicial de 2,78 millones de dólares. Los dos presupuestos publicados están redondeados.
 
-00:00:42.250 --> 00:00:48.050
-En ingeniería, compara MEXT con ampliar DRAM.
+00:01:17.233 --> 00:01:28.267
+La ampliación y el coste total
+En diez servidores a tres años, flash y software cuestan 220.000 dólares. Si el rendimiento cae, el gasto total puede superar la alternativa de DRAM.
 
-00:00:48.050 --> 00:00:54.000
-TI estimó ahorrar 2,78 millones de dólares en unos 90 servidores.
+00:01:28.267 --> 00:01:39.300
+El coste de perder velocidad
+Una penalización de 180.000 dólares en tres años agotaría la ventaja de la opción flash. El coste de la espera depende del trabajo de ingeniería.
+
+00:01:39.300 --> 00:01:50.333
+Data Center en las cuentas
+Data Center pasó de 4.341 a 8.546 millones de dólares en un año. AMD atribuyó el crecimiento principalmente a la demanda de EPYC e Instinct.
+
+00:01:50.333 --> 00:02:01.367
+Data Center dentro de AMD
+El segmento aportó casi dos tercios de las ventas de AMD en el trimestre. El resultado operativo del segmento fue de 2.882 millones de dólares.
+
+00:02:01.367 --> 00:02:12.400
+La proyección de ahorro de MEXT
+El estudio MEXT proyecta más de sesenta millones de dólares de ahorro con dos mil servidores al cierre de 2027. Depende del precio futuro de la DRAM.

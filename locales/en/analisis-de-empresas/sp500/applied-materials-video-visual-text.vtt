@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-The Singapore campus makes equipment at volume.
+00:00:00.000 --> 00:00:10.000
+Following a part through Tampines
+At Tampines robots move components and visual inspection flags anomalies. A technician checks the mark against manufacturing tolerances.
 
-00:00:06.250 --> 00:00:12.050
-Applied uses AI-assisted quality inspection.
+00:00:10.000 --> 00:00:21.033
+Investment in Singapore
+In June 2026 Applied announced volume production in Singapore. The $500 million campus more than doubled its advanced cleanroom capacity there.
 
-00:00:12.050 --> 00:00:18.000
-Coverage and rework avoided remain open questions.
+00:00:21.033 --> 00:00:32.067
+Which signals warrant intervention?
+Across a hundred units, increasing flags from six to twenty lifts validated interventions from five to nine. The remaining flags need review.
 
-00:00:18.650 --> 00:00:24.250
-Applied Global Services connects chambers at customer fabs.
+00:00:32.067 --> 00:00:42.900
+From a clue to process conditions
+AIx combines process information, sensors and metrology. After a deviation the team can compare an image with equipment conditions.
 
-00:00:24.250 --> 00:00:30.050
-AIx uses that data for monitoring and diagnostics.
+00:00:42.900 --> 00:00:53.933
+How to review a recommendation
+When a signal appears after maintenance the technician checks the intervention against earlier records. Incomplete data call for a new reading.
 
-00:00:30.050 --> 00:00:36.000
-Applied reported over 37,000 connected chambers in fiscal Q3 2026.
+00:00:53.933 --> 00:01:04.967
+The reach of remote diagnostics
+Management reported more than 35,000 connected process chambers in the second fiscal quarter and more than 37,000 in the third.
 
-00:00:36.650 --> 00:00:42.250
-In manufacturing, measure missed defects and minutes per inspection.
+00:01:04.967 --> 00:01:16.000
+Connection month matters
+Twenty chambers stay connected all year and twenty join in January, July or October. The closing count is the same while observable time varies.
 
-00:00:42.250 --> 00:00:48.050
-In service, measure downtime and cost per chamber-month.
+00:01:16.000 --> 00:01:27.033
+Total simulated downtime
+Across a hundred chambers monitoring reduces downtime from two hundred to a hundred and fifty hours per month. Scheduled interventions count toward the total.
 
-00:00:48.050 --> 00:00:54.000
-Connected chambers show infrastructure reach.
+00:01:27.033 --> 00:01:38.067
+How many hours must be recovered
+At five hundred euros an hour, recovering forty-six hours pays for €23,000 of monthly monitoring. At fifty hours the gain reaches two thousand euros.
+
+00:01:38.067 --> 00:01:49.100
+Budget per process chamber
+Fifty hours recovered support a maximum monthly budget of €25,000. Spread across a hundred chambers this works out to €250 per unit.
+
+00:01:49.100 --> 00:02:00.133
+Applied revenue by segment
+Semiconductor Systems contributed $26,142 million of $34,446 million in fiscal year revenue. Applied Global Services includes service, parts and software.
+
+00:02:00.133 --> 00:02:11.167
+Annual contribution from services
+Applied Global Services earned $6,901 million in revenue, about one fifth of the total. Connected diagnostics belong to a wider offering.

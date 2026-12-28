@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-El sistema extrae y contrasta datos de la factura.
+00:00:00.000 --> 00:00:11.000
+Dos colas de trabajo en la aseguradora
+La factura del veterinario entra en el sistema. Tras extraer los datos, los casos dudosos pasan a un especialista para decidir qué hacer.
 
-00:00:06.250 --> 00:00:12.050
-Un especialista recibe el expediente si hay incertidumbre.
+00:00:11.000 --> 00:00:21.833
+Cuántos siniestros completan el recorrido
+En Alemania se tramitaron automáticamente casi la mitad de los siniestros del seguro de mascotas en 2025. Algunos se pagaban en horas.
 
-00:00:12.050 --> 00:00:18.000
-En 2025, el 49,7 % de los siniestros de seguros de mascotas en Alemania se tramitó de forma totalmente automática.
+00:00:21.833 --> 00:00:32.867
+Otra ruta para los alimentos en Australia
+En Australia, las reclamaciones de alimentos estropeados por menos de 500 AUD pasaron de unos siete días a menos de uno, según Allianz.
 
-00:00:18.650 --> 00:00:24.250
-AllianzGPT empezó con documentación interna en 2023.
+00:00:32.867 --> 00:00:43.900
+¿Cuántas familias han terminado?
+Si quedan veinte reclamaciones entre doscientas, la proporción cerrada es constante. Las familias pendientes dependen del reparto de esos casos.
 
-00:00:24.250 --> 00:00:30.050
-La versión original superó 120.000 usuarios únicos acumulados hasta su retirada en junio de 2026.
+00:00:43.900 --> 00:00:54.933
+De 5.000 a 3.600 horas
+Con diez mil expedientes, doscientas reaperturas de media hora devuelven cien horas al proceso. Todavía quedan 1.400 horas disponibles.
 
-00:00:30.050 --> 00:00:36.000
-AllianzGPT 2.0 está desplegada globalmente.
+00:00:54.933 --> 00:01:05.967
+El precio de volver a abrir un expediente
+Cada reapertura consume veinte euros de trabajo. Tras pagar 45.000 euros de sistema, el saldo cambia de signo entre 600 y 900 reaperturas.
 
-00:00:36.650 --> 00:00:42.250
-Compara el coste por expediente bien cerrado.
+00:01:05.967 --> 00:01:17.000
+Inversión según el uso de las horas
+A cuarenta euros la hora, 1.400 horas recuperadas permiten cubrir 56.000 euros. Si solo se aprovecha la mitad, el límite cae a 28.000.
 
-00:00:42.250 --> 00:00:48.050
-Sigue también las reaperturas y reclamaciones.
+00:01:17.000 --> 00:01:28.033
+Dos versiones de AllianzGPT
+AllianzGPT clásico acumuló más de 120.000 usuarios. Para la versión 2.0 se comunicaron unos 100.000 empleados activos al mes en noviembre de 2026.
 
-00:00:48.050 --> 00:00:54.000
-En oficina, cuenta el tiempo hasta el documento revisado.
+00:01:28.033 --> 00:01:39.067
+La dimensión del grupo en 2025
+El volumen total de negocio de 2025 alcanzó 186.938 millones de euros. El grupo utiliza esta medida para agregar sus distintas actividades.
+
+00:01:39.067 --> 00:01:50.100
+El resultado de dos años completos
+El resultado operativo anual subió en 1.351 millones de euros. Esta cifra reúne las distintas líneas de actividad de todo el grupo.
+
+00:01:50.100 --> 00:02:01.133
+La actividad hasta septiembre
+Hasta septiembre de 2026, el volumen total de negocio aumentó en 1.800 millones de euros frente a los mismos nueve meses del año anterior.
+
+00:02:01.133 --> 00:02:12.167
+Resultado operativo del grupo
+El resultado operativo de nueve meses creció un 7,8 %. Para saber cuánto aportó la automatización hace falta medir los expedientes y su coste.

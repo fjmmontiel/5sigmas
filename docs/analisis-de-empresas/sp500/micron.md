@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: micron-video.jpg
 video_title: Micron · Inspeccionar obleas y entregar memoria para IA
 video_summary: De clasificar imágenes a investigar el proceso · Preparar memoria para la plataforma de un cliente
-video_duration: PT54S
+video_duration: PT131.866667S
 video_captions: micron-video-visual-text.vtt
 video_transcript: micron-video-transcript.html
 video_chapters:
-- name: Una oblea y sus defectos
+- name: "El rastro de un defecto en la oblea"
   start: 0
-  end: 18
-- name: La memoria sale de fábrica
-  start: 18
-  end: 36
-- name: Dos resultados distintos
-  start: 36
-  end: 54
+  end: 10.5
+- name: "Tres resultados del centro de Singapur"
+  start: 10.5
+  end: 21.533333
+- name: "¿Cuántas marcas se confirman por lote?"
+  start: 21.533333
+  end: 32.566667
+- name: "El umbral de la inspección"
+  start: 32.566667
+  end: 43.6
+- name: "Doce capas junto al acelerador"
+  start: 43.6
+  end: 54.633333
+- name: "Aceptación en encapsulado"
+  start: 54.633333
+  end: 65.666667
+- name: "La nueva planta de Singapur"
+  start: 65.666667
+  end: 76.7
+- name: "La aceleración del ejercicio"
+  start: 76.7
+  end: 87.733333
+- name: "Ingresos y margen bruto"
+  start: 87.733333
+  end: 98.766667
+- name: "Las familias de memoria"
+  start: 98.766667
+  end: 109.8
+- name: "La caja que financia la expansión"
+  start: 109.8
+  end: 120.833333
+- name: "Cuándo podría llegar la nueva capacidad"
+  start: 120.833333
+  end: 131.866667
 video_takeaways:
   - "La visión agrupa defectos de las obleas para su revisión."
   - "Micron comunicó envíos en volumen de HBM4 de 36 GB."

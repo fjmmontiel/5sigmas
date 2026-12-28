@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: meta-video.jpg
 video_title: Meta y las métricas de anuncios y atención
 video_summary: Recuperación de anuncios y atención comercial
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: meta-video-visual-text.vtt
 video_transcript: meta-video-transcript.html
 video_chapters:
-- name: Seleccionar candidatos
+- name: "Dos recorridos con métricas propias"
   start: 0
-  end: 18
-- name: Resolver una consulta
-  start: 18
-  end: 36
-- name: Datos económicos separados
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Tres medidas con distinto alcance"
+  start: 11.033333
+  end: 22.066667
+- name: "El tamaño de la lista de candidatos"
+  start: 22.066667
+  end: 33.1
+- name: "El saldo de una campaña"
+  start: 33.1
+  end: 44.133333
+- name: "De la conversación a una cita"
+  start: 44.133333
+  end: 55.166667
+- name: "Cuándo baja el coste por resolución"
+  start: 55.166667
+  end: 66.2
+- name: "Presupuesto con un coste unitario fijo"
+  start: 66.2
+  end: 77.233333
+- name: "El alcance diario de las aplicaciones"
+  start: 77.233333
+  end: 88.266667
+- name: "Publicidad dentro del grupo"
+  start: 88.266667
+  end: 99.3
+- name: "El efecto del cargo extraordinario"
+  start: 99.3
+  end: 110.333333
+- name: "La previsión de inversión del grupo"
+  start: 110.333333
+  end: 121.366667
+- name: "Del gasto a la capacidad utilizada"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "Andromeda selecciona candidatos antes de ordenar los anuncios."
   - "Meta comunicó más de mil millones de candidatos puntuados por segundo."

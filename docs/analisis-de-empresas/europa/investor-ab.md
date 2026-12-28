@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: investor-ab-video.jpg
 video_title: Investor AB · Cómo distinguir la gestión de la cartera del uso de IA en las participadas
 video_summary: Matriz · Priorizar y supervisar · Participadas · Priorizar clientes en Piab y atender consultas en Sarnova
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: investor-ab-video-visual-text.vtt
 video_transcript: investor-ab-video-transcript.html
 video_chapters:
-- name: Piab · Priorizar oportunidades comerciales
+- name: "Qué decide la matriz y qué decide Piab"
   start: 0
-  end: 18
-- name: Sarnova · Atender consultas
-  start: 18
-  end: 36
-- name: Matriz · Supervisión y valor de la cartera
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "El valor neto de toda la cartera"
+  start: 11.033333
+  end: 22.066667
+- name: "Valor neto ajustado por acción"
+  start: 22.066667
+  end: 33.1
+- name: "Los tres bloques de inversión"
+  start: 33.1
+  end: 44.133333
+- name: "Tres medidas para nueve meses"
+  start: 44.133333
+  end: 55.166667
+- name: "Qué cambia en la agenda de Piab"
+  start: 55.166667
+  end: 66.2
+- name: "Piab · La quinta venta decide el resultado"
+  start: 66.2
+  end: 77.233333
+- name: "El alcance comunicado por Sarnova"
+  start: 77.233333
+  end: 88.066667
+- name: "El tiempo de una respuesta comprobada"
+  start: 88.066667
+  end: 99.1
+- name: "Sarnova · Coste de 10.000 consultas"
+  start: 99.1
+  end: 110.133333
+- name: "Presupuesto disponible en Sarnova"
+  start: 110.133333
+  end: 121.166667
+- name: "De la participada al accionista"
+  start: 121.166667
+  end: 132.2
 video_takeaways:
   - "Piab ordena las oportunidades que recibe su equipo comercial."
   - "Sarnova comunicó el uso de agentes de voz y correo."

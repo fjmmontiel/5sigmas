@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: cisco-video.jpg
 video_title: Cisco · Cómo aplica la IA
 video_summary: Revisar la cartera comercial · Resolver y escalar incidencias
-video_duration: PT54S
+video_duration: PT132.333333S
 video_captions: cisco-video-visual-text.vtt
 video_transcript: cisco-video-transcript.html
 video_chapters:
-- name: Poner al día una oportunidad
+- name: "Seguimiento comercial y escalado de incidencias"
   start: 0
-  end: 18
-- name: Escalar con el contexto
-  start: 18
-  end: 36
-- name: De la actividad al coste
-  start: 36
-  end: 54
+  end: 11
+- name: "Tres generaciones de asistencia interna"
+  start: 11
+  end: 22
+- name: "Tres medidas de adopción"
+  start: 22
+  end: 33.033333
+- name: "El tiempo de confirmar los permisos"
+  start: 33.033333
+  end: 44.066667
+- name: "Umbral de la revisión comercial"
+  start: 44.066667
+  end: 55.1
+- name: "El caso de soporte dentro del producto"
+  start: 55.1
+  end: 66.133333
+- name: "El coste de pedir más datos"
+  start: 66.133333
+  end: 77.166667
+- name: "Cuántas reaperturas absorben el ahorro"
+  start: 77.166667
+  end: 88.2
+- name: "El presupuesto que soporta el proceso"
+  start: 88.2
+  end: 99.233333
+- name: "Ingresos y beneficio neto GAAP"
+  start: 99.233333
+  end: 110.266667
+- name: "Dónde crecen más los ingresos"
+  start: 110.266667
+  end: 121.3
+- name: "El margen bruto del grupo"
+  start: 121.3
+  end: 132.333333
 video_takeaways:
   - "MyAgent reúne datos para revisar oportunidades de venta."
   - "En soporte, el contexto del caso puede llegar al equipo de ingeniería."

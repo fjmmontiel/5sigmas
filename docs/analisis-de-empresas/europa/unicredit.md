@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: unicredit-video.jpg
 video_title: UniCredit · Preparar una compraventa y automatizar parte del trámite de cheques
 video_summary: DealSync · Encontrar contrapartes para empresas medianas · Cheques · Reducir el trabajo de un proceso repetitivo
-video_duration: PT54S
+video_duration: PT131.8S
 video_captions: unicredit-video-visual-text.vtt
 video_transcript: unicredit-video-transcript.html
 video_chapters:
-- name: DealSync · Proponer contrapartes
+- name: "Una empresa busca contraparte"
   start: 0
-  end: 18
-- name: Cheques · Automatizar parte del trámite
-  start: 18
-  end: 36
-- name: Qué medir · Mandatos y cheques
-  start: 36
-  end: 54
+  end: 10.666667
+- name: "El alcance del servicio"
+  start: 10.666667
+  end: 21.7
+- name: "Qué cuenta DealSync"
+  start: 21.7
+  end: 32.733333
+- name: "El reparto del trabajo en cada mandato"
+  start: 32.733333
+  end: 43.766667
+- name: "Dos cierres cambian la cuenta"
+  start: 43.766667
+  end: 54.8
+- name: "La segunda ruta de UniCredit"
+  start: 54.8
+  end: 65.633333
+- name: "Cheques al día"
+  start: 65.633333
+  end: 76.666667
+- name: "¿Cuántas excepciones caben?"
+  start: 76.666667
+  end: 87.7
+- name: "Cuánto se puede invertir en el sistema"
+  start: 87.7
+  end: 98.733333
+- name: "La actividad del banco en 2025"
+  start: 98.733333
+  end: 109.766667
+- name: "Dos medidas de beneficio"
+  start: 109.766667
+  end: 120.766667
+- name: "El trimestre dentro del año"
+  start: 120.766667
+  end: 131.8
 video_takeaways:
   - "El cliente valida la lista de contrapartes que propone DealSync."
   - "UniCredit comunicó 450 mandatos y documentó un primer cierre."

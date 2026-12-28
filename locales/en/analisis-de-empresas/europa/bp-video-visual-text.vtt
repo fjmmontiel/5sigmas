@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.250
-BP produces and sells energy.
+00:00:00.000 --> 00:00:10.167
+A valve that must arrive on time
+In the Gulf of Mexico, PlantPulse examines years of maintenance records. A separate BP application matches valve specifications against inventory.
 
-00:00:06.250 --> 00:00:12.650
-Sales and other operating revenues reached $189.335 billion in 2025.
+00:00:10.167 --> 00:00:21.200
+The part and the clock
+The maintenance window closes in 48 hours. A replacement part that takes three days to arrive misses the window by a full day.
 
-00:00:12.650 --> 00:00:19.000
-A single equipment outage can interrupt production.
+00:00:21.200 --> 00:00:32.233
+Time to approve a work order
+A technician must validate the finding. Cutting order approval time from 24 to six hours frees eighteen to book resources and organise work.
 
-00:00:19.000 --> 00:00:24.900
-BP deployed PlantPulse in its Gulf operations.
+00:00:32.233 --> 00:00:43.267
+How much production would be recovered later?
+Twenty inspections cost thirty thousand dollars. If 75% of production would be recovered later, twelve hours of avoided downtime are needed to break even.
 
-00:00:24.900 --> 00:00:30.700
-The generative AI assistant helps teams anticipate equipment issues.
+00:00:43.267 --> 00:00:54.300
+The displaced job has a cost too
+Avoiding sixty thousand dollars in losses and bringing work forward at a cost of fifteen thousand leaves forty-five thousand to reschedule another job.
 
-00:00:30.700 --> 00:00:37.000
-BP describes less downtime as a potential benefit.
+00:00:54.300 --> 00:01:04.800
+The well production case
+Palantir credits Foundry with thirty thousand additional barrels per day at BP. The vendor links the figure to a digital twin of well operations.
 
-00:00:37.000 --> 00:00:42.950
-A useful alert leaves enough time to source parts.
+00:01:04.800 --> 00:01:15.833
+Upstream plant reliability
+Annual reliability rose from 95.2% to 96.1%. In 2026 it improved 2.9 points between the second and third quarters, a different measurement period.
 
-00:00:42.950 --> 00:00:48.550
-I would match each alert to its work order and the actual fault.
+00:01:15.833 --> 00:01:26.867
+Production and availability
+In both quarters output rounded to 2.2 million barrels of oil equivalent per day. Refining availability reached 96.5% in the third quarter.
 
-00:00:48.550 --> 00:00:55.000
-How many hours of downtime does each additional inspection prevent?
+00:01:26.867 --> 00:01:37.867
+Two movements in opposite directions
+In 2025 customer contracts contributed $2,185 million less. Other operating revenue offset the decline with another $150 million to spare.
+
+00:01:37.867 --> 00:01:48.700
+Sources of operating revenue
+Of $189,335 million in sales and other operating revenues, customer contracts accounted for $158,879 million. Purchases totalled $110,640 million.
+
+00:01:48.700 --> 00:01:59.733
+What BP sold to customers
+Oil product revenue declined by $6,812 million. Revenue from natural gas and related products increased by $3,013 million over the same period.
+
+00:01:59.733 --> 00:02:10.767
+From $12.642 billion to $55 million
+Financing and taxes left $1,295 million of profit. Of that amount $1,240 million went to non-controlling interests and $55 million to BP shareholders.

@@ -16,19 +16,46 @@ video: intesa-sanpaolo-video.mp4
 video_poster: intesa-sanpaolo-video.jpg
 video_title: Intesa Sanpaolo · Qué llamadas debería transferir la IA
 video_summary: El banco quiere automatizar más del 80 % de las solicitudes de su oficina digital en 2029. Cómo medir si los clientes tienen que volver a llamar.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: intesa-sanpaolo-video-visual-text.vtt
 video_transcript: intesa-sanpaolo-video-transcript.html
 video_chapters:
-- name: El negocio del banco
+- name: "La tasación ha llegado. ¿Y la firma?"
   start: 0
-  end: 18
-- name: La oficina digital
-  start: 18
-  end: 36
-- name: Resolver el motivo de la llamada
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "El alcance de la oficina digital"
+  start: 11.033333
+  end: 22.066667
+- name: "Cuánto queda para 2029"
+  start: 22.066667
+  end: 33.1
+- name: "¿Cuánto trabajo vuelve como recontacto?"
+  start: 33.1
+  end: 44.133333
+- name: "Cambia la mezcla de llamadas"
+  start: 44.133333
+  end: 55.166667
+- name: "La segunda llamada cambia el resultado"
+  start: 55.166667
+  end: 66.2
+- name: "El coste de volver a llamar"
+  start: 66.2
+  end: 77.233333
+- name: "Qué compensó el descenso de intereses"
+  start: 77.233333
+  end: 88.266667
+- name: "Del ingreso al beneficio del grupo"
+  start: 88.266667
+  end: 99.3
+- name: "El efecto del denominador"
+  start: 99.3
+  end: 110.333333
+- name: "De dónde sale la mejora"
+  start: 110.333333
+  end: 121.366667
+- name: "Inversión cubierta por el tiempo liberado"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Intesa Sanpaolo · La llamada que el banco debería transferir

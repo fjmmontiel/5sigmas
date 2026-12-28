@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: deutsche-telekom-video.jpg
 video_title: Deutsche Telekom · Resolver la consulta y responder a la congestión
 video_summary: Una operadora con ingresos de servicio e inversión continua · Atención · De escuchar la consulta a resolverla
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: deutsche-telekom-video-visual-text.vtt
 video_transcript: deutsche-telekom-video-transcript.html
 video_chapters:
-- name: Frag Magenta · Resolver o derivar
+- name: "Qué cuesta resolver una consulta de telefonía"
   start: 0
-  end: 18
-- name: Red móvil · Responder a congestión
-  start: 18
-  end: 36
-- name: Qué medir · Servicio al cliente
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Qué cuenta Frag Magenta"
+  start: 11.033333
+  end: 22.066667
+- name: "El precio de cerrar una consulta"
+  start: 22.066667
+  end: 33.1
+- name: "Lo que se deriva a cada equipo"
+  start: 33.1
+  end: 44.133333
+- name: "El plazo comunicado para RAN Guardian"
+  start: 44.133333
+  end: 55.166667
+- name: "Minutos de afectación al cliente"
+  start: 55.166667
+  end: 66.2
+- name: "Inversión según el valor de cada minuto"
+  start: 66.2
+  end: 77.233333
+- name: "Qué parte procede de los servicios"
+  start: 77.233333
+  end: 88.266667
+- name: "La inversión en redes y operaciones"
+  start: 88.266667
+  end: 99.3
+- name: "Por qué se recalcula la base"
+  start: 99.3
+  end: 110.333333
+- name: "Ingresos de servicios comparables"
+  start: 110.333333
+  end: 121.366667
+- name: "El periodo hasta septiembre"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "El cliente puede pedir que Frag Magenta le pase con un agente."
   - "RAN Guardian detecta problemas de capacidad en la red."

@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-TI y UT Dallas compararon mediciones en dos condiciones.
+00:00:00.000 --> 00:00:11.033
+Una señal antes de salir de fábrica
+Un dispositivo que supera las pruebas puede volver por un fallo. TI y UT Dallas investigaron si sus mediciones previas al envío ya contenían alguna pista.
 
-00:00:06.250 --> 00:00:12.050
-El análisis buscó patrones atípicos en más de 24.000 dispositivos.
+00:00:11.033 --> 00:00:22.067
+Dos resultados de investigación
+Entre más de veinticuatro mil dispositivos, el estudio identificó diecinueve devoluciones. Con tan pocos casos positivos importa contrastar el patrón en otros lotes.
 
-00:00:12.050 --> 00:00:18.000
-Fue una evaluación retrospectiva.
+00:00:22.067 --> 00:00:33.100
+Cuántas señales llegan a tiempo
+Si ocho señales aparecen tras la devolución, encontrar cinco antes del envío permite revisar tres casos en los que faltaba evidencia temprana.
 
-00:00:18.650 --> 00:00:24.250
-El estudio combinó mediciones de producción de dos fábricas.
+00:00:33.100 --> 00:00:44.133
+La posibilidad de pasar por alto un fallo
+Si el riesgo individual es del uno por ciento y las pruebas son independientes, una muestra de cincuenta tiene un 61 % de probabilidad de no registrar fallos.
 
-00:00:24.250 --> 00:00:30.050
-Seleccionar variables redujo el error de previsión un 12 % y un 17 % relativos.
+00:00:44.133 --> 00:00:55.167
+El precio de dos errores
+Cuatro fallos evitados tienen que cubrir 900 dólares de pruebas y 200 de rechazos. Cada fallo debe costar al menos 275 dólares para compensar.
 
-00:00:30.050 --> 00:00:36.000
-El comparador usaba todas las mediciones.
+00:00:55.167 --> 00:01:06.200
+Cómo cambia el error en otra planta
+Al trasladar el aprendizaje entre fábricas se comunicaron reducciones relativas del error de predicción del 12 y el 17 % en dos comparaciones.
 
-00:00:36.650 --> 00:00:42.250
-En detección, mide falsos descartes y fallos que escapan.
+00:01:06.200 --> 00:01:17.233
+Una transferencia hipotética
+En diez lotes, adelantar un día por lote vale quince mil dólares. Ganar solo medio día deja el valor por debajo del coste de doce mil dólares.
 
-00:00:42.250 --> 00:00:48.050
-En previsión, compara error por lote y tiempo hasta calificación.
+00:01:17.233 --> 00:01:28.267
+El plazo que cubre la transferencia
+Para cubrir la inversión se necesitan ocho días de ahorro entre los diez lotes. Cada décima adicional de día por lote suma 1.500 dólares.
 
-00:00:48.050 --> 00:00:54.000
-Los dos estudios aportan evidencia de evaluación.
+00:01:28.267 --> 00:01:39.300
+La escala de las cuentas
+Texas Instruments comunicó 6.060 millones de dólares de ventas y 2.430 millones de beneficio neto en el tercer trimestre de 2026.
+
+00:01:39.300 --> 00:01:50.333
+La previsión anual de inversión
+La presentación de capital de TI situó entre dos mil y tres mil millones de dólares la inversión prevista para 2026 en el conjunto de la compañía.
+
+00:01:50.333 --> 00:02:01.367
+El inicio de producción en Sherman
+La fábrica SM1 de Sherman inició la producción en obleas de trescientos milímetros. El ritmo de expansión previsto depende de la demanda de chips.
+
+00:02:01.367 --> 00:02:12.400
+La dimensión del proyecto completo
+El proyecto completo contempla hasta cuatro fábricas conectadas y cuarenta mil millones de dólares de inversión potencial. El calendario abarca varias fases.

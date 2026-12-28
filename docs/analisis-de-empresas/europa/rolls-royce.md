@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: rolls-royce-video.jpg
 video_title: Rolls-Royce · De anticipar la intervención a reservar el taller
 video_summary: Detectar señales de un motor en servicio · Situar la visita donde puede ejecutarse
-video_duration: PT54S
+video_duration: PT131.7S
 video_captions: rolls-royce-video-visual-text.vtt
 video_transcript: rolls-royce-video-transcript.html
 video_chapters:
-- name: Aviación civil · Evaluar una señal
+- name: "Cuándo puede entrar el motor en taller"
   start: 0
-  end: 18
-- name: Optimiser · Encontrar sitio en el taller
-  start: 18
-  end: 36
-- name: Qué medir · Tiempo en taller
-  start: 36
-  end: 54
+  end: 10.333333
+- name: "Dos formas de contar los motores"
+  start: 10.333333
+  end: 21.366667
+- name: "De la telemetría al mantenimiento"
+  start: 21.366667
+  end: 32.4
+- name: "Qué acredita el caso de Microsoft"
+  start: 32.4
+  end: 43.433333
+- name: "La fecha que el taller puede confirmar"
+  start: 43.433333
+  end: 54.466667
+- name: "Visitas y revisiones mayores"
+  start: 54.466667
+  end: 65.5
+- name: "Una jornada menos por motor"
+  start: 65.5
+  end: 76.533333
+- name: "Cuánto vale un día de taller"
+  start: 76.533333
+  end: 87.566667
+- name: "Quién asume el riesgo del mantenimiento"
+  start: 87.566667
+  end: 98.6
+- name: "La actividad civil en 2025"
+  start: 98.6
+  end: 109.633333
+- name: "La evolución del margen operativo"
+  start: 109.633333
+  end: 120.666667
+- name: "El semestre del grupo y la división civil"
+  start: 120.666667
+  end: 131.7
 video_takeaways:
   - "Un especialista decide si una tendencia del motor requiere seguimiento."
   - "Optimiser reúne trabajo previsto, capacidad y repuestos."

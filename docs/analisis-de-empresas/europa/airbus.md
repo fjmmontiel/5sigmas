@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: airbus-video.jpg
 video_title: Airbus · Detectar una avería antes de que interrumpa un vuelo
 video_summary: Mantenimiento · Del aviso al taller · Inspección · Registrar daños en la línea final de montaje
-video_duration: PT54S
+video_duration: PT131.5S
 video_captions: airbus-video-visual-text.vtt
 video_transcript: airbus-video-transcript.html
 video_chapters:
-- name: Skywise · Del aviso al taller
+- name: "El aviso antes del próximo vuelo"
   start: 0
-  end: 18
-- name: IKSANA · Inspección en montaje final
-  start: 18
-  end: 36
-- name: Qué medir · Vuelos y reinspección
-  start: 36
-  end: 54
+  end: 10.5
+- name: "El contrato inicial de easyJet"
+  start: 10.5
+  end: 21.533333
+- name: "easyJet · Qué sucesos se cuentan"
+  start: 21.533333
+  end: 32.566667
+- name: "Qué incluye el segundo recuento"
+  start: 32.566667
+  end: 43.6
+- name: "Producto y plataforma"
+  start: 43.6
+  end: 54.633333
+- name: "El coste de actuar sobre el aviso"
+  start: 54.633333
+  end: 65.666667
+- name: "Qué cambió en cien vuelos"
+  start: 65.666667
+  end: 76.7
+- name: "Una marca en el fuselaje"
+  start: 76.7
+  end: 87.366667
+- name: "Volver a inspeccionar una aeronave"
+  start: 87.366667
+  end: 98.4
+- name: "Cuánto pesa la aviación comercial"
+  start: 98.4
+  end: 109.433333
+- name: "El ritmo de entregas hasta septiembre"
+  start: 109.433333
+  end: 120.466667
+- name: "La caja de los primeros nueve meses"
+  start: 120.466667
+  end: 131.5
 video_takeaways:
   - "Skywise analiza datos técnicos de la flota de easyJet."
   - "Airbus atribuyó al servicio 44 cancelaciones evitadas en julio de 2024."

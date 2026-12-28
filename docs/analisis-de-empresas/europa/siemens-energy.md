@@ -16,19 +16,46 @@ video: siemens-energy-video.mp4
 video_poster: siemens-energy-video.jpg
 video_title: Omterra y Siemens Energy · La IA ante un corte eléctrico
 video_summary: Cómo probar el laboratorio de redes de Orlando y cuándo cambia la prioridad de las reparaciones. Pedidos, ventas y márgenes de Siemens Energy en 2026.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: siemens-energy-video-visual-text.vtt
 video_transcript: siemens-energy-video-transcript.html
 video_chapters:
-- name: El negocio de Siemens Energy
+- name: "La espera de cada barrio"
   start: 0
-  end: 18
-- name: El laboratorio de Orlando
-  start: 18
-  end: 36
-- name: Minutos de corte evitados
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "El coste de cambiar el orden"
+  start: 11.033333
+  end: 22.066667
+- name: "El punto de empate"
+  start: 22.066667
+  end: 33.1
+- name: "Cómo se reconstruye el daño en la red"
+  start: 33.1
+  end: 44.133333
+- name: "La foto que aún no había llegado"
+  start: 44.133333
+  end: 55.166667
+- name: "Cuánto margen deja el aviso"
+  start: 55.166667
+  end: 66.2
+- name: "Cuando falla el suministro de respaldo"
+  start: 66.2
+  end: 77.233333
+- name: "Qué negocios crecieron"
+  start: 77.233333
+  end: 88.266667
+- name: "Cuánto aportaron las redes al crecimiento"
+  start: 88.266667
+  end: 99.3
+- name: "Cuánto trabajo queda por entregar"
+  start: 99.3
+  end: 110.333333
+- name: "La rentabilidad de Grid Technologies"
+  start: 110.333333
+  end: 121.366667
+- name: "La previsión sobre la cartera del grupo"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Omterra y Siemens Energy · ¿A qué barrio llega primero la cuadrilla?

@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: sap-video.jpg
 video_title: SAP y la conciliación de cobros
 video_summary: Conciliación y modernización del ERP
-video_duration: PT54S
+video_duration: PT131.7S
 video_captions: sap-video-visual-text.vtt
 video_transcript: sap-video-transcript.html
 video_chapters:
-- name: Un cobro pendiente
+- name: "Del dato de entrada al resultado aceptado"
   start: 0
-  end: 18
-- name: Leer código antes de tocarlo
-  start: 18
-  end: 36
-- name: Pedidos y uso
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Dos lecturas del caso Accenture"
+  start: 11.033333
+  end: 22.066667
+- name: "La cola que queda por conciliar"
+  start: 22.066667
+  end: 33.1
+- name: "Cuándo deja de compensar la conciliación"
+  start: 33.1
+  end: 44.133333
+- name: "La lógica que debe sobrevivir al traslado"
+  start: 44.133333
+  end: 54.466667
+- name: "El trabajo que vuelve a la migración"
+  start: 54.466667
+  end: 65.5
+- name: "El límite económico de la migración"
+  start: 65.5
+  end: 76.533333
+- name: "El peso de la nube en el negocio"
+  start: 76.533333
+  end: 87.566667
+- name: "Crecimiento de ambas magnitudes"
+  start: 87.566667
+  end: 98.6
+- name: "Qué se contrata con la nube"
+  start: 98.6
+  end: 109.633333
+- name: "Ingresos de nube de SAP"
+  start: 109.633333
+  end: 120.666667
+- name: "Lo facturado y lo comprometido"
+  start: 120.666667
+  end: 131.7
 video_takeaways:
   - "SAP propone qué partida corresponde a cada cobro."
   - "Una persona acepta o rechaza la propuesta."

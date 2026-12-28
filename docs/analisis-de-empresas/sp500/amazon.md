@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: amazon-video.jpg
 video_title: Amazon y dos unidades de valor
 video_summary: Compras con Alexa e infraestructura AWS
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: amazon-video-visual-text.vtt
 video_transcript: amazon-video-transcript.html
 video_chapters:
-- name: Una compra en conversación
+- name: "Dos recorridos con resultados distintos"
   start: 0
-  end: 18
-- name: Una carga en AWS
-  start: 18
-  end: 36
-- name: Dos unidades de valor
-  start: 36
-  end: 54
+  end: 11
+- name: "Tres medidas del asistente"
+  start: 11
+  end: 22.033333
+- name: "La comparación publicada por Amazon"
+  start: 22.033333
+  end: 33.066667
+- name: "Qué pedidos siguen vigentes a treinta días"
+  start: 33.066667
+  end: 44.1
+- name: "El umbral de una compra adicional"
+  start: 44.1
+  end: 55.133333
+- name: "El peso anual de AWS"
+  start: 55.133333
+  end: 66.166667
+- name: "AWS crece en ventas y resultado"
+  start: 66.166667
+  end: 77.2
+- name: "La evolución del grupo en el trimestre"
+  start: 77.2
+  end: 88.233333
+- name: "Lo que Amazon atribuye a sus chips"
+  start: 88.233333
+  end: 99.266667
+- name: "Cuándo se recupera una migración"
+  start: 99.266667
+  end: 110.3
+- name: "Inversión trimestral y acumulada"
+  start: 110.3
+  end: 121.333333
+- name: "Inversión recuperable en un año"
+  start: 121.333333
+  end: 132.366667
 video_takeaways:
   - "Alexa for Shopping reúne información para comparar productos."
   - "En AWS, la utilización de los equipos afecta al coste de ejecutar una tarea."

@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Chubb provides insurance to households and businesses.
+00:00:00.000 --> 00:00:11.000
+The missing line in a quote
+Comparing the request and policy reveals a missing condition in the draft quote. The underwriter must clarify it before making the offer.
 
-00:00:06.250 --> 00:00:11.850
-Gross premiums written reached $65.946 billion in 2025.
+00:00:11.000 --> 00:00:21.333
+Introducing ChubbLLM
+Chubb introduced its system for enriching data and suggesting underwriting decisions in 2026. It plans a wider rollout in 2027.
 
-00:00:11.850 --> 00:00:17.850
-Premiums written and profit measure different things.
+00:00:21.333 --> 00:00:32.367
+Who keeps the premium
+Chubb added $5,147 million of assumed reinsurance to direct premiums and ceded $11,104 million to reach net premiums written.
 
-00:00:18.500 --> 00:00:24.100
-Chubb describes ChubbLLM as a model of how its experts work.
+00:00:32.367 --> 00:00:43.400
+How $100 is divided
+Each hundred dollars earned in property and casualty leaves 14.30 of underwriting margin after losses, acquisition and administration.
 
-00:00:24.100 --> 00:00:29.700
-AI recommends coverage when a risk is being assessed.
+00:00:43.400 --> 00:00:54.433
+The weight of earlier claims
+The 2025 ratio drops 6.3 points when excluding catastrophes and rises 2.5 when reversing favourable prior-year reserve development.
 
-00:00:29.700 --> 00:00:35.700
-The insurer says a human underwriter makes the final call.
+00:00:54.433 --> 00:01:05.267
+The share of California wildfires
+Chubb put the impact of California wildfires at $1,470 million. Net catastrophe losses totalled $2,921 million.
 
-00:00:36.350 --> 00:00:41.950
-Two policies can look alike until you read an exclusion.
+00:01:05.267 --> 00:01:16.300
+Two sites facing one risk
+Each site has a one percent loss probability. The chance of both losing changes if the same event fully determines both losses.
 
-00:00:41.950 --> 00:00:47.550
-I would trace each recommendation through to the signed policy.
+00:01:16.300 --> 00:01:25.600
+Counting documents
+Chubb reports 90% of North American claims documents processed without manual action. One claim can include several documents.
 
-00:00:47.550 --> 00:00:53.550
-Which risks prompt underwriters to revise the most recommendations?
+00:01:25.600 --> 00:01:36.600
+Ten documents to review
+If the ten remaining documents are spread across five files all require review. If concentrated, only one file needs review.
+
+00:01:36.600 --> 00:01:47.633
+Proposals that need correction
+For every hundred offers we count material corrections before quoting. The example baseline requires eighteen changes.
+
+00:01:47.633 --> 00:01:58.667
+How much saved time is useful?
+From two hundred hours at sixty dollars deduct four thousand for system and review. Net value depends on how much time is reused.
+
+00:01:58.667 --> 00:02:09.500
+The cost of missing a condition
+If an omission costs two thousand dollars, two errors consume four thousand. Checking the missing line can determine the investment return.

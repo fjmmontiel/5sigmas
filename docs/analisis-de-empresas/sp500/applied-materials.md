@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: applied-materials-video.jpg
 video_title: Applied Materials · Calidad en fábrica y diagnóstico de equipos
 video_summary: Inspección en la fábrica de Tampines · Diagnóstico de la base instalada con AIx
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: applied-materials-video-visual-text.vtt
 video_transcript: applied-materials-video-transcript.html
 video_chapters:
-- name: Inspeccionar equipos en Tampines
+- name: "El recorrido de una pieza en Tampines"
   start: 0
-  end: 18
-- name: Seguir equipos instalados con AIx
-  start: 18
-  end: 36
-- name: Qué medir en fábrica y servicio
-  start: 36
-  end: 54
+  end: 11
+- name: "La inversión en Singapur"
+  start: 11
+  end: 22.033333
+- name: "Qué señales justifican intervenir"
+  start: 22.033333
+  end: 33.066667
+- name: "Del indicio a las condiciones de proceso"
+  start: 33.066667
+  end: 44.1
+- name: "Cómo revisar una recomendación"
+  start: 44.1
+  end: 55.133333
+- name: "El alcance del diagnóstico remoto"
+  start: 55.133333
+  end: 66.166667
+- name: "El mes de conexión importa"
+  start: 66.166667
+  end: 77.2
+- name: "Parada total en la simulación"
+  start: 77.2
+  end: 88.233333
+- name: "Cuántas horas deben recuperarse"
+  start: 88.233333
+  end: 99.266667
+- name: "El presupuesto por cámara de proceso"
+  start: 99.266667
+  end: 110.3
+- name: "Ingresos de Applied por segmento"
+  start: 110.3
+  end: 121.333333
+- name: "El peso anual de los servicios"
+  start: 121.333333
+  end: 132.366667
 video_takeaways:
   - "Applied utiliza inspección asistida en su fábrica de Singapur."
   - "En servicio, la compañía comunicó más de 37.000 cámaras de proceso conectadas."

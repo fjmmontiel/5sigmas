@@ -16,19 +16,46 @@ video: zurich-video.mp4
 video_poster: zurich-video.jpg
 video_title: Zurich y la IA · Cuánto antes recibe el cliente la oferta
 video_summary: Zurich comunica un 78 % menos de tiempo en suscripción comercial en Reino Unido. Qué mide el procesado y cómo comprobar el plazo que ve el corredor.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: zurich-video-visual-text.vtt
 video_transcript: zurich-video-transcript.html
 video_chapters:
-- name: La escala de los seguros de daños
+- name: "¿Qué día se lee el correo?"
   start: 0
-  end: 18
-- name: El entorno del suscriptor
-  start: 18
-  end: 37
-- name: El plazo del corredor
-  start: 37
-  end: 54
+  end: 11.033333
+- name: "El 78 % de reducción que publica Zurich"
+  start: 11.033333
+  end: 22.066667
+- name: "Cuándo se diluyen los 39 minutos"
+  start: 22.066667
+  end: 33.1
+- name: "El peso de las excepciones"
+  start: 33.1
+  end: 44.133333
+- name: "Capacidad, solicitudes y contratos"
+  start: 44.133333
+  end: 55.166667
+- name: "El efecto sobre la conversión"
+  start: 55.166667
+  end: 66.2
+- name: "El volumen que paga la integración"
+  start: 66.2
+  end: 77.233333
+- name: "Dos resultados para una división"
+  start: 77.233333
+  end: 88.266667
+- name: "Dos movimientos opuestos"
+  start: 88.266667
+  end: 99.3
+- name: "La dimensión del grupo"
+  start: 99.3
+  end: 110.333333
+- name: "El avance de los nueve meses"
+  start: 110.333333
+  end: 121.366667
+- name: "Cuándo recibe respuesta el cliente"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Zurich · El 78 % de tiempo que puede perderse esperando un correo

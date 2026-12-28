@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-El empleado reúne el justificante de un gasto.
+00:00:00.000 --> 00:00:10.667
+Del justificante a la línea de gasto
+Fusion Cloud ERP extrae campos de los justificantes de gasto. El trabajo pasa de introducir cada línea a comprobar importes y resolver excepciones.
 
-00:00:06.250 --> 00:00:12.050
-Fusion Cloud ERP extrae datos y concilia cargos.
+00:00:10.667 --> 00:00:21.700
+Qué mide cada cifra
+Oracle comunica una caída del 70 % en el tiempo de envío por línea y más de doscientas mil horas anuales ahorradas en gastos.
 
-00:00:12.050 --> 00:00:18.000
-Oracle comunicó un 70 % menos de tiempo por línea con el conjunto de automatizaciones.
+00:00:21.700 --> 00:00:32.033
+La captura de facturas
+La otra cifra del setenta por ciento corresponde a facturas introducidas sin intervención humana. El pago aún puede requerir comprobaciones posteriores.
 
-00:00:18.650 --> 00:00:24.250
-El asistente de My Oracle Support orienta la descripción.
+00:00:32.033 --> 00:00:43.067
+Tiempo hasta aprobar o bloquear el pago
+Cotejar una factura que coincide con el pedido lleva seis minutos. Una discrepancia de cantidad eleva el tiempo hasta veinticuatro minutos.
 
-00:00:24.250 --> 00:00:30.050
-La vía manual sigue disponible.
+00:00:43.067 --> 00:00:54.100
+Cuándo compensa la función
+Sobre veinte mil líneas, ahorrar un minuto vale doce mil dólares. Si corregir una línea añade dos minutos, basta corregir el 12,5 % para agotar el margen.
 
-00:00:30.050 --> 00:00:36.000
-Cloud CX clasifica, prioriza y deriva las solicitudes.
+00:00:54.100 --> 00:01:05.133
+A qué equipo llega la incidencia
+My Oracle Support recoge el problema y Cloud CX ayuda a priorizar y asignar la solicitud. Los equipos gestionan millones de solicitudes al año.
 
-00:00:36.650 --> 00:00:42.250
-En gastos, mide minutos y correcciones por línea.
+00:01:05.133 --> 00:01:16.133
+Asignar bien a la primera
+Entre cinco mil solicitudes al mes, pasar del ochenta al noventa por ciento de aciertos iniciales evita quinientas reasignaciones de equipo.
 
-00:00:42.250 --> 00:00:48.050
-En soporte, compara tiempos por solicitud similar.
+00:01:16.133 --> 00:01:27.167
+Recursos disponibles para invertir
+Cada reasignación evitada libera ocho minutos. El equipo recupera unas 67 horas al mes, valoradas en dos mil dólares antes de gastos de operación.
 
-00:00:48.050 --> 00:00:54.000
-Los ingresos de nube miden ventas a clientes.
+00:01:27.167 --> 00:01:38.200
+La nube en las cuentas
+Oracle ingresó 22.100 millones de dólares en el segundo trimestre fiscal. La nube aportó 14.300 millones entre infraestructura y aplicaciones.
+
+00:01:38.200 --> 00:01:49.233
+Distintos ritmos de crecimiento
+Mientras las ventas del grupo crecieron un 38 %, la infraestructura de nube avanzó un 146 %. Las aplicaciones crecieron un diez por ciento.
+
+00:01:49.233 --> 00:02:00.267
+La inversión y el flujo de caja
+Oracle atribuyó el adelanto de inversiones a la entrega anticipada de capacidad. Entre caja operativa y flujo libre hay 30.800 millones de dólares.
+
+00:02:00.267 --> 00:02:11.300
+Las obligaciones pendientes de ejecución
+Oracle firmó 42.000 millones de dólares en nuevos contratos de infraestructura. Las obligaciones de desempeño pendientes del grupo alcanzaron 638.000 millones.

@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-UBS initially rolled out Red to about 20,000 client advisers.
+00:00:00.000 --> 00:00:11.033
+Checking whether an answer is current
+An adviser finds two versions of a brochure. Before replying to the client, the adviser follows the reference to the line in the current document.
 
-00:00:06.250 --> 00:00:12.050
-The assistant searches internal documents and drafts answers.
+00:00:11.033 --> 00:00:22.067
+Who can use Red?
+Red reached about twenty thousand advisers in February 2025. Later figures count employees with access and cumulative queries separately.
 
-00:00:12.050 --> 00:00:18.000
-Staff need to verify the information they plan to use.
+00:00:22.067 --> 00:00:33.100
+Time spent checking the draft
+Manual research takes twelve minutes. An assisted draft takes four and checking it consumes another five. That leaves three minutes per request.
 
-00:00:18.650 --> 00:00:24.250
-CORISC XAI supports transaction alert review.
+00:00:33.100 --> 00:00:44.133
+What difference does one more minute make?
+Across forty thousand requests at sixty dollars per hour, each extra review minute costs forty thousand dollars. The system costs $110,000.
 
-00:00:24.250 --> 00:00:30.050
-UBS says about 20% of alerts in the case are handled automatically.
+00:00:44.133 --> 00:00:55.133
+Alerts released in the published case
+UBS reports over ten million annual alerts across its screening ecosystem. The CORISC percentage comes from a case with a different scope.
 
-00:00:30.050 --> 00:00:36.000
-The disclosure gives no markets or measurement period.
+00:00:55.133 --> 00:01:05.800
+CORISC economics
+Assume one hundred thousand eligible alerts, twenty thousand automated and six net minutes per alert. The two thousand hours are worth $100,000.
 
-00:00:36.650 --> 00:00:42.250
-UBS reported $49.573 billion in 2025 revenue.
+00:01:05.800 --> 00:01:16.833
+Work shifting to audit
+For each thousand correctly resolved alerts, direct review falls and auditing increases. The last threshold change frees just one hour.
 
-00:00:42.250 --> 00:00:48.050
-Measure time to a verified answer.
+00:01:16.833 --> 00:01:27.867
+Allocating a hundred reviews
+In a sample of one hundred, splitting checks equally allows fifty counterparty changes to be examined. The proportional sample covered only ten.
 
-00:00:48.050 --> 00:00:54.000
-In compliance, track cost per correctly resolved alert.
+00:01:27.867 --> 00:01:38.900
+Interpreting the review
+If nine out of ten alerts are routine, their error rate carries nine times as much weight. The adjusted sample result is 2.8%.
+
+00:01:38.900 --> 00:01:49.933
+UBS results in 2025
+Global Wealth Management contributed $25,960 million of revenue. Group net profit attributable to shareholders reached $7,767 million.
+
+00:01:49.933 --> 00:02:00.967
+Two views of the third quarter
+Third-quarter revenue reached $13,350 million. Reported and underlying profit before tax differed by $490 million for the quarter.
+
+00:02:00.967 --> 00:02:12.000
+How much of the portfolio is live
+In October UBS reported 608 live AI use cases, an 81% increase year over year. More than 1,090 applications were still in development.

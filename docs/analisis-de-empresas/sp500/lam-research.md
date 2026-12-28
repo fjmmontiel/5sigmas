@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: lam-research-video.jpg
 video_title: Lam Research · Diagnóstico de flota y mantenimiento de precisión
 video_summary: Diagnóstico predictivo con EI-DA easy · Intervención física con Dextro
-video_duration: PT54S
+video_duration: PT132.033333S
 video_captions: lam-research-video-visual-text.vtt
 video_transcript: lam-research-video-transcript.html
 video_chapters:
-- name: EI-DA easy · Investigar una señal
+- name: "Una desviación en la flota de Lam"
   start: 0
-  end: 18
-- name: Dextro · Asistir el mantenimiento
-  start: 18
-  end: 36
-- name: Qué medir · Diagnóstico y mantenimiento
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Umbral de diagnóstico"
+  start: 11.033333
+  end: 22.066667
+- name: "El operario y el robot Dextro"
+  start: 22.066667
+  end: 32.733333
+- name: "Tres niveles de evidencia"
+  start: 32.733333
+  end: 43.766667
+- name: "Tareas completadas por el robot"
+  start: 43.766667
+  end: 54.8
+- name: "Un caso de ampliación de producción"
+  start: 54.8
+  end: 65.833333
+- name: "Valor de tiempo recuperado"
+  start: 65.833333
+  end: 76.866667
+- name: "Cuántas tareas justifican el gasto"
+  start: 76.866667
+  end: 87.9
+- name: "El servicio dentro del negocio anual"
+  start: 87.9
+  end: 98.933333
+- name: "Ingresos por categoría"
+  start: 98.933333
+  end: 109.966667
+- name: "El crecimiento del trimestre"
+  start: 109.966667
+  end: 121
+- name: "Capacidad experimental con base 100"
+  start: 121
+  end: 132.033333
 video_takeaways:
   - "Los gráficos de control orientan al técnico sobre qué cámara investigar."
   - "Lam declaró más de 34 tareas del robot colaborativo en siete productos."

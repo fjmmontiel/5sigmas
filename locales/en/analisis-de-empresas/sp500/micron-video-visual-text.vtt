@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Inspection creates images of the wafer.
+00:00:00.000 --> 00:00:09.500
+Tracing a wafer defect
+Machine vision groups images of wafer defects. Engineers investigate which process condition can explain the recurring marks in the images.
 
-00:00:06.250 --> 00:00:12.050
-A vision system groups defects for investigation.
+00:00:09.500 --> 00:00:20.533
+Three Singapore site results
+In Singapore Micron reported changes in yield, waste and ramp time. Each percentage describes a separate aspect of factory performance.
 
-00:00:12.050 --> 00:00:18.000
-The Singapore case reported a 2% yield improvement.
+00:00:20.533 --> 00:00:31.567
+How many marks are confirmed per lot?
+Out of a hundred inspection flags, twenty, fifty or eighty survive review. Investigating dismissed flags helps tune detection for the next lot.
 
-00:00:18.650 --> 00:00:24.250
-Micron reported volume shipments of 36 GB HBM4.
+00:00:31.567 --> 00:00:42.600
+The inspection threshold
+At a hundred thousand units and five dollars per extra part, a gain of 0.8 percentage points covers four thousand dollars of inspection costs.
 
-00:00:24.250 --> 00:00:30.050
-The memory was designed for NVIDIA Vera Rubin.
+00:00:42.600 --> 00:00:53.633
+Twelve layers beside the accelerator
+Micron HBM4 stacks twelve layers to deliver 36 GB. The specification lists bandwidth of more than 2.8 terabytes per second for each stack.
 
-00:00:30.050 --> 00:00:36.000
-The 48 GB variant was announced as a sample.
+00:00:53.633 --> 00:01:04.667
+Packaging acceptance
+On ten thousand packages each acceptance point adds a hundred units worth $40. Moving from 90 to 92% covers costs and leaves two thousand dollars.
 
-00:00:36.650 --> 00:00:42.250
-In the fab, measure yield and missed defects.
+00:01:04.667 --> 00:01:15.167
+The new Singapore facility
+The first tool reached the Singapore packaging plant in November. Micron expected to start production in early 2027.
 
-00:00:42.250 --> 00:00:48.050
-For HBM, distinguish samples from volume shipments.
+00:01:15.167 --> 00:01:26.200
+Growth over the fiscal year
+Annual revenue exceeded $133 billion. Gross margin rose from close to forty percent of revenue to more than eighty percent.
 
-00:00:48.050 --> 00:00:54.000
-Pricing and mix also affect revenue.
+00:01:26.200 --> 00:01:37.233
+Revenue and gross profit
+In the first quarter of fiscal 2027 gross profit reached $55,165 million on $63,613 million in sales, a gross margin of 87%.
+
+00:01:37.233 --> 00:01:48.267
+Memory families
+DRAM contributed $46,497 million across several kinds of memory. NAND added $16,595 million and other products contributed another $521 million.
+
+00:01:48.267 --> 00:01:59.300
+Cash flow funding expansion
+Micron projected about $24 billion in first-half investment net of incentives. The chart compares quarterly gross spending with operating cash flow.
+
+00:01:59.300 --> 00:02:10.333
+When new capacity could arrive
+Micron announced $25 billion for Marcy. The plan includes leasing cleanroom space from 2028 and starting HBM production at the facility in 2031.

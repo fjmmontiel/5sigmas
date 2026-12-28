@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: amd-video.jpg
 video_title: AMD y los costes de pedidos y capacidad
 video_summary: Consultar fechas de pedidos · Ampliar memoria para ingeniería
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: amd-video-visual-text.vtt
 video_transcript: amd-video-transcript.html
 video_chapters:
-- name: Consultar una fecha de pedido
+- name: "Fechas de entrega y capacidad de ingeniería"
   start: 0
-  end: 18
-- name: Ampliar la memoria de ingeniería
-  start: 18
-  end: 36
-- name: Presupuestos y unidades distintas
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Qué publicó AMD IT"
+  start: 11.033333
+  end: 22.066667
+- name: "Tiempo hasta confirmar el pedido"
+  start: 22.066667
+  end: 33.1
+- name: "Asistente frente al formulario"
+  start: 33.1
+  end: 44.133333
+- name: "Cómo se amplía la memoria de ingeniería"
+  start: 44.133333
+  end: 55.166667
+- name: "Los servidores del despliegue inicial"
+  start: 55.166667
+  end: 66.2
+- name: "La estimación de compra de AMD"
+  start: 66.2
+  end: 77.233333
+- name: "La ampliación y el coste total"
+  start: 77.233333
+  end: 88.266667
+- name: "El coste de perder velocidad"
+  start: 88.266667
+  end: 99.3
+- name: "Data Center en las cuentas"
+  start: 99.3
+  end: 110.333333
+- name: "Data Center dentro de AMD"
+  start: 110.333333
+  end: 121.366667
+- name: "La proyección de ahorro de MEXT"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "El asistente de AMD IT consulta la disponibilidad en el ERP."
   - "El equipo se propuso pasar de 20 a 30 minutos por consulta a menos de dos."

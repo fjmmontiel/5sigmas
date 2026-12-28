@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: safran-video.jpg
 video_title: Safran · Qué mantenimiento puede adelantarse
 video_summary: CFM · De una señal del motor a una recomendación · Landing Systems · Coordinar una intervención de equipo
-video_duration: PT54S
+video_duration: PT132S
 video_captions: safran-video-visual-text.vtt
 video_transcript: safran-video-transcript.html
 video_chapters:
-- name: LEAP · Evaluar una alerta de motor civil
+- name: "Dos puntos de observación en el avión"
   start: 0
-  end: 18
-- name: FleetLife · Anticipar trabajo de aterrizaje
-  start: 18
-  end: 36
-- name: Qué medir · Planes y eventos
-  start: 36
-  end: 54
+  end: 11
+- name: "La flota que genera las señales"
+  start: 11
+  end: 22.033333
+- name: "Qué compara CFM durante una década"
+  start: 22.033333
+  end: 33.066667
+- name: "Los días que deja el aviso"
+  start: 33.066667
+  end: 44.1
+- name: "FleetLife · Experiencia y contrato"
+  start: 44.1
+  end: 55.133333
+- name: "Los aviones incluidos en el contrato"
+  start: 55.133333
+  end: 66.166667
+- name: "Del aviso a la decisión útil"
+  start: 66.166667
+  end: 77.2
+- name: "Qué decisiones permiten volver a volar"
+  start: 77.2
+  end: 88.233333
+- name: "Inversión disponible después de revisar"
+  start: 88.233333
+  end: 99.266667
+- name: "El plan de inversión en talleres"
+  start: 99.266667
+  end: 110.3
+- name: "Los ingresos del primer semestre"
+  start: 110.3
+  end: 121.333333
+- name: "El resultado operativo recurrente"
+  start: 121.333333
+  end: 132
 video_takeaways:
   - "Los especialistas evalúan cuándo actuar ante un aviso."
   - "Safran comunicó el seguimiento de más de 600.000 vuelos en dos años con FleetLife."

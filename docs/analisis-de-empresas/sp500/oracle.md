@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: oracle-video.jpg
 video_title: Oracle · Cómo aplica la IA
 video_summary: Registrar y justificar gastos · Clasificar y derivar solicitudes de soporte
-video_duration: PT54S
+video_duration: PT131.3S
 video_captions: oracle-video-visual-text.vtt
 video_transcript: oracle-video-transcript.html
 video_chapters:
-- name: De un recibo a una línea de gastos
+- name: "Del justificante a la línea de gasto"
   start: 0
-  end: 18
-- name: Enviar una solicitud al equipo adecuado
-  start: 18
-  end: 36
-- name: Finanzas, soporte y nube
-  start: 36
-  end: 54
+  end: 10.666667
+- name: "Qué mide cada cifra"
+  start: 10.666667
+  end: 21.7
+- name: "La captura de facturas"
+  start: 21.7
+  end: 32.033333
+- name: "Tiempo hasta aprobar o bloquear el pago"
+  start: 32.033333
+  end: 43.066667
+- name: "Cuándo compensa la función"
+  start: 43.066667
+  end: 54.1
+- name: "A qué equipo llega la incidencia"
+  start: 54.1
+  end: 65.133333
+- name: "Asignar bien a la primera"
+  start: 65.133333
+  end: 76.133333
+- name: "Recursos disponibles para invertir"
+  start: 76.133333
+  end: 87.166667
+- name: "La nube en las cuentas"
+  start: 87.166667
+  end: 98.2
+- name: "Distintos ritmos de crecimiento"
+  start: 98.2
+  end: 109.233333
+- name: "La inversión y el flujo de caja"
+  start: 109.233333
+  end: 120.266667
+- name: "Las obligaciones pendientes de ejecución"
+  start: 120.266667
+  end: 131.3
 video_takeaways:
   - "Fusion Cloud ERP extrae datos de los justificantes y concilia cargos."
   - "Oracle atribuyó al conjunto de automatizaciones un 70 % menos de tiempo por línea."
