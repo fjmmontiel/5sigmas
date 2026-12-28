@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Un programador acepta una sugerencia de IA. ¿Qué pasa en la revisión?
+00:00:00.000 --> 00:00:11.033
+La vida de una sugerencia de código
+Bank of China incorporó un asistente de programación. Una sugerencia puede ir al repositorio, pasar por revisión y cambiar de nuevo tras la entrega.
 
-00:00:06.000 --> 00:00:12.000
-Bank of China atiende a particulares y empresas.
+00:00:11.033 --> 00:00:22.067
+Tres medidas del asistente
+El banco informó de casi diez mil usuarios y más de 6.900 activos al mes. Situó la adopción de código por encima del treinta por ciento.
 
-00:00:12.000 --> 00:00:18.000
-En 2025 obtuvo 659.866 millones de yuanes de ingresos operativos.
+00:00:22.067 --> 00:00:33.067
+Actividad mensual aproximada
+Con diez mil como referencia redondeada, 6.900 activos representan alrededor del 69 %. Una misma persona puede aceptar varias propuestas.
 
-00:00:18.000 --> 00:00:24.000
-El banco creó más de 400 asistentes de IA para distintas tareas.
+00:00:33.067 --> 00:00:44.100
+Qué cuenta como código adoptado
+Tres propuestas breves suman diez líneas y una larga contiene noventa. Elegir las tres cortas supone aceptar el 75 % de las propuestas.
 
-00:00:24.000 --> 00:00:30.000
-El de desarrollo superó los 6.900 usuarios activos al mes.
+00:00:44.100 --> 00:00:55.133
+El saldo de tiempo del equipo
+Escribir lleva veinte minutos menos y revisar cuesta quince adicionales. Cinco minutos de corrección bastan para consumir toda la diferencia.
 
-00:00:30.000 --> 00:00:36.000
-El banco comunicó una tasa de adopción de código superior al 30 %.
+00:00:55.133 --> 00:01:06.167
+Qué cambió en treinta días
+Cada equipo modifica diez entregas durante un mes. Al separar requisitos nuevos y correcciones se ven tres fallos en un equipo y ocho en el otro.
 
-00:00:36.000 --> 00:00:42.000
-Imagina que redactar un cambio lleva veinte minutos menos.
+00:01:06.167 --> 00:01:17.200
+El coste de volver a abrir un cambio
+En sesenta cambios se liberan veinte horas de escritura y la revisión consume quince. Diez correcciones de media hora agotan las cinco restantes.
 
-00:00:42.000 --> 00:00:48.000
-Si la revisión exige quince minutos más, el equipo solo recupera cinco.
+00:01:17.200 --> 00:01:28.233
+De la actividad al saldo
+Una reserva de 48.000 yuanes trimestrales se paga al evitar 120 revisiones urgentes con un recargo de cuatrocientos yuanes cada una.
 
-00:00:48.000 --> 00:00:54.000
-¿Cuánto código sigue funcionando sin correcciones al cabo de un mes?
+00:01:28.233 --> 00:01:39.267
+Inversión cubierta por la reserva
+Evitar 150 recargos al trimestre deja doce mil yuanes. El saldo permitiría recuperar 48.000 de inversión inicial en cuatro trimestres.
+
+00:01:39.267 --> 00:01:50.300
+Dos fuerzas en los ingresos
+En 2025 los ingresos netos por intereses bajaron 8.229 millones de yuanes. Las demás fuentes de ingresos crecieron en 35.324 millones.
+
+00:01:50.300 --> 00:02:01.333
+El peso de la banca comercial
+La banca comercial aportó 593.031 millones de yuanes a los ingresos operativos. Su peso ayuda a situar la escala del negocio principal.
+
+00:02:01.333 --> 00:02:12.367
+El alcance del presupuesto tecnológico
+El banco registró 25.001 millones de yuanes de inversión en tecnología financiera y 19.987 empleados en tecnología y operaciones digitales.

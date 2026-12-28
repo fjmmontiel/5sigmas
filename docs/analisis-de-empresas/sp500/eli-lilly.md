@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: eli-lilly-video.jpg
 video_title: Eli Lilly y la revisión en operaciones
 video_summary: Simulación, inspección y herramientas internas
-video_duration: PT54S
+video_duration: PT130.8S
 video_captions: eli-lilly-video-visual-text.vtt
 video_transcript: eli-lilly-video-transcript.html
 video_chapters:
-- name: De la simulación a la planta
+- name: "Tres comprobaciones en operaciones"
   start: 0
-  end: 18
-- name: Distribuir una herramienta interna
-  start: 18
-  end: 36
-- name: De la propuesta al uso
-  start: 36
-  end: 54
+  end: 10.333333
+- name: "Qué pasa por la estación de inspección"
+  start: 10.333333
+  end: 20.5
+- name: "Cuántas fuentes cubren la misma etapa"
+  start: 20.5
+  end: 31.533333
+- name: "El primer año de una línea"
+  start: 31.533333
+  end: 42.566667
+- name: "El acceso al catálogo de herramientas"
+  start: 42.566667
+  end: 53.6
+- name: "Qué revisar antes de aprobar"
+  start: 53.6
+  end: 64.633333
+- name: "El esfuerzo inicial de revisión"
+  start: 64.633333
+  end: 75.666667
+- name: "Propuestas con retrabajo"
+  start: 75.666667
+  end: 86.7
+- name: "El retrabajo cambia el saldo"
+  start: 86.7
+  end: 97.733333
+- name: "Ingresos trimestrales de Lilly"
+  start: 97.733333
+  end: 108.766667
+- name: "Las inversiones anunciadas en dos plantas"
+  start: 108.766667
+  end: 119.8
+- name: "El empleo previsto en Houston"
+  start: 119.8
+  end: 130.8
 video_takeaways:
   - "Lilly usa inspección visual asistida en líneas de autoinyectores."
   - "El catálogo interno permite revisar las herramientas disponibles."

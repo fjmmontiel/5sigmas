@@ -16,19 +16,46 @@ video: icbc-video.mp4
 video_poster: icbc-video.jpg
 video_title: ICBC · Qué significa hacer el trabajo anual de 55.000 personas
 video_summary: ICBC estima el trabajo de sus aplicaciones de IA en años de dedicación. Una consulta en una sucursal muestra cuánto importa el tiempo de revisión.
-video_duration: PT54S
+video_duration: PT131.666667S
 video_captions: icbc-video-visual-text.vtt
 video_transcript: icbc-video-transcript.html
 video_chapters:
-- name: El tamaño del banco
+- name: "Qué cuenta el banco"
   start: 0
-  end: 18
-- name: El trabajo de los asistentes
-  start: 18
-  end: 36
-- name: La segunda revisión
-  start: 36
-  end: 54
+  end: 10.5
+- name: "Alcance del despliegue de ICBC"
+  start: 10.5
+  end: 21.533333
+- name: "Escala del trabajo frente a la plantilla"
+  start: 21.533333
+  end: 32.566667
+- name: "Compartir el mismo equipo"
+  start: 32.566667
+  end: 43.6
+- name: "La versión anterior sigue siendo útil"
+  start: 43.6
+  end: 54.633333
+- name: "De cien horas a cuántas"
+  start: 54.633333
+  end: 65.666667
+- name: "Doce horas y tres turnos posibles"
+  start: 65.666667
+  end: 76.7
+- name: "El punto de equilibrio"
+  start: 76.7
+  end: 87.733333
+- name: "Inversión con capacidad compartida"
+  start: 87.733333
+  end: 98.766667
+- name: "Cómo crecen los ingresos con menos intereses"
+  start: 98.766667
+  end: 109.8
+- name: "Gastos, deterioros y resultado operativo"
+  start: 109.8
+  end: 120.833333
+- name: "El presupuesto de tecnología financiera"
+  start: 120.833333
+  end: 131.666667
 ---
 
 # ICBC · Qué significa hacer el trabajo anual de 55.000 personas

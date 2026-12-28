@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-En Japón, el banco guardaba una impresión del sello del cliente.
+00:00:00.000 --> 00:00:10.667
+Del papel a la consulta
+Los robots de Ripcord separan las hojas del archivo de MUFG. El sistema lee la imagen y clasifica la ficha para que el banco pueda encontrarla.
 
-00:00:06.000 --> 00:00:12.000
-Tras varias fusiones, MUFG tenía más de 300 millones de páginas de fichas.
+00:00:10.667 --> 00:00:21.700
+La misma imagen, dos cuentas
+La impresión del sello puede leerse perfectamente y quedar vinculada a otra cuenta. El empleado coteja la ficha con el identificador original.
 
-00:00:12.000 --> 00:00:18.000
-¿Dónde está la que corresponde a tu cuenta?
+00:00:21.700 --> 00:00:32.733
+Del archivo al ritmo previsto
+El archivo contenía más de trescientos millones de páginas. Ripcord calculó unos cinco años para procesar trescientos millones al ritmo previsto.
 
-00:00:18.000 --> 00:00:24.000
-En Nagoya, MUFG instaló máquinas de Ripcord para digitalizar el archivo.
+00:00:32.733 --> 00:00:43.767
+El ritmo implícito en cinco años
+Para procesar sesenta millones de páginas al año, una operación de 250 días exige 240.000 al día. Con doscientos días hacen falta 300.000.
 
-00:00:24.000 --> 00:00:30.000
-El robot puede quitar grapas antes de escanear las hojas.
+00:00:43.767 --> 00:00:54.800
+El volumen de revisión
+Un error cada diez mil páginas produciría treinta mil incidencias. A cuatro minutos por comprobación, revisar solo esas incidencias llevaría dos mil horas.
 
-00:00:30.000 --> 00:00:36.000
-El software lee los campos y clasifica la información para buscarla después.
+00:00:54.800 --> 00:01:05.833
+Fichas verificadas para la consulta
+De treinta resultados candidatos se confirman 24. Los seis pendientes requieren abrir el original antes de devolver una respuesta al cliente.
 
-00:00:36.000 --> 00:00:42.000
-Imagina un error de clasificación por cada diez mil páginas.
+00:01:05.833 --> 00:01:16.867
+Cuatro cajas mantienen abierto el almacén
+Quedan cuatro originales en módulos de cinco huecos. Si se concentran en uno, podrían liberarse tres módulos y el 75 % del alquiler.
 
-00:00:42.000 --> 00:00:48.000
-En 300 millones de páginas eso supondría 30.000 errores.
+00:01:16.867 --> 00:01:27.900
+El gasto frente al valor recuperado
+Priorizar la digitalización cuesta un millón y medio de yenes al mes. A 750 yenes por búsqueda física, dos mil consultas evitadas pagan el servicio.
 
-00:00:48.000 --> 00:00:54.000
-¿Cuántas búsquedas devuelven el sello correcto sin pedir el original?
+00:01:27.900 --> 00:01:38.933
+Inversión cubierta por la búsqueda
+Con 2.400 búsquedas físicas evitadas se liberan trescientos mil yenes mensuales. En un año se podrían recuperar 3,6 millones de inversión.
+
+00:01:38.933 --> 00:01:49.967
+Tres líneas de la cuenta consolidada
+En marzo de 2026 MUFG declaró 14,62 billones de yenes de ingresos ordinarios y 2,43 billones de beneficio atribuible al grupo.
+
+00:01:49.967 --> 00:02:01.000
+Software en el balance de MUFG
+El saldo de software se elevó en 124.294 millones de yenes entre marzo de 2025 y marzo de 2026. La cifra cubre el grupo consolidado.
+
+00:02:01.000 --> 00:02:12.033
+Inversión del banco dentro del grupo
+MUFG Bank representa el 65,5 % de la inversión de capital del grupo. Los 504.891 millones de yenes totales incluyen activos materiales e intangibles.

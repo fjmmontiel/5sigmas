@@ -16,19 +16,46 @@ video: agricultural-bank-of-china-video.mp4
 video_poster: agricultural-bank-of-china-video.jpg
 video_title: Agricultural Bank of China · Llamadas urgentes
 video_summary: Cómo distingue Agricultural Bank of China qué pide quien llama y por qué las tarjetas perdidas merecen una prueba de calidad propia.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: agricultural-bank-of-china-video-visual-text.vtt
 video_transcript: agricultural-bank-of-china-video-transcript.html
 video_chapters:
-- name: Dos problemas con una tarjeta
+- name: "La misma primera frase"
   start: 0
-  end: 18
-- name: La primera frase de la llamada
-  start: 18
-  end: 36
-- name: Lo que cuesta un desvío
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Una orden hablada selecciona el servicio"
+  start: 11.033333
+  end: 22.066667
+- name: "¿Quién respondió?"
+  start: 22.066667
+  end: 33.1
+- name: "Acceso directo a una persona"
+  start: 33.1
+  end: 44.133333
+- name: "El mismo asistente obtiene tres notas"
+  start: 44.133333
+  end: 55.166667
+- name: "Dos errores cambian de peso"
+  start: 55.166667
+  end: 66.2
+- name: "El coste de aclarar cien peticiones"
+  start: 66.2
+  end: 77.233333
+- name: "El punto de equilibrio"
+  start: 77.233333
+  end: 88.266667
+- name: "Coste inicial que cubre la guardia"
+  start: 88.266667
+  end: 99.3
+- name: "Intereses, comisiones e ingresos totales"
+  start: 99.3
+  end: 110.333333
+- name: "Ingresos operativos del banco"
+  start: 110.333333
+  end: 121.366667
+- name: "Inversión total en tecnología"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Agricultural Bank of China · Una tarjeta perdida y una llamada mal dirigida

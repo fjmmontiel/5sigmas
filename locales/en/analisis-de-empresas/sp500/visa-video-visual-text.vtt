@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Visa provides a risk signal through VAA.
+00:00:00.000 --> 00:00:11.033
+Who authorises a purchase and who executes a payment
+Visa Advanced Authorization calculates a risk signal for a purchase. The issuing bank receives that information and decides whether to approve or decline payment.
 
-00:00:06.250 --> 00:00:12.050
-The issuer makes the authorization decision.
+00:00:11.033 --> 00:00:22.033
+Scope of Visa’s estimate
+Visa estimates the tool helped prevent about $27 billion in fraud during 2022. A transaction can pass through several checks.
 
-00:00:12.050 --> 00:00:18.000
-The model's standalone contribution remains open.
+00:00:22.033 --> 00:00:33.067
+Declines confirmed after review
+Of ten declined payments seven are confirmed as fraud. The remaining three require follow-up before estimating the cost of incorrect declines.
 
-00:00:18.650 --> 00:00:24.250
-The buyer approves an eligible invoice.
+00:00:33.067 --> 00:00:44.100
+Risk threshold
+Avoiding eighty losses of sixty dollars gives $4,800 of gross value. After paying two thousand in fees, $2,800 remains to cover 112 incorrect declines.
 
-00:00:24.250 --> 00:00:30.050
-BILL's agent pays it through the Billtrust portal.
+00:00:44.100 --> 00:00:55.133
+Three different kinds of evidence
+In a shopping study Visa tested 22 models from twelve labs in fifteen situations. In that setting 42.8% of product selection runs failed.
 
-00:00:30.050 --> 00:00:36.000
-Visa provides controls and the supplier retains its rules.
+00:00:55.133 --> 00:01:06.167
+Who decides and who executes payment
+In the BILL and Billtrust pilot the buyer approves an invoice. The agent then executes the payment in participating supplier portals.
 
-00:00:36.650 --> 00:00:42.250
-Visa processed 281 billion transactions in fiscal 2026.
+00:01:06.167 --> 00:01:16.333
+What the pilot reported
+The partners reported completed end-to-end payments. Measuring recurring use would require counts of eligible invoices and completed payments each month.
 
-00:00:42.250 --> 00:00:48.050
-The pilot demonstrated end-to-end payments.
+00:01:16.333 --> 00:01:27.367
+Invoice threshold
+At five thousand monthly invoices and thirty dollars an hour each invoice must release 3.2 minutes to cover eight thousand dollars of operating costs.
 
-00:00:48.050 --> 00:00:54.000
-Work saved and collection timing remain to be measured.
+00:01:27.367 --> 00:01:38.400
+Investment the workflow can cover
+Saving four minutes per invoice leaves two thousand dollars per month after operating expenses. Six months could cover twelve thousand dollars of setup costs.
+
+00:01:38.400 --> 00:01:49.433
+Network size before the pilot
+Visa processed 281 billion transactions in the fiscal year ending in September. The business payment pilot was announced the following month.
+
+00:01:49.433 --> 00:01:59.767
+Visa net revenue
+Visa reported $45,903 million in net revenue for fiscal 2026 compared with $40,000 million during the previous fiscal year.
+
+00:01:59.767 --> 00:02:10.800
+Growth in net revenue
+Net revenue increased by $5,903 million over the year. Visa cited factors including cross-border volume and the number of transactions processed.

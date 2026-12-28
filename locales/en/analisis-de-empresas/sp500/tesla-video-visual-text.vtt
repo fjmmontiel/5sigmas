@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Supervised FSD assists during a route.
+00:00:00.000 --> 00:00:10.000
+Two responsibilities to measure
+The analysis separates two services. With supervised FSD the person at the wheel remains responsible for supervision. Robotaxi involves a fleet operation.
 
-00:00:06.250 --> 00:00:12.050
-The driver must actively supervise and take over when needed.
+00:00:10.000 --> 00:00:21.000
+Three measures with different scopes
+Tesla reported FSD uptake above 75% of new deliveries in North America. Cumulative Robotaxi mileage measures a separate activity.
 
-00:00:12.050 --> 00:00:18.000
-A subscription measures commercial adoption.
+00:00:21.000 --> 00:00:32.033
+Two fictional intervals in seconds
+This example compares two fictional intervals. The difference between the available window and the response can be positive, zero or negative.
 
-00:00:18.650 --> 00:00:24.250
-Tesla reported nearly two million unsupervised miles by the end of Q3 2026.
+00:00:32.033 --> 00:00:43.067
+Contribution from a subscription
+At a hundred dollar fee and twenty dollars of variable cost the monthly contribution is eighty dollars per subscription before fixed costs.
 
-00:00:24.250 --> 00:00:30.050
-Tesla is counting accumulated distance.
+00:00:43.067 --> 00:00:54.100
+Subscription threshold
+Among a thousand vehicles five hundred active subscriptions cover forty thousand dollars per month. Ten extra points of adoption add eight thousand dollars.
 
-00:00:30.050 --> 00:00:36.000
-To assess operations, measure completed trips and interventions by exposure.
+00:00:54.100 --> 00:01:05.133
+Service milestones in Austin
+Tesla dated the start of Cybercab rides in Austin to September 3, 2026. Cumulative activity for the service includes earlier stages.
 
-00:00:36.650 --> 00:00:42.250
-Exposure changes by city and conditions.
+00:01:05.133 --> 00:01:16.133
+Contribution per trip
+With fifteen dollars per ride and five dollars in variable costs, each trip contributes ten dollars towards the vehicle’s assigned monthly expenses.
 
-00:00:42.250 --> 00:00:48.050
-A safety comparison needs a shared measure of severity.
+00:01:16.133 --> 00:01:27.167
+Trip threshold
+A vehicle carrying $2,500 in monthly costs needs 250 trips to cover them. If it completes three hundred trips the balance reaches five hundred dollars.
 
-00:00:48.050 --> 00:00:54.000
-Trip economics also include cleaning, support and deadheading.
+00:01:27.167 --> 00:01:38.200
+Q3 2026 revenue
+Tesla reported $28,046 million in quarterly revenue. Automotive contributed $20,560 million, services and other $4,605 million and energy $2,881 million.
+
+00:01:38.200 --> 00:01:49.233
+Automotive share of quarterly revenue
+FSD subscriptions sit within automotive revenue. The segment figure also covers vehicle sales and other automotive business activities.
+
+00:01:49.233 --> 00:02:00.267
+Capital spending in the first nine months
+In the first nine months Tesla invested $13,010 million compared with $6,130 million in the same period of the previous year.
+
+00:02:00.267 --> 00:02:11.300
+Group capital spending outlook
+Tesla expected capital spending above twenty billion dollars in 2026. The forecast covered compute, factories, fleet, retail and charging networks.

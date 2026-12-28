@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: walmart-video.jpg
 video_title: Walmart y el trabajo de compra y tienda
 video_summary: Pasar de buscar un producto a preparar una cesta · Preparar el turno nocturno de reposición
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: walmart-video-visual-text.vtt
 video_transcript: walmart-video-transcript.html
 video_chapters:
-- name: De una lista al carrito
+- name: "Del teléfono a la cesta de la compra"
   start: 0
-  end: 18
-- name: Planificar la reposición nocturna
-  start: 18
-  end: 36
-- name: El pedido y la estantería
-  start: 36
-  end: 54
+  end: 10.833333
+- name: "Tres maneras de iniciar la compra"
+  start: 10.833333
+  end: 21.866667
+- name: "Sparky y el turno de noche"
+  start: 21.866667
+  end: 32.9
+- name: "De la lista a la entrega"
+  start: 32.9
+  end: 43.933333
+- name: "El valor de cien pedidos adicionales"
+  start: 43.933333
+  end: 54.966667
+- name: "Cuándo pesan las devoluciones"
+  start: 54.966667
+  end: 66
+- name: "Los minutos de planificación nocturna"
+  start: 66
+  end: 77.033333
+- name: "La cuenta del equipo de tienda"
+  start: 77.033333
+  end: 88.066667
+- name: "Tiempo recuperado en tienda"
+  start: 88.066667
+  end: 99.1
+- name: "La inversión recuperable en tienda"
+  start: 99.1
+  end: 110.133333
+- name: "Dos periodos de Walmart"
+  start: 110.133333
+  end: 121.166667
+- name: "El periodo que cubre la inversión"
+  start: 121.166667
+  end: 132.2
 video_takeaways:
   - "Sparky propone artículos disponibles a partir de una foto de la lista."
   - "El cliente revisa la selección antes de comprar."

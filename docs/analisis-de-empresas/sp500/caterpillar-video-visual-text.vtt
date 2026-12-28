@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Caterpillar reúne datos operativos en una plataforma compartida.
+00:00:00.000 --> 00:00:10.667
+Datos operativos que alimentan la planificación
+Helios reúne datos de productos, distribuidores y clientes de Caterpillar. Los servicios de validación ayudan a comprobar si un registro se puede reutilizar.
 
-00:00:06.250 --> 00:00:12.050
-Los modelos y servicios de validación comprueban esos registros.
+00:00:10.667 --> 00:00:21.333
+Validar un registro
+Antes de reutilizar un registro, el responsable contrasta el origen y la fecha. Una identificación incompleta deja el dato pendiente de comprobación.
 
-00:00:12.050 --> 00:00:18.000
-La empresa no publica la tasa de correcciones del flujo.
+00:00:21.333 --> 00:00:32.367
+Identidades confirmadas por cien registros
+Entre cien registros, confirmar 92 deja ocho pendientes. Si solo se puede vincular la identidad de sesenta, el equipo tiene que revisar cuarenta.
 
-00:00:18.650 --> 00:00:24.250
-Caterpillar trabaja con NVIDIA en su plataforma de fabricación.
+00:00:32.367 --> 00:00:43.400
+¿Qué ocurrió durante el hueco?
+Se observaron 120 ciclos en seis horas de un turno de ocho. Recuperar otros cuarenta en el intervalo ausente eleva el promedio de quince a veinte por hora.
 
-00:00:24.250 --> 00:00:30.050
-La integración busca automatizar pasos de previsión y programación.
+00:00:43.400 --> 00:00:54.433
+Horas de revisión inicial
+En diez mil registros, dedicar cuatro décimas de minuto en lugar de un minuto completo libera seis mil minutos de revisión. Equivalen a cien horas.
 
-00:00:30.050 --> 00:00:36.000
-El alcance por planta sigue abierto.
+00:00:54.433 --> 00:01:05.467
+Coste de correcciones de datos
+La referencia cuesta 16.000 dólares. La vía asistida cuesta nueve mil antes de corregir. Con seiscientas correcciones de doce dólares se pierden doscientos.
 
-00:00:36.650 --> 00:00:42.250
-En datos, compara errores por mil registros.
+00:01:05.467 --> 00:01:16.500
+Qué inversión admite el ahorro
+Con quinientas correcciones al mes, el saldo es de mil dólares. Si el volumen se mantiene, el equipo podría recuperar doce mil dólares durante el primer año.
 
-00:00:42.250 --> 00:00:48.050
-En programación, mide error de previsión y cumplimiento del plan.
+00:01:16.500 --> 00:01:27.533
+De la máquina al servicio de asistencia
+Cat AI Assistant utiliza información de alrededor de un millón y medio de activos conectados, manuales, catálogos de piezas e historial de compra.
 
-00:00:48.050 --> 00:00:54.000
-Compara familias y plantas con carga similar.
+00:01:27.533 --> 00:01:38.567
+El alcance de dos herramientas de flota
+En otra comunicación, Caterpillar situó cerca de 1,6 millones los activos que alimentan VisionLink. Las poblaciones de las dos plataformas pueden coincidir.
+
+00:01:38.567 --> 00:01:49.400
+Los ingresos del ejercicio completo
+Caterpillar cerró 2025 con ventas e ingresos de unos 67.600 millones de dólares, frente a los 64.800 millones del ejercicio anterior.
+
+00:01:49.400 --> 00:02:00.433
+Ventas e ingresos de Caterpillar
+Las ventas e ingresos del tercer trimestre pasaron de 17.638 a 20.682 millones de dólares. Caterpillar comunicó un crecimiento interanual del 17 %.
+
+00:02:00.433 --> 00:02:11.467
+La variación anual del trimestre
+La diferencia trimestral respecto al año anterior asciende a 3.044 millones de dólares. Para medir Helios por separado haría falta el coste por registro validado.

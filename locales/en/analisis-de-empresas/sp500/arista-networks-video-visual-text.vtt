@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Arista described using AI in tests and review of its own software.
+00:00:00.000 --> 00:00:10.833
+Checks before release and during network operations
+Arista describes using AI in tests of its own software before release. The team decides whether the evidence is sufficient to ship the version.
 
-00:00:06.250 --> 00:00:12.050
-Engineers decide which findings to verify before release.
+00:00:10.833 --> 00:00:21.867
+Time to resolve a finding
+A minor finding takes two hours to assess and three to correct. When several versions are affected the full process can take eighteen hours.
 
-00:00:12.050 --> 00:00:18.000
-The source gives no share of releases covered.
+00:00:21.867 --> 00:00:32.900
+Time freed across ten versions
+Cutting review from forty to thirty-two hours per version frees eighty hours over ten releases. At seventy dollars each those hours are worth $5,600.
 
-00:00:18.650 --> 00:00:24.250
-FEED, in beta, groups anomalies over time.
+00:00:32.900 --> 00:00:43.933
+Cost of corrections
+After paying three thousand dollars for tools the team has $2,600 left for corrections. Forty extra hours put the team two hundred dollars in the red.
 
-00:00:24.250 --> 00:00:30.050
-Operators can assess the recommendations.
+00:00:43.933 --> 00:00:54.967
+What evidence exists
+Arista describes internal software review, the FEED beta feature and Ask AVA workshops. Each activity provides a different kind of evidence.
 
-00:00:30.050 --> 00:00:36.000
-The evidence gives no deployment figures for customer networks.
+00:00:54.967 --> 00:01:06.000
+The sequence the operator sees
+In CloudVision CUE, FEED arranges anomalies in time and presents recommendations to the operator. The manual describes this feature as a beta.
 
-00:00:36.650 --> 00:00:42.250
-Arista reported $467.6 million in Q3 2026 services revenue.
+00:01:06.000 --> 00:01:17.033
+When is the store working again?
+After a change at ten the console recovers at three minutes past ten. The first completed order takes another six minutes to arrive.
 
-00:00:42.250 --> 00:00:48.050
-For software, compare outcomes per release with similar changes.
+00:01:17.033 --> 00:01:28.067
+Minutes of service time recovered
+Saving ten minutes on each of a hundred incidents frees a thousand minutes per month. At sixty dollars per hour the recovered capacity is worth $1,000.
 
-00:00:48.050 --> 00:00:54.000
-In support, measure time to an accepted fix and reopened cases.
+00:01:28.067 --> 00:01:39.100
+Reopenings and net benefit
+After paying $700 of operating costs, three hundred remains available for reopened incidents. Five cases at sixty dollars each consume the margin.
+
+00:01:39.100 --> 00:01:50.133
+The investment savings can cover
+With two monthly reopenings the $180 balance could cover up to $2,160 of setup spending in twelve months at a constant activity level.
+
+00:01:50.133 --> 00:02:01.167
+Arista revenue
+Arista posted $3,657.6 million of revenue in the third quarter of 2026. Products contributed $3,190 million and services $467.6 million.
+
+00:02:01.167 --> 00:02:12.200
+The share of services at Arista
+Services account for about 12.8% of Arista revenue. The company groups multiple offerings together within this business category.

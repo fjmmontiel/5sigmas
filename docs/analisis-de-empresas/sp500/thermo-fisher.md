@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: thermo-fisher-video.jpg
 video_title: Thermo Fisher Scientific · Tramitar facturas y derivar consultas de clientes
 video_summary: El negocio que sostiene los dos flujos · Facturas · Extraer datos y llevar las excepciones a revisión
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: thermo-fisher-video-visual-text.vtt
 video_transcript: thermo-fisher-video-transcript.html
 video_chapters:
-- name: Registrar una factura de proveedor
+- name: "Cuándo requiere revisión una factura"
   start: 0
-  end: 18
-- name: Derivar una solicitud de soporte
-  start: 18
-  end: 36
-- name: Evaluar la resolución completa
-  start: 36
-  end: 54
+  end: 10.833333
+- name: "Facturas del flujo UiPath"
+  start: 10.833333
+  end: 21.866667
+- name: "Tiempo para resolver una factura"
+  start: 21.866667
+  end: 32.9
+- name: "¿Cuánto queda por recibir?"
+  start: 32.9
+  end: 43.933333
+- name: "Los minutos recuperados al mes"
+  start: 43.933333
+  end: 54.966667
+- name: "El coste de corregir"
+  start: 54.966667
+  end: 66
+- name: "El límite de gasto en el sistema"
+  start: 66
+  end: 77.033333
+- name: "Tiempo en soporte"
+  start: 77.033333
+  end: 88.066667
+- name: "El coste completo del soporte"
+  start: 88.066667
+  end: 99.1
+- name: "El negocio en el ejercicio 2025"
+  start: 99.1
+  end: 110.133333
+- name: "Ingresos trimestrales"
+  start: 110.133333
+  end: 121.166667
+- name: "El margen operativo del trimestre"
+  start: 121.166667
+  end: 132.2
 video_takeaways:
   - "Las excepciones de facturación pasan a revisión."
   - "Un agente clasifica las solicitudes de soporte y las deriva."

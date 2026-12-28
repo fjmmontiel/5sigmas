@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: tesla-video.jpg
 video_title: Tesla y dos decisiones por viaje
 video_summary: Conducción supervisada y operación de flotas
-video_duration: PT54S
+video_duration: PT132.033333S
 video_captions: tesla-video-visual-text.vtt
 video_transcript: tesla-video-transcript.html
 video_chapters:
-- name: El conductor supervisa
+- name: "Dos responsabilidades por medir"
   start: 0
-  end: 18
-- name: El operador gestiona un viaje
-  start: 18
-  end: 36
-- name: Una comparación exige condiciones
-  start: 36
-  end: 54
+  end: 10.666667
+- name: "Tres medidas con distinto alcance"
+  start: 10.666667
+  end: 21.7
+- name: "Dos intervalos ficticios en segundos"
+  start: 21.7
+  end: 32.733333
+- name: "Qué aporta una suscripción"
+  start: 32.733333
+  end: 43.766667
+- name: "Umbral de suscripción"
+  start: 43.766667
+  end: 54.8
+- name: "Los hitos del servicio en Austin"
+  start: 54.8
+  end: 65.833333
+- name: "La contribución por trayecto"
+  start: 65.833333
+  end: 76.866667
+- name: "Umbral del viaje"
+  start: 76.866667
+  end: 87.9
+- name: "Ingresos de Q3 2026"
+  start: 87.9
+  end: 98.933333
+- name: "El peso trimestral de automoción"
+  start: 98.933333
+  end: 109.966667
+- name: "La inversión de los primeros nueve meses"
+  start: 109.966667
+  end: 121
+- name: "La previsión de inversión del grupo"
+  start: 121
+  end: 132.033333
 video_takeaways:
   - "El conductor debe supervisar FSD y estar listo para intervenir."
   - "Tesla cuenta las millas acumuladas sin supervisión."

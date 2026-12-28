@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: disney-video.jpg
 video_title: The Walt Disney Company · Cómo aplica la IA
 video_summary: Preparar una propuesta publicitaria · Buscar y descubrir contenido
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: disney-video-visual-text.vtt
 video_transcript: disney-video-transcript.html
 video_chapters:
-- name: Publicidad · Preparar una propuesta
+- name: "El calendario y los hogares de la campaña"
   start: 0
-  end: 18
-- name: Descubrimiento · Buscar con lenguaje natural
-  start: 18
-  end: 36
-- name: Qué medir · Propuestas y reproducciones
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "¿Qué hogares aparecen dos veces?"
+  start: 11.033333
+  end: 22.066667
+- name: "El alcance tras quitar duplicados"
+  start: 22.066667
+  end: 33.1
+- name: "Umbral de propuesta"
+  start: 33.1
+  end: 44.133333
+- name: "Inversión cubierta por la planificación"
+  start: 44.133333
+  end: 55.166667
+- name: "Tres ámbitos de uso"
+  start: 55.166667
+  end: 66.2
+- name: "Buscar una jugada en el archivo"
+  start: 66.2
+  end: 77.033333
+- name: "Una consulta para elegir qué ver"
+  start: 77.033333
+  end: 88.066667
+- name: "Umbral de búsqueda"
+  start: 88.066667
+  end: 99.1
+- name: "Saldo de la búsqueda asistida"
+  start: 99.1
+  end: 110.133333
+- name: "Ingresos anuales de Disney"
+  start: 110.133333
+  end: 121.166667
+- name: "Cuánto aportó el último trimestre"
+  start: 121.166667
+  end: 132.2
 video_takeaways:
   - "La planificación publicitaria parte del público, los objetivos y el calendario."
   - "El equipo comercial prepara la propuesta con el anunciante."

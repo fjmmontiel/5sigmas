@@ -16,19 +16,46 @@ video: hdfc-bank-video.mp4
 video_poster: hdfc-bank-video.jpg
 video_title: HDFC Bank · Diez ventas y ocho abonos al cerrar la tienda
 video_summary: HDFC Bank presentó Vyapar AI en ocho idiomas. Diez ventas y ocho abonos muestran cómo comprobar si el comercio encuentra el informe correcto.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: hdfc-bank-video-visual-text.vtt
 video_transcript: hdfc-bank-video-transcript.html
 video_chapters:
-- name: Al cerrar la tienda
+- name: "Diez cobros de 500 rupias"
   start: 0
-  end: 18
-- name: Dos millones de comercios
-  start: 18
-  end: 36
-- name: La pregunta en dos idiomas
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "De la venta al extracto"
+  start: 11.033333
+  end: 22.066667
+- name: "Qué cuenta cada número"
+  start: 22.066667
+  end: 33.1
+- name: "La misma caja en dos idiomas"
+  start: 33.1
+  end: 44.133333
+- name: "El resultado que obtiene el comerciante"
+  start: 44.133333
+  end: 55.166667
+- name: "El extracto de las nueve de la noche"
+  start: 55.166667
+  end: 66.2
+- name: "Lo que aún debe llegar"
+  start: 66.2
+  end: 77.233333
+- name: "Margen después del coste fijo"
+  start: 77.233333
+  end: 88.266667
+- name: "El presupuesto anual para implantarlo"
+  start: 88.266667
+  end: 99.3
+- name: "Dos formas de expresar el mismo ingreso"
+  start: 99.3
+  end: 110.333333
+- name: "Los dos componentes del ingreso neto"
+  start: 110.333333
+  end: 121.366667
+- name: "Inversión de capital del banco"
+  start: 121.366667
+  end: 132.4
 ---
 
 # HDFC Bank · Diez ventas y ocho abonos al cerrar la tienda

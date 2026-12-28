@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: exxonmobil-video.jpg
 video_title: ExxonMobil · Cómo aplica la IA
 video_summary: Ajustar la perforación en aguas profundas · Diagnosticar condiciones de refino
-video_duration: PT54S
+video_duration: PT131.033333S
 video_captions: exxonmobil-video-visual-text.vtt
 video_transcript: exxonmobil-video-transcript.html
 video_chapters:
-- name: Asistir a la cuadrilla de perforación
+- name: "La operación en aguas de Guyana"
   start: 0
-  end: 18
-- name: Una anomalía llega a la sala de control
-  start: 18
-  end: 36
-- name: Qué medir en pozo y refinería
-  start: 36
-  end: 54
+  end: 9.666667
+- name: "Del piloto al objetivo de 2028"
+  start: 9.666667
+  end: 20.7
+- name: "Veinte días ganados en el pozo"
+  start: 20.7
+  end: 31.733333
+- name: "Dos días por proyecto"
+  start: 31.733333
+  end: 42.766667
+- name: "El presupuesto tras pagar el sistema"
+  start: 42.766667
+  end: 53.8
+- name: "¿Cuánto cuesta supervisar?"
+  start: 53.8
+  end: 64.833333
+- name: "La prueba de Sofia en dos refinerías"
+  start: 64.833333
+  end: 75.866667
+- name: "El consumo a igual producción"
+  start: 75.866667
+  end: 86.9
+- name: "Qué valor tiene la energía recuperada"
+  start: 86.9
+  end: 97.933333
+- name: "Qué tarifa cubre la herramienta"
+  start: 97.933333
+  end: 108.966667
+- name: "Dos medidas del beneficio"
+  start: 108.966667
+  end: 120
+- name: "La diferencia entre las dos medidas"
+  start: 120
+  end: 131.033333
 video_takeaways:
   - "En Guyana, el sistema recomienda ajustes de perforación."
   - "En los pilotos de refino, el operador valora el diagnóstico de Sofia."

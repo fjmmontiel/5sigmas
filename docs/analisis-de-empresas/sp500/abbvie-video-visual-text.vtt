@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-AbbVie analiza registros de mantenimiento.
+00:00:00.000 --> 00:00:11.033
+Avisos de mantenimiento y controles en el montaje
+AbbVie describe un asistente que proyecta una guía sobre el puesto de montaje. El modelo visual compara la tarea con imágenes de referencia y señala diferencias.
 
-00:00:06.250 --> 00:00:12.050
-La IA avisa al equipo cuando una máquina podría requerir atención.
+00:00:11.033 --> 00:00:22.067
+Cómo revisar una señal visual
+La referencia debe corresponder a la variante que se revisa. Cuando la imagen es ambigua el operario pide otra comprobación antes de cerrar el paso.
 
-00:00:12.050 --> 00:00:18.000
-Queda por medir cuánto tiempo de parada se evitó.
+00:00:22.067 --> 00:00:33.100
+La duración del desfase
+El puesto procesa veinte unidades cada hora y el equipo puede revisar cuarenta por turno. Con tres horas de desfase quedan veinte pendientes.
 
-00:00:18.650 --> 00:00:24.250
-El operario sigue una guía visual.
+00:00:33.100 --> 00:00:44.133
+De los registros al aviso de mantenimiento
+En mantenimiento, los registros del equipo permiten anticipar necesidades. AbbVie también reúne información de paradas y rechazos de decenas de máquinas.
 
-00:00:24.250 --> 00:00:30.050
-El sistema compara el progreso con una referencia.
+00:00:44.133 --> 00:00:55.167
+Qué señales confirma cada equipo
+Mantenimiento y montaje reciben cien casos cada uno. El ejemplo central da treinta y cinco avisos confirmados en el primero y veinticinco en el segundo.
 
-00:00:30.050 --> 00:00:36.000
-Si detecta una diferencia, avisa durante el trabajo.
+00:00:55.167 --> 00:01:06.200
+Errores y falsos rechazos
+En mil unidades, las omisiones caen de veinticinco a quince. A la vez los rechazos incorrectos suben de cincuenta a noventa, con un coste propio.
 
-00:00:36.650 --> 00:00:42.250
-En mantenimiento, compara paradas por equipo equivalente.
+00:01:06.200 --> 00:01:17.233
+Los tres componentes del coste
+Noventa rechazos incorrectos a veinte euros suponen 1.800 euros. Las quince omisiones cuestan otros 4.500 y la operación añade 6.500.
 
-00:00:42.250 --> 00:00:48.050
-En montaje, mide fallos que escapan al control por cada 1.000 unidades.
+00:01:17.233 --> 00:01:28.267
+Cuánto pesan los defectos omitidos
+Con un coste de referencia de 12.500 euros y trescientos euros por omisión, la propuesta consume todo el margen al llegar a catorce omisiones.
 
-00:00:48.050 --> 00:00:54.000
-Incluye falsas alarmas, revisión y coste de mantener el sistema.
+00:01:28.267 --> 00:01:39.300
+Qué presupuesto admite la inspección
+Si quedan quince omisiones y noventa rechazos incorrectos, el presupuesto para operar el nuevo control baja a 6.200 euros por cada mil unidades.
+
+00:01:39.300 --> 00:01:50.333
+Ingresos de AbbVie
+AbbVie registró ingresos netos mundiales de 17.404 millones de dólares, un 10,3 % más que los 15.776 millones del tercer trimestre anterior.
+
+00:01:50.333 --> 00:02:01.367
+El peso de inmunología
+La cartera de inmunología aportó 9.165 millones de dólares en el trimestre. La cifra supera la mitad de los ingresos netos de AbbVie.
+
+00:02:01.367 --> 00:02:12.400
+Cómo se distribuyen los ingresos
+Las demás áreas aportaron en conjunto 8.239 millones de dólares por diferencia. El resultado de cada control industrial requiere datos de la planta.

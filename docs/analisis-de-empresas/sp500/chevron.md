@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: chevron-video.jpg
 video_title: Chevron · Cómo aplica la IA
 video_summary: Prever la producción para planificar pozos · Reunir evidencia para evaluar un prospecto
-video_duration: PT54S
+video_duration: PT131.533333S
 video_captions: chevron-video-visual-text.vtt
 video_transcript: chevron-video-transcript.html
 video_chapters:
-- name: Prever la producción de un pozo
+- name: "Cómo prepara Chevron una previsión"
   start: 0
-  end: 18
-- name: Reunir evidencia de exploración
-  start: 18
-  end: 36
-- name: La calidad después de la velocidad
-  start: 36
-  end: 54
+  end: 10.166667
+- name: "Qué resuelven APOLO y ApEX"
+  start: 10.166667
+  end: 21.2
+- name: "Opciones que superan la revisión"
+  start: 21.2
+  end: 32.233333
+- name: "El calendario cambia el volumen"
+  start: 32.233333
+  end: 43.266667
+- name: "Horas para preparar un expediente"
+  start: 43.266667
+  end: 54.3
+- name: "El presupuesto de preparación trimestral"
+  start: 54.3
+  end: 65.333333
+- name: "La búsqueda documental en exploración"
+  start: 65.333333
+  end: 76.366667
+- name: "Los minutos que libera la búsqueda"
+  start: 76.366667
+  end: 87.4
+- name: "El coste de corregir la búsqueda"
+  start: 87.4
+  end: 98.433333
+- name: "El efecto de los ajustes"
+  start: 98.433333
+  end: 109.466667
+- name: "La conciliación de los dos resultados"
+  start: 109.466667
+  end: 120.5
+- name: "El gasto de capital de Chevron"
+  start: 120.5
+  end: 131.533333
 video_takeaways:
   - "APOLO combina datos de producción, geología y diseño para generar previsiones."
   - "ApEX busca documentos para el equipo técnico."

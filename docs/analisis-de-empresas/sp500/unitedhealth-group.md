@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: unitedhealth-group-video.jpg
 video_title: UnitedHealth Group · Cómo aplica la IA
 video_summary: Atender consultas sobre prestaciones y trámites · Preparar el historial antes de una visita de HouseCalls
-video_duration: PT54S
+video_duration: PT131.333333S
 video_captions: unitedhealth-group-video-visual-text.vtt
 video_transcript: unitedhealth-group-video-transcript.html
 video_chapters:
-- name: Una consulta sobre prestaciones
+- name: "De la consulta al equipo de atención"
   start: 0
-  end: 18
-- name: Preparar la visita de HouseCalls
-  start: 18
-  end: 36
-- name: Qué medir por consulta y por expediente
-  start: 36
-  end: 54
+  end: 11
+- name: "Alcance anunciado"
+  start: 11
+  end: 22.033333
+- name: "Cuántas consultas pasan a una persona"
+  start: 22.033333
+  end: 33.066667
+- name: "Encontrar el expediente y explicar el importe"
+  start: 33.066667
+  end: 44.1
+- name: "Qué cambia con el volumen de consultas"
+  start: 44.1
+  end: 55.133333
+- name: "El coste de contactos repetidos"
+  start: 55.133333
+  end: 66.166667
+- name: "Preparar la visita con HouseCalls"
+  start: 66.166667
+  end: 76.166667
+- name: "Tiempo por expediente"
+  start: 76.166667
+  end: 87.2
+- name: "La cuenta por mil expedientes"
+  start: 87.2
+  end: 98.233333
+- name: "El presupuesto máximo para el sistema"
+  start: 98.233333
+  end: 109.266667
+- name: "Escala del grupo"
+  start: 109.266667
+  end: 120.3
+- name: "El margen operativo aproximado"
+  start: 120.3
+  end: 131.333333
 video_takeaways:
   - "Avery puede trasladar la consulta de un afiliado a un agente."
   - "Antes de una visita, el profesional puede revisar un resumen escrito o en audio."

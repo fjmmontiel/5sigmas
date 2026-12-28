@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Le pides al banco por voz que recargue tu móvil.
+00:00:00.000 --> 00:00:11.033
+La instrucción que cuenta
+Una persona pide una recarga y corrige el destino antes de confirmar. La prueba debe comprobar que recibe el saldo el número terminado en 74.
 
-00:00:06.000 --> 00:00:12.000
-Corriges las dos últimas cifras del número.
+00:00:11.033 --> 00:00:22.067
+Qué instrucciones admite iPal
+La guía de ICICI Bank incluye recargas de móvil, pago de facturas y transferencias. El asistente iPal admite voz y texto en inglés.
 
-00:00:12.000 --> 00:00:18.000
-¿Qué número aparece cuando te pide confirmar?
+00:00:22.067 --> 00:00:33.100
+Solicitudes en el idioma disponible
+De cien solicitudes, si sesenta llegan en inglés quedan cuarenta que necesitan otra vía. La cobertura lingüística cambia el grupo atendido.
 
-00:00:18.000 --> 00:00:24.000
-ICICI Bank ofrece un asistente de IA llamado iPal.
+00:00:33.100 --> 00:00:44.133
+Qué ocurre al cerrar el chat
+De mil recargas, 920 terminan sin traspaso. Al comprobar las llamadas posteriores sobre la misma operación quedan 850 que cumplen ambos criterios.
 
-00:00:24.000 --> 00:00:30.000
-Acepta consultas en inglés por voz y por escrito.
+00:00:44.133 --> 00:00:55.167
+La comprobación final
+La comprobación compara el destino, el número de abonos y el importe. Una recarga duplicada también falla aunque llegue al móvil correcto.
 
-00:00:30.000 --> 00:00:36.000
-El banco incluye las recargas entre las operaciones disponibles.
+00:00:55.167 --> 00:01:06.200
+Probabilidad de no observar errores
+Con dos errores por mil e intentos independientes, cien pruebas tienen un 81,9 % de probabilidad de acabar sin detectar ninguno.
 
-00:00:36.000 --> 00:00:42.000
-Probaría el mismo cambio de número en ambos canales.
+00:01:06.200 --> 00:01:17.233
+Qué parte del coste se recupera
+Mantener una segunda vista cuesta 18.000 rupias mensuales. Evitar trescientas investigaciones a sesenta rupias cada una paga el coste.
 
-00:00:42.000 --> 00:00:48.000
-Contaría cuántas recargas llegan una sola vez al móvil correcto.
+00:01:17.233 --> 00:01:28.267
+Inversión cubierta por la confirmación
+Con 380 investigaciones evitadas al mes quedan 4.800 rupias disponibles. Un año permitiría recuperar 57.600 de inversión inicial.
 
-00:00:48.000 --> 00:00:54.000
-¿En cuántos casos hace falta llamar después al banco?
+00:01:28.267 --> 00:01:39.300
+Las dos fuentes de ingresos
+Antes del resultado de tesorería, la suma de intereses netos y otros ingresos alcanzó 1.176.350 millones de rupias en el ejercicio 2026.
+
+00:01:39.300 --> 00:01:50.333
+Gasto por cada cien rupias
+Por cada cien rupias de esa base de ingresos los gastos subieron de 39,3 a 40,2. El cálculo incluye la actividad de todo el banco.
+
+00:01:50.333 --> 00:02:01.333
+Evolución del gasto operativo
+Los gastos operativos de la entidad subieron en 48.620 millones de rupias durante el ejercicio fiscal cerrado en marzo de 2026.
+
+00:02:01.333 --> 00:02:12.367
+Altas de software adquirido
+Las altas de software adquirido del grupo aumentaron cerca del 29,5 %. ICICI recoge esas inversiones para el conjunto de sus actividades.

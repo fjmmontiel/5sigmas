@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: netflix-video.jpg
 video_title: Netflix · Cómo aplica la IA
 video_summary: Descubrir qué ver en televisión · Identificar clips aptos para promocionar un título
-video_duration: PT54S
+video_duration: PT131.666667S
 video_captions: netflix-video-visual-text.vtt
 video_transcript: netflix-video-transcript.html
 video_chapters:
-- name: Elegir un tema para ver
+- name: "De un tema a una fila de títulos"
   start: 0
-  end: 18
-- name: Encontrar clips para promocionar un título
-  start: 18
-  end: 36
-- name: De una sugerencia a un resultado
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Quién podía utilizarlo"
+  start: 11.033333
+  end: 22.066667
+- name: "¿De dónde vienen los nuevos inicios?"
+  start: 22.066667
+  end: 33.1
+- name: "Umbral de retención"
+  start: 33.1
+  end: 44.133333
+- name: "Inversión que cubre la retención"
+  start: 44.133333
+  end: 55.166667
+- name: "Cómo se localiza un fragmento"
+  start: 55.166667
+  end: 66.166667
+- name: "Alcance y prueba técnica"
+  start: 66.166667
+  end: 77.2
+- name: "Una muestra con ocho positivos"
+  start: 77.2
+  end: 87.533333
+- name: "Umbral editorial"
+  start: 87.533333
+  end: 98.566667
+- name: "La capacidad recuperada en edición"
+  start: 98.566667
+  end: 109.6
+- name: "Ingresos de Netflix"
+  start: 109.6
+  end: 120.633333
+- name: "El trimestre anterior a AI Discover"
+  start: 120.633333
+  end: 131.666667
 video_takeaways:
   - "AI Discover permite elegir y refinar un tema en televisores compatibles."
   - "MediaFM combina vídeo, sonido y texto para recuperar fragmentos."

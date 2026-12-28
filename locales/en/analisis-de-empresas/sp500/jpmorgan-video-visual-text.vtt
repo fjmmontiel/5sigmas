@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-The CIB letter in the 2025 annual report describes transaction screening.
+00:00:00.000 --> 00:00:10.000
+Payment review and workplace assistance
+JPMorgan’s commercial and investment bank reported reviewing more than twice as many transactions. Manual checks fell by half.
 
-00:00:06.250 --> 00:00:12.050
-CIB reported reviewing more than twice the volume.
+00:00:10.000 --> 00:00:21.033
+Three measures of the CIB case
+Each indicator uses its own baseline. Reviewing more transactions with fewer checks still leaves total operator time to be measured.
 
-00:00:12.050 --> 00:00:18.000
-Manual checks fell by half. The letter gives no measurement period or baseline counts.
+00:00:21.033 --> 00:00:32.067
+When the review queue shrinks
+With 120 incoming files and a hundred reviews the queue grows by twenty. To reduce it with two hundred incoming files completions must exceed that number.
 
-00:00:18.650 --> 00:00:24.250
-LLM Suite first supported brainstorming and drafting.
+00:00:32.067 --> 00:00:43.100
+Review threshold
+Across ten thousand transactions at $45 per hour each transaction must release 1.6 minutes to pay for twelve thousand dollars in monthly costs.
 
-00:00:24.250 --> 00:00:30.050
-The Operations letter reported the Employee Assistant rollout.
+00:00:43.100 --> 00:00:54.100
+Internal use of LLM Suite
+In 2025 more than 65,000 CIB employees actively used LLM Suite. The published count covers people using this internal product.
 
-00:00:30.050 --> 00:00:36.000
-The letter says staff can ask for help and take actions. Approval rules are not disclosed.
+00:00:54.100 --> 00:01:05.133
+From a question to an internal task
+Employee Assistant was deployed as an entry point for help and internal tasks. A request may end in an answer, action or handoff.
 
-00:00:36.650 --> 00:00:42.250
-The bank announced a total 2026 technology budget of about $19.8 billion.
+00:01:05.133 --> 00:01:16.167
+Reopening the file
+A hundred summaries release a hundred minutes. If a second review takes twenty minutes, five extra reopenings consume all the recovered time.
 
-00:00:42.250 --> 00:00:48.050
-For screening, measure time per case and corrections.
+00:01:16.167 --> 00:01:27.200
+Assistant threshold
+For five thousand requests at forty dollars per hour assistance has to save 2.4 minutes per request to cover eight thousand dollars.
 
-00:00:48.050 --> 00:00:54.000
-For the assistant, measure resolved and referred requests.
+00:01:27.200 --> 00:01:38.233
+Setup budget at three minutes saved
+Saving three minutes per request leaves two thousand dollars a month after operating expenses. At that rate the first year supports up to $24,000 of setup costs.
+
+00:01:38.233 --> 00:01:49.267
+Group technology budget
+JPMorgan announced about $19.8 billion for technology in 2026, up roughly ten percent. The figure includes infrastructure and multiple programmes.
+
+00:01:49.267 --> 00:02:00.300
+JPMorgan Chase · Q3
+Reported net revenue rose from $46,427 million to $50,172 million. Noninterest expenses reached $27,295 million during the quarter.
+
+00:02:00.300 --> 00:02:11.333
+Consolidated JPMorgan results
+Group net income reached $15,305 million for the quarter. Assessing the impact of the assistant requires data from the internal workflow.

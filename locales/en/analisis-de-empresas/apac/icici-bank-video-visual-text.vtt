@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-You ask your bank to top up your phone by voice.
+00:00:00.000 --> 00:00:11.033
+The instruction that matters
+A customer requests a top-up and corrects the destination before confirming. The test should verify that the number ending in 74 receives the credit.
 
-00:00:06.000 --> 00:00:12.000
-You correct the last two digits of the number.
+00:00:11.033 --> 00:00:21.867
+Instructions supported by iPal
+The ICICI Bank guide lists mobile top-ups, bill payments and transfers. Its iPal assistant accepts spoken and typed instructions in English.
 
-00:00:12.000 --> 00:00:18.000
-Which number appears when you are asked to confirm?
+00:00:21.867 --> 00:00:32.900
+Requests in the supported language
+If sixty of a hundred requests arrive in English, forty need another route. Language coverage changes the group that the service can reach.
 
-00:00:18.000 --> 00:00:24.000
-ICICI Bank offers an AI assistant called iPal.
+00:00:32.900 --> 00:00:43.933
+What happens after the chat
+Of a thousand top-ups, 920 end without a handoff. Checking later calls about the same transaction leaves 850 that meet both criteria.
 
-00:00:24.000 --> 00:00:30.000
-It accepts spoken and typed requests in English.
+00:00:43.933 --> 00:00:54.967
+The final check
+Verification compares the destination, credit count and amount. A duplicate top-up also fails even if the credit reaches the intended phone.
 
-00:00:30.000 --> 00:00:36.000
-The bank lists mobile top-ups among the available transactions.
+00:00:54.967 --> 00:01:06.000
+Probability of seeing zero errors
+With two errors per thousand and independent attempts, a hundred trials have an 81.9% probability of ending with no detected errors.
 
-00:00:36.000 --> 00:00:42.000
-I would test the same number change in both channels.
+00:01:06.000 --> 00:01:17.033
+Share of cost recovered
+Maintaining a second view costs 18,000 rupees per month. Avoiding three hundred investigations worth sixty rupees each covers the cost.
 
-00:00:42.000 --> 00:00:48.000
-I would count how many top-ups reach the right phone exactly once.
+00:01:17.033 --> 00:01:28.067
+Investment covered by confirmation
+Avoiding 380 investigations each month leaves 4,800 rupees available. One year at that rate would recover 57,600 of initial investment.
 
-00:00:48.000 --> 00:00:54.000
-How often does the customer have to call the bank afterwards?
+00:01:28.067 --> 00:01:39.100
+Two income streams
+Before treasury results, net interest income and other income together reached 1,176,350 million rupees in fiscal 2026.
+
+00:01:39.100 --> 00:01:49.933
+Cost per hundred rupees
+For every hundred rupees of that income base, costs increased from 39.3 to 40.2. The calculation covers the whole bank.
+
+00:01:49.933 --> 00:02:00.433
+Change in operating costs
+The bank’s operating expenses increased by 48,620 million rupees during the fiscal year that ended in March 2026.
+
+00:02:00.433 --> 00:02:11.100
+Acquired software additions
+Group additions of acquired software rose by about 29.5%. ICICI reports those investments across its range of business activities.

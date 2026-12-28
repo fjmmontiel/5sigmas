@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: procter-gamble-video.jpg
 video_title: Procter & Gamble · Cómo aplica la IA
 video_summary: Detectar anomalías de calidad durante la producción · Preparar conceptos y prototipos de campaña
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: procter-gamble-video-visual-text.vtt
 video_transcript: procter-gamble-video-transcript.html
 video_chapters:
-- name: Una desviación cerca de la línea
+- name: "Control de calidad y desarrollo de campañas"
   start: 0
-  end: 18
-- name: Del concepto a un prototipo
-  start: 18
-  end: 36
-- name: Actualización, desperdicio y prototipos
-  start: 36
-  end: 54
+  end: 10.833333
+- name: "La sensibilidad de la cámara"
+  start: 10.833333
+  end: 21.866667
+- name: "El trabajo que llega al inspector"
+  start: 21.866667
+  end: 32.9
+- name: "Tres medidas del despliegue y la campaña"
+  start: 32.9
+  end: 43.933333
+- name: "Umbral de actualización"
+  start: 43.933333
+  end: 54.966667
+- name: "El presupuesto anual para la línea"
+  start: 54.966667
+  end: 66
+- name: "El caso creativo de Pantene Europe"
+  start: 66
+  end: 77.033333
+- name: "Qué comparó el equipo de campaña"
+  start: 77.033333
+  end: 88.066667
+- name: "Del concepto a la aprobación"
+  start: 88.066667
+  end: 99.1
+- name: "Umbral de prototipo"
+  start: 99.1
+  end: 110.133333
+- name: "El saldo de los cien prototipos"
+  start: 110.133333
+  end: 121.166667
+- name: "Ventas netas del grupo"
+  start: 121.166667
+  end: 132.2
 video_takeaways:
   - "En fábrica, el equipo puede investigar una desviación en los datos."
   - "Pantene Europe probó conceptos, envases y anuncios con IA."

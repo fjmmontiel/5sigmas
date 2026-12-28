@@ -16,19 +16,46 @@ video: ping-an-video.mp4
 video_poster: ping-an-video.jpg
 video_title: Ping An · ¿Qué parte del siniestro dura un minuto?
 video_summary: Ping An liquidó el 59 % de sus siniestros de vida por la vía rápida en 2025. Qué parte del proceso mide el minuto que anuncia la aseguradora.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: ping-an-video-visual-text.vtt
 video_transcript: ping-an-video-transcript.html
 video_chapters:
-- name: ¿Un minuto para qué?
+- name: "Los tres unos del servicio"
   start: 0
-  end: 18
-- name: La promesa del 111
-  start: 18
-  end: 36
-- name: El tiempo que falta
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "El uso de la vía rápida"
+  start: 11.033333
+  end: 22.066667
+- name: "Tres ventanas de observación"
+  start: 22.066667
+  end: 33.1
+- name: "¿Qué cambia al ampliar la vía rápida?"
+  start: 33.1
+  end: 44.133333
+- name: "El minuto dentro del trámite"
+  start: 44.133333
+  end: 55.166667
+- name: "El extracto de dos beneficiarios"
+  start: 55.166667
+  end: 66.2
+- name: "El importe pendiente hasta el viernes"
+  start: 66.2
+  end: 77.233333
+- name: "Qué parte del coste se recupera"
+  start: 77.233333
+  end: 88.266667
+- name: "Inversión cubierta por la documentación"
+  start: 88.266667
+  end: 99.3
+- name: "Dos cifras del grupo"
+  start: 99.3
+  end: 110.333333
+- name: "Dentro de los seguros"
+  start: 110.333333
+  end: 121.366667
+- name: "La inversión anual que comunica el grupo"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Ping An · ¿Qué parte del siniestro dura un minuto?

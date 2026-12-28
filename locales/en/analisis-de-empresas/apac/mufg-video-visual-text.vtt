@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-In Japan the bank kept an imprint of each customer’s personal seal.
+00:00:00.000 --> 00:00:10.000
+From paper to search
+Ripcord robots separate pages from the MUFG archive. The system reads the image and classifies the record so bank staff can retrieve it.
 
-00:00:06.000 --> 00:00:12.000
-After several mergers MUFG held over 300 million pages of these forms.
+00:00:10.000 --> 00:00:21.033
+One image, two accounts
+The seal impression may be perfectly legible yet linked to the wrong account. A bank employee checks it against the original identifier.
 
-00:00:12.000 --> 00:00:18.000
-Which one belongs to your account?
+00:00:21.033 --> 00:00:32.067
+From archive size to expected pace
+The archive held over three hundred million pages. Ripcord estimated about five years to process three hundred million at the projected pace.
 
-00:00:18.000 --> 00:00:24.000
-In Nagoya MUFG installed Ripcord machines to digitise the archive.
+00:00:32.067 --> 00:00:43.100
+The pace implied by five years
+To process sixty million pages annually, an operation running 250 days needs 240,000 per day. With two hundred days it needs 300,000.
 
-00:00:24.000 --> 00:00:30.000
-The robot can pull out staples before scanning the sheets.
+00:00:43.100 --> 00:00:54.133
+How much review work?
+One error per ten thousand pages would create thirty thousand incidents. At four minutes per check, reviewing those cases alone would take two thousand hours.
 
-00:00:30.000 --> 00:00:36.000
-Software reads the fields and sorts the information for later retrieval.
+00:00:54.133 --> 00:01:05.167
+Verified records for the request
+Of thirty candidate records, staff confirm 24. The remaining six require opening the original before returning an answer to the customer.
 
-00:00:36.000 --> 00:00:42.000
-Imagine one filing error per ten thousand pages.
+00:01:05.167 --> 00:01:16.200
+Four boxes keep the warehouse open
+Four originals remain in modules with five slots each. Gathering them in one could release three modules and 75% of the rent.
 
-00:00:42.000 --> 00:00:48.000
-Across 300 million pages that would mean 30,000 mistakes.
+00:01:16.200 --> 00:01:27.233
+Spending versus value recovered
+Prioritising digitisation costs one and a half million yen per month. At 750 yen per physical search, two thousand avoided searches pay for the service.
 
-00:00:48.000 --> 00:00:54.000
-How often can staff find the right seal without calling for the original?
+00:01:27.233 --> 00:01:38.267
+Investment covered by retrieval
+Avoiding 2,400 physical searches releases three hundred thousand yen per month. A year could recover 3.6 million yen of initial investment.
+
+00:01:38.267 --> 00:01:49.300
+Three consolidated income statement lines
+In March 2026 MUFG reported 14.62 trillion yen of ordinary income and 2.43 trillion yen of attributable profit across the group.
+
+00:01:49.300 --> 00:02:00.133
+Software on the MUFG balance sheet
+The software balance rose by 124,294 million yen between March 2025 and March 2026. The figure covers the consolidated group.
+
+00:02:00.133 --> 00:02:11.167
+Bank investment within the group
+MUFG Bank accounts for 65.5% of group capital investment. The 504,891 million yen total includes tangible and intangible assets.

@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: merck-video.jpg
 video_title: Merck (MRK) · Revisar el impacto de un cambio y seguir el rendimiento de las plantas
 video_summary: Quién vende y dónde incide la eficiencia · CAKE · Preparar una evaluación regulatoria
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: merck-video-visual-text.vtt
 video_transcript: merck-video-transcript.html
 video_chapters:
-- name: Preparar una evaluación de cambio
+- name: "Dónde interviene CAKE en la revisión regulatoria"
   start: 0
-  end: 18
-- name: Ver indicadores sin reunir hojas
-  start: 18
-  end: 36
-- name: Comparar un expediente y un indicador
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Los resultados publicados del piloto"
+  start: 11.033333
+  end: 22.066667
+- name: "Cómo revisar una sugerencia"
+  start: 22.066667
+  end: 32.9
+- name: "Referencias verificadas por mercado"
+  start: 32.9
+  end: 43.933333
+- name: "Horas de revisión inicial"
+  start: 43.933333
+  end: 54.966667
+- name: "El coste antes de las correcciones"
+  start: 54.966667
+  end: 66
+- name: "Coste de corregir expedientes"
+  start: 66
+  end: 77.033333
+- name: "El gasto compatible con el equilibrio"
+  start: 77.033333
+  end: 88.066667
+- name: "El tamaño de los negocios de Merck"
+  start: 88.066667
+  end: 99.1
+- name: "Ventas de Merck"
+  start: 99.1
+  end: 110.133333
+- name: "La concentración de las ventas"
+  start: 110.133333
+  end: 121.166667
+- name: "El alcance del acuerdo con Google Cloud"
+  start: 121.166667
+  end: 132.2
 video_takeaways:
   - "CAKE propone mercados y obligaciones con referencias."
   - "MANTIS reúne datos de distintas fuentes de fabricación."

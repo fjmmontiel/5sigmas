@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-A bank service starts responding slowly.
+00:00:00.000 --> 00:00:11.033
+Same slot, different drive
+The middle drive is replaced at two. An alert at ten minutes to two belongs to B1. An alert ten minutes past two belongs to B2.
 
-00:00:06.000 --> 00:00:12.000
-The team needs to know whether storage is causing the delay.
+00:00:11.033 --> 00:00:21.200
+The operator’s query
+DataMaster combines rules and language models to query storage systems and find information in the bank’s technical documentation.
 
-00:00:12.000 --> 00:00:18.000
-An alert can coincide with a delay without explaining it.
+00:00:21.200 --> 00:00:32.200
+What the assistant remembers
+Huawei reports over 90% on single-turn questions and over 85% on integrating context. The arcs mark the published lower bounds.
 
-00:00:18.000 --> 00:00:24.000
-Bank of Communications and Huawei combine rules with AI models.
+00:00:32.200 --> 00:00:43.233
+Two possible outcomes
+A 91% single-turn result can coexist with 90% or 93% on context. Both pairs clear the two published thresholds.
 
-00:00:24.000 --> 00:00:30.000
-Rules recognise familiar problems.
+00:00:43.233 --> 00:00:54.267
+Which signal comes first?
+In the first trace the queue grows before the application slows down. In the second the order reverses and the operator investigates another explanation.
 
-00:00:30.000 --> 00:00:36.000
-For other questions the model can consult documentation.
+00:00:54.267 --> 00:01:05.300
+Two teams wait for one confirmation
+Diagnosis falls from fifteen to six minutes. If preparation takes twenty and validation another four, both teams finish at minute 24.
 
-00:00:36.000 --> 00:00:42.000
-Imagine asking about a particular drive.
+00:01:05.300 --> 00:01:16.333
+Which task holds up service
+A spare ready in twelve minutes limits the gain to three. A false lead adding half an hour delays the start of repair to minute 36.
 
-00:00:42.000 --> 00:00:48.000
-Asked about yesterday’s status, the system must remember that drive.
+00:01:16.333 --> 00:01:27.367
+Half an hour for every false lead
+Across twenty cases each false lead costs thirty minutes of investigation. Six of them use up the team’s three-hour starting advantage.
 
-00:00:48.000 --> 00:00:54.000
-Does the answer cover the same drive and the right period?
+00:01:27.367 --> 00:01:38.400
+Time available for implementation
+Two false leads per twenty cases leave two net hours. Twelve months at that volume would allow up to 24 hours for installation.
+
+00:01:38.400 --> 00:01:49.433
+Assets and annual results
+The bank ended 2025 with assets above 15.5 trillion yuan and attributable profit of 95,622 million yuan for shareholders of the parent.
+
+00:01:49.433 --> 00:02:00.467
+Comparing first halves
+In the first half of 2026 net operating income rose 6.77% and attributable profit grew 4.04% from the same period a year earlier.
+
+00:02:00.467 --> 00:02:11.500
+Financial technology across the group
+The group invested 12,342 million yuan in financial technology in 2025. It employed 9,782 people in that field, 9.99% of its workforce.

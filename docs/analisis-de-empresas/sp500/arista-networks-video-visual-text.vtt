@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Arista describió el uso de IA en pruebas y revisión de su propio software.
+00:00:00.000 --> 00:00:11.033
+Qué se revisa antes de publicar y al operar la red
+Arista describe cómo utiliza IA en las pruebas de su software antes de publicarlo. El equipo decide si las evidencias permiten liberar la versión.
 
-00:00:06.250 --> 00:00:12.050
-Los ingenieros deciden qué hallazgos deben verificar antes de publicar.
+00:00:11.033 --> 00:00:22.067
+Tiempo para resolver un hallazgo
+Un hallazgo menor lleva dos horas de evaluación y tres de corrección. Cuando afecta a varias versiones, la prueba completa puede llevar dieciocho horas.
 
-00:00:12.050 --> 00:00:18.000
-La fuente no da la proporción de versiones cubiertas.
+00:00:22.067 --> 00:00:33.100
+El trabajo liberado en diez versiones
+Al pasar de cuarenta a treinta y dos horas de revisión por versión, diez entregas liberan ochenta horas. A setenta dólares cada una valen 5.600 dólares.
 
-00:00:18.650 --> 00:00:24.250
-FEED, en beta, reúne anomalías en el tiempo.
+00:00:33.100 --> 00:00:44.133
+Coste de las correcciones
+Tras pagar tres mil dólares por las herramientas quedan 2.600 para correcciones. Con cuarenta horas adicionales el equipo pierde doscientos dólares.
 
-00:00:24.250 --> 00:00:30.050
-El operador puede valorar las recomendaciones.
+00:00:44.133 --> 00:00:55.167
+Qué evidencia existe
+Arista separa la revisión interna del software, la función beta FEED y los talleres de Ask AVA. Cada actividad aporta un tipo diferente de evidencia.
 
-00:00:30.050 --> 00:00:36.000
-La evidencia no cuantifica el alcance en redes de clientes.
+00:00:55.167 --> 00:01:06.200
+La secuencia que recibe el operador
+En CloudVision CUE, FEED organiza las anomalías en el tiempo y muestra recomendaciones al operador. La función figura como beta en el manual.
 
-00:00:36.650 --> 00:00:42.250
-Arista registró 467,6 millones de dólares de ingresos por servicios en el 3T de 2026.
+00:01:06.200 --> 00:01:17.233
+¿Cuándo vuelve a funcionar la tienda?
+Tras un cambio a las diez, la consola se recupera a las diez y tres. El primer pedido completo tarda seis minutos más en llegar.
 
-00:00:42.250 --> 00:00:48.050
-En software, compara resultados por versión con cambios similares.
+00:01:17.233 --> 00:01:28.267
+Los minutos de atención recuperados
+Ahorrar diez minutos en cien incidencias libera mil minutos al mes. A sesenta dólares por hora, la capacidad recuperada vale mil dólares.
 
-00:00:48.050 --> 00:00:54.000
-En soporte, mide tiempo hasta la corrección aceptada y reaperturas.
+00:01:28.267 --> 00:01:39.300
+Reaperturas y saldo
+Después de pagar setecientos dólares de operación, quedan trescientos para gestionar las reaperturas. Cinco casos a sesenta dólares cada uno agotan el margen.
+
+00:01:39.300 --> 00:01:50.333
+La inversión que cubre el ahorro
+Con dos reaperturas al mes, el saldo de 180 dólares permitiría financiar hasta 2.160 dólares de implantación en doce meses si la actividad se mantiene.
+
+00:01:50.333 --> 00:02:01.367
+Ingresos de Arista
+Arista ingresó 3.657,6 millones de dólares en el tercer trimestre de 2026. Los productos aportaron 3.190 millones y los servicios 467,6 millones.
+
+00:02:01.367 --> 00:02:12.400
+El peso de los servicios en Arista
+Los servicios representan alrededor del 12,8 % de los ingresos de Arista. La empresa agrupa diversas prestaciones dentro de esta categoría.

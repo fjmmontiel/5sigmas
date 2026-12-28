@@ -16,19 +16,46 @@ video: bank-of-china-video.mp4
 video_poster: bank-of-china-video.jpg
 video_title: Bank of China · El código que sigue en pie un mes después
 video_summary: Bank of China mide cuántas sugerencias de código se aceptan. La revisión y las correcciones posteriores cambian el tiempo que recupera el equipo.
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: bank-of-china-video-visual-text.vtt
 video_transcript: bank-of-china-video-transcript.html
 video_chapters:
-- name: Después de aceptar el código
+- name: "La vida de una sugerencia de código"
   start: 0
-  end: 18
-- name: El asistente de desarrollo
-  start: 18
-  end: 36
-- name: El tiempo de todo el equipo
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Tres medidas del asistente"
+  start: 11.033333
+  end: 22.066667
+- name: "Actividad mensual aproximada"
+  start: 22.066667
+  end: 33.066667
+- name: "Qué cuenta como código adoptado"
+  start: 33.066667
+  end: 44.1
+- name: "El saldo de tiempo del equipo"
+  start: 44.1
+  end: 55.133333
+- name: "Qué cambió en treinta días"
+  start: 55.133333
+  end: 66.166667
+- name: "El coste de volver a abrir un cambio"
+  start: 66.166667
+  end: 77.2
+- name: "De la actividad al saldo"
+  start: 77.2
+  end: 88.233333
+- name: "Inversión cubierta por la reserva"
+  start: 88.233333
+  end: 99.266667
+- name: "Dos fuerzas en los ingresos"
+  start: 99.266667
+  end: 110.3
+- name: "El peso de la banca comercial"
+  start: 110.3
+  end: 121.333333
+- name: "El alcance del presupuesto tecnológico"
+  start: 121.333333
+  end: 132.366667
 ---
 
 # Bank of China · El código que sigue en pie un mes después

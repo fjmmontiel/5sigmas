@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: morgan-stanley-video.jpg
 video_title: Morgan Stanley · Cómo aplica la IA
 video_summary: Documentar una reunión con el cliente · Consultar y sintetizar investigación interna
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: morgan-stanley-video-visual-text.vtt
 video_transcript: morgan-stanley-video-transcript.html
 video_chapters:
-- name: Preparar el seguimiento de una reunión
+- name: "De la reunión a la nota y el correo"
   start: 0
-  end: 18
-- name: De varios informes a una síntesis
-  start: 18
-  end: 36
-- name: Lo que falta medir
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Qué documentos cubre el consentimiento"
+  start: 11.033333
+  end: 22.066667
+- name: "Revisar el seguimiento"
+  start: 22.066667
+  end: 33.1
+- name: "Dos copias del mismo acuerdo"
+  start: 33.1
+  end: 44.133333
+- name: "Tiempo inicial de trabajo"
+  start: 44.133333
+  end: 55.166667
+- name: "Correcciones del seguimiento"
+  start: 55.166667
+  end: 66.2
+- name: "El presupuesto con ocho correcciones"
+  start: 66.2
+  end: 77.233333
+- name: "La adopción de Assistant por equipos"
+  start: 77.233333
+  end: 88.266667
+- name: "La escala de la investigación interna"
+  start: 88.266667
+  end: 99.3
+- name: "Ingresos netos del grupo"
+  start: 99.3
+  end: 110.133333
+- name: "Dos grandes negocios del banco"
+  start: 110.133333
+  end: 121.166667
+- name: "El trimestre de Wealth Management"
+  start: 121.166667
+  end: 132.2
 video_takeaways:
   - "Con consentimiento, Debrief prepara notas y un borrador de seguimiento."
   - "El asesor puede editarlo antes de enviarlo."

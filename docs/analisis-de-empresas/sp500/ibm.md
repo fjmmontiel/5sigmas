@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: ibm-video.jpg
 video_title: IBM · Cómo aplica la IA
 video_summary: Atender consultas y gestiones de personal · Preparar y aprobar asientos contables
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: ibm-video-visual-text.vtt
 video_transcript: ibm-video-transcript.html
 video_chapters:
-- name: AskHR · Atender consultas de personal
+- name: "Consultas de personal y aprobación de asientos"
   start: 0
-  end: 18
-- name: Jobotx · Preparar un asiento
-  start: 18
-  end: 36
-- name: Qué medir · Consultas y asientos
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Qué mide cada cifra"
+  start: 11.033333
+  end: 22.066667
+- name: "Las interacciones del equipo de personal"
+  start: 22.066667
+  end: 33.1
+- name: "La evolución del coste operativo"
+  start: 33.1
+  end: 44.133333
+- name: "Controles antes de cerrar una solicitud"
+  start: 44.133333
+  end: 55.166667
+- name: "Cinco días para absorber la cola"
+  start: 55.166667
+  end: 66.2
+- name: "Tiempo recuperado en RR. HH."
+  start: 66.2
+  end: 77.233333
+- name: "Del libro mayor a la aprobación"
+  start: 77.233333
+  end: 88.233333
+- name: "La proyección de ahorro de Jobotx"
+  start: 88.233333
+  end: 99.266667
+- name: "La cuenta de Finanzas"
+  start: 99.266667
+  end: 110.3
+- name: "El desembolso recuperable en un año"
+  start: 110.3
+  end: 121.333333
+- name: "Ingresos por segmento"
+  start: 121.333333
+  end: 132.366667
 video_takeaways:
   - "AskHR atiende las consultas habituales y deriva las complejas."
   - "Jobotx coteja los datos con el libro mayor antes de la aprobación."

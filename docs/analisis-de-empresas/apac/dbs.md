@@ -16,19 +16,46 @@ video: dbs-video.mp4
 video_poster: dbs-video.jpg
 video_title: DBS · Dos facturas iguales y una sola transferencia
 video_summary: DBS Joy consulta movimientos de empresa en Singapur. Dos facturas iguales sirven para comprobar qué puede demostrar una transferencia.
-video_duration: PT54S
+video_duration: PT131.8S
 video_captions: dbs-video-visual-text.vtt
 video_transcript: dbs-video-transcript.html
 video_chapters:
-- name: Dos facturas iguales
+- name: "La misma cifra en dos facturas"
   start: 0
-  end: 18
-- name: Del menú al movimiento
-  start: 18
-  end: 36
-- name: La referencia que falta
-  start: 36
-  end: 54
+  end: 11
+- name: "Del chat al movimiento bancario"
+  start: 11
+  end: 21.833333
+- name: "Dos públicos del banco"
+  start: 21.833333
+  end: 32.866667
+- name: "Actividad de Joy antes del anuncio"
+  start: 32.866667
+  end: 43.9
+- name: "Atención y satisfacción en Singapur"
+  start: 43.9
+  end: 54.933333
+- name: "Tres versiones del extracto"
+  start: 54.933333
+  end: 65.6
+- name: "Una nota de crédito para la factura A"
+  start: 65.6
+  end: 76.633333
+- name: "De la actividad al saldo"
+  start: 76.633333
+  end: 87.666667
+- name: "Inversión cubierta por la conciliación"
+  start: 87.666667
+  end: 98.7
+- name: "El origen de los ingresos"
+  start: 98.7
+  end: 109.733333
+- name: "La composición del crecimiento"
+  start: 109.733333
+  end: 120.766667
+- name: "El alcance del cálculo de DBS"
+  start: 120.766667
+  end: 131.8
 ---
 
 # DBS · Dos facturas iguales y una sola transferencia

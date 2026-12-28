@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: amgen-video.jpg
 video_title: Amgen · Preparación de reuniones y control de envasado
 video_summary: Preparación de reuniones con Copilot · Controles de envasado en Breda
-video_duration: PT54S
+video_duration: PT131.833333S
 video_captions: amgen-video-visual-text.vtt
 video_transcript: amgen-video-transcript.html
 video_chapters:
-- name: Copilot · Preparar una reunión
+- name: "Preparación de reuniones y envasado en Breda"
   start: 0
-  end: 18
-- name: Breda · Revisar el envasado
-  start: 18
-  end: 36
-- name: Qué medir · Preparación y control
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Alcance de las declaraciones"
+  start: 11.033333
+  end: 22.066667
+- name: "Acceso frente a uso semanal"
+  start: 22.066667
+  end: 33.1
+- name: "Qué proporción aprovecha el acceso"
+  start: 33.1
+  end: 44.133333
+- name: "¿Qué versión cita el asistente?"
+  start: 44.133333
+  end: 55.166667
+- name: "Tiempo de preparación"
+  start: 55.166667
+  end: 66.2
+- name: "El presupuesto para revisar documentos"
+  start: 66.2
+  end: 77.233333
+- name: "Coste de revisión"
+  start: 77.233333
+  end: 88.266667
+- name: "Cuánto puede recuperar el equipo"
+  start: 88.266667
+  end: 99.3
+- name: "El caso de envasado de Breda"
+  start: 99.3
+  end: 110.133333
+- name: "Ingresos de Amgen"
+  start: 110.133333
+  end: 120.8
+- name: "El cambio anual de los ingresos"
+  start: 120.8
+  end: 131.833333
 video_takeaways:
   - "Una persona revisa el resumen que prepara Copilot."
   - "El centro de Breda documentó el uso de cámaras inteligentes."

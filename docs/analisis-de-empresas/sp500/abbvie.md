@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: abbvie-video.jpg
 video_title: AbbVie · Anticipar trabajo de mantenimiento y detectar errores de montaje
 video_summary: Mantenimiento · Dar al equipo información antes de un fallo · Montaje manual · Revisar un paso durante el trabajo
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: abbvie-video-visual-text.vtt
 video_transcript: abbvie-video-transcript.html
 video_chapters:
-- name: Una alerta para mantenimiento
+- name: "Avisos de mantenimiento y controles en el montaje"
   start: 0
-  end: 18
-- name: Una segunda mirada durante el montaje
-  start: 18
-  end: 36
-- name: Cómo comprobar ambos controles
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Cómo revisar una señal visual"
+  start: 11.033333
+  end: 22.066667
+- name: "La duración del desfase"
+  start: 22.066667
+  end: 33.1
+- name: "De los registros al aviso de mantenimiento"
+  start: 33.1
+  end: 44.133333
+- name: "Qué señales confirma cada equipo"
+  start: 44.133333
+  end: 55.166667
+- name: "Errores y falsos rechazos"
+  start: 55.166667
+  end: 66.2
+- name: "Los tres componentes del coste"
+  start: 66.2
+  end: 77.233333
+- name: "Cuánto pesan los defectos omitidos"
+  start: 77.233333
+  end: 88.266667
+- name: "Qué presupuesto admite la inspección"
+  start: 88.266667
+  end: 99.3
+- name: "Ingresos de AbbVie"
+  start: 99.3
+  end: 110.333333
+- name: "El peso de inmunología"
+  start: 110.333333
+  end: 121.366667
+- name: "Cómo se distribuyen los ingresos"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "Los registros de mantenimiento pueden anticipar una alerta."
   - "El operario recibe un aviso si el montaje se desvía de la referencia."

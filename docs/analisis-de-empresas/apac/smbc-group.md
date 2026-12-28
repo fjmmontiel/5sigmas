@@ -16,19 +16,46 @@ video: smbc-group-video.mp4
 video_poster: smbc-group-video.jpg
 video_title: SMBC · La nota al pie que puede cambiar la respuesta del banco
 video_summary: SMBC muestra la página original junto a la respuesta de su IA. Qué puede comprobar una sucursal entre 1,3 millones de archivos.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: smbc-group-video-visual-text.vtt
 video_transcript: smbc-group-video-transcript.html
 video_chapters:
-- name: Una nota al pie
+- name: "La excepción al plazo"
   start: 0
-  end: 18
-- name: Un archivo de otra escala
-  start: 18
-  end: 36
-- name: Lo que ve la sucursal
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Qué puede consultar cada equipo"
+  start: 11.033333
+  end: 22.066667
+- name: "Un objetivo de procesamiento"
+  start: 22.066667
+  end: 33.1
+- name: "¿Cuántas referencias se confirman?"
+  start: 33.1
+  end: 44.133333
+- name: "Qué medir al mostrar la página"
+  start: 44.133333
+  end: 55.166667
+- name: "El manual de junio ya está en la oficina"
+  start: 55.166667
+  end: 66.2
+- name: "El punto de equilibrio"
+  start: 66.2
+  end: 77.233333
+- name: "Inversión cubierta por la búsqueda"
+  start: 77.233333
+  end: 88.266667
+- name: "Dos medidas del banco"
+  start: 88.266667
+  end: 99.3
+- name: "Altas de software del grupo"
+  start: 99.3
+  end: 110.333333
+- name: "Cómo se reparte el incremento"
+  start: 110.333333
+  end: 121.366667
+- name: "El plan de inversión en IA"
+  start: 121.366667
+  end: 132.4
 ---
 
 # SMBC · La nota al pie que puede cambiar la respuesta del banco

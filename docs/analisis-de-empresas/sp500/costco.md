@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: costco-video.jpg
 video_title: Costco · Cómo aplica la IA
 video_summary: Planificar la producción diaria de panadería · Ordenar los resultados del buscador del catálogo
-video_duration: PT54S
+video_duration: PT131.866667S
 video_captions: costco-video-visual-text.vtt
 video_transcript: costco-video-transcript.html
 video_chapters:
-- name: Qué preparar hoy en panadería
+- name: "Cuánto pan hornear cada mañana"
   start: 0
-  end: 18
-- name: Ordenar resultados del catálogo
-  start: 18
-  end: 36
-- name: Medir desperdicio y relevancia
-  start: 36
-  end: 54
+  end: 10.5
+- name: "Qué se sabe de la búsqueda"
+  start: 10.5
+  end: 21.533333
+- name: "Dos formas de acabar con cuatro panes"
+  start: 21.533333
+  end: 32.566667
+- name: "El desperdicio evitado en diez tiendas"
+  start: 32.566667
+  end: 43.6
+- name: "El margen de la panadería"
+  start: 43.6
+  end: 54.633333
+- name: "El coste de dejar ventas sin atender"
+  start: 54.633333
+  end: 65.666667
+- name: "El orden de la búsqueda en el catálogo"
+  start: 65.666667
+  end: 76.7
+- name: "Qué aporta una décima de punto"
+  start: 76.7
+  end: 87.733333
+- name: "Qué aporta una búsqueda"
+  start: 87.733333
+  end: 98.766667
+- name: "Inversión recuperable con la búsqueda"
+  start: 98.766667
+  end: 109.8
+- name: "Ventas y cuotas de socios"
+  start: 109.8
+  end: 120.833333
+- name: "El peso anual de las cuotas de socios"
+  start: 120.833333
+  end: 131.866667
 video_takeaways:
   - "Una prueba de SAP usó el historial de ventas para generar previsiones diarias."
   - "En el buscador, Vertex AI ordena los resultados."

@@ -16,19 +16,46 @@ video: mufg-video.mp4
 video_poster: mufg-video.jpg
 video_title: MUFG · La grapa que hay que quitar antes de usar la IA
 video_summary: MUFG necesitaba consultar fichas de sellos personales en un archivo de más de 300 millones de páginas. Cómo medir si cada consulta da con la cuenta correcta.
-video_duration: PT54S
+video_duration: PT132.033333S
 video_captions: mufg-video-visual-text.vtt
 video_transcript: mufg-video-transcript.html
 video_chapters:
-- name: El sello de la cuenta
+- name: "Del papel a la consulta"
   start: 0
-  end: 18
-- name: La primera tarea del robot
-  start: 18
-  end: 36
-- name: Una página en el lugar equivocado
-  start: 36
-  end: 54
+  end: 10.666667
+- name: "La misma imagen, dos cuentas"
+  start: 10.666667
+  end: 21.7
+- name: "Del archivo al ritmo previsto"
+  start: 21.7
+  end: 32.733333
+- name: "El ritmo implícito en cinco años"
+  start: 32.733333
+  end: 43.766667
+- name: "El volumen de revisión"
+  start: 43.766667
+  end: 54.8
+- name: "Fichas verificadas para la consulta"
+  start: 54.8
+  end: 65.833333
+- name: "Cuatro cajas mantienen abierto el almacén"
+  start: 65.833333
+  end: 76.866667
+- name: "El gasto frente al valor recuperado"
+  start: 76.866667
+  end: 87.9
+- name: "Inversión cubierta por la búsqueda"
+  start: 87.9
+  end: 98.933333
+- name: "Tres líneas de la cuenta consolidada"
+  start: 98.933333
+  end: 109.966667
+- name: "Software en el balance de MUFG"
+  start: 109.966667
+  end: 121
+- name: "Inversión del banco dentro del grupo"
+  start: 121
+  end: 132.033333
 ---
 
 # MUFG · La grapa que hay que quitar antes de usar la IA
