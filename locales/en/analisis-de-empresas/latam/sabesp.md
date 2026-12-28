@@ -16,6 +16,8 @@ video_takeaways:
 
 # Sabesp · Two calls about the same leak
 
+{{ include_html("snippets/analisis-de-empresas/latam/sabesp/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A resident calls to report water coming through a crack in the street. It takes a minute to explain where it is. An hour later she calls back to ask if anyone is on the way and has to give the address again. The call centre clock records two short calls. Outside there is still just one leak.
@@ -59,6 +61,8 @@ The company offers another way to gauge scale. In the [adjusted net revenue sect
 ### One job completed and another under contract
 
 In February 2026 [Sabesp notified the market of a preliminary estimate of R&#36;15.2 billion invested during 2025](https://www.sec.gov/Archives/edgar/data/1170858/000129281426000233/sbs20260204_6k.htm) in water supply and sanitation infrastructure. The announcement described the figure as unaudited and compared it with R&#36;6.9 billion in 2024. It helps date the change of pace facing teams managing construction work.
+
+{{ include_html("snippets/analisis-de-empresas/latam/sabesp/capital-publicado.html", anim_shell="on") }}
 
 In [the third quarter of 2026](https://www.sec.gov/Archives/edgar/data/1170858/000129281426005156/sbspr3q26_6k.htm) the company reported R&#36;4.5 billion of investment for the quarter and around R&#36;12 billion since January. Its contracted capital expenditure backlog reached R&#36;44.2 billion. A contract in that backlog can generate calls from residents before construction starts. Customer service needs the schedule of future work even when no repair order is open yet.
 

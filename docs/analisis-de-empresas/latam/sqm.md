@@ -33,6 +33,8 @@ video_chapters:
 
 # SQM · La cola de camiones que desaparece de la báscula
 
+{{ include_html("snippets/analisis-de-empresas/latam/sqm/laboratorio.html", anim_shell="on") }}
+
 Cuatro camiones salen de la zona de descarga a las ocho y diez, ocho y veinte, ocho y media y ocho y cuarenta. Mirando solo las salidas es imposible saber si los conductores han perdido una hora entre los cuatro o han entrado directamente a descargar. Para averiguarlo necesitamos también la hora de llegada.
 
 {{ include_html("snippets/analisis-de-empresas/latam/sqm/turno.html", anim_shell="on") }}
@@ -169,6 +171,8 @@ Ninguna de esas variaciones identifica el efecto de una consulta de voz. Buscar�
 En [el formulario 20-F de 2025](https://www.sec.gov/Archives/edgar/data/909037/000090903726000023/sqm-20251231.htm), SQM registró inversiones de capital por 876,7 millones de dólares ese año y 971,8 millones el anterior. La diferencia es de 95,1 millones. La empresa describe proyectos de ampliación de capacidad en sus negocios. Para buscar el coste concreto de ArmonIA pediría las facturas de integración, el pago por uso y la dedicación del equipo de logística. Parte de esos costes puede acabar en gastos corrientes aunque se considere el proyecto una inversión desde el punto de vista de negocio.
 
 En [los resultados de septiembre de 2026](https://www.sec.gov/Archives/edgar/data/909037/000090903726000042/a6-ksqmx3q2026earningsrele.htm), la compañía estimó unos 3.000 millones de dólares para el periodo 2026 a 2028. De ellos, alrededor del 60 % correspondía a Novandino y un 20 % a cada una de las otras dos divisiones. El total ya incluye unos 300 millones anuales de inversión de sostenimiento. Añadir de nuevo esos 900 millones aproximados de los tres años inflaría el presupuesto casi un tercio.
+
+{{ include_html("snippets/analisis-de-empresas/latam/sqm/capital-publicado.html", anim_shell="on") }}
 
 En la misma actualización SQM comunicó ingresos de 6.340,5 millones de dólares en nueve meses frente a 3.252,4 millones en el periodo comparable. Un año de ventas elevadas puede justificar más vehículos y empeorar las esperas aun cuando mejore cada previsión. Para comparar rutas mantendría fijo el número de camiones por hora que solicita acceso y separaría los días en que estuvo cerrado uno de los muelles.
 

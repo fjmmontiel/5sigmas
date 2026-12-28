@@ -16,6 +16,8 @@ video_takeaways:
 
 # Suzano · Who gets fifteen training hours back?
 
+{{ include_html("snippets/analisis-de-empresas/latam/suzano/laboratorio.html", anim_shell="on") }}
+
 A class of six finishes fifteen hours ahead of schedule. Ninety hours disappear from trainee records. Fifteen open up in the instructor’s diary. The next shift at the mill might start at exactly the same time. Valuing training requires all three calendars.
 
 {{ include_html("snippets/analisis-de-empresas/latam/suzano/curso.html", anim_shell="on") }}
@@ -154,6 +156,8 @@ To bring Ana Maria to another mill I would ask for the cost of reviewing local m
 [Suzano’s Form 20-F](https://www.sec.gov/Archives/edgar/data/909327/000090932726000045/suz-20251231.htm) reconciles cash capital spending in 2025. Of R&#36;13,298.7 million, R&#36;7,880 million went into industrial and forestry maintenance, R&#36;4,412.9 million into expansion, modernisation, land, forests and other items and R&#36;1,005.8 million into the Cerrado project. Total spending reached R&#36;17,119.8 million in 2024. The comparison captures different years of construction and operation.
 
 In the same filing the approved 2026 budget amounts to R&#36;10,947.4 million. A separate figure worth reading carefully is the [R&#36;411.4 million in financing approved by BNDES](https://www.suzano.com.br/noticia/bndes-aprova-411-milhoes-para-suzano-ampliar-modernizacao-das-fabricas). The announcement allocates R&#36;280 million to connected machinery and equipment with remote monitoring and R&#36;131.4 million to technological research and development. Financing approval tells us what the money can be sought for. Actual spending would be checked against payments on the relevant projects.
+
+{{ include_html("snippets/analisis-de-empresas/latam/suzano/capital-publicado.html", anim_shell="on") }}
 
 To cost Ana Maria I would ask the technology team for the incremental service bill and the cooking manager for hours spent validating answers and withdrawing documents. Some spending can recur monthly even when nobody buys a new asset. The investment and financing figures above leave the assistant’s share unidentified.
 

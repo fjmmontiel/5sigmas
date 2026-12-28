@@ -33,6 +33,8 @@ video_chapters:
 
 # Grupo México · Las 21,6 horas que un vagón pasa en la terminal
 
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-mexico/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Dos vagones están listos para salir de un patio ferroviario. Uno lleva once horas esperando y el otro acaba de llegar. Solo queda espacio para uno en el siguiente tren. Si se queda el primero, podrá salir dos horas más tarde. Si se queda el segundo, perderá una conexión y tendrá que esperar hasta mañana. ¿A cuál le darías prioridad?
@@ -58,6 +60,8 @@ La decisión de un patio puede ser pequeña en comparación con estos importes. 
 ### El presupuesto del patio y el de la vía
 
 En la [presentación del segundo trimestre de 2025](https://gmexico.com/GMDocs/ReportesFinancieros/Presentaciones/2Q25_GM_Presentation_Results.pdf#page=20), Grupo México mostraba un programa de inversión para GMXT de 580,3 millones de dólares. Vías y equipos absorbían 414,5 millones. Otros 82,3 millones correspondían a patios y terminales y 83,5 millones a proyectos especiales. En la lista aparecen sesenta locomotoras, la ampliación de vías de cruce y la reconfiguración de patios. Varias de esas compras pueden acortar una espera aunque el planificador siga trabajando de la misma manera.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-mexico/capital-publicado.html", anim_shell="on") }}
 
 [La cuenta del tercer trimestre de aquel año](https://www.gmexico.com/GMDocs/Home/Eng/3th_Quarter_2025_Report.pdf#page=12) permite distinguir el programa de su ejecución. La división de transportes registró 78,1 millones de dólares de inversión entre julio y septiembre y 402,3 millones en los nueve primeros meses. En el trimestre equivalente de 2024 había invertido 103,8 millones y en el acumulado 305,8. Las compras bajaron en el trimestre mientras aumentaban en el conjunto de los nueve meses. Para relacionar una inversión con las horas que pasa un vagón en el patio, la fecha interesante es la primera jornada en que la nueva vía pudo recibirlo.
 

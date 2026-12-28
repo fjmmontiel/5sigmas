@@ -33,6 +33,8 @@ video_chapters:
 
 # Mercado Libre · La compradora que habría llegado sin el anuncio
 
+{{ include_html("snippets/analisis-de-empresas/latam/mercado-libre/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una corredora lleva tres días comparando zapatillas. Sabe la marca, el modelo y la talla. El viernes, al entrar en Mercado Libre, ve un anuncio del par que había elegido. Abre la ficha y compra. La tienda puede relacionar la venta con la campaña. ¿Cuánto habría vendido ese viernes si hubiese dejado de anunciarse?
@@ -73,6 +75,8 @@ A tipo de cambio constante, la publicidad había crecido un 62 % interanual ese 
 ### Cuánto dinero ha salido de caja
 
 El [informe a septiembre de 2026](https://www.sec.gov/Archives/edgar/data/1099590/000109959026000029/meli-20260930.htm) recoge inversiones de 1.215 millones de dólares en inmovilizado material e intangible, excluidos los activos digitales, durante nueve meses. En el mismo tramo de 2025 sumaban 900 millones. Los 315 millones adicionales equivalen a un 35 % de crecimiento. En esa cuenta caben activos de centros de preparación de pedidos, oficinas y software. Una ampliación de almacén puede explicar gasto sin cambiar una sola puja.
+
+{{ include_html("snippets/analisis-de-empresas/latam/mercado-libre/capital-publicado.html", anim_shell="on") }}
 
 La compañía menciona licencias de IA entre sus necesidades de efectivo y capacidades de IA dentro de los contratos de servicios tecnológicos con mínimos de consumo. En el primer caso falta la factura desglosada de publicidad. En el segundo hay obligaciones que pueden cubrir usos futuros de varios equipos. Sumar ambos conceptos a los 1.215 millones arriesgaría contar dos veces algunas partidas y anticipar otras.
 

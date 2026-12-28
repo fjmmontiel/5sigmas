@@ -16,6 +16,8 @@ video_takeaways:
 
 # Inbursa · Who starts the clock on a new account?
 
+{{ include_html("snippets/analisis-de-empresas/latam/inbursa/laboratorio.html", anim_shell="on") }}
+
 For someone visiting a branch, opening an account may end when they can actually use it. For the person processing documents the job might end when the last field is checked. Hours can pass between those moments. The most striking figure about automation at Inbursa therefore needs two timestamps.
 
 [Apoint México](https://apointmexico.mx/blog-inbursa/), a supplier to Inbursa, reports a 96% reduction in product opening and approval times. It describes a project that began in 2005 with character recognition and data integration. It dates the introduction of AI models for biometric validation and document fraud detection to 2015–2020. Attributing the entire reduction to that later stage would erase a decade of earlier work.
@@ -128,6 +130,8 @@ I would compare branches handling similar volumes of the same product. Alongside
 ### Two sets of software figures
 
 In [Grupo Financiero Inbursa’s note 24](https://www.inbursa.com/sites/gfi/document/gfi_efd2524.pdf#page=107) software licences stood at 875 million pesos in 2025 and accumulated amortisation at 827 million. The difference was 48 million against 93 million a year earlier. The same table includes tax incentives. Treating total net intangibles as software would substantially inflate the estimate.
+
+{{ include_html("snippets/analisis-de-empresas/latam/inbursa/capital-publicado.html", anim_shell="on") }}
 
 Licence amortisation recognised in group earnings was 37 million in 2025 and 36 million in 2024. [Banco Inbursa’s accounts](https://www.inbursa.com/sites/gfi/document/banco_efd2524.pdf#page=95) show 13 million and 24 million respectively. These views overlap. Adding them would count part of the expense twice. Amortisation also spreads costs over time and cannot tell us how much money Apoint received that year.
 

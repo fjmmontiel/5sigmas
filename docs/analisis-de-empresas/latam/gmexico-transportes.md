@@ -33,6 +33,8 @@ video_chapters:
 
 # GMéxico Transportes · El diésel que cuesta mover una carga
 
+{{ include_html("snippets/analisis-de-empresas/latam/gmexico-transportes/laboratorio.html", anim_shell="on") }}
+
 Un tren consume 200 litros de diésel y otro 300 en el mismo trayecto de cien kilómetros. El segundo transporta el doble de mercancía. ¿Qué maquinista gastó menos por el trabajo realizado? Si el primero llevaba 500 toneladas y el segundo mil, la respuesta cambia en cuanto se divide el combustible entre la carga y la distancia.
 
 {{ include_html("snippets/analisis-de-empresas/latam/gmexico-transportes/trenes.html", anim_shell="on") }}
@@ -123,6 +125,8 @@ Pediría pares de viajes del mismo corredor, sentido y rango de carga, con locom
 ### Lo que compró GMXT
 
 En el [cierre contable de 2025](https://gmxt.mx/wp-content/uploads/2026/04/4TRIM_D_2025_GMXT.pdf#page=56), el movimiento de inmuebles, maquinaria y equipo incluye 4.136 millones de pesos de adiciones directas en locomotoras y 1.172 millones en equipos de telecomunicaciones. En esta última categoría, el saldo bruto acabó por debajo del inicial. Las bajas por ventas y el efecto cambiario superaron las incorporaciones. Limitarse a restar los saldos de diciembre ocultaría la inversión del año.
+
+{{ include_html("snippets/analisis-de-empresas/latam/gmexico-transportes/capital-publicado.html", anim_shell="on") }}
 
 [Hasta septiembre de 2026](https://gmxt.mx/wp-content/uploads/2026/10/3TRIM2026_GMXT.pdf#page=55) las dos partidas sumaban adiciones de 731,9 y 1.453 millones, respectivamente. Son nueve meses frente a un ejercicio completo. El equipo de telecomunicaciones ya superaba las incorporaciones de todo 2025. La nota incluye también 2.784 millones de adiciones en vías y estructuras. Los tres importes ayudan a situar las alternativas que compiten por presupuesto en la red.
 

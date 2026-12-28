@@ -33,6 +33,8 @@ video_chapters:
 
 # LATAM Airlines · El billete que añade el asistente de IA
 
+{{ include_html("snippets/analisis-de-empresas/latam/latam-airlines/laboratorio.html", anim_shell="on") }}
+
 Un viajero quiere aterrizar en Lima a tiempo para una reunión. El asistente encuentra un vuelo de 200 dólares. Mientras hablan de la hora de llegada y del equipaje, otra persona compra la última plaza de esa tarifa. Queda sitio en el avión, pero el siguiente billete cuesta 240 dólares.
 
 {{ include_html("snippets/analisis-de-empresas/latam/latam-airlines/tarifa.html", anim_shell="on") }}
@@ -155,6 +157,8 @@ Seguiría a cada grupo hasta la fecha del vuelo y mediría el margen de los bill
 ### El software que aparece en el balance
 
 El cuadro de movimientos de intangibles del 20-F recoge 124,9 millones de dólares de altas en software en desarrollo durante 2025, frente a 101,4 millones en 2024. En la columna de desarrollo figuran también salidas por transferencias de unos 97,3 millones en 2025. Tratar esas transferencias como una segunda inversión duplicaría parte del trabajo cuando pasa de una fase contable a otra.
+
+{{ include_html("snippets/analisis-de-empresas/latam/latam-airlines/capital-publicado.html", anim_shell="on") }}
 
 La aerolínea menciona un equipo de analítica e IA que trabaja en ofertas personalizadas, planificación de red, combustible y mantenimiento predictivo. El importe de software en desarrollo abarca proyectos de la compañía y el registro de intangibles deja fuera los costes que se reconozcan directamente como gasto. Falta un desglose que permita reconstruir cuánto se invirtió en el planificador y cuánto cuesta mantener una conversación adicional.
 

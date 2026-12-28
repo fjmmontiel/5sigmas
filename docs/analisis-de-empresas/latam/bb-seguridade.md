@@ -33,6 +33,8 @@ video_chapters:
 
 # BB Seguridade · Qué llega del laboratorio al campo
 
+{{ include_html("snippets/analisis-de-empresas/latam/bb-seguridade/laboratorio.html", anim_shell="on") }}
+
 Doce experimentos de inteligencia artificial acabaron agrupados en dos proyectos que pasaron a desarrollo. Así resume Brasilseg el trabajo de su [centro de nuevas tecnologías en 2025](https://assets-bbseguros.cld.brasilseg.com.br/2026-04/Relat%C3%B3rio_Brasilseg_2025_30.04_Final%201.pdf?VersionId=Fp2E_tcEsY6s73psJh155kqdW_rWfzbY#page=30). La palabra clave es «agrupados». Dividir dos entre doce y anunciar que diez proyectos fracasaron supondría que cada experimento competía por convertirse en un producto independiente.
 
 {{ include_html("snippets/analisis-de-empresas/latam/bb-seguridade/proyectos.html", anim_shell="on") }}
@@ -132,6 +134,8 @@ Seguiría el coste por expediente hasta el último pago, incluidos los recursos 
 ### Una factura de nube junto a un gasto inmobiliario
 
 En los [nueve primeros meses de 2026](https://www.bbseguridaderi.com.br/docs/bb-seguridade-2026-09-30-mGHjhQkr.pdf#page=20), Brasilseg comunicó que los gastos administrativos apenas cambiaron. Dentro de ellas, el gasto en servicios de terceros subió 4,8 millones de reales por el mayor uso de servicios en la nube y por los canales digitales. La partida de instalaciones y funcionamiento cayó 5,9 millones, en buena medida por una baja de un intangible en el periodo de comparación.
+
+{{ include_html("snippets/analisis-de-empresas/latam/bb-seguridade/capital-publicado.html", anim_shell="on") }}
 
 El gasto agregado esconde dos movimientos de signo distinto. Los 4,8 millones son un aumento que abarca usos diferentes y no identifican la factura de inspección remota. Para aislarla pediría los contratos de imágenes, el consumo de procesamiento por superficie, el trabajo de validar los índices y la formación de los peritos. Una licencia nacional ya contratada y una imagen urgente tienen precios incrementales distintos.
 

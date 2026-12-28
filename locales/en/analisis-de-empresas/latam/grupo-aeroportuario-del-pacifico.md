@@ -16,6 +16,8 @@ video_takeaways:
 
 # Grupo Aeroportuario del Pacífico · The Tijuana queue
 
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-aeroportuario-del-pacifico/laboratorio.html", anim_shell="on") }}
+
 There are thirty people ahead. A passenger looking down the line wants to know whether there is time to reach the gate. The terminal manager needs to decide whether to open another lane. The first question depends on processing speed. The second also requires knowing how many people are about to arrive.
 
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-aeroportuario-del-pacifico/ritmo.html", anim_shell="on") }}
@@ -126,6 +128,8 @@ For Tijuana I would ask for cost per minute of waiting avoided at peak times, in
 ### Which part of the budget can be identified?
 
 In its 2025–2029 development plan, [GAP announced over 11.4 billion pesos for Tijuana and Mexicali](https://www.aeropuertosgap.com.mx/es/comunicados-generales/4845-con-inversion-historica-gap-anuncia-ampliacion-de-los-aeropuertos-de-baja-california.html). It projected terminal building expansions of 47% and 23% respectively. The announcement covers two airports and five years. Assigning the figure to queue management would treat construction that adds floor space as a software budget.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-aeroportuario-del-pacifico/capital-publicado.html", anim_shell="on") }}
 
 The 20-F reports 11.01 billion pesos of capital spending in Mexico during 2025. Projects included expansion of the transit processing building in Tijuana and work in Guadalajara, Puerto Vallarta, Bajío, Los Cabos and Mexicali. The resemblance to the Baja California plan can be misleading. One figure covers the Mexican network in one year and the other refers to two airports over five years.
 

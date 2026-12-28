@@ -33,6 +33,8 @@ video_chapters:
 
 # Grupo Aeroportuario del Pacífico · La fila de Tijuana
 
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-aeroportuario-del-pacifico/laboratorio.html", anim_shell="on") }}
+
 Hay treinta personas delante. Un pasajero que mira la fila quiere saber si tendrá tiempo para llegar a la puerta de embarque. El responsable de la terminal quiere saber si debe abrir otro puesto. La primera pregunta depende de la velocidad de atención. La segunda exige saber también cuánta gente está a punto de llegar.
 
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-aeroportuario-del-pacifico/ritmo.html", anim_shell="on") }}
@@ -143,6 +145,8 @@ Para valorar Tijuana pediría el coste por minuto de espera evitado durante las 
 ### Qué parte del presupuesto se puede identificar
 
 En el plan de desarrollo de 2025 a 2029, [GAP anunció más de 11.400 millones de pesos para Tijuana y Mexicali](https://www.aeropuertosgap.com.mx/es/comunicados-generales/4845-con-inversion-historica-gap-anuncia-ampliacion-de-los-aeropuertos-de-baja-california.html). El operador proyectó ampliar los edificios de las terminales un 47 % y un 23 %, respectivamente. El anuncio combina dos aeropuertos y cinco años. Asignar la cifra al sistema de filas convertiría en presupuesto informático una obra que incluye aumentar la superficie disponible.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-aeroportuario-del-pacifico/capital-publicado.html", anim_shell="on") }}
 
 El 20-F recoge 11.011,9 millones de pesos de inversión efectuada en México durante 2025. Entre las obras cita la ampliación del edificio de procesamiento de tránsito de Tijuana y proyectos en Guadalajara, Puerto Vallarta, Bajío, Los Cabos y Mexicali. El parecido numérico con el plan de Baja California puede despistar. Una cifra abarca el conjunto mexicano en un ejercicio y la otra se refiere a dos terminales durante un quinquenio.
 

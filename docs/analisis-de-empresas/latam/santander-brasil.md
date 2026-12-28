@@ -33,6 +33,8 @@ video_chapters:
 
 # Santander Brasil · ¿Qué fecha leyó la IA?
 
+{{ include_html("snippets/analisis-de-empresas/latam/santander-brasil/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 El viernes una clienta llama a su asesor. Necesitará el dinero en julio, dos meses antes de lo previsto. El lunes, el asesor abre el borrador que le ha preparado una IA. Todo parece correcto hasta que lee septiembre en la tercera línea.
@@ -56,6 +58,8 @@ Por cada cien reales ingresados, unos 26 procedían de comisiones. La cifra incl
 La [nota 14 de las cuentas consolidadas](https://www.sec.gov/Archives/edgar/data/1471055/000129281426000592/bsbrform20f_2025.htm) registra altas en desarrollo de tecnología de la información por unos 1.982 millones de reales en 2025 y 1.654 millones en 2024. Las cifras están redondeadas al millón. El aumento ronda el 20 %. Son incorporaciones a un activo que recoge trabajo de muchos equipos del banco, entre ellos los que mantienen sistemas ajenos a la asesoría.
 
 El valor neto de ese desarrollo pasó de 4.829 a 5.278 millones de reales. Para entender por qué la variación es menor que las altas, hay que contar la amortización y las bajas. En 2025 salieron de la cuenta unos 3.970 millones a coste histórico y también se retiró gran parte de la amortización que llevaban acumulada. Era software con buena parte de su coste ya reconocido.
+
+{{ include_html("snippets/analisis-de-empresas/latam/santander-brasil/capital-publicado.html", anim_shell="on") }}
 
 En el caso del asesor pediría dos presupuestos a tecnología. El primero pondría al día los objetivos que aparecen en la ficha del cliente y avisaría de los cambios. El segundo añadiría la lectura del historial y la redacción asistida. Una inversión que mejora la ficha puede evitar errores incluso cuando el asesor escribe a mano. Solo la diferencia entre ambos presupuestos permite empezar a valorar la generación de texto.
 

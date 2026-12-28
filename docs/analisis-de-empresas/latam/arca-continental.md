@@ -33,6 +33,8 @@ video_chapters:
 
 # Arca Continental · ¿Qué ve la cámara en la nevera?
 
+{{ include_html("snippets/analisis-de-empresas/latam/arca-continental/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 En la primera fila de la nevera de una tienda falta una botella. Hay tres explicaciones posibles. La última botella de esa fila se ha deslizado hacia atrás, el tendero tiene una caja sin abrir o se ha vendido hasta la última unidad. Solo en el tercer caso me plantearía adelantar una entrega.
@@ -48,6 +50,8 @@ En 2025 Arca Continental registró ventas netas de 247.926 millones de pesos mex
 {{ include_html("snippets/analisis-de-empresas/latam/arca-continental/ejercicio.html", anim_shell="on") }}
 
 En marzo de 2026 la empresa [anunció una inversión prevista de unos 18.500 millones de pesos para el año](https://www.arcacontal.com/es/noticia/corporativa/impulsa-arca-continental-su-crecimiento-en-el-ano-de-su-centenario). Mencionó producción, distribución, herramientas digitales, nuevas categorías y sostenibilidad. Para decidir si una cámara merece su sitio en un presupuesto así, la compararía con otras maneras de tener bebida lista a tiempo. En una ruta puede faltar espacio de refrigeración. En otra, el problema puede ser que el camión pasa antes de que abra la tienda. Una imagen adicional tiene un valor diferente en cada una.
+
+{{ include_html("snippets/analisis-de-empresas/latam/arca-continental/capital-publicado.html", anim_shell="on") }}
 
 De aquel anuncio no se puede extraer el coste del proyecto con Sensify. Hay que separar el dinero que un fondo invierte a cambio de una participación en una empresa del que el equipo comercial dedica a equipar tiendas, pagar conectividad y mantener el servicio. El primero puede generar una rentabilidad si aumenta el valor de la participación. El segundo exige que cambie algo en la operación diaria.
 

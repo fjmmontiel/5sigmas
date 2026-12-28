@@ -16,6 +16,8 @@ video_takeaways:
 
 # Bci Chile · Which discount deserves a Ceres reminder?
 
+{{ include_html("snippets/analisis-de-empresas/latam/bci/laboratorio.html", anim_shell="on") }}
+
 Two shops offer a discount. The first advertises 20% capped at 5,000 Chilean pesos. The second offers an uncapped 12%. The first wins on a 20,000-peso purchase. If the customer plans to spend 50,000, the second leaves an extra thousand pesos in their pocket. Sorting promotions by headline percentage fails just as the purchase gets larger.
 
 {{ include_html("snippets/analisis-de-empresas/latam/bci/tope.html", anim_shell="on") }}
@@ -115,6 +117,8 @@ Customer savings and bank earnings require different calculations. If the mercha
 ### Which spending can be verified
 
 The [first-half 2025 cash flow statement](https://cdn3.bci.cl/uploads/963e3f5c-cf5f-4956-a543-16a81322d493/original/Estados_Financieros_Consolidados_al_30_de_junio_de_2025.pdf#page=12) records payments for intangible acquisitions of 57,870 million pesos against 68,308 million in the same half of 2024. Both figures cover the bank and subsidiaries. That decline could coexist with increased operating expenses on models purchased as a service.
+
+{{ include_html("snippets/analisis-de-empresas/latam/bci/capital-publicado.html", anim_shell="on") }}
 
 At December 2025 the [consolidated balance sheet](https://cdn3.bci.cl/uploads/2db87fed-a7aa-41e3-9752-a9b0a58edd44/original/Informe_de_Resultados_2025.pdf#page=51) showed 510,096 million pesos in intangibles. That represents the carrying value left from various investments at year end. Adding it to the semester’s payments would mix two different measures and could count the same purchase twice. Neither figure isolates the amount spent on Ceres.
 

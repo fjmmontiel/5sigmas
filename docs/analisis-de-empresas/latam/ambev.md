@@ -33,6 +33,8 @@ video_chapters:
 
 # Ambev · Dos cervezas, una media y dos facturas de energía
 
+{{ include_html("snippets/analisis-de-empresas/latam/ambev/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Durante cuatro lecturas, un termómetro marca 19, 21, 19 y 21 grados. Otro marca 16, 24, 16 y 24. Los dos promedian 20 grados. Si la única cifra que llega al responsable del turno es la media, los depósitos parecen idénticos.
@@ -54,6 +56,8 @@ La cerveza vendida en Brasil aportó 40.230,6 millones de reales. Incluso esa ci
 ### La inversión subió en Brasil y cayó en el resto del grupo
 
 En [las cuentas de 2024](https://www.sec.gov/Archives/edgar/data/1565025/000129281425000831/abevform20f_2024.htm), Ambev comunicó inversiones en inmovilizado material e intangibles por 4.749,1 millones de reales. De ellos, 2.838 millones correspondieron a Brasil. En [el ejercicio de 2025](https://www.sec.gov/Archives/edgar/data/1565025/000129281426000640/abevform20f_2025.htm) la cifra consolidada bajó a 4.590,5 millones y la brasileña subió a 3.045,2. Para una empresa que quiere vender un sistema de control a una cervecería brasileña la tendencia del grupo puede transmitir la señal equivocada.
+
+{{ include_html("snippets/analisis-de-empresas/latam/ambev/capital-publicado.html", anim_shell="on") }}
 
 Por diferencia, en el resto de mercados se invirtieron 1.911,1 millones en 2024 y 1.545,3 millones en 2025. El descenso de 365,8 millones fuera de Brasil absorbió con holgura el incremento de 207,2 millones dentro del país. La participación brasileña pasó de cerca del 60 % a algo más del 66 %. Una reducción del gasto consolidado puede coincidir con una renovación importante de los equipos que interesan al proveedor.
 

@@ -33,6 +33,8 @@ video_chapters:
 
 # Coca-Cola FEMSA · ¿Vendió más o vendió antes?
 
+{{ include_html("snippets/analisis-de-empresas/latam/coca-cola-femsa/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una tienda vende cien botellas por semana. Con una oferta llega a 130. El comercial se apunta un 30 % de crecimiento y el tendero hace otro pedido grande. La semana siguiente solo vende 70. ¿Quién se queda con las botellas que sobran?
@@ -66,6 +68,8 @@ Hay una segunda lectura en [la página 12 de los resultados del cuarto trimestre
 Hay además un porcentaje que dejaría pendiente de conciliación. En [el informe integrado, página 20](https://investors.coca-colafemsa.com/assets/files/reportes_resultados_esp/2026/2025-KOF-II-ESP.pdf#page=20), la empresa sitúa el CAPEX sobre ingresos en aproximadamente el 8,2 %. Con los ingresos totales de la cuenta de resultados, ninguna de las dos operaciones anteriores reproduce ese porcentaje. Pediría la lista de ajustes y la base de ingresos que utilizó el equipo que preparó esa página. Los 3.440 millones de diferencia entre las dos barras tampoco permiten identificar el saldo pendiente de pago a un proveedor.
 
 Para 2026 la empresa presupuestó entre un 7 % y un 7,5 % de los ingresos y estimó que México recibiría el 41,6 % de ese presupuesto. En [los primeros nueve meses](https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_esp/2026/coca-cola-femsa-results-3q26.pdf#page=12), a la cifra de inversión de 11.384 millones le corresponden pagos que la nota de ese trimestre describe como 9.902 millones en activos fijos. En esa misma tabla se aprecia que el CAPEX acumulado hasta septiembre de 2025 había sido de 17.301 millones.
+
+{{ include_html("snippets/analisis-de-empresas/latam/coca-cola-femsa/capital-publicado.html", anim_shell="on") }}
 
 En el cuarto trimestre de 2025 entraron otros 9.464 millones, más de un tercio de todo el año. Al comparar el acumulado de 2026 con un presupuesto anual dejaría margen para el calendario de instalación y aceptación de las líneas. Las inversiones que enumera la embotelladora incluyen producción, distribución, refrigeradores, envases retornables y tecnología. Queda sin identificar la cantidad dedicada a recomendar una promoción.
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # LATAM Airlines · The extra ticket an AI assistant sells
 
+{{ include_html("snippets/analisis-de-empresas/latam/latam-airlines/laboratorio.html", anim_shell="on") }}
+
 A traveller wants to land in Lima in time for a meeting. An assistant finds a 200-dollar flight. While they discuss arrival time and baggage, someone buys the last seat at that fare. There is still room on the plane, but the next ticket costs 240 dollars.
 
 {{ include_html("snippets/analisis-de-empresas/latam/latam-airlines/tarifa.html", anim_shell="on") }}
@@ -138,6 +140,8 @@ I would follow each group to departure and measure contribution from flown ticke
 ### The software on the balance sheet
 
 The 20-F intangible asset schedule shows &#36;124.9 million in additions to software under development in 2025, up from &#36;101.4 million in 2024. The development column also shows transfers out of about &#36;97.3 million in 2025. Counting those transfers as a second investment would duplicate part of the work as it moves between accounting stages.
+
+{{ include_html("snippets/analisis-de-empresas/latam/latam-airlines/capital-publicado.html", anim_shell="on") }}
 
 The airline describes an analytics and AI team working on personalized offers, network planning, fuel and predictive maintenance. Software under development covers company projects, and the intangible asset schedule leaves out costs recognized directly as expenses. A breakdown is still missing to establish how much went into the planner and what one more conversation costs.
 

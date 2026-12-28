@@ -33,6 +33,8 @@ video_chapters:
 
 # Embraer · Qué pieza merece un envío urgente
 
+{{ include_html("snippets/analisis-de-empresas/latam/embraer/laboratorio.html", anim_shell="on") }}
+
 Un proveedor ofrece adelantar dos piezas de avión. En el almacén hay doce unidades de la referencia A y ocho de la B. Si cada avión necesita una de cada tipo, elegir A aumenta las existencias sin completar un solo juego adicional. Elegir B permite preparar diez juegos en lugar de ocho.
 
 {{ include_html("snippets/analisis-de-empresas/latam/embraer/juegos.html", anim_shell="on") }}
@@ -165,6 +167,8 @@ Compararía semanas con el mismo número de puestos de montaje previstos por pro
 ### Qué inversión puede vincularse a Smart Planning
 
 Embraer declara en el 20-F de 2025 inversiones de capital por 167,9 millones de dólares en aviación comercial, ejecutiva y servicios y soporte. El informe detalla cómo incorpora al activo determinados costes de desarrollo de producto y las inversiones en instalaciones y equipos. La aplicación de compras carece de una partida individual en esa cifra. Aquarela y Embraer dan la duración del trabajo inicial y el volumen de información estudiado.
+
+{{ include_html("snippets/analisis-de-empresas/latam/embraer/capital-publicado.html", anim_shell="on") }}
 
 En los [resultados del tercer trimestre de 2026](https://embraer.com/media-center/en/?detail=33864&mediatype=Not%C3%ADcias) la empresa comunicó 627,7 millones de dólares de flujo de caja libre ajustado sin Eve. Entre las razones mencionó los anticipos de clientes previos a la entrega. Para atribuir una mejora de tesorería al panel habría que separar esos cobros de los pagos a proveedores y medir qué plazos cambiaron tras una recomendación aceptada.
 

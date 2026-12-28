@@ -16,6 +16,8 @@ video_takeaways:
 
 # Industrias Peñoles · A breakdown and the missing zinc
 
+{{ include_html("snippets/analisis-de-empresas/latam/penoles/laboratorio.html", anim_shell="on") }}
+
 On the same page of its [2025 annual report](https://www3.penoles.com.mx/assets/files/reportes/Anuales/Pen_IA25-ESP.pdf#page=15), Industrias Peñoles says it incorporated artificial intelligence into critical asset management and describes equipment failures and stoppages in its zinc circuit. Reading the two together invites a verdict on the system based on falling production. One basic fact is missing. Was the machine that broke down under observation?
 
 {{ include_html("snippets/analisis-de-empresas/latam/penoles/zinc.html", anim_shell="on") }}
@@ -76,6 +78,8 @@ Planning can divide those 13,135 tonnes between additional days, higher daily ou
 ## Where to spend the next maintenance peso
 
 In 2025 Peñoles [invested 545 million US dollars in fixed assets](https://www3.penoles.com.mx/assets/files/reportes/Anuales/Pen_IA25-ESP.pdf#page=11), including infrastructure and replacement of critical assets. That budget includes alternatives to software. Replacing a failure-prone machine may improve reliability more than predicting its next breakdown. It also leaves a newer asset in the comparison group. Crediting the model for fewer failures after replacement would reward the same investment twice.
+
+{{ include_html("snippets/analisis-de-empresas/latam/penoles/capital-publicado.html", anim_shell="on") }}
 
 I would follow each serial number from commissioning to retirement. The [metallurgical complex](https://www.penoles.com.mx/nuestras-operaciones/metales.html) has several circuits and products. Where a work order benefits more than one, I would count repair time once and estimate how much production would have stopped on each line. A journal entry appearing in two cost centres does not create two avoided breakdowns.
 

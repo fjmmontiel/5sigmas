@@ -33,6 +33,8 @@ video_chapters:
 
 # Santander Chile · ¿Quién autorizó los gastos de envío?
 
+{{ include_html("snippets/analisis-de-empresas/latam/santander-chile/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Le encargas a un agente de IA que compre un libro. El límite es de 20.000 pesos chilenos, envío incluido. Encuentra el ejemplar por 19.000. Al llegar al pago aparecen otros 2.000 de transporte. La mejor señal de que el agente entendió el encargo sería que el libro siguiera en la cesta.
@@ -54,6 +56,8 @@ Por cada cien pesos de ingresos operacionales, unos 21 correspondieron a comisio
 ### Cuánto software entra y cuánto envejece
 
 La [nota 15 de los estados financieros](https://banco.santander.cl/uploads/000/058/714/51632aed-c5ef-4dd5-a04f-7beb1557f447/original/EEFF_Banco_Santander_Chile_122025.pdf#page=113) pone precio a una parte de la capacidad técnica del banco. En 2025 registró altas de software por 52.868 millones de pesos, frente a 44.559 millones en 2024. Quien mirase únicamente el saldo neto vería un aumento de 2.806 millones, de 88.669 a 91.475 millones. La diferencia entre ambas medidas importa cuando se intenta valorar un producto nuevo.
+
+{{ include_html("snippets/analisis-de-empresas/latam/santander-chile/capital-publicado.html", anim_shell="on") }}
 
 La [página siguiente](https://banco.santander.cl/uploads/000/058/714/51632aed-c5ef-4dd5-a04f-7beb1557f447/original/EEFF_Banco_Santander_Chile_122025.pdf#page=114) recoge 47.855 millones de amortización en 2025. Además el banco deterioró programas por obsolescencia. Al proyecto de compras delegadas le preguntaría por la vida útil de sus conexiones con las tiendas. Si una librería cambia de proveedor de pagos el año próximo, ¿cuánto del trabajo de integración se puede conservar y qué parte hay que volver a pagar?
 

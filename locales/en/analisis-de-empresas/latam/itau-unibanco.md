@@ -16,6 +16,8 @@ video_takeaways:
 
 # Itaú Unibanco · Did I spend 100 reais on transport or 85?
 
+{{ include_html("snippets/analisis-de-empresas/latam/itau-unibanco/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 You paid 40 reais for one trip and 60 for another. Something went wrong on the second journey and you received a refund of 15. When you ask your phone how much you spent on transport last month, what number should appear on the screen?
@@ -45,6 +47,8 @@ To assess a tool for individuals, I would start with the retail business. Even t
 [Itaú’s 2025 financial statements](https://www.sec.gov/Archives/edgar/data/1132597/000113259726000132/itub-20251231.htm) separate purchased software from internal development. Software additions totalled BRL 5,345 million in 2025, up from BRL 4,537 million in 2024 and BRL 4,086 million in 2023. Growth accelerated from 11% to 17.8%. Much of this history predates the public launch of ia.i.
 
 Of the BRL 5,345 million, in-house development accounted for BRL 4,556 million and purchased software for BRL 789 million. On those figures internal work contributed about 85% of software additions. That tells us how the bank builds its assets. Questions as simple as what it pays to process a minute of speech remain unanswered by this calculation.
+
+{{ include_html("snippets/analisis-de-empresas/latam/itau-unibanco/capital-publicado.html", anim_shell="on") }}
 
 The strategic asset I would examine is the record tracing a payment from authorisation to the final credit. The same link between transactions can support a statement, answer a question and prepare a dispute. If three teams each pay to build it separately, duplication may matter more to the cost of conversation than the price of drafting a sentence.
 

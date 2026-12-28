@@ -33,6 +33,8 @@ video_chapters:
 
 # Itaúsa y la columna que conviene dejar fuera del chat
 
+{{ include_html("snippets/analisis-de-empresas/latam/itausa/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Imagina dos hojas de cálculo idénticas. Las dos recogen las cifras públicas de una empresa. En la segunda, alguien ha añadido una columna con el precio máximo que estaría dispuesto a pagar por ella. Bastan unas pocas celdas para que pedir a un asistente público de IA que resuma la tabla revele una estrategia de inversión.
@@ -96,6 +98,8 @@ Si una analista deja de usar el asistente porque tarda demasiado en separar las 
 ### Una inversión que cambia la forma de valorar
 
 En los [resultados del primer trimestre de 2026](https://www.itausa.com.br/conteudo/itausa-lucro-liquido-recorrente-45-bilhoes-1t26-alta-17/), Itaúsa informó de que en marzo había concluido una aportación de 418,1 millones de reales en Aegea. Su participación alcanzó entonces el 13,27 % del capital total. Este importe corresponde a la compra de una participación empresarial. Las fuentes sobre formación y acceso al asistente dejan sin desglosar el coste del programa de IA de la matriz.
+
+{{ include_html("snippets/analisis-de-empresas/latam/itausa/capital-publicado.html", anim_shell="on") }}
 
 La nota metodológica de la [cartera de noviembre](https://ri.itausa.com.br/informacoes-financeiras/valor-do-portfolio-e-desconto/) sitúa el cambio de referencia para Aegea en el cálculo mensual de febrero de 2026. Atribuye a las acciones con voto 5.411 millones de reales utilizando el precio de la ampliación y añade 822 millones de saldo contable de las preferentes a septiembre. La suma de 6.233 millones reúne instrumentos y criterios de valoración distintos.
 

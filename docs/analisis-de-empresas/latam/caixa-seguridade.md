@@ -33,6 +33,8 @@ video_chapters:
 
 # Caixa Seguridade · La cláusula que cambia en julio
 
+{{ include_html("snippets/analisis-de-empresas/latam/caixa-seguridade/laboratorio.html", anim_shell="on") }}
+
 Una persona contrata un seguro en mayo. En julio cambia un procedimiento y en agosto pregunta qué documentación necesita. El empleado encuentra dos versiones del manual. La más reciente lleva una fecha posterior a la firma y anterior a la consulta. ¿Cuál corresponde aplicar?
 
 {{ include_html("snippets/analisis-de-empresas/latam/caixa-seguridade/fechas.html", anim_shell="on") }}
@@ -141,6 +143,8 @@ No convertiría el tono de un familiar en una medida de calidad del expediente. 
 [Caixa Seguridade identifica a Caixa Vida e Previdência](https://www.ri.caixaseguridade.com.br/a-companhia/empresas-do-grupo/) dentro de su estructura empresarial y describe su actividad de previsión complementaria y seguros. El piloto se presentó en la compañía operativa. En la misma página de su informe aparece la digitalización de formularios, una iniciativa que permite ahorrar papel. Atribuir esas hojas a ChatCVP duplicaría los méritos de dos proyectos distintos.
 
 El [histórico de dividendos de Caixa Seguridade](https://www.ri.caixaseguridade.com.br/informacoes-aos-investidores/historico-de-dividendos-2/) recoge para 2025 un resultado ajustado bajo IFRS 4 de 4.315,89 millones de reales y dividendos por 3.930 millones. Son cifras de la sociedad que distribuye el beneficio. El alcance acreditado del piloto impide asignarle una parte concreta de esos pagos.
+
+{{ include_html("snippets/analisis-de-empresas/latam/caixa-seguridade/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/latam/caixa-seguridade/grupo.html", anim_shell="on") }}
 

@@ -33,6 +33,8 @@ video_chapters:
 
 # Telefônica Brasil · ¿De qué mes es la factura?
 
+{{ include_html("snippets/analisis-de-empresas/latam/telefonica-brasil/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Abril, 90 reales. Mayo, otros 90. Ya has pagado la primera factura y buscas la segunda en WhatsApp. Si la respuesta empieza con el importe, sigues a oscuras. El dato que despeja la duda es el periodo de facturación.
@@ -62,6 +64,8 @@ El [25 de febrero de 2018 Telefónica presentó Aura](https://www.telefonica.com
 La decisión económica de hoy consiste en elegir qué parte de la pregunta sigue necesitando interpretación. Un botón puede entregar la factura más reciente de una cuenta con un solo servicio. La petición de quien quiere la última factura que pagó antes de cambiar de vivienda exige reconstruir una fecha y quizá un contrato anterior. Pediría que esos dos casos se contabilizaran por separado en la evaluación del proveedor.
 
 El [20-F brasileño de 2025, apartado de inversión de capital](https://www.sec.gov/Archives/edgar/data/1066119/000207097926000018/viv-20251231.htm), permite distinguir el presupuesto de tecnología del despliegue físico. Las inversiones en tecnología y sistemas de información pasaron de 1.015,4 millones de reales en 2023 a 1.055,1 millones en 2024 y 1.126,2 millones en 2025. En este último ejercicio la red absorbió 7.830,6 millones y las otras partidas 313,5 millones.
+
+{{ include_html("snippets/analisis-de-empresas/latam/telefonica-brasil/capital-publicado.html", anim_shell="on") }}
 
 Sobre el total de 9.270,3 millones de reales de 2025, tecnología y sistemas representaron aproximadamente un 12,1 %. El incremento de la partida frente a 2024 fue de 71,1 millones. Ambos son cálculos sobre inversiones realizadas. El informe no asigna esos 71,1 millones a Aura ni dice qué parte corresponde a la gestión de facturas. Un contrato por uso puede además generar gasto corriente.
 

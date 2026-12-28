@@ -16,6 +16,8 @@ video_takeaways:
 
 # Arca Continental · What can a cooler camera see?
 
+{{ include_html("snippets/analisis-de-empresas/latam/arca-continental/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 There is a gap in the front row of a shop’s cooler. Three things could explain it. The last bottle in that row has slipped to the back, the shopkeeper has an unopened case or every bottle has sold. Only in the third case would I consider bringing a delivery forward.
@@ -31,6 +33,8 @@ In 2025 Arca Continental recorded net sales of 247,926 million Mexican pesos and
 {{ include_html("snippets/analisis-de-empresas/latam/arca-continental/ejercicio.html", anim_shell="on") }}
 
 In March 2026 the company [announced planned investment of about 18.5 billion pesos for the year](https://www.arcacontal.com/es/noticia/corporativa/impulsa-arca-continental-su-crecimiento-en-el-ano-de-su-centenario). It mentioned production, distribution, digital tools, new categories and sustainability. To decide whether a camera deserves a place in that budget, I would compare it with other ways to have a drink ready on time. One route may lack enough refrigeration space. On another, the truck may call before the shop opens. An additional image has a different value in each case.
+
+{{ include_html("snippets/analisis-de-empresas/latam/arca-continental/capital-publicado.html", anim_shell="on") }}
 
 That announcement does not give the cost of the Sensify project. The money a fund invests in exchange for an ownership stake is separate from the money the sales team spends equipping shops, paying for connectivity and maintaining the service. The first can earn a return if the stake appreciates. The second requires a change in daily operations.
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # Mercado Libre · The shopper who would have arrived without the ad
 
+{{ include_html("snippets/analisis-de-empresas/latam/mercado-libre/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A runner has spent three days comparing shoes. She knows the brand, model and size. On Friday she opens Mercado Libre and sees an ad for the pair she has picked. She visits the product page and buys. The seller can associate the sale with the campaign. How much would the store have sold that Friday if it had stopped advertising?
@@ -56,6 +58,8 @@ At constant exchange rates, advertising had grown 62% year on year in the second
 ### How much cash has gone out
 
 The [September 2026 filing](https://www.sec.gov/Archives/edgar/data/1099590/000109959026000029/meli-20260930.htm) reports &#36;1.215 billion of capital spending on property, equipment and intangible assets excluding digital assets over nine months. The same period of 2025 accounted for &#36;900 million. The additional &#36;315 million represents 35% growth. The figure covers assets at fulfilment centres, offices and software. Warehouse expansion can increase spending without changing a single bid.
+
+{{ include_html("snippets/analisis-de-empresas/latam/mercado-libre/capital-publicado.html", anim_shell="on") }}
 
 The company mentions AI licences among its cash needs and AI capabilities in technology service contracts with minimum commitments. In the first case we lack the bill for advertising alone. In the second, obligations can cover future use by several teams. Adding both amounts to the &#36;1.215 billion would risk double counting some items and bringing others forward.
 

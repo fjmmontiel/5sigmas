@@ -16,6 +16,8 @@ video_takeaways:
 
 # Coca-Cola FEMSA · More sales or earlier sales?
 
+{{ include_html("snippets/analisis-de-empresas/latam/coca-cola-femsa/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A shop sells a hundred bottles a week. A special offer takes sales to 130. The sales rep records 30% growth and the shopkeeper places another large order. The following week only 70 sell. Who is left with the extra bottles?
@@ -49,6 +51,8 @@ A second reading appears on [page 12 of the fourth-quarter results](https://inve
 There is also a percentage I would leave open for reconciliation. In [its integrated report, page 20](https://investors.coca-colafemsa.com/assets/files/reportes_resultados_esp/2026/2025-KOF-II-ESP.pdf#page=20), the company puts CAPEX at approximately 8.2% of revenue. With total revenue from the income statement, neither calculation above reproduces that percentage. I would request the adjustments and revenue base used by the team that prepared the page. The 3.44 billion difference between the bars also tells us little about the outstanding amount due to any supplier.
 
 For 2026 the company budgeted between 7% and 7.5% of revenue and estimated Mexico would receive 41.6% of the budget. In [the first nine months](https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_esp/2026/coca-cola-femsa-results-3q26.pdf#page=12), investment of 11.384 billion pesos came alongside payments the quarterly footnote describes as 9.902 billion for fixed assets. The table also shows that cumulative CAPEX through September 2025 had been 17.301 billion.
+
+{{ include_html("snippets/analisis-de-empresas/latam/coca-cola-femsa/capital-publicado.html", anim_shell="on") }}
 
 Another 9.464 billion came in the fourth quarter of 2025, over a third of the full year. When comparing the 2026 year-to-date figure with an annual budget I would allow for the timing of line installation and acceptance. The bottler lists investment in production, distribution, coolers, returnable packaging and technology. The amount spent on recommending a promotion remains unidentified.
 

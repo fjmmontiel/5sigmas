@@ -33,6 +33,8 @@ video_chapters:
 
 # Bci Chile · Qué descuento merece un aviso de Ceres
 
+{{ include_html("snippets/analisis-de-empresas/latam/bci/laboratorio.html", anim_shell="on") }}
+
 Dos comercios ofrecen un descuento. El primero anuncia un 20 % con un máximo de 5.000 pesos chilenos. El segundo ofrece un 12 % sin tope. En una compra de 20.000 pesos gana el primero. Si el cliente va a gastar 50.000, el segundo le deja mil pesos más en el bolsillo. Ordenar las promociones por el porcentaje del cartel falla precisamente cuando aumenta el importe de la compra.
 
 {{ include_html("snippets/analisis-de-empresas/latam/bci/tope.html", anim_shell="on") }}
@@ -132,6 +134,8 @@ El ahorro del cliente y el resultado del banco requieren cuentas diferentes. Si 
 ### Qué inversión se puede comprobar
 
 El [estado de flujos del primer semestre de 2025](https://cdn3.bci.cl/uploads/963e3f5c-cf5f-4956-a543-16a81322d493/original/Estados_Financieros_Consolidados_al_30_de_junio_de_2025.pdf#page=12) recoge pagos por adquisición de intangibles de 57.870 millones de pesos frente a 68.308 millones en el mismo semestre de 2024. Las dos cifras corresponden al banco y sus filiales. Ese descenso puede coexistir con un aumento del gasto corriente en modelos contratados como servicio.
+
+{{ include_html("snippets/analisis-de-empresas/latam/bci/capital-publicado.html", anim_shell="on") }}
 
 A diciembre de 2025 el [balance consolidado](https://cdn3.bci.cl/uploads/2db87fed-a7aa-41e3-9752-a9b0a58edd44/original/Informe_de_Resultados_2025.pdf#page=51) presentaba 510.096 millones de pesos en intangibles. Allí se acumula el valor contable que queda al cierre de distintas inversiones. Sumarlo a los pagos del semestre mezclaría dos medidas diferentes y podría contar la misma compra dos veces. Ninguna permite aislar lo desembolsado en Ceres.
 

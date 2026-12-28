@@ -33,6 +33,8 @@ video_chapters:
 
 # FEMSA · ¿Quién pagó la botella que cambió de manos?
 
+{{ include_html("snippets/analisis-de-empresas/latam/femsa/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Dos personas entran en una tienda con cuentas distintas. La primera coge una botella de agua, se la pasa a la segunda y sale sin llevarse nada. La segunda sale un minuto después con la botella. El inventario baja una unidad y la tienda cobra una unidad. Todo cuadra. ¿En qué tarjeta aparece el cargo?
@@ -66,6 +68,8 @@ En octubre de 2024, [FEMSA comunicó que en la Facultad de Arquitectura de la Un
 ### Dónde buscar el dinero de la instalación
 
 En [el cierre de 2025](https://www.sec.gov/Archives/edgar/data/1061736/000110465926019414/tm267282d1_ex99-1.htm), FEMSA comunicó 45.315 millones de pesos mexicanos de inversión de capital, un 11,3 % menos que en 2024. Al explicar la variación mencionó la menor intensidad inversora de Coca-Cola FEMSA y una selección más cuidadosa de las aperturas de Proximidad Américas, con especial atención a México. Esa cifra combina decisiones que van desde una línea de embotellado hasta la expansión de la red comercial.
+
+{{ include_html("snippets/analisis-de-empresas/latam/femsa/capital-publicado.html", anim_shell="on") }}
 
 [El cuadro de OXXO México de septiembre de 2026](https://www.femsa.com/wp-content/uploads/2026/10/Esp-PR-3Q26-vf.pdf#page=17) acerca la lupa. Registra inversión en activo fijo de 8.638 millones de pesos durante nueve meses, frente a 10.166 millones en el mismo periodo de 2025. En el trimestre se invirtieron 3.373 millones y la red mexicana alcanzó 24.759 establecimientos. Estas cifras cubren las tiendas de México. El recuento regional de 2025 que abre el artículo incluye otros mercados.
 

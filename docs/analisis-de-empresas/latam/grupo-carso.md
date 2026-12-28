@@ -33,6 +33,8 @@ video_chapters:
 
 # Grupo Carso · ¿Cuántas personas usaron el asistente?
 
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-carso/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Más de 84.000 personas recibieron una valoración dentro del Programa de Salud Integral Carso en 2024. Ese año el grupo también lanzó Coach de Salud, un asistente de IA generativa. ¿A cuántas de esas personas llegó la nueva herramienta?
@@ -111,6 +113,8 @@ Con 2.600 consultas quedan 36.000 pesos. Si el directorio por sí solo evita mil
 ### Qué se puede leer en las cuentas
 
 La [carta del director general de 2025](https://www.carso.com.mx/wp-content/InformesAnuales/GC2025/content/carta_director.html) sitúa la inversión en activo fijo en 8.163 millones de pesos mexicanos. Las [cuentas consolidadas, página 119](https://www.carso.com.mx/wp-content/uploads/2026/02/Reporte-4o-Trimestre-2025-GCARSO-Dictaminado.pdf#page=119), presentan por separado adiciones de 31,512 millones de pesos en programas informáticos. Una cifra describe el esfuerzo inversor en activos fijos del conglomerado. La otra recoge altas en una categoría de intangibles de todas sus actividades.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-carso/capital-publicado.html", anim_shell="on") }}
 
 En la [página 74 de esas cuentas](https://www.carso.com.mx/wp-content/uploads/2026/02/Reporte-4o-Trimestre-2025-GCARSO-Dictaminado.pdf#page=74) el valor contable de los programas desciende de 110,834 a 96,439 millones de pesos. El cuadro de movimientos incluye amortización, bajas o traspasos y efectos de conversión. Hubo incorporaciones aunque bajara el saldo. Ninguna de estas cifras permite determinar la factura de Coach o si un tercero asumió una parte del desarrollo.
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # Santander Brasil · Which date did the AI see?
 
+{{ include_html("snippets/analisis-de-empresas/latam/santander-brasil/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 On Friday a client calls her adviser. She will need the money in July, two months earlier than planned. On Monday the adviser opens a draft prepared by AI. Everything looks right until he reads September in the third line.
@@ -39,6 +41,8 @@ About 26 out of every hundred reais of revenue came from fees. The figure includ
 [Note 14 to the consolidated accounts](https://www.sec.gov/Archives/edgar/data/1471055/000129281426000592/bsbrform20f_2025.htm) records additions to information technology development of around BRL 1,982 million in 2025 against BRL 1,654 million in 2024. Figures are rounded to the nearest million. The increase was about 20%. Additions to this asset cover work by many teams across the bank, including those maintaining systems outside advisory services.
 
 The carrying value of that development rose from BRL 4,829 million to BRL 5,278 million. Amortisation and write-offs help explain why the change was smaller than additions. In 2025 the bank removed roughly BRL 3,970 million at historical cost and much of the associated accumulated amortisation. Much of the software cost had already been recognised.
+
+{{ include_html("snippets/analisis-de-empresas/latam/santander-brasil/capital-publicado.html", anim_shell="on") }}
 
 For advisers I would ask technology for two budgets. The first would refresh goals in the customer record and flag updates. The second would add history reading and assisted drafting. Improving the record can prevent errors even when advisers write by hand. The gap between those budgets is a starting point for valuing text generation.
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # Grupo Nutresa · What cameras see in 90 delivery vehicles
 
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-nutresa/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 One truck delivers coffee and biscuits for a hundred hours and its camera issues ten alerts. Another travels for two hundred hours and records fifteen. Rank the vehicles by alert count and the second comes first. Rank them by frequency and the first moves to the top. What would you check before calling either driver?
@@ -132,6 +134,8 @@ Three hundred hours are required each year. Across ninety equally contributing v
 ### What the accounts can tell us
 
 In [the consolidated cash flows for January through September 2025](https://gruponutresa.com/wp-content/uploads/2025/10/3T25-Grupo-Nutresa-EF-Consolidados.pdf#page=8), purchases of property, plant and equipment absorbed 255.492 billion Colombian pesos. A year earlier the corresponding nine months accounted for 353.162 billion. Payments for intangible and other productive assets went from 35.089 billion to 33.876 billion. The different rates of decline matter when deciding where to look for a technology contract.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-nutresa/capital-publicado.html", anim_shell="on") }}
 
 The first cash outflow fell by close to 28% and the second by about 3.5%. Both cover investment across the group. The cameras already appeared in the previous year’s report. To reconstruct spending on them I would start with contracts in effect in 2024 and check whether hardware was purchased separately or included in a fee per connected vehicle.
 

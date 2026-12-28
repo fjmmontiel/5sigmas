@@ -33,6 +33,8 @@ video_chapters:
 
 # Vale · Tres horas para el motor del molino 03
 
+{{ include_html("snippets/analisis-de-empresas/latam/vale/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 El molino producía lo previsto. El contador de electricidad, en cambio, marcaba 1,3 kilovatios hora por tonelada por encima del presupuesto. ¿Justifica esa desviación abrir el motor en la siguiente parada de mantenimiento?
@@ -67,6 +69,8 @@ En el mismo documento Vale atribuyó a pellets 1.169 millones de dólares de ing
 ### La siguiente inversión compite con el cobre
 
 En la [presentación de Vale Day de 2026](https://vale.com/documents/d/guest/valeday26-presentation-eng#page=79), la empresa situó la inversión total prevista para 2027 entre 5.300 y 5.700 millones de dólares. Dentro del presupuesto de crecimiento se aprecia un cambio de dirección. La empresa asigna al mineral de hierro el 80 % en el tramo 2022 a 2026 y el 39 % en el periodo previsto de 2027 a 2030. La participación del cobre pasa del 8 % al 48 %. Las proporciones se refieren a crecimiento y dejan fuera el mantenimiento del parque instalado.
+
+{{ include_html("snippets/analisis-de-empresas/latam/vale/capital-publicado.html", anim_shell="on") }}
 
 Para el responsable del molino esa distinción importa al defender una propuesta. Si quiere sustituir un motor al final de su vida útil, comparará el precio de varios reemplazos y el coste de prolongar la vida del actual. Si pretende vender más pellets gracias a la capacidad liberada, necesitará demostrar que hay compradores y espacio en el resto de la planta. El mismo aviso de vibración puede terminar justificando un presupuesto de sustitución mucho antes de que exista un argumento para ampliar capacidad.
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # Cerro Verde · More ore and a hundred kilos less copper
 
+{{ include_html("snippets/analisis-de-empresas/latam/cerro-verde/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A concentrator processes a thousand tonnes of ore in one hour. Copper accounts for 0.5% of its weight, so five tonnes of the metal enter the plant. At 90% recovery, 4,500 kilos of copper end up in the concentrate.
@@ -46,6 +48,8 @@ There are three ways to find an investment figure next to Cerro Verde’s name. 
 Also in May the miner arranged a five-year revolving credit facility for US&#36;350 million. In the same filing Freeport says Cerro Verde had no borrowings outstanding on that facility at 30 September. Having credit available can reduce the need to hold cash for urgent repairs. Counting the whole limit as money that entered the mill would anticipate both the drawdown and the purchase.
 
 The third approach follows payments by the mine itself. [In 2025 Cerro Verde spent US&#36;388.4 million on property, plant and equipment](https://www.cerroverde.pe/pdf/Estados-Financieros-2025.pdf#page=13), up from US&#36;345.8 million in 2024. It also capitalised US&#36;381.6 million in stripping costs, the work of removing material to access ore. Both lines absorb resources. A camera, an analyser and a pump upgrade would compete with very different projects in those accounts.
+
+{{ include_html("snippets/analisis-de-empresas/latam/cerro-verde/capital-publicado.html", anim_shell="on") }}
 
 To estimate investment in the recovery model I would open each concentrator’s asset register and look for the extra instrumentation required by the project. I would add time spent by metallurgists, analysts and operators reviewing trials and the cost of maintaining the software afterwards. If a sensor already served routine operations, I would charge only the adaptation. The cited financial statements leave this AI-specific figure open.
 

@@ -33,6 +33,8 @@ video_chapters:
 
 # Grupo Bimbo · La norma que cambió ayer
 
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-bimbo/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una tienda recibe varios paquetes de pan con el embalaje dañado. El repartidor quiere saber cómo registrar la devolución. En la pantalla aparece una explicación clara, con todos los pasos en orden. Hay un problema. Ayer entró en vigor otro procedimiento.
@@ -71,6 +73,8 @@ La última cifra del gráfico se puede comprobar en la tienda. Bastaría con ped
 En agosto de 2017, cuando se puso [la primera piedra del centro de distribución de Azcapotzalco](https://grupobimbo.com/es/prensa/comunicados/productividad/grupo-bimbo-invierte-2300-millones-de-pesos-en-su-nuevo-centro-de), Bimbo habló de una inversión de 2.300 millones de pesos. En diciembre de 2020, [al inaugurar el centro](https://grupobimbo.com/es/prensa/comunicados/productividad/grupo-bimbo-pone-en-marcha-el-centro-de-distribucion-mas-grande-y?device=c), la cifra comunicada fue de 2.720 millones. Hay 420 millones entre los dos anuncios. Solo con esos comunicados se desconoce cuánto cambió el proyecto, qué incluía cada estimación o cuándo se pagó a los proveedores.
 
 El tercer momento es el de la salida de caja. En [la información depositada para el mercado mexicano](https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/reportes-2026/REPORTE%20ANUAL%202025%20OFICIAL%20VF.pdf?VersionId=15by0DzqtOG4m.Gx9OrG7xRJOWMcIk5F#page=143), Bimbo comunicó que en 2025 utilizó 34.652 millones de pesos netos en actividades de inversión en el conjunto del grupo. Fueron 1.486 millones menos que en 2024. Las compras de negocios aumentaron en 5.306 millones y la inversión en activos fijos cayó en 6.872 millones. Son dos movimientos entre varios que explican el cambio.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-bimbo/capital-publicado.html", anim_shell="on") }}
 
 En paralelo, [la Secretaría de Economía de México anunció](https://www.gob.mx/presidencia/prensa/plan-mexico-grupo-bimbo-invertira-mas-de-2-mil-millones-de-dolares-en-2025-2028?idiom=es-MX) un programa de más de 2.000 millones de dólares para el periodo de 2025 a 2028 en siete entidades del país. Hay dos motivos para mantener esa cifra aparte. El programa cubre varios años en un solo mercado y una parte de los pagos podría figurar ya en las cuentas del primero. Ninguna de estas cantidades permite poner precio al agente de GB On.
 

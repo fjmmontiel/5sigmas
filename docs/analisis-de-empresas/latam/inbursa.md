@@ -33,6 +33,8 @@ video_chapters:
 
 # Inbursa · Quién pone el reloj al abrir una cuenta
 
+{{ include_html("snippets/analisis-de-empresas/latam/inbursa/laboratorio.html", anim_shell="on") }}
+
 Para la persona que llega a la sucursal, abrir una cuenta puede terminar cuando consigue usarla. Para quien procesa documentos, el trabajo quizá termine al validar la última casilla. Entre ambos momentos cabe una espera de horas. Por eso el dato más llamativo de la automatización en Inbursa necesita dos marcas de tiempo.
 
 [Apoint México](https://apointmexico.mx/blog-inbursa/), proveedor de la entidad, comunica una reducción del 96 % en los tiempos de apertura y aprobación de productos. Describe un proyecto que empezó en 2005 con el reconocimiento de caracteres y la integración de datos. Sitúa la incorporación de modelos de IA para validación biométrica y detección de fraude documental entre 2015 y 2020. Atribuir toda la reducción a esa última etapa borraría una década de trabajo anterior.
@@ -145,6 +147,8 @@ Pediría una comparación entre oficinas del mismo volumen y para el mismo produ
 ### Las cifras de software tienen dos perímetros
 
 En la [nota 24 de Grupo Financiero Inbursa](https://www.inbursa.com/sites/gfi/document/gfi_efd2524.pdf#page=107) las licencias de software ascendían a 875 millones de pesos en 2025 y la amortización acumulada a 827 millones. La diferencia era de 48 millones, frente a 93 millones un año antes. El mismo cuadro incluye estímulos fiscales. Tomar el total neto de intangibles como si fueran programas informáticos elevaría mucho la estimación.
+
+{{ include_html("snippets/analisis-de-empresas/latam/inbursa/capital-publicado.html", anim_shell="on") }}
 
 La amortización de licencias reconocida en los resultados del grupo fue de 37 millones en 2025 y 36 millones en 2024. Las [cuentas de Banco Inbursa](https://www.inbursa.com/sites/gfi/document/banco_efd2524.pdf#page=95) recogen 13 y 24 millones, respectivamente. Son dos vistas que se solapan. Sumarlas contaría parte del gasto dos veces. Además, la amortización reparte costes en el tiempo y no indica cuánto dinero recibió Apoint ese año.
 

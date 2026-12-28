@@ -16,6 +16,8 @@ video_takeaways:
 
 # Caixa Seguridade · The clause that changes in July
 
+{{ include_html("snippets/analisis-de-empresas/latam/caixa-seguridade/laboratorio.html", anim_shell="on") }}
+
 Someone buys insurance in May. A procedure changes in July and in August they ask which documents they need. The employee finds two versions of the manual. The latest one postdates the signature but predates the enquiry. Which applies?
 
 {{ include_html("snippets/analisis-de-empresas/latam/caixa-seguridade/fechas.html", anim_shell="on") }}
@@ -124,6 +126,8 @@ I would avoid treating a relative’s tone as a measure of claim quality. A bere
 [Caixa Seguridade lists Caixa Vida e Previdência](https://www.ri.caixaseguridade.com.br/a-companhia/empresas-do-grupo/) within its corporate structure and describes its supplementary pension and insurance business. The pilot was reported by the operating company. The same page of its report describes digitising forms to save paper. Crediting ChatCVP with those sheets would conflate two projects.
 
 [Caixa Seguridade’s dividend history](https://www.ri.caixaseguridade.com.br/informacoes-aos-investidores/historico-de-dividendos-2/) shows 2025 adjusted earnings under IFRS 4 of 4,315.89 million reais and dividends of 3,930 million. These figures belong to the company distributing the earnings. The documented scope of the pilot provides no basis for assigning it a share of those payments.
+
+{{ include_html("snippets/analisis-de-empresas/latam/caixa-seguridade/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/latam/caixa-seguridade/grupo.html", anim_shell="on") }}
 

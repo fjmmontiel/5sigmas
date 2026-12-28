@@ -16,6 +16,8 @@ video_takeaways:
 
 # Falabella · Who disappeared from the queue?
 
+{{ include_html("snippets/analisis-de-empresas/latam/falabella/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 At six in the evening eight shoppers are waiting at a checkout. A camera spots the queue stretching into the aisle. The manager gets an alert and opens a second checkout five minutes later. By then two shoppers have abandoned their baskets and walked out.
@@ -37,6 +39,8 @@ The company announced earnings of $1,485 million. Excluding the impact of fair v
 ### Why there are two numbers for technology
 
 A figure open to misreading appears in [the January 2026 investment announcement](https://investors.grupofalabella.com/blog/2026/01/19/grupo-falabella-invertira-us-900-millones-en-la-region-con-foco-en-fortalecer-la-experiencia-en-tiendas-y-malls-e-impulsar-capacidades-tecnologicas/). Falabella scheduled 900 million dollars for the year, against 650 million in the plan announced in 2025. At a store considering a system for monitoring queues, part of the cost might sit in the floor refurbishment budget, part in technology and part in the hours of the team receiving alerts.
+
+{{ include_html("snippets/analisis-de-empresas/latam/falabella/capital-publicado.html", anim_shell="on") }}
 
 [Page 34 of the 2025 annual report](https://investors.grupofalabella.com/app/uploads/2026/02/MemoriaAnualFalabella2025_Web.pdf#page=34) lets us reconstruct the first figure. Expansion and transformation of physical space account for 500 million, openings for 113 million and logistics for 22 million. Technology comprises 93 million dollars of capital investment and 172 million of operating expense. Counting both categories puts the technology budget at 265 million. Of every hundred dollars planned for technology, about 65 are operating costs.
 

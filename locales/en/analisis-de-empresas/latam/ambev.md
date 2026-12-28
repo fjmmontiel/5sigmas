@@ -16,6 +16,8 @@ video_takeaways:
 
 # Ambev · Two beers, one average and two energy bills
 
+{{ include_html("snippets/analisis-de-empresas/latam/ambev/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Across four readings, one thermometer shows 19, 21, 19 and 21 degrees. Another shows 16, 24, 16 and 24. Both average 20 degrees. If the shift manager sees only the average, the tanks look identical.
@@ -37,6 +39,8 @@ Beer sold in Brazil accounted for R&#36;40,230.6 million. Even this figure, clos
 ### Investment rose in Brazil and fell elsewhere in the group
 
 In [its 2024 accounts](https://www.sec.gov/Archives/edgar/data/1565025/000129281425000831/abevform20f_2024.htm), Ambev reported expenditure on property, plant and equipment and intangible assets of 4.7491 billion reais. Brazil accounted for 2.838 billion. In [the 2025 financial year](https://www.sec.gov/Archives/edgar/data/1565025/000129281426000640/abevform20f_2025.htm) the consolidated amount fell to 4.5905 billion and the Brazilian figure rose to 3.0452 billion. For a company selling a control system to a Brazilian brewery the group trend could send the wrong signal.
+
+{{ include_html("snippets/analisis-de-empresas/latam/ambev/capital-publicado.html", anim_shell="on") }}
 
 By subtraction, other markets received 1.9111 billion in 2024 and 1.5453 billion in 2025. A decline of 365.8 million outside Brazil more than absorbed the domestic increase of 207.2 million. Brazil’s share rose from about 60% to just over 66%. A reduction in consolidated spending can coincide with substantial replacement of equipment relevant to the supplier.
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # Credicorp · One pending payment and two enquiries
 
+{{ include_html("snippets/analisis-de-empresas/latam/credicorp/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Someone sends money, sees a debit and gets a message from the recipient. The money has yet to arrive. The sender asks in the chat, gets an explanation and closes the window. The next day they ask again by phone. Two channels have served the customer. There is still just one pending payment.
@@ -37,6 +39,8 @@ This distinction matters when assessing a chatbot. If repeat calls fall tomorrow
 ### What a wallet shares with a bank
 
 Note 10 to the same 20-F tracks investment in finite-lived intangibles. Additions rose from 801.3 million soles in 2024 to 984.0 million in 2025. Of the latter, 556.9 million appear in a column combining software, prepaid service contracts and other assets. The remaining 427.0 million entered as intangibles in progress. Rounding accounts for the small difference in the sum.
+
+{{ include_html("snippets/analisis-de-empresas/latam/credicorp/capital-publicado.html", anim_shell="on") }}
 
 These are consolidated group additions. Adding the technology investment in BCP’s own accounts could count the bank’s work again. The share of the 984 million attributable to assistants is also unknown. In its BCP discussion the group also mentions specialised technical staff, licences and third-party services among the factors behind higher operating expenses.
 

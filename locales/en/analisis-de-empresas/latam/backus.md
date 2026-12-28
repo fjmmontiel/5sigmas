@@ -16,6 +16,8 @@ video_takeaways:
 
 # Backus · The second that makes a translation useful
 
+{{ include_html("snippets/analisis-de-empresas/latam/backus/laboratorio.html", anim_shell="on") }}
+
 Two friends speak at once during a game. One asks the team to wait and the other announces they have arrived. For a teammate following in sign language, who said what and in which order matters. If the first sentence appears after the group has moved, even a faithful translation comes too late.
 
 {{ include_html("snippets/analisis-de-empresas/latam/backus/tiempo.html", anim_shell="on") }}
@@ -172,6 +174,8 @@ For a process assistant, measure time to find the approved instruction, whether 
 ## What deserves funding after the campaign
 
 Imagine spending 60,000 soles on vocabulary and maintenance for a quarter. If 1,500 groups return at the end of the period, each returning group costs 40 soles. With 300 the cost rises to 200. Dividing the same spend by words translated at launch would mix periods and reward the most talkative groups. The budget is illustrative and helps decide what to record from day one.
+
+{{ include_html("snippets/analisis-de-empresas/latam/backus/capital-publicado.html", anim_shell="on") }}
 
 I would maintain the service if groups returned and deaf members could initiate decisions as readily as respond. If cues were clear but replies arrived late, I would fund the return path before adding another game. If brand recall rose while returning groups disappeared, I would record a campaign result and seek a partner with an incentive to maintain the product after launch.
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # Banco de Chile · The second branch test
 
+{{ include_html("snippets/analisis-de-empresas/latam/banco-de-chile/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 An employee builds an app that sorts outstanding requests when the branch opens. It saves her colleagues ten minutes each morning. The branch next door wants it too, but its staff classify requests differently and need to change permissions.
@@ -37,6 +39,8 @@ In March 2026 management announced an investment plan of close to $100 million f
 ### What the bank will still pay for after the awards
 
 [Banco de Chile’s note on intangible assets](https://www.sec.gov/Archives/edgar/data/1161125/000121390026024652/ea028019201ex99-1.pdf#page=394) tracks two years of investment already on the books. Acquisitions rose from CLP 57,617 million in 2024 to CLP 58,597 million in 2025. Annual amortisation rose considerably faster, from CLP 36,265 million to CLP 41,453 million. Decisions made in prior years already affect the expenses the bank will recognise in the future.
+
+{{ include_html("snippets/analisis-de-empresas/latam/banco-de-chile/capital-publicado.html", anim_shell="on") }}
 
 The carrying amount rose by CLP 16,022 million to CLP 174,578 million. Reconciling that movement requires disposals, transfers and impairment as well. If a vendor replaces a licence with a monthly service, part of the cost of operating the system may show up elsewhere in the income statement. Movement in intangibles alone would give an incomplete picture of such a migration.
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # América Móvil · The missing call during an outage
 
+{{ include_html("snippets/analisis-de-empresas/latam/america-movil/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 It is nine in the morning. A video call cuts out and your laptop loses its connection. A message on your phone says there is a network outage in the neighbourhood. You stop restarting the router and decide to wait. At eleven the connection is still down. What has the operator achieved with that message?
@@ -41,6 +43,8 @@ In its [2024 20-F](https://www.sec.gov/Archives/edgar/data/1129137/0001140361250
 The gap calls for reconciliation by currency, country and project schedule. The company notes that acquisitions, concession renewals and spectrum needs can move spending across years. The same document reports 156.3 billion in 2023 and 130.8 billion in 2024. Identical amounts in consecutive years can represent very different work.
 
 For 2026 the company budgeted around 7 billion dollars, also expressed in the filing as 129.4 billion pesos. That is a forecast. The three closed years and the budget cover infrastructure and licences. None identifies the cost of the system selecting affected customers or of drafting and delivering an alert.
+
+{{ include_html("snippets/analisis-de-empresas/latam/america-movil/capital-publicado.html", anim_shell="on") }}
 
 In approving the project I would distinguish spending on incident detection, the link between network and customer accounts and the messaging service. The first item also supports repair dispatch. Charging it all to customer service could rule out a cheap improvement. Ignoring upkeep on the second could make an unworkable proposal look profitable.
 

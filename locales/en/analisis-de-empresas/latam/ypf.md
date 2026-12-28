@@ -16,6 +16,8 @@ video_takeaways:
 
 # YPF · When did the engineer find out?
 
+{{ include_html("snippets/analisis-de-empresas/latam/ypf/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 It is nine in the morning and a drilling crew is advancing more slowly than expected. The engineer who recognises the pattern is hundreds of kilometres away. She can see it now or read about it in the end-of-well report. The data is identical. The decision still open to her changes with the time.
@@ -150,6 +152,8 @@ The [2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/904851/000119312526
 That &#36;639 million describes YPF’s economic interest. To know whether Torre Madero can serve one of those assets would require the operator’s data access rights, coverage by its own centre and the cost-sharing agreement. A company can finance part of a well without choosing the software on the shift specialist’s screen.
 
 In [the third quarter of 2026](https://www.sec.gov/Archives/edgar/data/904851/000155485526002241/MainDocument.htm), YPF reported total capital expenditure of &#36;1.287 billion, including &#36;932 million in exploration and production. For the first nine months the group had accumulated &#36;3.607 billion. The quarter is included in the running total. None of these amounts identifies payments to Corva or the cost of developing and maintaining PYWO.
+
+{{ include_html("snippets/analisis-de-empresas/latam/ypf/capital-publicado.html", anim_shell="on") }}
 
 ## Two wells asking simultaneously
 

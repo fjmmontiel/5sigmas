@@ -33,6 +33,8 @@ video_chapters:
 
 # Credicorp · Un pago pendiente y dos consultas
 
+{{ include_html("snippets/analisis-de-empresas/latam/credicorp/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una persona envía dinero, ve un cargo en su cuenta y recibe un mensaje del destinatario. El dinero todavía no ha llegado. Pregunta en el chat, obtiene una explicación y cierra la ventana. Al día siguiente repite la pregunta por teléfono. Dos canales han atendido al cliente. Sigue habiendo un solo pago pendiente.
@@ -54,6 +56,8 @@ Esta separación importa para valorar el chat. Si mañana se reducen las llamada
 ### La inversión que comparte una billetera con un banco
 
 La nota 10 del mismo 20-F permite seguir el dinero destinado a intangibles de vida limitada. Las altas pasaron de 801,3 millones de soles en 2024 a 984,0 millones en 2025. De estas últimas, 556,9 millones aparecen en una columna que agrupa programas informáticos, contratos de servicios prepagados y otros activos. Los 427,0 millones restantes entraron como intangibles en curso. El redondeo explica la pequeña diferencia al sumar.
+
+{{ include_html("snippets/analisis-de-empresas/latam/credicorp/capital-publicado.html", anim_shell="on") }}
 
 Son altas del grupo consolidado. Si se añadiera a ellas la inversión informática que presenta BCP en sus propias cuentas, se correría el riesgo de volver a contar el trabajo del banco. Tampoco conocemos la parte de los 984 millones que corresponde a los asistentes. En el análisis del BCP el grupo menciona además personal técnico especializado, licencias y servicios externos entre los factores que elevaron los gastos de operación.
 

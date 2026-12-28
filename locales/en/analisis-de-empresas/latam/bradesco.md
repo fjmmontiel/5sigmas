@@ -16,6 +16,8 @@ video_takeaways:
 
 # Bradesco · Fifteen reais, sorry, fifty
 
+{{ include_html("snippets/analisis-de-empresas/latam/bradesco/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 You ask the bank’s assistant to prepare a payment of fifteen reais. Before the sentence ends you correct the amount to fifty. The payee stays the same. What should the screen show just before asking you to confirm?
@@ -37,6 +39,8 @@ The cost of repeating an instruction arises elsewhere. When someone leaves the s
 ### The price of keeping two channels open
 
 In [Bradesco’s intangible asset schedule](https://www.sec.gov/Archives/edgar/data/1160330/000129281426001753/bbdform20f_2025.htm), software additions net of reductions came to roughly BRL 4,947 million in 2025 against BRL 3,650 million in 2024. Annual amortisation rose from BRL 1,789 million to BRL 2,792 million. The carrying amount of software at the end of 2025 reached BRL 12,441 million. These figures cover the bank and are rounded to the nearest million.
+
+{{ include_html("snippets/analisis-de-empresas/latam/bradesco/capital-publicado.html", anim_shell="on") }}
 
 The accounting policy in that filing sets conditions for recognising internal development as an asset. After launch, changes increasing future benefits may qualify for capitalisation while other work goes to expense. To understand the monthly cost of keeping BIA running I would also ask for processing bills and hours spent investigating payment complaints.
 

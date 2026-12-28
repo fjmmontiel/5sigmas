@@ -33,6 +33,8 @@ video_chapters:
 
 # Petrobras · Una imagen del fondo marino que llega el lunes
 
+{{ include_html("snippets/analisis-de-empresas/latam/petrobras/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 El lunes por la tarde un equipo decide qué zona de un yacimiento estudiará a continuación. El martes por la mañana recibe una imagen nueva del subsuelo. La imagen muestra justo lo que el equipo necesitaba saber. ¿Cuánto habría valido recibirla un día antes?
@@ -42,6 +44,8 @@ En el campo de Mero, frente a la costa brasileña, Petrobras y sus socios del co
 {{ include_html("snippets/analisis-de-empresas/latam/petrobras/lunes.html", anim_shell="on") }}
 
 El lunes y el martes son un ejemplo hipotético. Los 450 millones corresponden al proyecto conjunto de monitorización, que incluye cables, sensores y su instalación en el mar. El anuncio no asigna esa cantidad al desarrollo de un algoritmo. Para entender el retorno, separaría el valor de poder observar el mismo lugar a lo largo del tiempo del valor adicional de interpretar antes cada observación.
+
+{{ include_html("snippets/analisis-de-empresas/latam/petrobras/capital-publicado.html", anim_shell="on") }}
 
 ## Qué vende Petrobras y dónde lo vende
 

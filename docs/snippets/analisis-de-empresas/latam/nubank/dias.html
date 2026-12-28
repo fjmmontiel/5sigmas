@@ -1,64 +1,51 @@
-<div class="nubank-dias" data-demo="nubank-dias" data-anim-fullscreen="on" data-anim-contrast="force">
+<figure id="p8-198-0-es" class="p8-plot" data-anim-fullscreen="on" data-anim-contrast="force" data-nosnippet>
 <style>
-@scope (.nubank-dias) {
- :scope { --paper:#f5f8ff; --ink:#17263d; --navy:#163a98; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
- h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
- p { margin:.6rem 0; line-height:1.42; }
-
- fieldset { display:flex; flex-wrap:wrap; border:none; gap:8px; padding:0; margin:1rem 0; min-width:0; }
- legend { font-weight:700; margin-bottom:.55rem; }
- label { position:relative; cursor:pointer; display:flex; }
- input { position:absolute; opacity:0; width:1px; height:1px; }
- label span { border:1px solid var(--muted); border-radius:6px; padding:.45rem .7rem; font-size:.8rem; font-weight:650; }
- input:checked + span { background:color-mix(in srgb,var(--navy) 12%,var(--paper)); border-color:var(--navy); box-shadow:inset 0 -4px var(--navy); }
- input:focus-visible + span { outline:2px solid var(--navy); outline-offset:2px; }
- .case { display:none; flex-basis:100%; min-width:0; }
- fieldset:has([value="0"]:checked) .case0,fieldset:has([value="1"]:checked) .case1,fieldset:has([value="2"]:checked) .case2 { display:block; }
- .scale { display:flex; justify-content:space-between; font-size:.75rem; }
- .bar { position:relative; display:flex; height:1.5rem; background:var(--track); }
- .bar i { display:block; background:var(--navy); width:var(--w); transform-origin:left; }
- .bar .trip { background:repeating-linear-gradient(130deg,var(--teal) 0 6px,var(--paper) 6px 8px); }
- .bar .redo { background:var(--rust); }
- .case strong { display:block; font-size:1.3rem; line-height:1.2; margin:.7rem 0; }
- @media(prefers-reduced-motion:no-preference) { .bar { animation:nubank-dias-reveal .38s ease-out both; } }
-
-}
-[data-md-color-scheme="slate"] .nubank-dias { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
-@keyframes nubank-dias-reveal { from { clip-path:inset(0 100% 0 0); } to { clip-path:inset(0); } }
-
- @scope (.nubank-dias) {
- .unit { margin:.6rem 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
- .bar { margin:.2rem 0 .4rem; border-radius:4px; overflow:hidden; }
- }
-
-
-@scope (.nubank-dias) {
- :scope { font-variant-numeric:tabular-nums; }
- .key {display:flex;justify-content:space-between;align-items:baseline;gap:.45rem;flex-wrap:wrap;margin:.62rem 0 .2rem;line-height:1.28;font-size:.86rem}
- .key b {color:var(--navy)}
- .bar {border-radius:3px;overflow:hidden;height:1.05rem}
- .bar .second {background:var(--teal)}
- .ref {font-size:.73rem;border-top:1px solid var(--muted);padding-top:.55rem;margin-top:1rem}
- .rows {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:1rem}
- .slots {display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin:.62em 0;}
- .slots i {display:block;border:1px solid var(--muted);border-radius:2px;height:1rem}
- .slots .filled {background:var(--navy);border-color:var(--navy)}
- .slots .other {background:var(--teal);border-color:var(--teal)}
- .row {border-top:1px solid var(--muted);padding:.4rem 0}
- .row b {color:var(--teal)}
- .outcome {font-weight:700;color:var(--navy);margin-top:.75em}
-
-}
+#p8-198-0-es{background:#f3f7f6;color:#102c44!important;display:block;margin:0 auto;width:100%;padding:clamp(12px,3vw,30px);box-sizing:border-box;text-align:left;font:normal 16px/1.42 Arial,sans-serif;--anim-content-fg:#102c44;--anim-content-link:#2745a2}
+#p8-198-0-es h3{margin:0 0 12px;color:#102c44!important;font:700 clamp(21px,3.8vw,33px)/1.12 Arial,sans-serif;letter-spacing:-.035em}
+#p8-198-0-es svg{max-width:100%;background:#f3f7f6;overflow:visible}
+#p8-198-0-es .p8-tools{display:flex;align-items:center;gap:12px;margin:12px 0}
+#p8-198-0-es button{font:600 14px/1.3 Arial,sans-serif;color:white!important;background:#203d7b;min-width:94px;padding:10px 12px;border-radius:20px;cursor:pointer}
+#p8-198-0-es input{flex:1;min-width:0;width:100%;accent-color:#007c70;cursor:ew-resize}
+#p8-198-0-es figcaption{font:normal clamp(15px,2.2vw,19px)/1.4 Arial,sans-serif;color:#102c44!important;text-align:left;max-width:none;padding:0;margin:0}
+#p8-198-0-es small{display:block;font:normal 13px/1.4 Arial,sans-serif;color:#40576a!important;margin-top:10px}
+#p8-198-0-es details{border:0;border-top:1px solid #b4c5cd;background:none;color:#20384b!important;box-shadow:none;padding:0;margin:15px 0 0;font:normal 14px/1.55 Arial,sans-serif}
+#p8-198-0-es summary{padding:10px 0;margin:0;background:transparent;color:#20384b!important;font-weight:600;cursor:pointer}
+#p8-198-0-es summary:before,#p8-198-0-es summary:after{display:none}
+#p8-198-0-es :focus-visible{outline:3px solid #b55113;outline-offset:3px}
+#p8-198-0-es details p{font:normal 14px/1.5 Arial,sans-serif;margin:8px 0 12px;color:#102c44!important}
+#p8-198-0-es details a{color:#20449f!important;overflow-wrap:anywhere}
+#p8-198-0-es details[open] summary{font-weight:bold}
+#p8-198-0-es .p8-tools[hidden]{display:none}
+#p8-198-0-es button{border:0}
 </style>
-<h3>Qué cambia el martes</h3>
-<p>El lunes se compartió un extracto. La conexión se revocó el martes.</p>
-<fieldset>
-<legend>Comparar</legend>
-<label><input name="nubank-dias" type="radio" value="0" checked><span>Lunes</span></label>
-<label><input name="nubank-dias" type="radio" value="1"><span>Miércoles</span></label>
-<div class="case case0"><div class="key"><span>Conexión</span><b>Activa</b></div><div class="key"><span>Extracto</span><b>Entregado</b></div></div>
-<div class="case case1"><div class="key"><span>Nuevas consultas</span><b>Bloqueadas</b></div><div class="key"><span>Copia anterior</span><b>Puede existir</b></div></div>
-</fieldset>
-<p class="outcome">Recordar una cifra antigua y obtener un dato nuevo son dos cosas distintas.</p>
-<p class="ref">Nubank para IAs · Condiciones del 14 de diciembre de 2026.</p>
-</div>
+<h3>Qué cambia al retirar el permiso</h3>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Qué cambia al retirar el permiso" viewBox="0 0 680 338" style="font-family:Arial,sans-serif;display:block;width:100%;height:auto"><title>Qué cambia al retirar el permiso</title><path d="M24 16L24 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M56 16L56 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M88 16L88 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M120 16L120 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M152 16L152 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M184 16L184 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M216 16L216 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M248 16L248 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M280 16L280 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M312 16L312 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M344 16L344 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M376 16L376 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M408 16L408 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M440 16L440 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M472 16L472 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M504 16L504 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M536 16L536 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M568 16L568 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M600 16L600 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M632 16L632 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M664 16L664 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 20L664 20" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 52L664 52" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 84L664 84" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 116L664 116" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 148L664 148" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 180L664 180" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 212L664 212" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 244L664 244" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 276L664 276" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 308L664 308" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(134 165) scale(0.9)" ><rect x="-81" y="-143" width="162" height="286" rx="22" fill="#102C44" stroke="none" stroke-width="1"/><rect x="-71" y="-132" width="142" height="264" rx="15" fill="#FFFFFF" stroke="none" stroke-width="1"/><rect x="-22" y="-129" width="44" height="9" rx="5" fill="#102C44" stroke="none" stroke-width="1"/><path d="M-16 123L16 123" fill="none" stroke="#102C44" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g><text x="134" y="167" font-size="34" fill="#304CB5" text-anchor="middle" font-weight="650">Nu</text><g transform="translate(491 94) scale(1.3)" ><path d="M0 0H63L85 22V113H0Z" fill="#FFFFFF" stroke="#007C70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M63 0V22H85" fill="#D8E3E6" stroke="#007C70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M13 38L71 38" fill="none" stroke="#007C70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M13 54L71 54" fill="none" stroke="#007C70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M13 70L71 70" fill="none" stroke="#007C70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M13 86L57 86" fill="none" stroke="#007C70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g><g data-m="trace,0.3,1.8,0" opacity="1"><path d="M217 162H455" fill="none" stroke="#304CB5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/></g><g data-m="pop,2.6,3.4000000000000004,0" opacity="1"><circle cx="335" cy="162" r="36" fill="#FFFFFF" stroke="#B55113" stroke-width="3"/><path d="M318 144L352 180" fill="none" stroke="#B55113" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><path d="M318 180L352 144" fill="none" stroke="#B55113" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></g></svg>
+<div class="p8-tools" hidden><button type="button">Reproducir</button><input type="range" min="0" max="6000" value="6000" step="50" aria-label="Tiempo de la animación"></div>
+<figcaption>El lunes se comparte un extracto. Al retirar el permiso el martes se bloquean las consultas siguientes. La copia del lunes puede seguir en destino.<small>5sigmas · Simulación hipotética</small></figcaption>
+<details><summary>Datos y supuestos</summary>Qué cambia el martes El lunes se compartió un extracto. La conexión se revocó el martes. Comparar Lunes Miércoles Conexión Activa Extracto Entregado Nuevas consultas Bloqueadas Copia anterior Puede existir Recordar una cifra antigua y obtener un dato nuevo son dos cosas distintas. Nubank para IAs · Condiciones del 14 de diciembre de 2026. </details>
+<script>
+(()=>{
+function animateDrawing(root,offset=0){
+ return [...root.querySelectorAll('[data-m]')].map(e=>{
+ let [kind,a,b,n]=e.dataset.m.split(',');a=+a;b=+b;
+ let frames={in:{opacity:[0,1]},out:{opacity:[1,0]},x:{transform:['translateX('+n+'px)','translateX(0px)']},y:{transform:['translateY('+n+'px)','translateY(0px)']},bar:{transform:['scaleX(0)','scaleX(1)']},rise:{transform:['scaleY(0)','scaleY(1)']},trace:{strokeDashoffset:[1.001,0]},pop:{transform:['scale(.02)','scale(1)'],opacity:[0,1]},spin:{transform:['rotate('+n+'deg)','rotate(0deg)']}}[kind];
+ if(kind==='trace')e=e.firstElementChild;
+ if(kind==='pop'||kind==='spin'){e.style.transformBox='fill-box';e.style.transformOrigin='center'}
+ let a1=e.animate(frames,{duration:1000*(b-a),delay:offset+1000*a,easing:kind==='x'||kind==='trace'?'linear':'cubic-bezier(.36,.03,.3,1)',fill:'both'});a1.pause();a1.currentTime=0;return a1
+ })
+}
+
+const root=document.currentScript.closest('figure'),tools=root.querySelector('.p8-tools'),button=tools.querySelector('button'),seek=tools.querySelector('input');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,anim=animateDrawing(root);
+let frame=0,t=0,last=0,used=false;
+function draw(ms){t=Math.min(ms,6000);anim.forEach(a=>a.currentTime=t);seek.value=t;seek.setAttribute('aria-valuetext',(t/1000).toFixed(1)+' s')}
+function stop(){cancelAnimationFrame(frame);frame=0;button.textContent=t>=6000?'Repetir':'Reproducir'}
+function tick(now){draw(now-last);if(t>=6000)stop();else frame=requestAnimationFrame(tick)}
+function play(){if(t>=6000)draw(0);last=performance.now()-t;frame=requestAnimationFrame(tick);button.textContent='Pausa'}
+button.onclick=()=>{used=true;frame?stop():play()};
+seek.oninput=()=>{used=true;draw(+seek.value);stop()};
+tools.hidden=false;draw(6000);stop();
+new IntersectionObserver(([e])=>{if(e.isIntersecting&&!used&&!reduced){used=true;play()}else if(!e.isIntersecting&&frame){draw(6000);stop()}},{threshold:.25}).observe(root.querySelector('svg'));
+})()
+</script>
+</figure>
