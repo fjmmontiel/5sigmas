@@ -16,19 +16,46 @@ video: bp-video.mp4
 video_poster: bp-video.jpg
 video_title: BP y PlantPulse · Cuándo una alerta evita una parada
 video_summary: Qué detecta la IA de BP al leer historiales de equipos y cómo distinguir la fiabilidad de las instalaciones de las horas de parada realmente evitadas.
-video_duration: PT55S
+video_duration: PT131.866667S
 video_captions: bp-video-visual-text.vtt
 video_transcript: bp-video-transcript.html
 video_chapters:
-- name: El negocio de BP
+- name: "La válvula que debe llegar a tiempo"
   start: 0
-  end: 19
-- name: Qué busca PlantPulse
-  start: 19
-  end: 37
-- name: La prueba de la intervención
-  start: 37
-  end: 55
+  end: 10.5
+- name: "La pieza y el reloj"
+  start: 10.5
+  end: 21.533333
+- name: "El reloj de la orden de trabajo"
+  start: 21.533333
+  end: 32.566667
+- name: "¿Qué producción se recuperaría después?"
+  start: 32.566667
+  end: 43.6
+- name: "El trabajo desplazado también cuesta"
+  start: 43.6
+  end: 54.633333
+- name: "El caso de producción de los pozos"
+  start: 54.633333
+  end: 65.666667
+- name: "La fiabilidad de las instalaciones"
+  start: 65.666667
+  end: 76.7
+- name: "La producción y la disponibilidad"
+  start: 76.7
+  end: 87.733333
+- name: "Dos fuerzas en sentido contrario"
+  start: 87.733333
+  end: 98.766667
+- name: "El origen de los ingresos operativos"
+  start: 98.766667
+  end: 109.8
+- name: "Qué vendió BP a sus clientes"
+  start: 109.8
+  end: 120.833333
+- name: "De 12.642 millones a 55"
+  start: 120.833333
+  end: 131.866667
 ---
 
 # BP · Una alerta con 48 horas de margen y un repuesto que tarda 72

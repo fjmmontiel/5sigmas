@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: broadcom-video.jpg
 video_title: Broadcom y el rendimiento por carga
 video_summary: Aceleradores e inferencia privada
-video_duration: PT54S
+video_duration: PT131.466667S
 video_captions: broadcom-video-visual-text.vtt
 video_transcript: broadcom-video-transcript.html
 video_chapters:
-- name: El chip empieza por la carga
+- name: "Dos decisiones de infraestructura"
   start: 0
-  end: 18
-- name: Una configuración de prueba
-  start: 18
-  end: 36
-- name: El equipo administra dónde corre
-  start: 36
-  end: 54
+  end: 10.666667
+- name: "El calendario del acelerador"
+  start: 10.666667
+  end: 21.7
+- name: "Qué mide el benchmark"
+  start: 21.7
+  end: 32.733333
+- name: "Potencia utilizada en la comparación"
+  start: 32.733333
+  end: 43.566667
+- name: "¿Cuántas solicitudes cumplen el umbral?"
+  start: 43.566667
+  end: 54.6
+- name: "La utilización cambia el coste"
+  start: 54.6
+  end: 65.633333
+- name: "Cuándo conviene ampliar"
+  start: 65.633333
+  end: 76.666667
+- name: "Una aplicación en la redacción"
+  start: 76.666667
+  end: 87.7
+- name: "Dos negocios en las cuentas"
+  start: 87.7
+  end: 98.733333
+- name: "El peso anual del software"
+  start: 98.733333
+  end: 109.766667
+- name: "Garantías en el alquiler de racks"
+  start: 109.766667
+  end: 120.8
+- name: "La financiación del equipamiento"
+  start: 120.8
+  end: 131.466667
 video_takeaways:
   - "OpenAI y Broadcom presentaron Jalapeño para inferencia."
   - "OpenAI publicó un pico aproximado de 1,9 veces la referencia GB200 en su prueba."

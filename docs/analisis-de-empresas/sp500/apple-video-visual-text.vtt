@@ -1,46 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.600
-Una app recibe una tarea.
+00:00:00.000 --> 00:00:10.667
+Tres decisiones de ejecución
+Una nota breve puede resumirse sin conexión en un dispositivo compatible. Si llegan anexos, la aplicación comprueba el espacio disponible y los permisos.
 
-00:00:06.600 --> 00:00:12.550
-Puede usar un modelo local.
+00:00:10.667 --> 00:00:21.700
+Quién decide dónde se procesa la nota
+Si el modelo local resulta insuficiente, la aplicación puede dividir el trabajo o consultar un servidor autorizado. Los datos sensibles pueden requerir revisión.
 
-00:00:12.550 --> 00:00:19.000
-También puede pedir más capacidad a un servidor.
+00:00:21.700 --> 00:00:32.733
+Qué cabe en cada ventana de contexto
+La documentación describe de cuatro a ocho mil tokens para Core, ocho mil para Core Advanced y treinta y dos mil para AFM Cloud. Los límites pueden variar.
 
-00:00:19.650 --> 00:00:25.600
-Un resumen corto puede resolverse sin conexión.
+00:00:32.733 --> 00:00:43.767
+Del texto a una tarea que se puede comprobar
+Una frase de la reunión se transforma en tres elementos. Para aceptar el resumen, la persona, el compromiso y el plazo deben coincidir con la nota.
 
-00:00:25.600 --> 00:00:31.550
-Una síntesis larga puede necesitar más contexto.
+00:00:43.767 --> 00:00:54.800
+Resúmenes aceptados sin conexión
+De ochenta notas breves se aceptan 68 resúmenes sin conexión. Con anexos se aceptan 44 sobre el mismo total. Cambia la dificultad de la tarea.
 
-00:00:31.550 --> 00:00:38.000
-La app decide si divide la tarea o recurre a un servidor.
+00:00:54.800 --> 00:01:05.833
+De la respuesta a la tarea aceptada
+Entre diez mil solicitudes mensuales, la ruta local completa ocho mil y la mixta nueve mil. Ambas deben superar el mismo criterio de aceptación.
 
-00:00:38.650 --> 00:00:44.600
-Apple documenta atestación del software.
+00:01:05.833 --> 00:01:16.867
+Cuándo compensa la ruta mixta
+La ruta mixta evita mil fallos al mes con 3.600 euros más de coste fijo. El equilibrio llega cuando cada corrección manual cuesta 3,60 euros.
 
-00:00:44.600 --> 00:00:50.550
-Publica software del sistema para inspección.
+00:01:16.867 --> 00:01:27.900
+Inversión recuperable con la ruta mixta
+Con cuatro euros por corrección, el margen de cuatrocientos euros al mes permitiría recuperar 4.800 euros de integración en doce meses sin descuento.
 
-00:00:50.550 --> 00:00:57.000
-Otro proveedor tiene sus propios controles.
+00:01:27.900 --> 00:01:38.933
+Dónde se concentran las ventas
+De los 478.834 millones de dólares de ventas netas, el iPhone aportó el 53,1 % y los servicios el 25,8 %. Las demás categorías completan la cifra.
 
-00:00:57.650 --> 00:01:03.600
-Apple registró 478.834 millones de dólares en ventas en FY2026.
+00:01:38.933 --> 00:01:49.967
+La evolución de las dos mayores categorías
+En el año cerrado en septiembre, las ventas aumentaron en 62.673 millones de dólares. El iPhone sumó 44.512 millones y los servicios otros 14.143.
 
-00:01:03.600 --> 00:01:09.550
-El iPhone aportó el 53,1 %. Servicios, el 25,8 %.
+00:01:49.967 --> 00:02:01.000
+La inversión en investigación y desarrollo
+Apple destinó 45.765 millones de dólares a investigación y desarrollo, un aumento de 11.215 millones. La cifra agrega proyectos de todo el grupo.
 
-00:01:09.550 --> 00:01:16.000
-La tasa de renovación por uso de IA requiere datos por cohorte.
-
-00:01:16.650 --> 00:01:22.600
-Usa la misma entrada, idioma y criterio de calidad.
-
-00:01:22.600 --> 00:01:28.550
-Mide cuántas tareas se completan y cuánto tardan.
-
-00:01:28.550 --> 00:01:35.000
-Añade las correcciones y el coste por tarea completada.
+00:02:01.000 --> 00:02:12.033
+La capacidad de generar caja
+El efectivo generado por las operaciones creció en 33.615 millones de dólares. Las cuentas dejan abierta la aportación específica de los modelos integrados.

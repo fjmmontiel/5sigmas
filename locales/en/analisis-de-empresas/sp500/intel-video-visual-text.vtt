@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Intel analyzes wafer images on production equipment.
+00:00:00.000 --> 00:00:09.667
+Manufacturing defects and failure analysis
+During wafer thinning integrated cameras take several images per second. The model analyses marks on the production equipment itself.
 
-00:00:06.250 --> 00:00:12.050
-In a proof of concept, it detected up to 50% of thinning issues earlier.
+00:00:09.667 --> 00:00:19.500
+Problems spotted earlier
+The Intel trial identified up to half of thinning problems earlier than offline inspection. The percentage measures earlier detection.
 
-00:00:12.050 --> 00:00:18.000
-The figure compares that stage with offline inspection.
+00:00:19.500 --> 00:00:30.533
+How to handle a wafer signal
+A valid image lets a technician verify the defect. If the signal disappears, inspection must be restored before the result can be trusted.
 
-00:00:18.650 --> 00:00:24.250
-Data on the Spot groups clues from production logs.
+00:00:30.533 --> 00:00:41.567
+Changing the detection threshold
+As sensitivity increases, confirmed detections rise from four to ten per hundred wafers. False alarms also rise from one to eight.
 
-00:00:24.250 --> 00:00:30.050
-One test processed six months of data in under a minute.
+00:00:41.567 --> 00:00:52.600
+The value of wafer recovery
+Inspection costs €1,800 and sixty false alarms add another six hundred. Recovering eight wafers worth three hundred euros each covers the cost.
 
-00:00:30.050 --> 00:00:36.000
-Engineering review time remains to be measured.
+00:00:52.600 --> 00:01:03.600
+Final simulated losses
+Across ten thousand wafers, recovering ten reduces losses from forty to thirty. The €3,000 recovered leaves €600 after inspection and alarm costs.
 
-00:00:36.650 --> 00:00:42.250
-For inspection, compare confirmed defects and false alerts.
+00:01:03.600 --> 00:01:14.633
+Six months of manufacturing records
+Intel also grouped failure signals with Data on the Spot. One run processed six months of records in under a minute before engineering review.
 
-00:00:42.250 --> 00:00:48.050
-For analysis, measure errors and review time.
+00:01:14.633 --> 00:01:25.667
+What changes when entire lots are held out
+A random split leaves four errors per hundred. Holding out entire later lots shows whether the model keeps working under changed conditions.
 
-00:00:48.050 --> 00:00:54.000
-Processing time covers one stage of the work.
+00:01:25.667 --> 00:01:36.333
+Intel consolidated revenue
+Intel recorded quarterly revenue of $16,513 million compared with $13,653 million one year earlier. Consolidated revenue grew by 21%.
+
+00:01:36.333 --> 00:01:47.367
+Internal Foundry revenue
+Foundry reported about $6.7 billion in revenue. Approximately $6.3 billion reflected internal transactions eliminated on consolidation.
+
+00:01:47.367 --> 00:01:58.033
+Investment announced in Ireland
+Intel announced a €5 billion investment to upgrade and expand production in Leixlip. The project includes Xeon 6 and future generations.
+
+00:01:58.033 --> 00:02:09.067
+Room for false alarms
+At three hundred euros per wafer, two extra recoveries would absorb sixty false alarms costing ten euros each without reducing the balance.

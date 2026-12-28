@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: palo-alto-networks-video.jpg
 video_title: Palo Alto Networks · Resolver un caso y detectar cuándo empieza el problema
 video_summary: Asistir al agente de soporte de clientes · Dar a la mesa interna una señal útil
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: palo-alto-networks-video-visual-text.vtt
 video_transcript: palo-alto-networks-video-transcript.html
 video_chapters:
-- name: Una señal para la mesa de ayuda
+- name: "Soporte al cliente y diagnóstico interno"
   start: 0
-  end: 18
-- name: Ayuda para el personal de soporte
-  start: 18
-  end: 36
-- name: Calidad y coste de soporte
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "El tiempo de resolución en la mesa interna"
+  start: 11.033333
+  end: 22.066667
+- name: "El asistente de los casos NetSec"
+  start: 22.066667
+  end: 33.1
+- name: "Qué necesita confirmar el agente"
+  start: 33.1
+  end: 44.133333
+- name: "Qué sugerencias superan la revisión"
+  start: 44.133333
+  end: 55.166667
+- name: "¿Cuántas interrupciones hubo?"
+  start: 55.166667
+  end: 66.2
+- name: "Cierres sin reapertura"
+  start: 66.2
+  end: 77.2
+- name: "El coste de reabrir cambia el saldo"
+  start: 77.2
+  end: 88.233333
+- name: "El coste completo de dos rutas"
+  start: 88.233333
+  end: 99.266667
+- name: "Cuánto invertir con reaperturas de 30 min"
+  start: 99.266667
+  end: 110.3
+- name: "Ingresos del trimestre"
+  start: 110.3
+  end: 121.333333
+- name: "El peso de suscripciones y soporte"
+  start: 121.333333
+  end: 132.366667
 video_takeaways:
   - "La mesa interna investiga fallos de conexión antes de recibir una incidencia."
   - "El equipo que atiende a clientes utiliza su propio asistente."

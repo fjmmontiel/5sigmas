@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: palantir-video.jpg
 video_title: Palantir · Cómo aplica la IA
 video_summary: Revisar decisiones logísticas en General Mills · Clasificar registros de alimentación en Aramark
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: palantir-video-visual-text.vtt
 video_transcript: palantir-video-transcript.html
 video_chapters:
-- name: Revisar pedidos en General Mills
+- name: "Cómo decide General Mills una ruta"
   start: 0
-  end: 18
-- name: Ordenar registros de alimentación
-  start: 18
-  end: 36
-- name: Dónde se obtiene el beneficio
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Tres unidades de trabajo"
+  start: 11.033333
+  end: 22.066667
+- name: "El ahorro comunicado por el cliente"
+  start: 22.066667
+  end: 33.1
+- name: "Capacidad libre después de la propuesta"
+  start: 33.1
+  end: 44.133333
+- name: "Umbral de aceptación logística"
+  start: 44.133333
+  end: 55.166667
+- name: "El coste de rectificar"
+  start: 55.166667
+  end: 66
+- name: "La clasificación de alimentos en Aramark"
+  start: 66
+  end: 77.033333
+- name: "Errores de clasificación adicionales"
+  start: 77.033333
+  end: 88.066667
+- name: "De los alimentos a los semiconductores"
+  start: 88.066667
+  end: 99.1
+- name: "Ingresos del tercer trimestre de 2026"
+  start: 99.1
+  end: 110.133333
+- name: "El crecimiento interanual de Palantir"
+  start: 110.133333
+  end: 121.166667
+- name: "El acumulado de los nueve meses"
+  start: 121.166667
+  end: 132.2
 video_takeaways:
   - "En General Mills se revisaban unas 400 recomendaciones al día."
   - "Aramark comunicó automatización en el 99 % de los elementos clasificados."

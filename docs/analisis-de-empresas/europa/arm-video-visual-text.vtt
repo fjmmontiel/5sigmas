@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Arm licencia diseños de procesadores.
+00:00:00.000 --> 00:00:11.033
+La ventaja cambia de lado
+En MySQL, Arm queda un 12 % por debajo por chip. El modelo de 24 kW admite ocho servidores más y estima una ventaja del 43 % por armario.
 
-00:00:06.250 --> 00:00:12.050
-Facturó 4.920 millones de dólares en su ejercicio cerrado en marzo de 2026.
+00:00:11.033 --> 00:00:22.067
+La mezcla de tareas cambia el resultado
+Con AMD como referencia de una unidad, MySQL y Milvus quedan por debajo en el chip medido. La densidad cambia el resultado en el armario estimado.
 
-00:00:12.050 --> 00:00:18.050
-Las regalías aportaron 2.613 millones de dólares.
+00:00:22.067 --> 00:00:33.100
+Cuatro cargas dentro del mismo modelo
+La estimación también cambia según la tarea. Terminal-Bench y SWE-bench se acercan a dos veces el rendimiento de referencia en el armario simulado.
 
-00:00:18.700 --> 00:00:24.300
-Con Arm AGI CPU, la empresa ha dado el salto al silicio de producción.
+00:00:33.100 --> 00:00:44.133
+La memoria cambia la densidad
+Al dimensionar la memoria por núcleo físico en vez de por hilo, la media de siete cargas pasa de 1,99 a 1,81 veces el rendimiento de AMD.
 
-00:00:24.300 --> 00:00:29.900
-La CPU ejecuta el agente mientras otros chips gestionan tareas de red.
+00:00:44.133 --> 00:00:55.167
+¿Qué pasa si la CPU tarda la mitad?
+En una tarea de veinte segundos, acelerar al doble el procesador ahorra la mitad de su propio tiempo. Las esperas restantes siguen ocupando lo mismo.
 
-00:00:29.900 --> 00:00:36.700
-Arm estimó por rack 1,99 veces el rendimiento de AMD EPYC 9755 en siete cargas.
+00:00:55.167 --> 00:01:06.200
+El precio de llegar tarde
+El candidato completa 1.200 respuestas con diez kilovatios hora. Con trescientas fuera de plazo, empata con las noventa respuestas útiles por unidad del equipo anterior.
 
-00:00:37.350 --> 00:00:42.950
-Es una media modelizada. Cada tarea tiene un resultado distinto.
+00:01:06.200 --> 00:01:17.233
+El trabajo necesario para migrar
+Validar una carga nativa ocupa ocho horas. Para el componente sin soporte hacen falta veinte de código y dieciséis de pruebas y operación.
 
-00:00:42.950 --> 00:00:48.550
-Mantendría fijos el modelo, las herramientas y el límite de latencia.
+00:01:17.233 --> 00:01:28.267
+¿Qué parte de la factura desaparece?
+Con una inversión de 120.000 euros y cinco mil de coste mensual adicional, evitar la mitad del gasto previsto multiplica por cuatro el plazo de recuperación.
 
-00:00:48.550 --> 00:00:54.550
-¿Cuántas tareas correctas termina cada rack por kilovatio hora?
+00:01:28.267 --> 00:01:39.300
+Dos formas de explicar el mismo crecimiento
+En 2026 Arm facturó 4.920 millones de dólares. Las regalías aportaron 445 millones de crecimiento y las licencias y otros ingresos otros 468 millones.
+
+00:01:39.300 --> 00:01:50.333
+De quién proceden los ingresos adicionales
+Al separar por tipo de cliente, las partes vinculadas aportaron 676 de los 913 millones de dólares de crecimiento. Los clientes externos aportaron 237 millones.
+
+00:01:50.333 --> 00:02:01.367
+Los contratos de licencia en detalle
+En licencias y otros ingresos, la caída de los clientes externos coincide con un aumento de 591 millones de dólares de las partes vinculadas.
+
+00:02:01.367 --> 00:02:12.400
+La previsión para la CPU de Arm
+Arm esperaba primeras entregas comerciales en el último trimestre fiscal de 2027 y hasta dos mil millones de dólares de ingresos por la CPU entre 2027 y 2028.

@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Arm licenses processor designs.
+00:00:00.000 --> 00:00:11.033
+The lead changes hands
+On MySQL Arm trails by 12% per chip. The 24 kW model accommodates eight more servers and estimates a 43% advantage per rack.
 
-00:00:06.250 --> 00:00:12.050
-Revenue reached $4.92 billion in the year to March 2026.
+00:00:11.033 --> 00:00:22.067
+Workload mix changes the result
+With AMD at one, MySQL and Milvus fall below the baseline on the measured chip. Density changes the comparison for the modelled rack.
 
-00:00:12.050 --> 00:00:18.050
-Royalties accounted for $2.613 billion.
+00:00:22.067 --> 00:00:33.100
+Four workloads in the same model
+The estimate also varies by workload. Terminal-Bench and SWE-bench approach twice the reference performance in the modelled rack.
 
-00:00:18.700 --> 00:00:24.300
-Arm moved into production silicon with the Arm AGI CPU.
+00:00:33.100 --> 00:00:44.133
+Memory changes density
+Sizing memory by physical core instead of thread moves the seven-workload average from 1.99 to 1.81 times AMD performance.
 
-00:00:24.300 --> 00:00:29.900
-The CPU runs the agent while other chips handle networking.
+00:00:44.133 --> 00:00:55.167
+What if CPU time halves?
+For a twenty-second job, doubling processor speed saves half of CPU time. The remaining waits still take just as long.
 
-00:00:29.900 --> 00:00:36.700
-Arm modelled 1.99 times the rack performance of AMD EPYC 9755 over seven workloads.
+00:00:55.167 --> 00:01:06.200
+The cost of being late
+The candidate completes 1,200 responses with ten kilowatt hours. Three hundred late responses bring it level with the previous system at ninety useful responses per unit.
 
-00:00:37.350 --> 00:00:42.950
-This is a modelled average. Results vary by task.
+00:01:06.200 --> 00:01:17.233
+Work required to migrate
+Validating a native workload takes eight hours. An unsupported component requires twenty hours of coding and sixteen for testing and operations.
 
-00:00:42.950 --> 00:00:48.550
-I would hold the model, tools and latency limit constant.
+00:01:17.233 --> 00:01:28.267
+How much of the bill goes away?
+With €120,000 invested and five thousand in extra monthly costs, avoiding only half of planned spending quadruples the payback period.
 
-00:00:48.550 --> 00:00:54.550
-How many tasks does each rack complete correctly per kilowatt-hour?
+00:01:28.267 --> 00:01:39.300
+Two views of the same growth
+Arm earned $4,920 million in fiscal 2026. Royalties contributed $445 million to growth while licences and other revenue added $468 million.
+
+00:01:39.300 --> 00:01:50.133
+Where additional revenue comes from
+By customer type, related parties contributed $676 million of the $913 million increase. External customers contributed $237 million.
+
+00:01:50.133 --> 00:02:01.133
+A closer look at licensing
+Within licences and other revenue, the decline for external customers coincides with a $591 million increase for related parties.
+
+00:02:01.133 --> 00:02:12.167
+Arm’s CPU outlook
+Arm expected initial commercial shipments in the final quarter of fiscal 2027 and up to two billion dollars of CPU revenue across fiscal 2027 and 2028.

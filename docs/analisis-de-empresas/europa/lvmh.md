@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: lvmh-video.jpg
 video_title: Cómo usa LVMH la IA en la atención
 video_summary: Tiffany, Sephora y atención asistida
-video_duration: PT54S
+video_duration: PT132.166667S
 video_captions: lvmh-video-visual-text.vtt
 video_transcript: lvmh-video-transcript.html
 video_chapters:
-- name: Tiffany · Preparar una conversación
+- name: "Dos recorridos de compra"
   start: 0
-  end: 18
-- name: Sephora · Encontrar opciones
-  start: 18
-  end: 36
-- name: El avance se mide por canal
-  start: 36
-  end: 54
+  end: 11
+- name: "Cómo se distribuye el grupo"
+  start: 11
+  end: 21.833333
+- name: "Dónde opera Sephora"
+  start: 21.833333
+  end: 32.866667
+- name: "Del grupo a la tienda"
+  start: 32.866667
+  end: 43.9
+- name: "Tiffany · Minutos de preparación"
+  start: 43.9
+  end: 54.933333
+- name: "Hasta dónde llegaba el piloto"
+  start: 54.933333
+  end: 65.966667
+- name: "Antes de mostrar una recomendación"
+  start: 65.966667
+  end: 77
+- name: "La comunidad y el uso de la herramienta"
+  start: 77
+  end: 88.033333
+- name: "Sephora · Cuántas compras faltan"
+  start: 88.033333
+  end: 99.066667
+- name: "Ventas y resultado de LVMH"
+  start: 99.066667
+  end: 110.1
+- name: "El margen del primer semestre"
+  start: 110.1
+  end: 121.133333
+- name: "Distintos ritmos hasta septiembre"
+  start: 121.133333
+  end: 132.166667
 video_takeaways:
   - "Cada maison mantiene separados sus datos de clientes."
   - "El piloto de Sephora ofrecía recomendaciones y dejaba el pago para una fase posterior."

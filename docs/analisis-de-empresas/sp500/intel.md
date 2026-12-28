@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: intel-video.jpg
 video_title: Intel · Cómo aplica la IA
 video_summary: Detectar defectos durante el adelgazamiento de obleas · Preparar el análisis de modos de fallo
-video_duration: PT54S
+video_duration: PT131.833333S
 video_captions: intel-video-visual-text.vtt
 video_transcript: intel-video-transcript.html
 video_chapters:
-- name: Una revisión durante la fabricación
+- name: "Defectos de fabricación y análisis de fallos"
   start: 0
-  end: 18
-- name: Agrupar indicios de fallos
-  start: 18
-  end: 36
-- name: El aviso y la confirmación
-  start: 36
-  end: 54
+  end: 10.666667
+- name: "Problemas identificados antes"
+  start: 10.666667
+  end: 21.5
+- name: "Qué hacer con una señal de oblea"
+  start: 21.5
+  end: 32.533333
+- name: "Cómo cambia el umbral de detección"
+  start: 32.533333
+  end: 43.566667
+- name: "Cuánto vale recuperar la oblea"
+  start: 43.566667
+  end: 54.6
+- name: "Pérdidas finales de la simulación"
+  start: 54.6
+  end: 65.633333
+- name: "Seis meses de registros de fabricación"
+  start: 65.633333
+  end: 76.666667
+- name: "Qué cambia al reservar lotes completos"
+  start: 76.666667
+  end: 87.7
+- name: "Ingresos consolidados de Intel"
+  start: 87.7
+  end: 98.733333
+- name: "Las ventas internas de Foundry"
+  start: 98.733333
+  end: 109.766667
+- name: "La inversión anunciada en Irlanda"
+  start: 109.766667
+  end: 120.8
+- name: "El margen disponible para falsas alarmas"
+  start: 120.8
+  end: 131.833333
 video_takeaways:
   - "Intel probó la inspección de obleas en el propio equipo de producción."
   - "En otra prueba, Data on the Spot procesó seis meses de registros en menos de un minuto."

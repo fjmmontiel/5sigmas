@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.250
-AXA insures people and businesses.
+00:00:00.000 --> 00:00:11.033
+What did the assistant read?
+A travel quote names three people. The policy covers two. The draft can change its answer depending on which document the assistant retrieves.
 
-00:00:06.250 --> 00:00:12.550
-Gross written premiums and other revenues totalled €116 billion in 2025.
+00:00:11.033 --> 00:00:22.067
+Moving the date changes the answer
+An amendment adds the third traveller on the fifteenth. Two people are covered for departure on the twelfth and three on the sixteenth.
 
-00:00:12.550 --> 00:00:19.000
-Answering a customer may involve checking several policy terms.
+00:00:22.067 --> 00:00:33.100
+The first Secure GPT rollout
+The first phase of Secure GPT gave access to one thousand operations employees. In 2023 the stated goal was to reach all 140,000 group employees.
 
-00:00:19.000 --> 00:00:24.800
-AXA created Secure GPT to provide internal access to language models.
+00:00:33.100 --> 00:00:44.133
+Assistance moves into the inbox
+In July 2026 AXA announced plans to bring Copilot into its teams’ email, documents and meetings through a phased rollout.
 
-00:00:24.800 --> 00:00:30.400
-It then announced a phased rollout of Microsoft 365 Copilot.
+00:00:44.133 --> 00:00:55.167
+Five entities share infrastructure
+In September AXA said five entities already used the first version of its Global AI Hub. The platform shares tools and controls across units.
 
-00:00:30.400 --> 00:00:36.000
-That brings assistance into tools such as Outlook, Word and Teams.
+00:00:55.167 --> 00:01:06.200
+Two businesses of similar size
+In 2025 life and health contributed an additional €4,529 million. This division accounted for about 87% of net growth across the group.
 
-00:00:36.000 --> 00:00:42.650
-A quick draft can take a long time to check.
+00:01:06.200 --> 00:01:17.233
+Why the earnings measure matters
+Net income includes the gain on the sale of AXA IM and increased by €1,911 million. Underlying earnings grew by €290 million.
 
-00:00:42.650 --> 00:00:48.250
-I would measure time to a correct reply.
+00:01:17.233 --> 00:01:28.267
+The first nine months of 2026
+AXA reported €93 billion in premiums and other revenue through September. Life and health posted comparable growth of 7%.
 
-00:00:48.250 --> 00:00:54.000
-Which queries still save time after the policy has been checked?
+00:01:28.267 --> 00:01:39.300
+The cost of each check
+A manual summary takes thirty minutes. At eight minutes to prepare and six per check, by round four the manual route has become faster.
+
+00:01:39.300 --> 00:01:50.333
+When the time saving runs out
+Drafting an email with assistance takes two minutes. Ten minutes of checking brings total time level with writing the email by hand.
+
+00:01:50.333 --> 00:02:01.367
+When corrections use up the saving
+One euro per request adds up to a thousand euros in initial savings. Each extra correction costs forty. At twenty-five the margin disappears.
+
+00:02:01.367 --> 00:02:12.400
+Time available to reinvest
+If four thousand minutes are saved every month and each extra reopening costs twenty, one hundred reopenings leave half of the time available.

@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: ubs-video.jpg
 video_title: UBS · Encontrar información interna y revisar alertas de pagos
 video_summary: Qué cuesta dar servicio y controlar el riesgo · Red · Pasar de buscar documentos a verificar una respuesta
-video_duration: PT54S
+video_duration: PT132S
 video_captions: ubs-video-visual-text.vtt
 video_transcript: ubs-video-transcript.html
 video_chapters:
-- name: Red · Encontrar la referencia
+- name: "La vigencia de una respuesta"
   start: 0
-  end: 18
-- name: Pagos · Revisar el expediente
-  start: 18
-  end: 36
-- name: Qué medir · Trabajo verificado
-  start: 36
-  end: 54
+  end: 10.666667
+- name: "¿A quién llega Red?"
+  start: 10.666667
+  end: 21.7
+- name: "El tiempo de comprobar el borrador"
+  start: 21.7
+  end: 32.733333
+- name: "¿Qué cambia con un minuto más?"
+  start: 32.733333
+  end: 43.766667
+- name: "Alertas liberadas en el caso publicado"
+  start: 43.766667
+  end: 54.8
+- name: "La cuenta de CORISC"
+  start: 54.8
+  end: 65.8
+- name: "El trabajo que pasa a auditoría"
+  start: 65.8
+  end: 76.833333
+- name: "Cómo repartir cien revisiones"
+  start: 76.833333
+  end: 87.866667
+- name: "Cómo interpretar la revisión"
+  start: 87.866667
+  end: 98.9
+- name: "Las cuentas de UBS en 2025"
+  start: 98.9
+  end: 109.933333
+- name: "Dos lecturas del tercer trimestre"
+  start: 109.933333
+  end: 120.966667
+- name: "Qué parte de la cartera está activa"
+  start: 120.966667
+  end: 132
 video_takeaways:
   - "Red prepara respuestas a partir de documentos internos."
   - "El asesor comprueba la información antes de usarla."

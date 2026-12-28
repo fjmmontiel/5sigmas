@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: totalenergies-video.jpg
 video_title: TotalEnergies y el seguimiento de equipos
 video_summary: El coste de mantener un activo disponible · Mantenimiento predictivo · De una señal a una orden de trabajo
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: totalenergies-video-visual-text.vtt
 video_transcript: totalenergies-video-transcript.html
 video_chapters:
-- name: Qué señales revisa el equipo
+- name: "De la señal a la localización de la fuga"
   start: 0
-  end: 18
-- name: Del sensor a una decisión
-  start: 18
-  end: 36
-- name: Qué medir · Disponibilidad y reparación
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Tres recuentos de TotalEnergies"
+  start: 11.033333
+  end: 22.066667
+- name: "Emisiones de metano de activos operados"
+  start: 22.066667
+  end: 33.1
+- name: "Los objetivos respecto a 2020"
+  start: 33.1
+  end: 44.133333
+- name: "Hasta la comprobación de la reparación"
+  start: 44.133333
+  end: 55.166667
+- name: "Una reparación adelantada"
+  start: 55.166667
+  end: 66.2
+- name: "El balance directo de la reparación"
+  start: 66.2
+  end: 77.033333
+- name: "El valor de anticipar una avería"
+  start: 77.033333
+  end: 88.066667
+- name: "¿Se habría recuperado la producción?"
+  start: 88.066667
+  end: 99.1
+- name: "Presupuesto según la producción conservada"
+  start: 99.1
+  end: 110.133333
+- name: "La inversión y la caja del grupo"
+  start: 110.133333
+  end: 121.166667
+- name: "El efecto del circulante en el trimestre"
+  start: 121.166667
+  end: 132.2
 video_takeaways:
   - "Una señal temprana ayuda a programar una intervención."
   - "MethaneLive cruza lecturas y avisa a los operadores."

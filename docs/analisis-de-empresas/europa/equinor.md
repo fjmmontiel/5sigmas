@@ -16,19 +16,46 @@ video: equinor-video.mp4
 video_poster: equinor-video.jpg
 video_title: Equinor · ¿De quién son los 130 millones de dólares?
 video_summary: Equinor atribuye valor a la IA en mantenimiento, pozos y sísmica. El caso de Johan Sverdrup permite separar el ahorro de los socios y la parte del operador.
-video_duration: PT55S
+video_duration: PT131.166667S
 video_captions: equinor-video-visual-text.vtt
 video_transcript: equinor-video-transcript.html
 video_chapters:
-- name: Máquinas y sensores
+- name: "Ocho pozos bajo el mar"
   start: 0
-  end: 18
-- name: Detectar posibles fallos
-  start: 18
-  end: 36
-- name: El reparto entre socios
-  start: 36
-  end: 55
+  end: 10.666667
+- name: "La inversión y el arranque previstos"
+  start: 10.666667
+  end: 21.7
+- name: "Una alternativa en la planificación"
+  start: 21.7
+  end: 32.733333
+- name: "Johan Sverdrup · Reparto hipotético"
+  start: 32.733333
+  end: 43.766667
+- name: "Tres cifras que se solapan"
+  start: 43.766667
+  end: 54.8
+- name: "La señal de una máquina rotativa"
+  start: 54.8
+  end: 64.966667
+- name: "¿Llegaría a tiempo el repuesto?"
+  start: 64.966667
+  end: 76
+- name: "El coste de una parada incierta"
+  start: 76
+  end: 87.033333
+- name: "El balance de días operativos"
+  start: 87.033333
+  end: 98.066667
+- name: "Dos días libres y dos facturas distintas"
+  start: 98.066667
+  end: 109.1
+- name: "Más ingresos y menor resultado"
+  start: 109.1
+  end: 120.133333
+- name: "El peso de Noruega en el resultado ajustado"
+  start: 120.133333
+  end: 131.166667
 ---
 
 # Equinor · ¿De quién son los 130 millones de dólares?

@@ -12,25 +12,46 @@ video_date: 2026-12-04
 video_poster: apple-video.jpg
 video_title: Cómo aplica Apple la IA
 video_summary: Cómo se decide dónde ejecutar una tarea con Foundation Models, qué protege Private Cloud Compute y cómo medir su impacto.
-video_duration: PT1M35S
+video_duration: PT132.033333S
 video_captions: apple-video-visual-text.vtt
 video_transcript: apple-video-transcript.html
 video_chapters:
-- name: ¿Dónde corre la IA de una app?
+- name: "Tres decisiones de ejecución"
   start: 0
-  end: 19
-- name: El contexto cambia la decisión
-  start: 19
-  end: 38
-- name: Qué cubre Private Cloud Compute
-  start: 38
-  end: 57
-- name: Dónde está el negocio
-  start: 57
-  end: 76
-- name: Medir la tarea completa
-  start: 76
-  end: 95
+  end: 10.666667
+- name: "Quién decide dónde se procesa la nota"
+  start: 10.666667
+  end: 21.7
+- name: "Qué cabe en cada ventana de contexto"
+  start: 21.7
+  end: 32.733333
+- name: "Del texto a una tarea que se puede comprobar"
+  start: 32.733333
+  end: 43.766667
+- name: "Resúmenes aceptados sin conexión"
+  start: 43.766667
+  end: 54.8
+- name: "De la respuesta a la tarea aceptada"
+  start: 54.8
+  end: 65.833333
+- name: "Cuándo compensa la ruta mixta"
+  start: 65.833333
+  end: 76.866667
+- name: "Inversión recuperable con la ruta mixta"
+  start: 76.866667
+  end: 87.9
+- name: "Dónde se concentran las ventas"
+  start: 87.9
+  end: 98.933333
+- name: "La evolución de las dos mayores categorías"
+  start: 98.933333
+  end: 109.966667
+- name: "La inversión en investigación y desarrollo"
+  start: 109.966667
+  end: 121
+- name: "La capacidad de generar caja"
+  start: 121
+  end: 132.033333
 video_takeaways:
   - "Una app puede resolver una tarea en el dispositivo o pedir capacidad a un servidor."
   - "La longitud del texto influye en la elección."

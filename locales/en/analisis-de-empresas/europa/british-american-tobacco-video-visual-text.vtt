@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-BAT tested turning manual test steps into draft scripts.
+00:00:00.000 --> 00:00:11.000
+Preparing the SAP tests
+Tricentis turned manual test descriptions into initial SAP scripts. BAT specialists reviewed and validated the generated steps.
 
-00:00:06.250 --> 00:00:12.050
-The proof of concept included 423 steps across 12 business scenarios.
+00:00:11.000 --> 00:00:22.033
+What the SAP pilot counts
+BAT reported roughly 70% acceleration across twelve scenarios and 423 steps. Calculating net hours would require a breakdown of review time.
 
-00:00:12.050 --> 00:00:18.000
-Specialists reviewed and validated the scripts.
+00:00:22.033 --> 00:00:33.067
+Steps that pass the test
+A test may confirm seventeen of twenty generated steps. If only twelve pass, the team still needs to check eight individually.
 
-00:00:18.650 --> 00:00:24.250
-The project combined sensor data and production events.
+00:00:33.067 --> 00:00:44.100
+From drafting to approval
+Across a hundred tests assisted preparation takes 140 hours. Review and approval add another 180. The gap versus the earlier workflow is eighty hours.
 
-00:00:24.250 --> 00:00:30.050
-The system supports troubleshooting and predictive maintenance.
+00:00:44.100 --> 00:00:55.133
+Review workload changes the economics
+A five-thousand-pound system needs to free one hundred hours at fifty pounds each. Validation can take up to 160 hours before savings run out.
 
-00:00:30.050 --> 00:00:36.000
-ASRock Industrial reported 5% less raw material waste in the case.
+00:00:55.133 --> 00:01:06.167
+Spending supported by saved hours
+Recovering eighty hours supports spending up to four thousand pounds. Funding five thousand would require another twenty available hours.
 
-00:00:36.650 --> 00:00:42.250
-BAT reported £25.61 billion in 2025 revenue net of excise duty.
+00:01:06.167 --> 00:01:17.200
+The cost of a plant intervention
+For a hundred thousand conforming units, material and gas savings total two thousand pounds. The system cost exceeds those savings by four hundred pounds.
 
-00:00:42.250 --> 00:00:48.050
-In software, compare hours per approved test and defects that escape testing.
+00:01:17.200 --> 00:01:28.033
+The BAT income statement
+BAT recorded revenue net of indirect taxes of £25,610 million in 2025 and reported operating profit of £9,997 million.
 
-00:00:48.050 --> 00:00:54.000
-In the factory, compare downtime hours and waste per conforming unit.
+00:01:28.033 --> 00:01:39.067
+Effect of the Canadian provision
+Changes in the Canadian litigation provision affect the operating profit comparison. BAT recognised about £6,200 million in 2024.
+
+00:01:39.067 --> 00:01:50.100
+Two first-half operating profit measures
+First-half revenue grew 1.4% at current exchange rates. Reported operating profit fell 15.8% and adjusted profit grew at constant rates.
+
+00:01:50.100 --> 00:02:01.133
+The BAT transformation target
+Fit2Win covers processes, organisation and the manufacturing network. BAT expects annualised savings of around £600 million by the end of 2028.
+
+00:02:01.133 --> 00:02:12.167
+Expected Fit2Win one-off costs
+About a hundred million pounds of estimated one-off costs of six hundred million are non-cash items. The programme covers several workstreams.

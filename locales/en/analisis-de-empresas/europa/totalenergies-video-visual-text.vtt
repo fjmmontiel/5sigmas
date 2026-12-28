@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Models look for early signs of equipment failure.
+00:00:00.000 --> 00:00:10.500
+From sensor signal to leak location
+A sensor signals a possible leak. The MethaneLive centre combines measurements with specialist analysis to alert the operator of the asset.
 
-00:00:06.250 --> 00:00:12.050
-TotalEnergies reported nearly 3,000 pieces of equipment monitored in June 2026.
+00:00:10.500 --> 00:00:21.333
+Three TotalEnergies counts
+Equipment monitoring and methane detection cover different activities. The 35 events cover the period through 18 June 2026.
 
-00:00:12.050 --> 00:00:18.000
-The team uses the signal to plan an intervention.
+00:00:21.333 --> 00:00:32.333
+Methane emissions from operated assets
+Emissions from operated assets fell by about 65% between 2020 and 2025. This series ends before the monitoring centre opened.
 
-00:00:18.650 --> 00:00:24.250
-In 2025 the company installed 13,000 sensors for continuous monitoring.
+00:00:32.333 --> 00:00:43.367
+Targets relative to 2020
+Using the same 2020 baseline, the company set methane reduction targets of 70% by 2026 and 80% by 2030.
 
-00:00:24.250 --> 00:00:30.050
-MethaneLive combines data and alerts operators.
+00:00:43.367 --> 00:00:54.400
+Time to a verified repair
+Accessing equipment and confirming the repair takes six hours at an accessible site. A coordinated shutdown extends the full cycle to eighteen.
 
-00:00:30.050 --> 00:00:36.000
-In June 2026 TotalEnergies reported 35 emissions detected since early 2026.
+00:00:54.400 --> 00:01:05.433
+An earlier repair
+At a constant rate of four kilograms per hour, bringing the repair forward by thirty hours avoids one hundred and twenty kilograms of methane emissions.
 
-00:00:36.650 --> 00:00:42.250
-Compare equipment under equivalent monitoring.
+00:01:05.433 --> 00:01:15.600
+Direct repair economics
+At nine hundred dollars of direct value and eighteen hundred dollars of intervention expense, nine hundred dollars remain uncovered.
 
-00:00:42.250 --> 00:00:48.050
-Track downtime hours per thousand operating hours.
+00:01:15.600 --> 00:01:26.633
+The value of anticipating a breakdown
+In June the company announced plans to expand predictive monitoring to tens of thousands of additional machines, starting from nearly three thousand.
 
-00:00:48.050 --> 00:00:54.000
-For methane, track time until repair is verified.
+00:01:26.633 --> 00:01:37.667
+Could production have been recovered?
+Deduct recoverable production from two hundred gross hours avoided. At six hundred dollars per hour it takes a hundred fifty hours to cover costs.
+
+00:01:37.667 --> 00:01:48.700
+Budget by production preserved
+If the full two hundred hours are preserved, the budget available for software, inspections and interventions reaches one hundred twenty thousand dollars.
+
+00:01:48.700 --> 00:01:59.733
+Group investment and cash generation
+Gross investment totalled $22,200 million in 2025. CFFO excludes working capital movements and differs from cash flow from operating activities.
+
+00:01:59.733 --> 00:02:10.767
+Working capital in the quarter
+In the third quarter of 2026 cash flow from operating activities reached $15,390 million. CFFO stood at about $12,300 million.

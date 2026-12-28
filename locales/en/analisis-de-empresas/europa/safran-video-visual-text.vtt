@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-In 2024 CFM described machine-learning alerts for LEAP-1A and LEAP-1B.
+00:00:00.000 --> 00:00:10.333
+Two monitoring points on the aircraft
+CFM monitors LEAP engines. FleetLife covers the landing gear. Specialists review each alert before deciding on an intervention in both workflows.
 
-00:00:06.250 --> 00:00:12.050
-A specialist assesses what action is appropriate and when.
+00:00:10.333 --> 00:00:21.000
+Where engine signals come from
+In April 2024 CFM described how machine learning generates alerts for operators of two LEAP engine variants in service.
 
-00:00:12.050 --> 00:00:18.000
-The historical comparison covers other engines as well.
+00:00:21.000 --> 00:00:32.033
+What CFM compares over a decade
+GE Aerospace reported relative gains over a decade of work across engine families. The starting values are needed to calculate days of notice.
 
-00:00:18.650 --> 00:00:24.250
-FleetLife combines analytics with specialist review.
+00:00:32.033 --> 00:00:43.067
+Days left after an alert
+Preparing and carrying out the intervention takes ten days. Eighteen days of notice leave eight spare. Six days leave a shortfall of four.
 
-00:00:24.250 --> 00:00:30.050
-Safran reported over 600,000 monitored flights across ten airlines in two years.
+00:00:43.067 --> 00:00:54.100
+FleetLife · Experience and contract
+Before announcing FleetLife, Safran monitored over six hundred thousand flights in two years. The subsequent contract covers a specific A350 fleet.
 
-00:00:30.050 --> 00:00:36.000
-The announced contract covers 13 Airbus A350s at French bee and Air Caraïbes.
+00:00:54.100 --> 00:01:05.133
+Aircraft included in the contract
+The contract announced in November covers thirteen A350s across French bee and Air Caraïbes. The earlier flight count spans a wider group.
 
-00:00:36.650 --> 00:00:42.250
-Safran reported €17.571 billion in adjusted revenue in the first half of 2026.
+00:01:05.133 --> 00:01:16.133
+From alert to useful decision
+Across one hundred episodes moving from ten useful decisions to fourteen creates value only when aircraft availability or intervention cost changes.
 
-00:00:42.250 --> 00:00:48.050
-Compare civil equipment with similar hours or cycles.
+00:01:16.133 --> 00:01:27.167
+Which decisions return an aircraft to service?
+Six reviews costing six hundred euros each plus a €25,000 system total €28,600. At eight thousand per day the fourth recovered day covers the expense.
 
-00:00:48.050 --> 00:00:54.000
-Track accepted plan changes and avoidable events alongside review costs.
+00:01:27.167 --> 00:01:38.200
+Budget remaining after review
+After paying for six reviews, three days of availability leave a maximum system budget of €20,400. The fourth raises the budget to €28,400.
+
+00:01:38.200 --> 00:01:49.200
+The shop investment plan
+In October 2024 Safran announced over a billion euros for the global LEAP maintenance network. The plan covers industrial capacity.
+
+00:01:49.200 --> 00:02:00.200
+First-half revenue
+Over the half year revenue rose 16% on a consolidated basis and 19% on an adjusted basis. Both measures cover the same period.
+
+00:02:00.200 --> 00:02:10.200
+Recurring operating income
+Adjusted recurring operating income exceeded consolidated recurring operating income by €601 million. The group reconciliation explains those adjustments.

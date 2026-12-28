@@ -16,19 +16,46 @@ video: arm-video.mp4
 video_poster: arm-video.jpg
 video_title: Arm y la IA · Rendimiento por chip y por armario de servidores
 video_summary: Qué mide la prueba de Arm AGI CPU frente a AMD EPYC 9755, cuánto depende de la memoria y qué debe ahorrar una empresa para recuperar la migración.
-video_duration: PT55S
+video_duration: PT132.4S
 video_captions: arm-video-visual-text.vtt
 video_transcript: arm-video-transcript.html
 video_chapters:
-- name: Licencias y regalías
+- name: "La ventaja cambia de lado"
   start: 0
-  end: 18
-- name: El trabajo de la CPU
-  start: 18
-  end: 37
-- name: De la prueba al coste por tarea
-  start: 37
-  end: 55
+  end: 11.033333
+- name: "La mezcla de tareas cambia el resultado"
+  start: 11.033333
+  end: 22.066667
+- name: "Cuatro cargas dentro del mismo modelo"
+  start: 22.066667
+  end: 33.1
+- name: "La memoria cambia la densidad"
+  start: 33.1
+  end: 44.133333
+- name: "¿Qué pasa si la CPU tarda la mitad?"
+  start: 44.133333
+  end: 55.166667
+- name: "El precio de llegar tarde"
+  start: 55.166667
+  end: 66.2
+- name: "El trabajo necesario para migrar"
+  start: 66.2
+  end: 77.233333
+- name: "¿Qué parte de la factura desaparece?"
+  start: 77.233333
+  end: 88.266667
+- name: "Dos formas de explicar el mismo crecimiento"
+  start: 88.266667
+  end: 99.3
+- name: "De quién proceden los ingresos adicionales"
+  start: 99.3
+  end: 110.333333
+- name: "Los contratos de licencia en detalle"
+  start: 110.333333
+  end: 121.366667
+- name: "La previsión para la CPU de Arm"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Arm · Cómo una CPU que pierde en MySQL gana al llenar el armario

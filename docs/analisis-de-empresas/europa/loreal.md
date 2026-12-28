@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: loreal-video.jpg
 video_title: L’Oréal y el contenido y la prueba virtual
 video_summary: El tamaño del negocio y el coste de llegar al cliente · Contenido · Del taller de marca a un activo aprobado
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: loreal-video-visual-text.vtt
 video_transcript: loreal-video-transcript.html
 video_chapters:
-- name: CreAItech · De variante a pieza aprobada
+- name: "Cómo llega una pieza de marca al mercado"
   start: 0
-  end: 18
-- name: Maybelline · Probar desde el chat
-  start: 18
-  end: 36
-- name: Qué medir · Aprobación y compra
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Las primeras marcas del laboratorio"
+  start: 11.033333
+  end: 22.066667
+- name: "Qué cuenta CreAItech"
+  start: 22.066667
+  end: 33.1
+- name: "Cuántas rondas separan diseño y publicación"
+  start: 33.1
+  end: 44.133333
+- name: "El coste de una pieza aprobada"
+  start: 44.133333
+  end: 55.166667
+- name: "El alcance publicado de Beauty Genius"
+  start: 55.166667
+  end: 66.2
+- name: "De los pedidos a las compras conservadas"
+  start: 66.2
+  end: 77.233333
+- name: "Qué compras pagan el canal"
+  start: 77.233333
+  end: 88.266667
+- name: "El resultado que dejan las ventas"
+  start: 88.266667
+  end: 99.3
+- name: "Cuál es la inversión comercial"
+  start: 99.3
+  end: 110.333333
+- name: "La inversión en el primer semestre"
+  start: 110.333333
+  end: 121.366667
+- name: "El ritmo de ventas hasta septiembre"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "CreAItech permite probar variantes de una misma pieza."
   - "La producción mensual publicada deja abierta la cifra de piezas aprobadas."

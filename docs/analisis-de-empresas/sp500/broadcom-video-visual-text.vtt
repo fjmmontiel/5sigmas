@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-OpenAI y Broadcom presentaron Jalapeño para inferencia.
+00:00:00.000 --> 00:00:10.667
+Dos decisiones de infraestructura
+Jalapeño ejecuta los cálculos de inferencia. Los conmutadores conectan los equipos. El trabajo de OpenAI y Broadcom abarca ambas partes del sistema.
 
-00:00:06.250 --> 00:00:12.050
-El trabajo combina requisitos de modelo, silicio e integración.
+00:00:10.667 --> 00:00:21.700
+El calendario del acelerador
+La colaboración anunció un objetivo de despliegue de diez gigavatios hasta finales de 2029. En junio de 2026 las muestras funcionaban en laboratorio.
 
-00:00:12.050 --> 00:00:18.000
-La unidad económica final es una tarea con calidad y coste medibles.
+00:00:21.700 --> 00:00:32.733
+Qué mide el benchmark
+Con GPT-OSS 120B, OpenAI publicó un pico de 1,9 veces los tokens mixtos por segundo y kW nominal del chip frente a GB200.
 
-00:00:18.650 --> 00:00:24.250
-OpenAI publicó un pico aproximado de 1,9× frente a GB200.
+00:00:32.733 --> 00:00:43.567
+Potencia utilizada en la comparación
+El ensayo normaliza por potencia nominal. Medir el consumo completo de la instalación exigiría incluir los servidores y la refrigeración.
 
-00:00:24.250 --> 00:00:30.050
-La prueba mide tokens mixtos por segundo por kW nominal del chip.
+00:00:43.567 --> 00:00:54.600
+¿Cuántas solicitudes cumplen el umbral?
+De cien solicitudes, solo cuentan las válidas que llegan a tiempo. Pasar de 96 a 82 obliga a localizar dónde se acumula la espera.
 
-00:00:30.050 --> 00:00:36.000
-Utilización y coste del rack requieren otras mediciones.
+00:00:54.600 --> 00:01:05.633
+La utilización cambia el coste
+Con ochenta mil tareas, la instalación menor cuesta 1,60 dólares por tarea. La grande reparte sus costes entre el mismo volumen de trabajo.
 
-00:00:36.650 --> 00:00:42.250
-VMware AI Factory automatiza la preparación de infraestructura privada.
+00:01:05.633 --> 00:01:16.667
+Cuándo conviene ampliar
+Con 140.000 tareas, la instalación pequeña deriva cuarenta mil. A 85 centavos por cada tarea externa ambas alternativas cuestan 164.000 dólares.
 
-00:00:42.250 --> 00:00:48.050
-El equipo conserva tareas de operación y revisión.
+00:01:16.667 --> 00:01:27.700
+Una aplicación en la redacción
+El periódico Malayala Manorama describió planes para reutilizar su instalación VMware en la preparación de resúmenes y titulares bajo supervisión editorial.
 
-00:00:48.050 --> 00:00:54.000
-Conviene medir respuestas aceptadas y coste de administrar el entorno.
+00:01:27.700 --> 00:01:38.733
+Dos negocios en las cuentas
+De 35.442 millones de dólares de ingresos trimestrales, 26.534 millones proceden de semiconductores. Dentro de estos, los de IA generan 22.300 millones.
+
+00:01:38.733 --> 00:01:49.767
+El peso anual del software
+Broadcom cerró el ejercicio con 106.531 millones de dólares de ingresos. El software de infraestructura aportó cerca del treinta por ciento.
+
+00:01:49.767 --> 00:02:00.800
+Garantías en el alquiler de racks
+Un acuerdo de garantía de valor residual tenía un límite de 29.000 millones de dólares. La exposición potencial al cierre era de 1.500 millones.
+
+00:02:00.800 --> 00:02:11.467
+La financiación del equipamiento
+El grupo también comunicó un compromiso de préstamo de hasta 15.700 millones de dólares para financiar compras de racks de un cliente.

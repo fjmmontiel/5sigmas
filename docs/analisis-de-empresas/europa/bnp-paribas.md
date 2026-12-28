@@ -16,19 +16,46 @@ video: bnp-paribas-video.mp4
 video_poster: bnp-paribas-video.jpg
 video_title: BNP Paribas y la IA · Cinco días menos para una hipoteca
 video_summary: Qué documentos coteja Doc Factory en Francia y cómo distinguir entre media hora de trabajo del asesor y cinco días menos para obtener una hipoteca.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: bnp-paribas-video-visual-text.vtt
 video_transcript: bnp-paribas-video-transcript.html
 video_chapters:
-- name: El negocio del banco
+- name: "Una hipoteca a la que le falta un dato"
   start: 0
-  end: 18
-- name: La comprobación documental
-  start: 18
-  end: 36
-- name: El tiempo del cliente
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Una lectura correcta y una duda pendiente"
+  start: 11.033333
+  end: 22.066667
+- name: "¿Se cuentan expedientes o datos?"
+  start: 22.066667
+  end: 33.1
+- name: "Qué reloj se está midiendo"
+  start: 33.1
+  end: 44.133333
+- name: "El alcance del objetivo"
+  start: 44.133333
+  end: 55.166667
+- name: "Una devolución evitada de cinco días"
+  start: 55.166667
+  end: 66.2
+- name: "Lo que queda tras revisar"
+  start: 66.2
+  end: 77.233333
+- name: "Qué condición determina la firma"
+  start: 77.233333
+  end: 88.266667
+- name: "Los intereses y las comisiones netas"
+  start: 88.266667
+  end: 99.3
+- name: "Cuando caen los costes de financiación"
+  start: 99.3
+  end: 110.333333
+- name: "La actividad en Francia"
+  start: 110.333333
+  end: 121.366667
+- name: "El presupuesto según el volumen"
+  start: 121.366667
+  end: 132.4
 ---
 
 # BNP Paribas · Cómo ahorrar cinco días en una hipoteca con media hora de trabajo

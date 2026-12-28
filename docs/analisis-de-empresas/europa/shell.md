@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: shell-video.jpg
 video_title: Shell y la decisión de inspeccionar
 video_summary: Mantenimiento predictivo e interpretación sísmica
-video_duration: PT54S
+video_duration: PT131.666667S
 video_captions: shell-video-visual-text.vtt
 video_transcript: shell-video-transcript.html
 video_chapters:
-- name: Primero, una señal
+- name: "De la alerta a la intervención"
   start: 0
-  end: 18
-- name: Luego, el alcance
-  start: 18
-  end: 36
-- name: Compartir la información
-  start: 36
-  end: 54
+  end: 10.5
+- name: "Qué cuenta el proveedor de Shell"
+  start: 10.5
+  end: 21.533333
+- name: "Alertas confirmadas de cada cien"
+  start: 21.533333
+  end: 32.566667
+- name: "De 100 alertas a diez intervenciones"
+  start: 32.566667
+  end: 43.6
+- name: "El valor de la séptima parada evitada"
+  start: 43.6
+  end: 54.633333
+- name: "Un corte sísmico compartido"
+  start: 54.633333
+  end: 65.466667
+- name: "Qué resta después de comprobar el trabajo"
+  start: 65.466667
+  end: 76.5
+- name: "Presupuesto para veinte proyectos"
+  start: 76.5
+  end: 87.533333
+- name: "El gasto en investigación del grupo"
+  start: 87.533333
+  end: 98.566667
+- name: "La caja de las operaciones y la inversión"
+  start: 98.566667
+  end: 109.6
+- name: "Dónde se concentra la inversión de Shell"
+  start: 109.6
+  end: 120.633333
+- name: "Los nueve meses hasta septiembre"
+  start: 120.633333
+  end: 131.666667
 video_takeaways:
   - "Shell inició el caso de Pernis con 15 válvulas."
   - "Un especialista decide si la alerta justifica una inspección."

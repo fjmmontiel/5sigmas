@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-TI and UT Dallas compared measurements under two conditions.
+00:00:00.000 --> 00:00:11.033
+A signal before leaving the factory
+A device can pass testing and still return with a fault. TI and UT Dallas investigated whether measurements taken before shipment contained early clues.
 
-00:00:06.250 --> 00:00:12.050
-The analysis looked for unusual patterns across more than 24,000 devices.
+00:00:11.033 --> 00:00:22.067
+Two research results
+Among more than twenty-four thousand devices the study identified nineteen returns. With so few positive cases, testing the pattern on other lots matters.
 
-00:00:12.050 --> 00:00:18.000
-It was a retrospective evaluation.
+00:00:22.067 --> 00:00:33.100
+How many signals arrive in time?
+When eight signals emerge after returns, finding five before shipment highlights three cases where early evidence was missing.
 
-00:00:18.650 --> 00:00:24.250
-The study combined manufacturing measurements from two fabs.
+00:00:33.100 --> 00:00:44.133
+The chance of missing failures
+With a one percent individual risk and independent tests, a sample of fifty has about a 61% chance of recording no failures.
 
-00:00:24.250 --> 00:00:30.050
-Feature selection reduced forecast error by 12% and 17%, respectively.
+00:00:44.133 --> 00:00:55.167
+The cost of two errors
+Four avoided failures have to cover $900 in tests and $200 in rejections. Each failure must cost at least $275 for the investment to break even.
 
-00:00:30.050 --> 00:00:36.000
-The comparison model used all measurements.
+00:00:55.167 --> 00:01:06.200
+How error changes in another plant
+Transferring learning across factories produced reported relative reductions in prediction error of 12 and 17 percent in two comparisons.
 
-00:00:36.650 --> 00:00:42.250
-For detection, measure false rejects and failures that escape.
+00:01:06.200 --> 00:01:17.233
+A hypothetical transfer
+Across ten lots a day saved per lot is worth $15,000. Saving just half a day leaves the benefit below the twelve thousand dollar cost.
 
-00:00:42.250 --> 00:00:48.050
-For forecasting, compare error per lot and time to qualification.
+00:01:17.233 --> 00:01:28.267
+Time saving needed to cover transfer
+Covering the investment requires eight days saved across ten lots. Each extra tenth of a day saved per lot adds $1,500 in value.
 
-00:00:48.050 --> 00:00:54.000
-Both studies provide evaluation evidence.
+00:01:28.267 --> 00:01:39.300
+The scale of the accounts
+Texas Instruments reported $6,060 million of revenue and $2,430 million of net income for the third quarter of 2026.
+
+00:01:39.300 --> 00:01:50.300
+Annual investment outlook
+TI’s capital management presentation put expected 2026 capital spending across the company between two and three billion dollars.
+
+00:01:50.300 --> 00:02:01.300
+Start of production in Sherman
+The SM1 plant in Sherman started production on three hundred millimetre wafers. Planned expansion depends on demand for the resulting chips.
+
+00:02:01.300 --> 00:02:12.333
+Scale of the full project
+The full project envisages up to four connected factories and forty billion dollars of potential investment. The schedule spans multiple phases.

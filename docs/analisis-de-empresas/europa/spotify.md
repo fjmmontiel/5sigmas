@@ -16,19 +16,46 @@ video: spotify-video.mp4
 video_poster: spotify-video.jpg
 video_title: Spotify y la IA · ¿Cuánto tiempo de escucha añade DJ?
 video_summary: Qué mide el 25 % de escucha de DJ, cómo separar el efecto de la voz del de las canciones y qué relación tiene el uso con la renovación de Premium.
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: spotify-video-visual-text.vtt
 video_transcript: spotify-video-transcript.html
 video_chapters:
-- name: El negocio de Spotify
+- name: "La misma hora de DJ"
   start: 0
-  end: 18
-- name: Música, comentarios y voz
-  start: 18
-  end: 36
-- name: La semana completa
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "¿De dónde viene la nueva hora?"
+  start: 11.033333
+  end: 22.066667
+- name: "¿Qué cuenta cada porcentaje?"
+  start: 22.066667
+  end: 33.1
+- name: "Cómo cambia el tiempo de voz"
+  start: 33.1
+  end: 44.133333
+- name: "Cien descubrimientos, distinto reparto"
+  start: 44.133333
+  end: 55.166667
+- name: "La prueba de recomendación de pódcast"
+  start: 55.166667
+  end: 66.2
+- name: "Quién financia la plataforma"
+  start: 66.2
+  end: 77.2
+- name: "Lo que queda de la facturación"
+  start: 77.2
+  end: 88.233333
+- name: "Usuarios activos y suscriptores"
+  start: 88.233333
+  end: 99.266667
+- name: "El camino de 453 a 495 céntimos"
+  start: 99.266667
+  end: 110.3
+- name: "Los ingresos del trimestre"
+  start: 110.3
+  end: 121.333333
+- name: "Cuánto margen financiaría la recomendación"
+  start: 121.333333
+  end: 132.366667
 ---
 
 # Spotify · La hora que DJ le quitó a tu lista favorita

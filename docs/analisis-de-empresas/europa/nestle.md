@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: nestle-video.jpg
 video_title: Nestlé y la reutilización del material
 video_summary: Finanzas y gemelos digitales de productos
-video_duration: PT54S
+video_duration: PT132.333333S
 video_captions: nestle-video-visual-text.vtt
 video_transcript: nestle-video-transcript.html
 video_chapters:
-- name: Finanzas · Datos antes del informe
+- name: "Dos formas de reutilizar trabajo"
   start: 0
-  end: 18
-- name: Marketing · Una representación reutilizable
-  start: 18
-  end: 36
-- name: Trabajo revisado por mercado
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Cómo se fabrica la imagen digital"
+  start: 11.033333
+  end: 22.033333
+- name: "Qué promete el catálogo digital"
+  start: 22.033333
+  end: 33.066667
+- name: "El ahorro que anuncia Nestlé"
+  start: 33.066667
+  end: 44.066667
+- name: "El tiempo hasta aprobar el envase"
+  start: 44.066667
+  end: 55.1
+- name: "Tres maneras de producir doce piezas"
+  start: 55.1
+  end: 66.133333
+- name: "Cuándo se recupera el coste de asistencia"
+  start: 66.133333
+  end: 77.166667
+- name: "¿Cuánto hay que revisar en el cierre?"
+  start: 77.166667
+  end: 88.2
+- name: "El tamaño del negocio de Nestlé"
+  start: 88.2
+  end: 99.233333
+- name: "Los primeros seis meses de 2026"
+  start: 99.233333
+  end: 110.266667
+- name: "Los motores del crecimiento orgánico"
+  start: 110.266667
+  end: 121.3
+- name: "El trimestre y el acumulado"
+  start: 121.3
+  end: 132.333333
 video_takeaways:
   - "El equipo financiero interpreta los cambios en las previsiones."
   - "Una misma réplica de un envase sirve para varios mercados."

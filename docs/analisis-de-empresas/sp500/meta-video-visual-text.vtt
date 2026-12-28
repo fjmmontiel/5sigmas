@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Andromeda selecciona candidatos antes de ordenar los anuncios.
+00:00:00.000 --> 00:00:11.033
+Dos recorridos con métricas propias
+Andromeda consulta el índice de anuncios, puntúa los candidatos y selecciona los primeros en una misma GPU. La clasificación posterior trabaja con esa selección.
 
-00:00:06.250 --> 00:00:12.050
-Meta comunicó más de 1.000 millones de candidatos puntuados por segundo.
+00:00:11.033 --> 00:00:22.067
+Tres medidas con distinto alcance
+Meta atribuye a Andromeda un aumento del 2,4 % en conversiones de Facebook desde 2025. El volumen de anuncios puntuados por segundo mide otra cosa.
 
-00:00:12.050 --> 00:00:18.000
-La cifra mide la recuperación de candidatos dentro del sistema.
+00:00:22.067 --> 00:00:33.100
+El tamaño de la lista de candidatos
+De mil opciones elegibles se pueden conservar cincuenta, veinte o diez por solicitud. Al acortar la lista hay que medir cuántas opciones relevantes se pierden.
 
-00:00:18.650 --> 00:00:24.250
-Un agente puede contestar preguntas y gestionar citas.
+00:00:33.100 --> 00:00:44.133
+El saldo de una campaña
+Con un gasto de mil dólares, cada conversión adicional aporta treinta. A partir de la número treinta y cuatro la campaña tiene un saldo positivo.
 
-00:00:24.250 --> 00:00:30.050
-Meta declaró más de un millón de negocios usuarios en junio de 2026.
+00:00:44.133 --> 00:00:55.167
+De la conversación a una cita
+En junio de 2026 más de un millón de negocios utilizaban Business Agent en WhatsApp y Messenger, según Meta. Una de sus tareas es concertar citas.
 
-00:00:30.050 --> 00:00:36.000
-La empresa que atiende puede decidir cuándo traspasar la consulta a una persona.
+00:00:55.167 --> 00:01:06.200
+Cuándo baja el coste por resolución
+Resolver seiscientas consultas por novecientos dólares cuesta 1,50 por caso. Si el coste sube a 1.200, hay que resolver ochocientas para igualarlo.
 
-00:00:36.650 --> 00:00:42.250
-Meta declaró 63.061 millones de dólares de publicidad en Q3 de 2026.
+00:01:06.200 --> 00:01:17.233
+Presupuesto con un coste unitario fijo
+Con novecientas resoluciones y un límite de dólar y medio por caso, el equipo podría invertir hasta 1.350 dólares al mes en el proceso completo.
 
-00:00:42.250 --> 00:00:48.050
-Precios y volumen de anuncios pueden influir.
+00:01:17.233 --> 00:01:28.267
+El alcance diario de las aplicaciones
+En septiembre de 2026 Meta estimó 3.640 millones de personas activas al día entre sus aplicaciones, un 3 % más que un año antes.
 
-00:00:48.050 --> 00:00:54.000
-Mide conversiones y consultas resueltas frente a grupos comparables.
+00:01:28.267 --> 00:01:39.300
+Publicidad dentro del grupo
+La publicidad generó 63.061 millones de dólares en el tercer trimestre de 2026. Las demás actividades aportaron 1.540 millones de dólares en conjunto.
+
+00:01:39.300 --> 00:01:50.333
+El efecto del cargo extraordinario
+El resultado operativo declarado incluyó un cargo por litigios de 9.890 millones de dólares. Meta publicó también una comparación sin ese efecto.
+
+00:01:50.333 --> 00:02:01.367
+La previsión de inversión del grupo
+La inversión trimestral de Meta fue de unos 34.910 millones de dólares, incluido el principal de arrendamientos financieros. El grupo publicó un rango anual.
+
+00:02:01.367 --> 00:02:12.400
+Del gasto a la capacidad utilizada
+Un centro de datos consume caja durante la construcción. Para valorar el retorno habría que seguir la entrada en servicio y el uso de cada nueva instalación.

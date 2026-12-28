@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: allianz-video.jpg
 video_title: Allianz y los casos que requieren revisión
 video_summary: Siniestros · Leer, comprobar y derivar · Oficina · De una consulta puntual a una herramienta de trabajo compartida
-video_duration: PT54S
+video_duration: PT132.166667S
 video_captions: allianz-video-visual-text.vtt
 video_transcript: allianz-video-transcript.html
 video_chapters:
-- name: Siniestros · Leer y derivar
+- name: "Dos colas de trabajo en la aseguradora"
   start: 0
-  end: 18
-- name: AllianzGPT · Trabajo de oficina
-  start: 18
-  end: 36
-- name: Qué medir · Resolución y revisión
-  start: 36
-  end: 54
+  end: 11
+- name: "Cuántos siniestros completan el recorrido"
+  start: 11
+  end: 21.833333
+- name: "Otra ruta para los alimentos en Australia"
+  start: 21.833333
+  end: 32.866667
+- name: "¿Cuántas familias han terminado?"
+  start: 32.866667
+  end: 43.9
+- name: "De 5.000 a 3.600 horas"
+  start: 43.9
+  end: 54.933333
+- name: "El precio de volver a abrir un expediente"
+  start: 54.933333
+  end: 65.966667
+- name: "Inversión según el uso de las horas"
+  start: 65.966667
+  end: 77
+- name: "Dos versiones de AllianzGPT"
+  start: 77
+  end: 88.033333
+- name: "La dimensión del grupo en 2025"
+  start: 88.033333
+  end: 99.066667
+- name: "El resultado de dos años completos"
+  start: 99.066667
+  end: 110.1
+- name: "La actividad hasta septiembre"
+  start: 110.1
+  end: 121.133333
+- name: "Resultado operativo del grupo"
+  start: 121.133333
+  end: 132.166667
 video_takeaways:
   - "Las facturas dudosas pasan a un especialista."
   - "En Alemania, Allianz automatizó por completo el 49,7 % de los siniestros de mascotas en 2025."

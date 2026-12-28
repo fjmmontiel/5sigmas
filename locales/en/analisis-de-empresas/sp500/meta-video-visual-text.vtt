@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Andromeda selects candidates before ad ranking.
+00:00:00.000 --> 00:00:11.000
+Two workflows with their own measures
+Andromeda searches the ad index, scores candidates and selects the top results on one GPU. Subsequent ranking works on that shortlist.
 
-00:00:06.250 --> 00:00:12.050
-Meta reported scoring more than a billion candidates per second.
+00:00:11.000 --> 00:00:22.033
+Three measures with different scopes
+Meta credits Andromeda with a 2.4% lift in Facebook conversions since 2025. The volume of ads scored per second measures a separate process.
 
-00:00:12.050 --> 00:00:18.000
-The figure measures candidate retrieval inside the system.
+00:00:22.033 --> 00:00:33.067
+The candidate shortlist
+From a thousand eligible options a request could retain fifty, twenty or ten. Shortening the list requires measuring how many relevant options disappear.
 
-00:00:18.650 --> 00:00:24.250
-An agent can answer questions and book appointments.
+00:00:33.067 --> 00:00:44.100
+The balance of a campaign
+With a thousand dollars in spending each extra conversion contributes thirty. The campaign turns positive at the thirty-fourth additional conversion.
 
-00:00:24.250 --> 00:00:30.050
-Meta reported more than one million participating businesses in June 2026.
+00:00:44.100 --> 00:00:54.600
+From conversation to appointment
+In June 2026 more than a million businesses used Business Agent on WhatsApp and Messenger according to Meta. Booking appointments is one example.
 
-00:00:30.050 --> 00:00:36.000
-The business can decide when to hand a conversation to a person.
+00:00:54.600 --> 00:01:05.633
+When cost per resolution falls
+Resolving six hundred requests for nine hundred dollars costs $1.50 each. If spending rises to $1,200 it takes eight hundred resolutions to match that cost.
 
-00:00:36.650 --> 00:00:42.250
-Meta reported $63.061 billion in advertising revenue in Q3 2026.
+00:01:05.633 --> 00:01:16.667
+Budget at a fixed unit cost
+With nine hundred resolutions and a limit of a dollar fifty per case, the team could spend up to $1,350 per month on the entire process.
 
-00:00:42.250 --> 00:00:48.050
-Price and ad volume can contribute.
+00:01:16.667 --> 00:01:27.700
+Daily reach across apps
+In September 2026 Meta estimated 3,640 million people active daily across its apps, an increase of 3% from the previous year.
 
-00:00:48.050 --> 00:00:54.000
-Measure conversions and resolved conversations against comparable groups.
+00:01:27.700 --> 00:01:38.733
+Advertising within the group
+Advertising generated $63,061 million in the third quarter of 2026. The remaining activities contributed $1,540 million together.
+
+00:01:38.733 --> 00:01:49.767
+Impact of the legal charge
+Reported operating income included a $9,890 million legal charge. Meta also published a comparison excluding that expense.
+
+00:01:49.767 --> 00:02:00.800
+Group capital spending outlook
+Quarterly capital spending totalled about $34,910 million including finance lease principal. Meta also published a full-year forecast range.
+
+00:02:00.800 --> 00:02:11.833
+From spending to capacity in use
+A data centre draws cash during construction. Assessing returns requires tracking when each facility enters service and how much capacity is used.

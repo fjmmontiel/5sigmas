@@ -16,19 +16,46 @@ video: enel-video.mp4
 video_poster: enel-video.jpg
 video_title: Enel y la IA · Cuánto vale recuperar una hora de viento
 video_summary: Cómo evaluar el asistente de Enel Green Power en España a partir del viento disponible, los límites de red y la energía que llega al contador.
-video_duration: PT54S
+video_duration: PT130.933333S
 video_captions: enel-video-visual-text.vtt
 video_transcript: enel-video-transcript.html
 video_chapters:
-- name: El negocio eléctrico
+- name: "La misma hora de parada"
   start: 0
-  end: 18
-- name: El asistente de sala
-  start: 18
-  end: 36
-- name: La energía que llega a la red
-  start: 36
-  end: 54
+  end: 10.666667
+- name: "La red de mantenimiento predictivo"
+  start: 10.666667
+  end: 21.7
+- name: "Del aerogenerador a la sala de control"
+  start: 21.7
+  end: 32.366667
+- name: "El parque solo puede entregar 10 MW"
+  start: 32.366667
+  end: 43.4
+- name: "Un parque, tres liquidaciones"
+  start: 43.4
+  end: 54.433333
+- name: "Lo que registra el contador"
+  start: 54.433333
+  end: 65.466667
+- name: "El coste de un desplazamiento"
+  start: 65.466667
+  end: 76.5
+- name: "La eólica ibérica trimestre a trimestre"
+  start: 76.5
+  end: 87.533333
+- name: "Por qué crecen los ingresos"
+  start: 87.533333
+  end: 98.566667
+- name: "Quién compra dentro del grupo"
+  start: 98.566667
+  end: 109.566667
+- name: "De las divisiones al grupo"
+  start: 109.566667
+  end: 120.6
+- name: "La capacidad prevista hasta 2028"
+  start: 120.6
+  end: 130.933333
 ---
 
 # Enel · Cuánto vale recuperar una hora de viento

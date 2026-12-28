@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-ELF reúne capacidad, costes y condiciones de red.
+00:00:00.000 --> 00:00:11.033
+Cómo decide General Mills una ruta
+ELF reúne pedidos, capacidad y costes de la red de General Mills. El planificador decide si acepta el cambio de ruta que propone el sistema.
 
-00:00:06.250 --> 00:00:12.050
-El equipo de General Mills revisa las recomendaciones.
+00:00:11.033 --> 00:00:22.067
+Tres unidades de trabajo
+El caso de General Mills recoge tres mil pedidos evaluados y cuatrocientas recomendaciones revisadas cada día. Se aceptaba más del 70 % de los cambios.
 
-00:00:12.050 --> 00:00:18.000
-El caso registra unas 400 recomendaciones revisadas al día.
+00:00:22.067 --> 00:00:33.100
+El ahorro comunicado por el cliente
+General Mills estimó cuarenta mil dólares diarios de ahorro en una parte de su red. El caso publicó una anualización de unos catorce millones.
 
-00:00:18.650 --> 00:00:24.250
-Aramark normaliza registros de comidas y ubicaciones.
+00:00:33.100 --> 00:00:44.133
+Capacidad libre después de la propuesta
+Si el turno admite cien palés, una carga de ochenta deja veinte libres. Con ciento diez, el equipo tiene que redistribuir al menos diez.
 
-00:00:24.250 --> 00:00:30.050
-El caso atribuye automatización al 99 % de los elementos clasificados.
+00:00:44.133 --> 00:00:55.167
+Umbral de aceptación logística
+Entre mil propuestas, cada cambio aceptado ahorra doce dólares. Se necesitan 584 aceptaciones para cubrir siete mil dólares de costes al mes.
 
-00:00:30.050 --> 00:00:36.000
-En otro paso, un modelo enlaza nombres de productos.
+00:00:55.167 --> 00:01:06.000
+El coste de rectificar
+Si diez cambios ahorran sesenta euros cada uno, cuatro rectificaciones de 150 euros consumen el ahorro antes de pagar licencias.
 
-00:00:36.650 --> 00:00:42.250
-General Mills estimó unos 40.000 dólares diarios en parte de su red.
+00:01:06.000 --> 00:01:17.033
+La clasificación de alimentos en Aramark
+Aramark comunicó que Classification Manager automatizó el 99 % de los elementos de clasificación. El equipo mantuvo un proceso manual para el resto.
 
-00:00:42.250 --> 00:00:48.050
-En Aramark, la cobertura de automatización mide alcance.
+00:01:17.033 --> 00:01:28.067
+Errores de clasificación adicionales
+Procesar diez mil elementos deja mil dólares tras los costes iniciales. Cada error adicional cuesta quince dólares y cien errores dejan pérdidas.
 
-00:00:48.050 --> 00:00:54.000
-Las fuentes no vinculan esos resultados con el margen de Palantir.
+00:01:28.067 --> 00:01:39.100
+De los alimentos a los semiconductores
+En septiembre de 2026, Palantir y NVIDIA anunciaron la combinación de Nemotron y Foundry para identificar restricciones entre miles de proveedores.
+
+00:01:39.100 --> 00:01:50.133
+Ingresos del tercer trimestre de 2026
+Palantir ingresó 2.313 millones de dólares en el trimestre. Los clientes comerciales estadounidenses aportaron 984 de los 1.168 millones del negocio comercial.
+
+00:01:50.133 --> 00:02:01.167
+El crecimiento interanual de Palantir
+Los ingresos trimestrales casi se duplicaron en un año. La evolución incluye a todos los clientes de software y servicios asociados del grupo.
+
+00:02:01.167 --> 00:02:12.200
+El acumulado de los nueve meses
+En los nueve meses hasta septiembre, los clientes comerciales aportaron 2.887 millones de dólares sobre un total de 5.881 millones para el grupo.

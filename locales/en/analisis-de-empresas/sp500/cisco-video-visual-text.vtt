@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Sales staff gathered data from several systems.
+00:00:00.000 --> 00:00:10.500
+Sales follow-up and incident escalation
+Ahead of a meeting the Splunk team needs to cross-check commitments, conversations and dates. MyAgent gathers information from work applications.
 
-00:00:06.250 --> 00:00:12.050
-MyAgent lets them review committed opportunities.
+00:00:10.500 --> 00:00:21.333
+Three stages of internal assistance
+The rollout began with BridgeIT, followed by Circuit as a platform for assistance and governance. Cisco introduced MyAgent in August 2026.
 
-00:00:12.050 --> 00:00:18.000
-Sales staff prepare questions and follow-ups.
+00:00:21.333 --> 00:00:32.367
+Three measures of adoption
+Each number uses its own unit. Cisco reports potential reach for MyAgent, yearly requests on Circuit and weekly self-service workflows.
 
-00:00:18.650 --> 00:00:24.250
-Customers get guidance and assistance inside the product.
+00:00:32.367 --> 00:00:43.400
+Time spent confirming permissions
+Reading a record takes four minutes including review. An action with real consequences requires a permissions check and takes eleven minutes in total.
 
-00:00:24.250 --> 00:00:30.050
-When needed, context goes with the case to engineering.
+00:00:43.400 --> 00:00:54.433
+Sales review threshold
+A thousand monthly reviews at sixty dollars per hour require a net saving of six minutes per review to cover six thousand dollars of cost.
 
-00:00:30.050 --> 00:00:36.000
-Cisco reported 25–30% faster resolutions than through traditional channels.
+00:00:54.433 --> 00:01:05.100
+Support inside the product
+Cisco reports 25 to 30% faster resolutions in self-service compared with traditional channels. A single incident can generate several workflows.
 
-00:00:36.650 --> 00:00:42.250
-Cisco reported more than 25,000 weekly self-service flows.
+00:01:05.100 --> 00:01:16.133
+The cost of requesting more information
+Forty cases save ten minutes each. If each return requires twenty more minutes to complete the file, twenty returns use up the entire time saving.
 
-00:00:42.250 --> 00:00:48.050
-For sales, time per pipeline review matters.
+00:01:16.133 --> 00:01:27.167
+How many reopenings use up the savings?
+Each extra reopening costs $25. Across a thousand cases, eighty additional reopenings use up the two thousand dollars left after technology costs.
 
-00:00:48.050 --> 00:00:54.000
-For support, cost per resolved case matters.
+00:01:27.167 --> 00:01:38.200
+What the workflow can afford
+If the team expects a hundred cases to reopen at $25 each, six thousand dollars of initial savings would leave $3,500 for technology and oversight.
+
+00:01:38.200 --> 00:01:49.233
+Revenue and GAAP net income
+Cisco reported $18.5 billion in revenue and about $4.6 billion of GAAP net income. Both figures cover the entire company in its first fiscal quarter.
+
+00:01:49.233 --> 00:02:00.267
+Where revenue grew fastest
+Networking grew by 43% year over year. Product revenue increased 32% and revenue for the entire company rose 24%.
+
+00:02:00.267 --> 00:02:11.300
+Group gross margin
+GAAP gross margin moved from 65.5 to 63.7% in a year. The mix of products and services sold is one factor affecting the comparison.

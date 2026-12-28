@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: microsoft-video.jpg
 video_title: De las plazas de Copilot al trabajo aceptado
 video_summary: Copilot, Foundry y uso medible
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: microsoft-video-visual-text.vtt
 video_transcript: microsoft-video-transcript.html
 video_chapters:
-- name: Una licencia abre una puerta
+- name: "De las plazas a una tarea comprobada"
   start: 0
-  end: 18
-- name: El equipo puede elegir un modelo
-  start: 18
-  end: 36
-- name: Contrato y uso son etapas distintas
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Tres medidas de adopción"
+  start: 11.033333
+  end: 22.066667
+- name: "De la licencia al trabajo aceptado"
+  start: 22.066667
+  end: 33.1
+- name: "Cuántas tareas pasan la revisión"
+  start: 33.1
+  end: 44.133333
+- name: "Cuándo cubren el coste cien plazas"
+  start: 44.133333
+  end: 55.166667
+- name: "El efecto de las correcciones"
+  start: 55.166667
+  end: 66.2
+- name: "La inversión que puede financiar el equipo"
+  start: 66.2
+  end: 77.233333
+- name: "Tres rutas para la misma pregunta"
+  start: 77.233333
+  end: 88.266667
+- name: "Cada tasa tiene una base distinta"
+  start: 88.266667
+  end: 99.3
+- name: "Ingresos y obligaciones"
+  start: 99.3
+  end: 110.333333
+- name: "El trabajo contratado todavía pendiente"
+  start: 110.333333
+  end: 121.366667
+- name: "El calendario previsto de reconocimiento"
+  start: 121.366667
+  end: 132.366667
 video_takeaways:
   - "Las licencias indican cuántas plazas contrata un cliente."
   - "Foundry permite probar la misma tarea con varios modelos."

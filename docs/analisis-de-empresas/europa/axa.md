@@ -16,19 +16,46 @@ video: axa-video.mp4
 video_poster: axa-video.jpg
 video_title: AXA · El correo que cuesta más revisar que escribir
 video_summary: AXA lleva la IA a Outlook, Word y Teams. Una póliza de viaje muestra cómo cambia el ahorro de tiempo al comprobar qué documento estaba vigente.
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: axa-video-visual-text.vtt
 video_transcript: axa-video-transcript.html
 video_chapters:
-- name: La escala de AXA
+- name: "¿Qué leyó el asistente?"
   start: 0
-  end: 19
-- name: De Secure GPT a Copilot
-  start: 19
-  end: 36
-- name: Cuánto cuesta verificar el borrador
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Un cambio de fecha altera la respuesta"
+  start: 11.033333
+  end: 22.066667
+- name: "La prueba inicial de Secure GPT"
+  start: 22.066667
+  end: 33.1
+- name: "La asistencia llega al correo"
+  start: 33.1
+  end: 44.133333
+- name: "Cinco entidades comparten infraestructura"
+  start: 44.133333
+  end: 55.133333
+- name: "Dos negocios de tamaño similar"
+  start: 55.133333
+  end: 66.166667
+- name: "Por qué importa la definición del beneficio"
+  start: 66.166667
+  end: 77.2
+- name: "Los primeros nueve meses de 2026"
+  start: 77.2
+  end: 88.233333
+- name: "El coste de cada comprobación"
+  start: 88.233333
+  end: 99.266667
+- name: "Cuándo se agota el ahorro"
+  start: 99.266667
+  end: 110.3
+- name: "Cuándo las rectificaciones consumen el ahorro"
+  start: 110.3
+  end: 121.333333
+- name: "El tiempo disponible para reinvertir"
+  start: 121.333333
+  end: 132.366667
 ---
 
 # AXA · El correo que cuesta más revisar que escribir

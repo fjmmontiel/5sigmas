@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-SAP Cash Application sugiere asociar un cobro a una partida abierta.
+00:00:00.000 --> 00:00:11.033
+Del dato de entrada al resultado aceptado
+Tras aplicar las reglas, Cash Application propone una partida para cada cobro pendiente. Una persona puede aceptar o rechazar la coincidencia.
 
-00:00:06.250 --> 00:00:12.050
-Una persona puede aceptar o rechazar la propuesta.
+00:00:11.033 --> 00:00:22.067
+Dos lecturas del caso Accenture
+El caso de Accenture utiliza dos expresiones. Con una base ficticia del 10 %, triplicar da un 30 % y crecer un 300 % da un 40 %.
 
-00:00:12.050 --> 00:00:18.000
-El caso Accenture informó de un aumento relativo del 300 % de la tasa de conciliación automática.
+00:00:22.067 --> 00:00:33.100
+La cola que queda por conciliar
+Mil cobros siguen pendientes después de las reglas. Cada coincidencia aceptada automáticamente reduce el trabajo que llega al equipo financiero.
 
-00:00:18.650 --> 00:00:24.250
-Joule puede explicar código ABAP y consultar documentación.
+00:00:33.100 --> 00:00:44.133
+Cuándo deja de compensar la conciliación
+Con diez mil cobros y diez minutos por excepción, una tasa del 22,5 % deja 125 horas libres. A cuarenta euros la hora cubren los 5.000 euros de coste.
 
-00:00:24.250 --> 00:00:30.050
-Un consultor comprueba qué lógica tiene que conservar durante la migración.
+00:00:44.133 --> 00:00:54.467
+La lógica que debe sobrevivir al traslado
+Joule puede explicar código ABAP durante una migración. El consultor identifica las reglas que deben conservarse y verifica el resultado en destino.
 
-00:00:30.050 --> 00:00:36.000
-Cuenta horas por objeto migrado y los defectos posteriores.
+00:00:54.467 --> 00:01:05.500
+El trabajo que vuelve a la migración
+Migrar cien objetos con verificación libera cien horas. Veinte correcciones de dos horas cada una reducen esa ventaja a sesenta horas.
 
-00:00:36.650 --> 00:00:42.250
-SAP dijo que más de dos tercios de las entradas de pedidos de nube en T4 2025 incluían SAP Business AI.
+00:01:05.500 --> 00:01:16.533
+El límite económico de la migración
+A sesenta euros la hora y cuatro mil de inversión, cada corrección reduce el margen en 120 euros. La número diecisiete lo vuelve negativo.
 
-00:00:42.250 --> 00:00:48.050
-Es una medición de lo contratado.
+00:01:16.533 --> 00:01:27.567
+El peso de la nube en el negocio
+SAP lanzó S/4HANA en 2015. Seis años después la nube aportaba el 32,3 % de los ingresos. En 2025 ya superaba la mitad del total.
 
-00:00:48.050 --> 00:00:54.000
-La conciliación y la migración tienen sus propios resultados.
+00:01:27.567 --> 00:01:38.600
+Crecimiento de ambas magnitudes
+Los ingresos de nube pasaron de 8.701 a 21.023 millones de euros en cuatro años. El grupo facturó 36.800 millones en el último ejercicio mostrado.
+
+00:01:38.600 --> 00:01:49.633
+Qué se contrata con la nube
+Más de dos tercios de las entradas de pedidos de nube incluían IA en el último trimestre de 2025. El dato mide contratación, con el uso aún por medir.
+
+00:01:49.633 --> 00:02:00.667
+Ingresos de nube de SAP
+De un tercer trimestre a otro, los ingresos de nube crecieron un 26 % nominal. El total del grupo pasó de 9.076 a 10.270 millones de euros.
+
+00:02:00.667 --> 00:02:11.700
+Lo facturado y lo comprometido
+La cartera corriente de nube suma ingresos futuros contratados según la definición de SAP. Se reconocen a medida que se prestan los servicios.
