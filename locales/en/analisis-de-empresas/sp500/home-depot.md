@@ -16,6 +16,8 @@ video_takeaways:
 
 # The Home Depot · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/home-depot/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 ## A shelf and a visit
@@ -152,6 +154,8 @@ A financial bridge can identify the margin on recovered purchases, subtract incr
 Assume 1,000 monthly replenishment tasks and three net minutes recovered per task at &#36;30 per hour. Capacity is worth &#36;1,500. With &#36;1,200 incremental cost, the balance is &#36;300. At two minutes, value is &#36;1,000 and the balance −&#36;200. Break-even is 2.4 minutes per task.
 
 For assistance, assume 5,000 local sessions monthly, one net minute recovered and &#36;24 per staff hour. Capacity is worth &#36;2,000. With &#36;1,500 incremental cost, the balance is &#36;500. At half a minute, value is &#36;1,000 and the balance −&#36;500. Break-even is 0.75 minutes per session.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/home-depot/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/home-depot/coste.html", anim_shell="on") }}
 

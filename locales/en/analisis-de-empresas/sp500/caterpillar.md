@@ -16,6 +16,8 @@ video_takeaways:
 
 # Caterpillar · A record needs validation before reuse
 
+{{ include_html("snippets/analisis-de-empresas/sp500/caterpillar/laboratorio.html", anim_shell="on") }}
+
 ## A record needs validation before reuse
 
 A team receives machine data arriving through different systems. Before using it for a recommendation or plan, it needs to check that records identify the equipment and describe the correct period. A model can flag doubtful records. Correcting them requires a reliable source. This hypothetical scene makes the cost of detecting errors and repairing them later visible. The useful unit is a record validated for a defined downstream use.
@@ -90,6 +92,8 @@ Data monitoring can measure confirmed errors per thousand eligible records. The 
 Caterpillar reported &#36;67.6 billion in sales and revenues in 2025 versus &#36;64.8 billion in 2024, rounded. It operates construction, resource and energy and transportation businesses, alongside financial services. The consolidated account includes activities with different cycles. Sales growth does not measure Helios effects or plant schedule fulfilment. [FY2025 results](https://www.caterpillar.com/content/dam/caterpillarDotCom/releases/4q25/4q25-caterpillar-inc-financial-results.pdf)
 
 In Q3 2026 sales and revenues were &#36;20,682 million versus &#36;17,638 million in Q3 2025, up 17%. The quarter updates the scale of the business. The figure does not separate validation costs or scheduling savings. Estimating them requires operational records and cost comparison under equivalent workloads. [Q3 results](https://investors.caterpillar.com/financials/quarterly-results/)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/caterpillar/capital-publicado.html", anim_shell="on") }}
 
 A plant account can distinguish integration investment, model operation, exception review and late-error costs. A reuse benefit may be shared across several consumers. Allocation should avoid counting the same saving for each use. If improvement releases hours without reducing spending, the outcome should be presented as available capacity. Using that capacity requires a subsequent decision. A cash forecast needs evidence of expenditure avoided.
 

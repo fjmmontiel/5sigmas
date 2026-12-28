@@ -16,6 +16,8 @@ video_takeaways:
 
 # Chevron · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/chevron/laboratorio.html", anim_shell="on") }}
+
 ## Two files on one desk
 
 A director reviews two files ahead of a capital meeting. The first contains forecasts for several designs at an asset. The second brings together historical documents on an area where the team is studying an opportunity. The scene is hypothetical. Digital tools may bring both files forward, while the decision still depends on the information they contain and the confidence warranted by their estimates.
@@ -138,6 +140,8 @@ Additional review may arise because the team finds differences between sources o
 ## Chevron’s accounts
 
 In the third quarter of 2026 Chevron reported &#36;9,924 million of earnings and &#36;10,361 million of adjusted earnings. The release explains items affecting the reconciliation. Capital expenditure was presented rounded to &#36;4,000 million. These are group figures and provide no breakdown of the costs or benefits of APOLO and ApEX.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/chevron/capital-publicado.html", anim_shell="on") }}
 
 Realised prices, refining margins and other factors influence quarterly earnings. An improvement in aggregate profit can coincide with a tool whose performance has not changed. Attribution would require linking a specific decision to its alternative and to incremental cost. Accounting reconciliation and project evaluation answer different questions. [Q3 2026 results](https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/a09302026ex9918-k.htm)
 

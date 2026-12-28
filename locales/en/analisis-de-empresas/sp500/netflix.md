@@ -16,6 +16,8 @@ video_takeaways:
 
 # Netflix · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/netflix/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 ## A session and a clip
@@ -132,6 +134,8 @@ The [system’s evolution](https://netflixtechblog.com/netflix-recommendations-b
 ## From cases to the accounts
 
 Netflix reported &#36;12,874 million of revenue and a 34.6% operating margin in Q3 2026. The letter attributed growth primarily to subscriptions, with advertising and currency contributions. The quarter precedes the public AI Discover announcement. The letter does not allocate revenue to the cases examined. [Netflix · Q3 2026](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/netflix/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/netflix/escala.html", anim_shell="on") }}
 

@@ -33,6 +33,8 @@ video_takeaways:
 
 # Morgan Stanley · Una reunión termina con trabajo pendiente
 
+{{ include_html("snippets/analisis-de-empresas/sp500/morgan-stanley/laboratorio.html", anim_shell="on") }}
+
 ## Una reunión termina con trabajo pendiente
 
 Una asesora termina una reunión y debe conservar lo acordado, preparar un correo y registrar tareas. Puede dedicar tiempo a reconstruir la conversación o revisar un borrador generado con consentimiento del cliente. El objetivo es que el seguimiento refleje lo que realmente se dijo. La escena es hipotética y permite localizar el coste de cada paso. Una nota rápida puede requerir correcciones posteriores. El tiempo útil se mide hasta que el seguimiento queda revisado y registrado.
@@ -111,6 +113,8 @@ Un despliegue más amplio cambia la mezcla de usuarios y las necesidades de sopo
 Morgan Stanley publicó ingresos netos de 70.645 millones de dólares en 2025 frente a 61.761 millones en 2024. Wealth Management aportó 31.754 millones en 2025 e Institutional Securities 33.080 millones. Los ingresos por segmentos pueden diferir de la suma consolidada por eliminaciones entre segmentos. La cuenta incluye actividades y efectos de mercado ajenos a los asistentes. No permite atribuir crecimiento a Debrief ni a AskResearchGPT. [Resultados FY2025](https://www.morganstanley.com/about-us-ir/shareholder/4q2025.pdf)
 
 En Q3 2026 los ingresos netos consolidados fueron 20.300 millones de dólares frente a unos 18.200 millones un año antes. Wealth Management comunicó 9.100 millones y un margen antes de impuestos del 30,4 %. Los activos nuevos y los niveles de mercado influyen en las cuentas. El trimestre es una ventana distinta del ejercicio completo. El margen tampoco mide el coste de preparar una reunión. [Resultados Q3](https://www.morganstanley.com/about-us-ir/shareholder/3q2026.pdf)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/morgan-stanley/capital-publicado.html", anim_shell="on") }}
 
 A efectos de gestión, el valor de una hora liberada depende de su uso. Puede ampliar capacidad de atención, reducir horas extra o quedar disponible sin cambiar el gasto. Convertirla en euros o dólares requiere una decisión explícita sobre el coste evitado o el trabajo adicional realizado. Una hora estimada por el asesor no equivale automáticamente a una hora pagada que desaparece de la cuenta.
 

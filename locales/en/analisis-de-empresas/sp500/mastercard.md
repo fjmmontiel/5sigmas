@@ -16,6 +16,8 @@ video_takeaways:
 
 # Mastercard · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/mastercard/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 ## A question and an opportunity
@@ -140,6 +142,8 @@ If headcount changes, the registered percentage can move without new registratio
 ## From processes to the accounts
 
 The Q3 2026 release reports &#36;9.8 billion of net revenue and &#36;3.9 billion of operating expenses. The comparable 2025 quarter was &#36;8.6 billion and &#36;3.5 billion respectively, rounded to one decimal billion. These are group figures covering many activities beyond the two tools. They cannot establish a return on internal AI. [Mastercard · Q3 2026](https://www.sec.gov/Archives/edgar/data/1141391/000114139126000122/ma09302026-exx991xearnings.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/mastercard/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/mastercard/escala.html", anim_shell="on") }}
 

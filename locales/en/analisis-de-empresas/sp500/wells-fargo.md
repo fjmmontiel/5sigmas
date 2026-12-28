@@ -16,6 +16,8 @@ video_takeaways:
 
 # Wells Fargo · An account question starts in the app
 
+{{ include_html("snippets/analisis-de-empresas/sp500/wells-fargo/laboratorio.html", anim_shell="on") }}
+
 ## An account question starts in the app
 
 A customer wants to know whether a transfer is still pending. She opens the app and asks about her activity. If Fargo can find the available information, it can help her check the status. If the question needs further intervention, a route to support must exist. This hypothetical scene distinguishes a displayed answer from a resolved inquiry. The latter requires knowing whether the customer understood the outcome and contacted the bank again.
@@ -170,6 +172,8 @@ Scale did not arrive all at once. In August 2025, Wells Fargo and Google Cloud a
 In July 2026 the bank introduced AI Teammate inside Advisor Gateway. The conversational tool lets advisors and support staff retrieve information and complete everyday work. This is a different setting from retail customer service. It does offer an operational clue: the assistant sits inside a workspace that already brings together data, tools, and workflows. The release says future capabilities may prepare client conversations, but that does not show that the tool already recommends investments or that such suggestions have been validated. [AI Teammate in Advisor Gateway](https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-introduces-AI-Teammate-bringing--AI-powered-support-to-the-advisor-experience/default.aspx)
 
 Advisor Gateway launched in May 2026 with one-click access to more than 200 tools and applications. Wells Fargo said Wealth and Investment Management had invested $1 billion in technology over several years. That foundation helps explain why an assistant integrated into a common desktop might reduce searches across systems. To attribute savings to the assistant, the team would need to record time per task, source consulted, and corrections while keeping permissions and case complexity comparable. [more than 200 Advisor Gateway applications](https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-launches-Advisor-Gateway-for-financial-advisors/default.aspx)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/wells-fargo/capital-publicado.html", anim_shell="on") }}
 
 In January 2026, Wells Fargo named Faraz Shafiq head of AI Products and Solutions. The bank said his role would include scaling enterprise platforms and working across business lines. The appointment is an organizational choice, not evidence that service improved. A next measure should track how long teams take to turn an approved use case into a used workflow, how many corrections it needs, and which incidents require a pause. [enterprise artificial-intelligence leadership](https://newsroom.wf.com/news-releases/news-details/2025/Wells-Fargo-Names-Saul-Van-Beurden-to-Lead-Artificial-Intelligence-Kleber-Santos-to-Expand-Responsibilities-and-Serve-as-Co-CEO-of-Consumer-Banking-and-Lending-with-Van-Beurden/)
 

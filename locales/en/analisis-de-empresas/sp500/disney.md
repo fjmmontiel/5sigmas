@@ -16,6 +16,8 @@ video_takeaways:
 
 # The Walt Disney Company · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/disney/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 ## A proposal and a search
@@ -134,6 +136,8 @@ An evaluation sample can include frequent, ambiguous and unanswerable queries. R
 ## From cases to the accounts
 
 Disney reported &#36;102,344 million of consolidated revenue for FY2026, ended October 3. The final quarter contributed &#36;25,947 million. The prior year recorded &#36;94,425 million. These figures cover the group. No financial bridge is published for planning or search. [Disney · FY2026](https://s206.q4cdn.com/979796730/files/content_files/q4-fy26-earnings.pdf#page=22)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/disney/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/disney/escala.html", anim_shell="on") }}
 

@@ -33,6 +33,8 @@ video_takeaways:
 
 # Caterpillar · Un dato necesita validación antes de reutilizarse
 
+{{ include_html("snippets/analisis-de-empresas/sp500/caterpillar/laboratorio.html", anim_shell="on") }}
+
 ## Un dato necesita validación antes de reutilizarse
 
 Un equipo recibe datos de una máquina que llegan a través de distintos sistemas. Antes de utilizarlos para una recomendación o un plan, necesita comprobar que identifican el equipo y describen el periodo correcto. Un modelo puede señalar registros dudosos. La decisión de corregirlos requiere una fuente fiable. Esta escena hipotética permite observar el coste de detectar errores y el de repararlos después.
@@ -107,6 +109,8 @@ En un seguimiento de datos conviene medir errores confirmados por mil registros 
 Caterpillar declaró ventas e ingresos de 67.600 millones de dólares en 2025, frente a 64.800 millones en 2024, redondeados. Opera construcción, recursos y energía y potencia, además de servicios financieros. La cuenta consolidada incluye actividades con ciclos distintos. El crecimiento de ventas no mide el efecto de Helios ni el cumplimiento de planes de planta. [Resultados FY2025](https://www.caterpillar.com/content/dam/caterpillarDotCom/releases/4q25/4q25-caterpillar-inc-financial-results.pdf)
 
 En Q3 2026 las ventas e ingresos fueron 20.682 millones de dólares, frente a 17.638 millones en Q3 2025, un 17 % más. El trimestre permite actualizar la escala del negocio. La cifra no separa costes de validación ni ahorros de programación. Para estimarlos hacen falta registros operativos y una comparación de costes bajo cargas equivalentes. [Resultados Q3](https://investors.caterpillar.com/financials/quarterly-results/)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/caterpillar/capital-publicado.html", anim_shell="on") }}
 
 Una cuenta por planta puede distinguir inversión en integración, coste de operar modelos, revisión de excepciones y coste de errores tardíos. Un beneficio de reutilización puede repartirse entre varios consumidores. La asignación debe evitar contar el mismo ahorro en cada uso. Si la mejora libera horas sin reducir gasto, el resultado debe presentarse como capacidad disponible. El uso de esa capacidad requiere una decisión posterior.
 

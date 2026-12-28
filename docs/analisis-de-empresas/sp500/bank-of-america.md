@@ -33,6 +33,8 @@ video_takeaways:
 
 # Bank of America · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/bank-of-america/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 ## Una llamada y una consulta
@@ -161,6 +163,8 @@ El banco informó de 29.958 millones de USD de ingresos netos del gasto por inte
 La actividad del grupo combina ingresos financieros, comisiones y otros componentes. Los gastos incluyen personal, tecnología y partidas con dinámicas distintas. Una mejora de duración por llamada puede coexistir con un aumento del gasto total. Para evaluar su contribución hace falta reconciliar volumen elegible, tiempo neto y coste incremental con los centros afectados.
 
 El banco ha descrito un gasto anual de 14.000 millones de USD en tecnología, con más de 4.000 millones destinados a iniciativas nuevas que incluyen IA. Es una cifra de tecnología amplia. Asignarla íntegramente a EricaAssist o AskGPS exageraría su coste. Una evaluación necesita separar costes compartidos, desarrollo incremental y mantenimiento.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/bank-of-america/capital-publicado.html", anim_shell="on") }}
 
 La capacidad liberada puede reducir horas extra, absorber demanda o mejorar el servicio. Cada uso tiene una valoración distinta. Si la plantilla permanece fija y las horas no se reasignan, el ahorro contable inmediato puede ser limitado. Finanzas puede verificar gasto evitado o margen de actividad adicional. Las mismas horas no deben contarse en ambas categorías.
 

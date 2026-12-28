@@ -16,6 +16,8 @@ video_takeaways:
 
 # ExxonMobil · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/exxonmobil/laboratorio.html", anim_shell="on") }}
+
 ## Two decisions about time and energy
 
 A manager compares a well’s schedule with the approved forecast. Elsewhere, a refining team wants to understand why energy consumption over a period differs from expectations. These are hypothetical scenes. Both require comparison under similar conditions before attributing a difference to a tool. The decisions belong to different operations, with their own costs and risks.
@@ -124,6 +126,8 @@ The budget owner can also ask how long the organisation needs to learn to use a 
 ## Group scale and accounts
 
 ExxonMobil reported &#36;15,413 million of US GAAP earnings in Q3 2026. The release distinguishes adjusted earnings of &#36;17,505 million. Results reflect prices, margins and other business conditions. Neither figure provides a separate account for the Guyana system or Sofia.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/exxonmobil/capital-publicado.html", anim_shell="on") }}
 
 In October 2026 the company set a target of automating more than half of its unconventional drilling rigs in the Permian by year-end 2028. It expects similar staffing and a shift of capacity to other work. The target concerns the Permian and does not measure use of the Guyana system. [Q3 2026 results](https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results)
 

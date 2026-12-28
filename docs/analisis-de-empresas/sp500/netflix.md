@@ -33,6 +33,8 @@ video_takeaways:
 
 # Netflix · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/netflix/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 ## Una sesión y un clip
@@ -149,6 +151,8 @@ La [evolución del sistema](https://netflixtechblog.com/netflix-recommendations-
 ## De los casos a las cuentas
 
 Netflix declaró 12.874 millones de USD de ingresos y margen operativo del 34,6 % en Q3 2026. La carta atribuyó el crecimiento principalmente a suscripciones, con aportes de publicidad y divisas. El trimestre precede al anuncio público de AI Discover. La carta no asigna ingresos a los casos examinados. [Netflix · Q3 2026](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/netflix/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/netflix/escala.html", anim_shell="on") }}
 

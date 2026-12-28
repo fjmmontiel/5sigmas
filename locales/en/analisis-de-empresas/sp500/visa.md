@@ -16,6 +16,8 @@ video_takeaways:
 
 # Visa · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/visa/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 ## An authorisation and an invoice
@@ -120,6 +122,8 @@ A demonstration provides evidence of technical feasibility under its conditions.
 ## From activity to revenue
 
 Visa’s 10-K records &#36;45,903 million of net revenue in FY2026. The filing attributes growth primarily to cross-border volume, processed transactions and nominal payments volume, partly offset by higher client incentives. These drivers affect the whole network. The filing does not allocate revenue to the two cases examined. [Visa · 10-K FY2026](https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/visa/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/visa/escala.html", anim_shell="on") }}
 
