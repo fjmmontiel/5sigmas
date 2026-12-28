@@ -17,6 +17,8 @@ video_takeaways:
 
 # Alphabet · What it costs to resolve a search with AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/alphabet/laboratorio.html", anim_shell="on") }}
+
 ## A purchase starts with a question
 
 A purchasing manager is looking for a laptop for ten employees who work away from the office. Before requesting quotes, she wants to compare battery life, weight and warranty cover. She types a broad question into Google, reads an answer and opens a manufacturer’s page to check the terms. She then changes the query after discovering that the warranty varies by country. The scene is hypothetical, but it illustrates a distinction that matters to Alphabet. One need can generate several searches, several answers and a visit to the source.
@@ -85,6 +87,8 @@ Paid clicks and average price help explain aggregate monetisation. They reveal n
 Google Services recorded $96,302 million in revenue and $39,157 million in operating income for the quarter. The segment encompasses activities beyond search. Alphabet-level activities not allocated to segments recorded a net expense of $7,655 million, mainly associated with shared AI research and development. The full amount cannot be assigned to Search answers. Some of the work serves other products and markets.
 
 The group spent $132,000 million on capital expenditure in the first nine months of 2026, against $63,600 million in the same period of 2025. Investment includes shared technical infrastructure. Capital expenditure is an investment outflow, while the costs of a task may include depreciation and operations over several periods. Dividing that investment by visible queries would produce a figure without a consistent economic scope.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/alphabet/capital-publicado.html", anim_shell="on") }}
 
 ## A calculation for the whole task
 

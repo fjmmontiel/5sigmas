@@ -34,6 +34,8 @@ video_takeaways:
 
 # Alphabet · Cuánto cuesta resolver una búsqueda con IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/alphabet/laboratorio.html", anim_shell="on") }}
+
 ## La compra empieza con una pregunta
 
 Un responsable de compras busca un portátil para diez empleados que trabajan fuera de la oficina. Quiere comparar autonomía, peso y garantía antes de pedir ofertas. Escribe una pregunta amplia en Google, lee una respuesta y abre la página de un fabricante para comprobar las condiciones. Después modifica la consulta porque descubre que la garantía varía por país. La escena es hipotética, pero muestra una diferencia que importa para Alphabet. Una necesidad puede generar varias búsquedas, varias respuestas y una visita a la fuente.
@@ -102,6 +104,8 @@ Los clics pagados y el precio medio ayudan a entender la monetización agregada.
 Google Services registró 96.302 millones de dólares de ingresos y 39.157 millones de resultado operativo en el trimestre. El segmento reúne actividades más amplias que la búsqueda. Las actividades de Alphabet sin asignar a segmentos registraron un gasto neto de 7.655 millones, principalmente asociado a investigación y desarrollo compartidos de IA. No es posible cargar todo ese importe a las respuestas de Search. Parte del trabajo sirve a otros productos y mercados.
 
 El grupo dedicó 132.000 millones de dólares a inversiones de capital durante los primeros nueve meses de 2026, frente a 63.600 millones en el mismo periodo de 2025. La inversión incluye infraestructura técnica compartida. El gasto de capital es una salida de inversión, mientras que los costes de una tarea pueden incluir depreciación y operación a lo largo de varios periodos. Dividir esa inversión por consultas visibles produciría una cifra sin un perímetro económico coherente.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/alphabet/capital-publicado.html", anim_shell="on") }}
 
 La infraestructura introduce otra diferencia entre gasto y coste atribuible. Los equipos se compran para prestar servicio durante varios años y pueden atender búsqueda, nube y otros productos. Su utilización cambia con la demanda y con la mezcla de cargas. El coste marginal de responder una petición cuando existe capacidad libre puede ser inferior al coste de ampliar capacidad para atender una demanda sostenida. Una decisión de despliegue necesita considerar ambas situaciones.
 

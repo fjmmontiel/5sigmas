@@ -33,6 +33,8 @@ video_takeaways:
 
 # Rolls-Royce · De anticipar la intervención a reservar el taller
 
+{{ include_html("snippets/analisis-de-empresas/europa/rolls-royce/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 **La decisión.** Una aerolínea comunica una señal de seguimiento de un motor civil. Un especialista debe valorar si exige atención y, si corresponde una visita, el equipo de posventa debe encontrar un taller capaz de recibirla. La primera decisión trata de la condición del motor. La segunda combina compromisos con clientes, capacidad, disponibilidad de materiales y restricciones de ejecución. Rolls-Royce ofrece monitorización y trabaja en la planificación de su red. La oportunidad económica aparece cuando ambas decisiones dejan tiempo suficiente para actuar y el plan resiste los cambios que llegan después. [Rolls-Royce, EHM](https://www.rolls-royce.com/products-and-services/civil-aerospace/services/ehm.aspx) · [Microsoft, caso Optimiser](https://ukstories.microsoft.com/features/rolls-royce-explores-how-ai-can-help-keep-more-aircraft-flying-for-longer/).
@@ -129,6 +131,8 @@ El criterio de escala debería ser que los planes factibles se acepten con menos
 ### Resultados y perímetros
 
 Los resultados de 2025 sitúan los ingresos subyacentes de Civil Aerospace en 10.382 millones de libras y el beneficio operativo subyacente en 2.130 millones, con un margen del 20,5 %. En 2024 el margen civil fue del 16,6 %. Para el primer semestre de 2026, la empresa publicó 6.186 millones de ingresos subyacentes civiles y 1.567 millones de beneficio operativo subyacente, equivalentes al 25,3 % de margen. El grupo completo registró 11.279 millones de ingresos subyacentes y 2.534 millones de beneficio operativo subyacente. El denominador del margen civil son los ingresos de esa división. [Resultados 2025](https://www.rolls-royce.com/investors/results-reports-and-presentations/financial-results/rr-holdings-plc-2025-full-year-results.aspx) · [Resultados H1 2026](https://www.rolls-royce.com/investors/results-reports-and-presentations/financial-results/rr-holdings-plc-2026-half-year-results.aspx).
+
+{{ include_html("snippets/analisis-de-empresas/europa/rolls-royce/capital-publicado.html", anim_shell="on") }}
 
 En el primer semestre de 2026 hubo 712 visitas al taller bajo acuerdos de servicio a largo plazo (LTSA) frente a 696 un año antes. Dentro de ese total, las revisiones mayores de motores grandes fueron 294 frente a 217. Las visitas totales y las revisiones mayores de motores grandes tienen perímetros distintos. El aumento de visitas no informa por sí mismo sobre la duración de cada una. La empresa explica el desempeño civil mediante varios factores comerciales y operativos de posventa, incluidas mejoras contractuales. Su actualización de noviembre señaló un crecimiento del 4 % interanual de horas de vuelo de motores grandes en los primeros diez meses, hasta el 114 % del nivel de 2019. Las horas de vuelo tampoco equivalen a visitas. [Resultados H1 2026](https://www.rolls-royce.com/investors/results-reports-and-presentations/financial-results/rr-holdings-plc-2026-half-year-results.aspx) · [Actualización de noviembre](https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx).
 

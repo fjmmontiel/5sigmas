@@ -16,6 +16,8 @@ video_takeaways:
 
 # Rolls-Royce · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/europa/rolls-royce/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **The decision.** An airline reports a signal for follow-up on a civil engine. A specialist must assess whether it warrants attention and, if a visit is appropriate, the aftermarket team must find a shop able to accommodate it. The first decision concerns engine condition. The second brings together customer commitments, capacity, material availability and execution constraints. Rolls-Royce provides monitoring and is working on planning across its network. The economic opportunity arises when both decisions leave enough time to act and the plan can withstand changes that arrive later. [Rolls-Royce, EHM](https://www.rolls-royce.com/products-and-services/civil-aerospace/services/ehm.aspx) · [Microsoft, Optimiser case](https://ukstories.microsoft.com/features/rolls-royce-explores-how-ai-can-help-keep-more-aircraft-flying-for-longer/).
@@ -112,6 +114,8 @@ Scaling should require feasible plans to be accepted faster without increasing l
 ### Results and scope
 
 The 2025 results put Civil Aerospace underlying revenue at £10,382 million and underlying operating profit at £2,130 million, a margin of 20.5%. The civil margin was 16.6% in 2024. For the first half of 2026, the company reported £6,186 million of underlying civil revenue and £1,567 million of underlying operating profit, equivalent to a 25.3% margin. The whole group recorded £11,279 million of underlying revenue and £2,534 million of underlying operating profit. The denominator for the civil margin is the division's revenue. [2025 results](https://www.rolls-royce.com/investors/results-reports-and-presentations/financial-results/rr-holdings-plc-2025-full-year-results.aspx) · [H1 2026 results](https://www.rolls-royce.com/investors/results-reports-and-presentations/financial-results/rr-holdings-plc-2026-half-year-results.aspx).
+
+{{ include_html("snippets/analisis-de-empresas/europa/rolls-royce/capital-publicado.html", anim_shell="on") }}
 
 The first half of 2026 included 712 shop visits under long-term service agreements (LTSAs), compared with 696 a year earlier. Within that total, large-engine major shop visits were 294 versus 217. Total visits and large-engine major visits cover different populations. More visits alone say nothing about the duration of each one. The company explains civil performance through several commercial and operational aftermarket factors, including contractual improvements. Its November update reported 4% year-on-year growth in large-engine flying hours over the first ten months, reaching 114% of the 2019 level. Flying hours are a separate measure from visits. [H1 2026 results](https://www.rolls-royce.com/investors/results-reports-and-presentations/financial-results/rr-holdings-plc-2026-half-year-results.aspx) · [November update](https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx).
 

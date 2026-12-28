@@ -17,6 +17,8 @@ video_takeaways:
 
 # Broadcom · From silicon to cost per task
 
+{{ include_html("snippets/analisis-de-empresas/sp500/broadcom/laboratorio.html", anim_shell="on") }}
+
 ## A decision before the rack fills
 
 An infrastructure operator is assessing an installation to answer customer questions. The service must respond quickly when many requests arrive at once. The operator has two capacity quotes and a demand forecast that may still change. This scene is hypothetical. The central decision is how much equipment to buy, how to connect it and what volume of work will justify keeping it running.
@@ -109,6 +111,8 @@ In the quarter ended 1 November 2026 Broadcom recorded revenue of $35,442 millio
 The AI figure forms part of the semiconductor business. It does not equal Jalapeño revenue or establish how much relates to a particular task. Software revenue includes activities beyond private inference. A growth comparison needs to retain those scopes and distinguish actual results from management forecasts.
 
 The 10-K describes residual-value guarantees linked to rack leases. One agreement with an existing entity has a $29 billion cap and potential exposure of $1.5 billion at year end. The filing says no events had triggered payments. Another agreement has a $43 billion cap and had no racks deployed at year end. The limits are contingent and relate to separate agreements.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/broadcom/capital-publicado.html", anim_shell="on") }}
 
 The company also describes a loan commitment of up to $15.7 billion to facilitate a customer’s rack purchases. These financing terms matter to an assessment of utilisation and counterparty risk. Adding limits to revenue or treating them as realised losses would distort the accounts. Useful monitoring follows deployments, payments, triggered guarantees and customers’ ability to use the equipment.
 

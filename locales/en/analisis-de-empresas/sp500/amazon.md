@@ -16,6 +16,8 @@ video_takeaways:
 
 # Amazon · Resolving a purchase and running a workload
 
+{{ include_html("snippets/analisis-de-empresas/sp500/amazon/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **Our interpretation.** Amazon combines a shopping decision in its store with a capacity decision on AWS. Both require measuring useful outcomes after costs and errors.
@@ -120,6 +122,8 @@ AWS operating margin calculated from those figures rises from about 34.6% to 38.
 In 2025 Amazon recorded sales of &#36;716,924 million and AWS sales of &#36;128,725 million. AWS operating income was &#36;45,606 million. The full year provides a different base from quarterly data. Compare equivalent quarters to describe recent change and use the full year to understand the scale of the business. [Amazon · 2025 10-K](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm)
 
 Cash capital expenditures were &#36;75,900 million in Q3 2026 against &#36;34,200 million in Q3 2025. For nine months they reached &#36;172,200 million against &#36;89,900 million. Amazon describes investment in technology infrastructure, mostly to support AWS growth, and in fulfilment capacity. These are group figures. They cannot be attributed entirely to AI or Trainium. [Amazon · Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/amazon/capital-publicado.html", anim_shell="on") }}
 
 For the twelve months to September 2026 operating cash flow was &#36;168,300 million. After subtracting &#36;210,657 million of property and equipment purchases net of sales and incentives, free cash flow was negative &#36;42,357 million. A year earlier it was positive &#36;14,788 million. Amazon defines this non-GAAP measure and warns that it does not represent all cash available for discretionary spending. [Amazon · cash flow reconciliation](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm)
 

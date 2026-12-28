@@ -16,6 +16,8 @@ video_takeaways:
 
 # Cisco · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/cisco/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 ## A sales decision and a support case
@@ -118,6 +120,8 @@ Cisco sells networking infrastructure, security, collaboration and services. Con
 {{ include_html("snippets/analisis-de-empresas/sp500/cisco/escala.html", anim_shell="on") }}
 
 Year-on-year revenue growth was 24% and product growth was 32%. Cisco reported 43% growth in Networking. These figures describe broad commercial categories. They do not measure how many customers purchased because of a MyAgent-prepared conversation or how much support saved. Linking revenue growth to sales assistance would require comparisons of similar opportunities and controls for buying cycle, product and customer size. [Cisco · Q1 FY2027 10-Q](https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/csco-20261024.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/cisco/capital-publicado.html", anim_shell="on") }}
 
 In sales, released time can go to more conversations or better preparation for existing ones. Its economic value depends on demand and on saved time not being consumed by checking answers. If a seller earns a fixed salary, an available hour does not automatically reduce expense. It can increase capacity or improve quality. Turning it into financial benefit would require evidence of realized incremental margin or avoidable expense with a defensible causal link.
 

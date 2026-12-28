@@ -16,6 +16,8 @@ video_takeaways:
 
 # Deutsche Telekom · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/europa/deutsche-telekom/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **Our interpretation.** Deutsche Telekom could reduce the cost of resolving a query and the time it takes to respond to strain on its mobile network. Frag Magenta acts when a customer asks for help. RAN Guardian supports infrastructure management. A call handled and an alert processed are observable activities. To assess the outcome, the query needs to be followed through to resolution and the incident through to restored service for the user. [Telekom, 2026 AI Investor Day](https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/10/deutsche-telekom-boosts-growth-efficiency-and-quality-through-t).
@@ -25,6 +27,8 @@ video_takeaways:
 ## An operator with service revenue and ongoing investment
 
 **Documented fact.** In 2025 Deutsche Telekom reported €119.1 billion in net revenue and €99.4 billion in service revenue. Adjusted EBITDA after leases was €44.2 billion, an alternative measure defined by the company. Cash capex before spectrum was €16.9 billion, mainly for building and operating networks. Group revenue includes different businesses and geographies. These figures do not quantify the separate returns from Frag Magenta or RAN Guardian. [2025 key figures](https://report.telekom.com/annual-report-2025/to-our-shareholders/deutsche-telekom-at-a-glance.html) · [Investments](https://report.telekom.com/annual-report-2025/management-report/group-strategy/investments.html).
+
+{{ include_html("snippets/analisis-de-empresas/europa/deutsche-telekom/capital-publicado.html", anim_shell="on") }}
 
 From January 2026 Telekom changed its definition of service revenue. Certain wholesale voice transit revenues were removed because they were unpredictable or non-recurring and moved to non-service revenue. The company restated Germany and Europe comparatives. The nine-month report shows FY25 service revenue of €98,854 million under the new definition. The video’s €99.4 billion reflects the original 2025 presentation. The classification change means the difference between the two figures cannot be read as a decline in business. [9M26 interim report, note to key figures](https://report.telekom.com/interim-report-q3-2026/to-our-shareholders/deutsche-telekom-at-a-glance.html) · [Reporting policies and structure](https://report.telekom.com/interim-report-q3-2026/notes/significant-events-and-transactions/accounting-policies.html).
 

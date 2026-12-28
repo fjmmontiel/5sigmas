@@ -40,6 +40,8 @@ video_takeaways:
 
 # Cómo aplica Apple la IA en el dispositivo y en la nube
 
+{{ include_html("snippets/analisis-de-empresas/sp500/apple/laboratorio.html", anim_shell="on") }}
+
 ## Una nota que debe estar lista antes de la reunión
 
 Una directora abre en su teléfono una nota de trabajo y pide un resumen antes de entrar en una reunión. Hay dos páginas de apuntes, varias decisiones y una lista de responsables. El teléfono tiene poca cobertura. Si la aplicación puede elaborar un resumen útil con el modelo del dispositivo, la directora podría leerlo allí mismo. Si necesita recuperar información de otros documentos o comparar una carpeta entera, la misma petición puede exigir más contexto y una conexión. La escena es hipotética. Permite ver la decisión que se esconde detrás de una promesa comercial muy sencilla, disponer de ayuda en el momento oportuno.
@@ -102,6 +104,8 @@ En el ejercicio cerrado el 26 de septiembre de 2026, Apple registró ventas neta
 {{ include_html("snippets/analisis-de-empresas/sp500/apple/escala.html", anim_shell="on") }}
 
 La inversión en investigación y desarrollo ascendió a 45.765 millones de dólares, frente a 34.550 millones en 2025. El efectivo generado por operaciones fue de 145.097 millones, frente a 111.482 millones. Esas cifras muestran la escala de recursos y generación de caja del grupo. No permiten calcular cuánto costó Foundation Models, cuánto aportó PCC ni qué proporción del crecimiento procede de una función concreta. Una cuenta de resultados agregada no sustituye a la evidencia de uso de un producto.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/apple/capital-publicado.html", anim_shell="on") }}
 
 El valor potencial puede aparecer en una renovación de dispositivo, en el uso sostenido de una aplicación o en una suscripción. Son resultados diferentes. Una persona puede utilizar una función de IA todos los días y mantener la fecha de renovación que ya tenía prevista. Otra puede comprar un dispositivo por su cámara y descubrir después las funciones de IA. Para atribuir una venta incremental habría que comparar grupos similares con distinta exposición a la función, controlar promociones y disponibilidad y observar la decisión durante un horizonte definido.
 

@@ -33,6 +33,8 @@ video_takeaways:
 
 # Safran · Qué mantenimiento puede adelantarse
 
+{{ include_html("snippets/analisis-de-empresas/europa/safran/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 21 de diciembre de 2026**
 
 Una aerolínea civil prepara el calendario de sus aviones para las próximas semanas. Un equipo recibe una alerta relacionada con un motor que sigue en servicio. El responsable tiene que valorar si la señal merece revisar el plan y si existe una ventana para hacerlo sin cancelar vuelos. Una decisión precipitada puede inmovilizar un avión que habría seguido operando. Una decisión tardía puede convertir una visita planificada en una interrupción costosa.
@@ -163,6 +165,8 @@ Safran comunicó 17.571 millones de euros de ingresos ajustados en el primer sem
 Las entregas LEAP alcanzaron 1.030 motores en el semestre, un 41 % más. Safran señaló una fuerte actividad de posventa civil, con contribuciones de CFM56 y LEAP. Las ventas de repuestos para motores civiles aumentaron un 27,9 % en dólares y los servicios un 40,4 % en esa moneda. La empresa relacionó parte del crecimiento de servicios con contratos LEAP por hora de vuelo. El volumen de entregas y la mezcla de trabajos influyen en las cuentas. Ninguno de estos datos identifica el ingreso incremental de las alertas de CFM o de FleetLife.
 
 La capacidad física también pesa. En octubre de 2024 Safran anunció un plan superior a 1.000 millones de euros para desarrollar su red mundial de mantenimiento, reparación y revisión de LEAP. El anuncio expresa inversión industrial prevista. No asigna esa cantidad a IA. Si la red de talleres se amplía al mismo tiempo que mejora la monitorización, separar ambos efectos resulta esencial para valorar el retorno de cada decisión. [Safran, plan de red MRO LEAP, 29 de octubre de 2024](https://www.safran-group.com/pressroom/safran-invests-over-eu1-billion-develop-global-mro-network-its-leap-engine-2024-10-29)
+
+{{ include_html("snippets/analisis-de-empresas/europa/safran/capital-publicado.html", anim_shell="on") }}
 
 Un contrato nuevo puede ampliar cobertura sin que el coste medio baje de inmediato. Incorporar flotas requiere integrar datos, formar equipos y mantener la revisión especializada. Si los sistemas de cada operador difieren, la adaptación puede absorber parte de las economías de escala. El presupuesto debe incluir el coste recurrente de mantener datos y recomendaciones útiles. Un despliegue amplio tendría mayor valor si esos costes crecen más despacio que los días recuperados.
 

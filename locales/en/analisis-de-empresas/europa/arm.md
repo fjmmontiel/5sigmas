@@ -16,6 +16,8 @@ video_takeaways:
 
 # Arm · How a CPU that trails in MySQL pulls ahead across a rack
 
+{{ include_html("snippets/analisis-de-empresas/europa/arm/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff · 22 December 2026**
 
 For every hundred MySQL transactions completed by an AMD EPYC 9755 processor, Arm’s chip completed 88 in the test published by Signal65. Moving from one processor to a rack of servers reversed the result. Arm’s model puts its system at 143 transactions for every hundred on the competing platform. Between those two numbers lies an engineering decision that matters to Arm’s earnings. How many machines can a customer plug in before the rack runs out of power? [Signal65, workload results and power model, tables 2 and 3](https://signal65.com/wp-content/uploads/2026/10/Signal65-Lab-Insight_Scaling-Agentic-AI-with-Arm-AGI-CPU.pdf#page=10).
@@ -35,6 +37,8 @@ Arm reported $4.920 billion in revenue for the twelve months ended 31 March 2026
 ### Where the extra $913 million came from
 
 The same accounting note lets us look at growth from the other side of the contract. External customer revenue went from $3.184 billion to $3.421 billion. Related party revenue rose from $823 million to $1.499 billion. Of every hundred dollars of revenue growth, about 74 came from related parties. That is $676 million divided by $913 million. The classification describes the relationship between the contracting parties. It says little about the application running on the final device.
+
+{{ include_html("snippets/analisis-de-empresas/europa/arm/capital-publicado.html", anim_shell="on") }}
 
 Licensing and other revenue illustrates why that distinction matters. Within this line, external customer revenue fell by $123 million, from $1.421 billion to $1.298 billion. Related party revenue rose by $591 million, from $418 million to $1.009 billion. An analyst looking only at aggregate growth would have reached the wrong conclusion about the direction of licensing sales to external customers. Royalties grew in both groups. [Note 4, external customers and related parties](https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/R13.htm).
 

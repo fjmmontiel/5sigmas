@@ -16,6 +16,8 @@ video_takeaways:
 
 # Micron · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/micron/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **Our interpretation.** Micron uses vision in manufacturing and sells specialised memory for AI. Factory yield and HBM revenue require different tests.
@@ -130,6 +132,8 @@ In Q1 FY2027, DRAM contributed &#36;46,497 million and NAND &#36;16,595 million.
 Quarterly operating cash flow was &#36;48,248 million, against &#36;8,411 million a year earlier. Property, plant and equipment expenditure was &#36;13,210 million against &#36;5,389 million. The company also received government incentives to offset investment. Gross cash payments and investment net of incentives need reconciliation before comparison.
 
 Micron estimated about &#36;24 billion of capital expenditure net of incentives in the first half of FY2027 and more in the second half. The forecast depends on market conditions and receipt timing. The balance sheet includes installed assets and construction in progress. Spending can precede associated revenue by months. [Micron · Q1 results](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/micron/capital-publicado.html", anim_shell="on") }}
 
 Management identifies risks from mismatches between forecast and actual demand, new technology delays and idle capacity. Some customers may overstate requirements when seeking supply. To assess the cycle, review average prices, bits shipped and inventories. A high margin during scarcity cannot establish the same margin after supply expands.
 
