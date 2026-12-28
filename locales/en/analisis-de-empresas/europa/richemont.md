@@ -16,6 +16,8 @@ video_takeaways:
 
 # Richemont · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/europa/richemont/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **Editorial interpretation.** An advisor receives a photo of a Cartier watch. The client wants to know the model and explore alternatives. Visual search can show catalog candidates for the advisor to check. Time gained depends on how long correct identification takes, including searches requiring more work. The economic decision is how to value that time and the system cost within the full service.
@@ -33,6 +35,8 @@ Retail sales in directly operated boutiques were €15,847 million, or 71 percen
 {{ include_html("snippets/analisis-de-empresas/europa/richemont/escala.html", anim_shell="on") }}
 
 The November 2026 update covers the six months ended September 30, the first half of FY27. Sales were €12,282 million versus €10,619 million. They grew 16 percent at actual rates and 17 percent at constant rates. Operating profit reached €3,129 million versus €2,358 million, with a 25.5 percent margin. The result included €229 million of positive tariff-related one-time items. Excluding them, the reported margin was 23.6 percent. These group figures cover activities much broader than the two boutique cases. [Richemont, FY27 interim results](https://www.richemont.com/news-media/press-releases-news/richemont-posts-strong-results-for-the-six-month-period-ended-30-september-2026-driven-by-sustained-double-digit-sales-growth/).
+
+{{ include_html("snippets/analisis-de-empresas/europa/richemont/capital-publicado.html", anim_shell="on") }}
 
 The non-financial report describes a Trustworthy AI Framework, with policy, training and a council led by the Group Data Office. The council includes representatives of legal, technology and security functions. Its review covers ethical, security and legal implications, as well as the use of personal information and intellectual property. The framework provides governance context. The publication gives no return for each boutique tool and cannot establish that all historical uses remain active at the same scale. [Richemont, FY26 non-financial report](https://www.richemont.com/media/cskglbj3/richemont-non-financial-report-2026.pdf#page=54).
 

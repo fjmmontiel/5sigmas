@@ -33,6 +33,8 @@ video_takeaways:
 
 # British American Tobacco · Probar cambios de software y vigilar equipos en fábrica
 
+{{ include_html("snippets/analisis-de-empresas/europa/british-american-tobacco/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 21 de diciembre de 2026**
 
 Un responsable de sistemas tiene que decidir si una versión de un programa de gestión puede pasar a producción el viernes. Una lista contiene cientos de pasos de prueba escritos por personas. Un asistente ha preparado los primeros guiones. Si el equipo dedica menos horas a escribirlos, podría disponer de más tiempo para revisar excepciones antes del cambio. Si los guiones reproducen una instrucción ambigua, el calendario puede parecer mejor mientras aumenta la posibilidad de que un error llegue al siguiente equipo.
@@ -55,6 +57,8 @@ BAT fabrica y distribuye productos de tabaco y nicotina. En 2025 registró 25.61
 Los resultados del primer semestre de 2026 ofrecen otra advertencia. Los ingresos fueron de 12.235 millones de libras, un 1,4 % más a tipos corrientes. El beneficio operativo declarado fue de 4.266 millones, un 15,8 % menos. El beneficio operativo ajustado alcanzó 5.426 millones y aumentó un 2,5 % a tipos constantes. El informe menciona el crédito del año anterior relacionado con Canadá entre los factores que afectan a la comparación del beneficio declarado. Las cifras ajustadas y declaradas responden a definiciones distintas. Para estudiar una inversión en software importa conservar esa diferencia antes de buscar un vínculo con un proyecto concreto. [BAT, informe semestral, 30 de julio de 2026, resumen y tabla IFRS/Non-GAAP](https://www.bat.com/media/press-releases/_2026/july/half-year-report-for-the-six-months-to-30-june-2026)
 
 La transformación del grupo introduce otra dificultad de atribución. Fit2Win, iniciado en 2025, contempla cambios en procesos, estructura y red industrial, además de acuerdos con proveedores de servicios. BAT espera alrededor de 600 millones de libras de ahorro anualizado al final de 2028. En los resultados de 2025 estimó costes únicos de unos 600 millones, con aproximadamente 100 millones de partidas no monetarias. El ahorro anualizado previsto describe una capacidad de ahorro al final del programa. Los costes únicos describen desembolsos y partidas contables asociados a la transformación. Ninguna de las dos cifras identifica el presupuesto de IA ni el retorno de los dos casos aquí examinados. [BAT, resultados FY25, p. 15](https://www.bat.com/content/dam/batcom/global/main-nav/investors-and-reporting/results-centre/pdf/FY_2025_Announcement.pdf#page=15) · [Fit2Win, 29 de junio de 2026](https://www.bat.com/media/press-releases/_2026/june/creating-a-stronger-bat-through-fit2win-transformation-programme)
+
+{{ include_html("snippets/analisis-de-empresas/europa/british-american-tobacco/capital-publicado.html", anim_shell="on") }}
 
 La actualización de junio describe el traslado de funciones a socios y la reorganización de operaciones. BAT preveía que esos cambios redujeran unos 5.500 puestos fuera de Estados Unidos al cierre del año y comunicaba que alrededor de 3.500 puestos habían pasado a socios estratégicos. Una reducción de plantilla del grupo puede coexistir con un coste de servicio que continúa en un contrato externo. Para interpretar una mejora de productividad habría que seguir ambos lados de esa transferencia. Las cuentas públicas ofrecen el perímetro general y dejan abierta la asignación a cada herramienta.
 

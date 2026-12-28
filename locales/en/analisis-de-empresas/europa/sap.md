@@ -17,6 +17,8 @@ video_takeaways:
 
 # SAP · From suggesting a match to clearing a payment
 
+{{ include_html("snippets/analisis-de-empresas/europa/sap/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 A company receives a transfer from a customer with several outstanding invoices. The amount matches one invoice, but the reference is incomplete. A rule can resolve other payments that day and leave this one for review. The person responsible needs to establish which invoice was paid and check that the accounting entry reflects the right transaction. This example is hypothetical. It locates the work SAP Cash Application aims to reduce and the point at which a suggestion becomes an accounting entry.
@@ -51,6 +53,8 @@ A billable unit measures part of technical consumption. An action may be necessa
 The October 2026 financial statement offers a more recent reference point. In the third quarter SAP recorded €6.668 billion in cloud revenue and €10.270 billion in total revenue, compared with €5.290 billion and €9.076 billion a year earlier. Cloud growth was 26% nominally and 25% at constant currencies. The report explains that several quarter-specific effects supported cloud revenue, mainly a multi-quarter catch-up from customers returning from financial distress. That explanation limits direct attribution of growth to AI. [Q3 2026 statement, pp. 2–3][q3]
 
 Current cloud backlog reached €24.144 billion in the quarter. It measures contracted future revenue expected within SAP’s defined horizon. It differs from quarterly cloud revenue and from AI consumption. Management can track it alongside revenue to follow the conversion of contracts into economic activity. An analyst seeking to isolate the AI business would also need prices, consumption, renewals and an account of which part of the contract would have been signed without those capabilities. [Q3 2026 statement][q3] [Measure definitions][measures]
+
+{{ include_html("snippets/analisis-de-empresas/europa/sap/capital-publicado.html", anim_shell="on") }}
 
 Cloud’s share of total revenue rose from approximately 32.3% in 2021 to 57.1% in 2025, calculated from the published figures. The change helps explain the commercial importance of ERP modernisation for SAP. The calculation uses recognised revenue for each year and covers the whole cloud business. The share of orders including AI belongs to a different period and measure. Multiplying the two percentages would not yield a valid estimate of AI revenue.
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # Equinor · Who gets the $130 million?
 
+{{ include_html("snippets/analisis-de-empresas/europa/equinor/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A machine on an offshore platform starts vibrating abnormally. The crew gets two days’ warning and manages to replace a part during a scheduled shutdown. When the job closes, there is an invoice for the part, a record of the hours worked and a maintenance report. The breakdown the crew may have prevented has no invoice. What amount should go down as a saving?
@@ -130,6 +132,8 @@ Three records would be particularly useful here. I would request the shipowner�
 ## An alternative on the seabed
 
 Phase three of Johan Sverdrup lets us follow the money a little further. On 1 July 2025 the partners announced an investment of NOK 13 billion. The design included two new subsea templates connected to existing infrastructure and eight wells, seven for production and one for water injection. The initial plan put start-up in the fourth quarter of 2027 and the increase in recoverable volumes at 40 to 50 million barrels of oil equivalent. [Equinor’s investment decision and phase three breakdown](https://www.equinor.com/news/20250701-developing-johan-sverdrup).
+
+{{ include_html("snippets/analisis-de-empresas/europa/equinor/capital-publicado.html", anim_shell="on") }}
 
 Months later, explaining the use of AI in planning, Equinor said the system produces thousands of alternatives so specialists can examine the most promising ones. It credited a solution the team had overlooked with saving the partners $12 million on this phase. The announcement does not say which part of the design changed. Assigning the saving to a pipeline route or to the removal of a well would be speculative. [Equinor’s Johan Sverdrup example](https://www.equinor.com/news/20260107-artificial-intelligence-saved-equinor-usd-130-million).
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # L’Oréal · From making an image to helping someone choose a product
 
+{{ include_html("snippets/analisis-de-empresas/europa/loreal/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **Our interpretation.** L’Oréal participates in two decisions that usually sit in different budgets. A brand team decides which image deserves to become a campaign asset. Someone shopping for makeup decides which product to try and where to buy it. CreAItech could make exploring variations cheaper before approval. Maybelline’s experience in ChatGPT could bring a recommendation closer to a purchase. Assessing either investment requires following the asset into use and the enquiry through to a purchase the shopper keeps. Activity alone leaves profitability unresolved. [CreAItech](https://www.loreal.com/en/articles/science-and-technology/loreals-creaitech/) · [Maybelline on ChatGPT](https://www.maybelline.com/maybelline-x-chatgpt).
@@ -25,6 +27,8 @@ video_takeaways:
 ## Business scale and the cost of reaching a customer
 
 **Documented fact.** In 2025 L’Oréal recorded €44,052 million in sales and €8,891.9 million in operating profit, or 20.2% of sales. Advertising and promotion cost €14,177.8 million, representing 32.2% of sales. This expense includes much more than making images. Applying a creative savings rate to the entire amount would exaggerate the tool’s reach. [2025 results, income statement](https://www.loreal-finance.com/sites/default/files/2026-07/CP_1H26_EN%2029.07.pdf#page=8).
+
+{{ include_html("snippets/analisis-de-empresas/europa/loreal/capital-publicado.html", anim_shell="on") }}
 
 <figure>
   <img src="/assets/images/loreal/dusseldorf.jpg" width="1280" height="1311" style="width:100%;max-width:35rem;display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="L’Oréal’s German headquarters in Düsseldorf">

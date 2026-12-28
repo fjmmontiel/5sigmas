@@ -33,6 +33,8 @@ video_takeaways:
 
 # Nestlé · Preparar informes y reutilizar el envase
 
+{{ include_html("snippets/analisis-de-empresas/europa/nestle/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 **Interpretación propia.** Una marca necesita presentar el mismo producto en doce mercados. Cada equipo debe comprobar que la imagen corresponde al envase que se vende allí. Una representación tridimensional compartida permite reutilizar parte del trabajo. La decisión económica consiste en elegir cuánto invertir en el activo común y cuánto trabajo local sigue siendo necesario. Si una herramienta generativa acelera la preparación de variantes, su coste se justifica cuando las piezas aprobadas cuestan menos o permiten hacer trabajo adicional de valor demostrable.
@@ -44,6 +46,8 @@ En finanzas aparece una decisión diferente. Un equipo prepara el cierre y debe 
 ## Qué costes puede mover
 
 Nestlé registró ventas de 89.490 millones de francos suizos en 2025, frente a 91.354 millones en 2024. El beneficio operativo comercial subyacente, UTOP por sus siglas en inglés, pasó de 15.704 a 14.389 millones. El margen UTOP de 2025 fue del 16,1 %. El grupo comunicó crecimiento orgánico del 3,5 %, compuesto por crecimiento interno real del 0,8 % y precios del 2,8 %, con diferencias de redondeo. Las divisas restaron un 5,7 % al crecimiento de las ventas declaradas. Las variaciones de perímetro aportaron un 0,1 %. La comparación financiera reúne efectos comerciales y de conversión monetaria que un equipo debe distinguir al explicar el resultado. [Nestlé, resultados de 2025](https://www.nestle.com/media/pressreleases/allpressreleases/full-year-results-2025).
+
+{{ include_html("snippets/analisis-de-empresas/europa/nestle/capital-publicado.html", anim_shell="on") }}
 
 <figure>
   <img src="/assets/images/nestle/vevey.jpg" width="1440" height="960" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Sede de Nestlé en Vevey, Suiza">

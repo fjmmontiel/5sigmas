@@ -16,6 +16,8 @@ video_takeaways:
 
 # BP · A 48-hour warning and a spare part that takes 72 hours to arrive
 
+{{ include_html("snippets/analisis-de-empresas/europa/bp/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A scheduled shutdown ends on Wednesday. On Monday an assistant finds a piece of equipment in the maintenance history that has underperformed several times. The part needed to take advantage of the shutdown takes three days to arrive. The diagnosis can be right and still come a day too late.
@@ -31,6 +33,8 @@ BP describes two applications in its Gulf operations that make this example wort
 BP explores for and produces hydrocarbons, processes raw materials and sells fuels and other products. Looking at sales alone, it is easy to imagine every dollar coming from a barrel the company extracted. In 2025 group purchases amounted to $110.640 billion. Production and manufacturing expenses came to another $25.646 billion. These are separate items in a business that also processes and sells what it buys from others. [BP, 2025 income statement, page 13](https://www.bp.com/api/files/6cqieuqhq4no/master/5sKIER14BbMWHkIyxKh70R/f740ab40cc0d4689454ee1c5cf850a58/bp-fourth-quarter-2025-results.pdf#page=13).
 
 Sales and other operating revenues reached $189.335 billion. A year earlier the figure was $189.185 billion. That difference of just $150 million conceals two movements of more than two billion in opposite directions. Revenue from contracts with customers fell from $161.064 billion to $158.879 billion. Other operating revenues rose from $28.121 billion to $30.456 billion. BP explains that this second item relates mainly to commodity derivatives and includes sales of its own production in trading books. [BP, note 5 on revenue](https://www.bp.com/api/files/6cqieuqhq4no/master/5sKIER14BbMWHkIyxKh70R/f740ab40cc0d4689454ee1c5cf850a58/bp-fourth-quarter-2025-results.pdf#page=21).
+
+{{ include_html("snippets/analisis-de-empresas/europa/bp/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/europa/bp/ventas.html", anim_shell="on") }}
 

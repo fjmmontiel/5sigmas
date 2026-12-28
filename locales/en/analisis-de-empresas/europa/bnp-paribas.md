@@ -16,6 +16,8 @@ video_takeaways:
 
 # BNP Paribas · How half an hour of work can save five days on a mortgage
 
+{{ include_html("snippets/analisis-de-empresas/europa/bnp-paribas/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A customer hands over a March payslip. The application on the adviser’s screen shows February’s pay. There is a €300 difference. Catch it while both people are still sitting in the branch and the customer can explain a one-off bonus and supply the missing evidence. Find it three days later during an internal review and someone has to get back in touch.
@@ -43,6 +45,8 @@ Group revenue increased by €2.392 billion from 2024. After operating expenses 
 ## Getting closer to the branch
 
 In the third quarter of 2026, Commercial & Personal Banking in France reported €1.844 billion in revenue, up 8.2% year on year. Operating expenses reached €1.189 billion and gross operating income came to €655 million. The bank said mortgages were stable in a competitive market. Reinvesting non-interest-bearing deposits helped interest revenue while lending margins came under pressure. [BNP Paribas, third-quarter results, page 9](https://invest.bnpparibas/en/document/3q26-pr#page=9).
+
+{{ include_html("snippets/analisis-de-empresas/europa/bnp-paribas/capital-publicado.html", anim_shell="on") }}
 
 These figures include private banking on the presentation basis the group sets out. The bank subsequently allocates part of the private banking result when reporting divisional pre-tax income. Even the French figure covers far more than straightforward mortgages. I would use the €655 million to understand the scale of the operation. For the project itself I would ask how much it costs a branch to complete an eligible application.
 

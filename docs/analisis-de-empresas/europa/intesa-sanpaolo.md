@@ -33,6 +33,8 @@ video_chapters:
 
 # Intesa Sanpaolo · La llamada que el banco debería transferir
 
+{{ include_html("snippets/analisis-de-empresas/europa/intesa-sanpaolo/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una clienta llama a su sucursal para saber si ha llegado la tasación de una vivienda. El asistente localiza el documento, confirma que está registrado y cierra la consulta. A los diez minutos la clienta vuelve a llamar. Lo que quería saber era si podía mantener la fecha de firma. La tasación había llegado con una discrepancia que todavía debía revisar un especialista.
@@ -54,6 +56,8 @@ En 2025 el grupo registró ingresos operativos de 27.270 millones de euros. El m
 La caída de 922 millones en el margen de intereses superó la suma de las mejoras de comisiones y seguros, que aportaron 674 millones adicionales. Una pieza importante para entender por qué el total de ingresos terminó creciendo fue el resultado de activos y pasivos financieros a valor razonable. Pasó de 256 a 691 millones. Sumando esas cuatro variaciones se obtienen 187 millones. El conjunto de ingresos operativos aumentó en 163 millones. El resto de partidas redujo en 24 millones el crecimiento calculado a partir de las cuatro principales.
 
 Los costes operativos bajaron de 11.570 a 11.500 millones. Así, el resultado operativo creció en 233 millones hasta los 15.770 millones. Tras los ajustes de crédito, impuestos y otras partidas, el beneficio neto consolidado ascendió a 9.321 millones. Es la cifra que el vídeo expresa como 9.300 millones al redondear a la centena de millones. [Intesa Sanpaolo, cuenta de resultados y beneficio neto](https://group.intesasanpaolo.com/en/investor-relations/press-releases/2026/02/20260202-ris-fy25-uk).
+
+{{ include_html("snippets/analisis-de-empresas/europa/intesa-sanpaolo/capital-publicado.html", anim_shell="on") }}
 
 En un negocio de ese tamaño, la tentación es multiplicar el número de llamadas por un coste medio y aplicar a todo el resultado el porcentaje de automatización. Para que esa operación fuese válida tendríamos que conocer qué tareas desaparecen, cuántas gestiones nuevas aparecen y si el banco puede aprovechar las horas liberadas. El coste de atender a alguien durante cuatro minutos también depende de si necesita a un gestor generalista o a un especialista.
 

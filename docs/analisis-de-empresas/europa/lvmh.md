@@ -33,6 +33,8 @@ video_takeaways:
 
 # LVMH · Preparar una conversación y descubrir un producto
 
+{{ include_html("snippets/analisis-de-empresas/europa/lvmh/laboratorio.html", anim_shell="on") }}
+
 Una asesora de Tiffany tiene una cita por la tarde. El cliente compró una pieza hace meses y podría estar buscando un regalo. Antes de recibirlo, ella revisa el historial disponible y considera qué otras piezas tendría sentido mostrar. Una sugerencia automática puede ahorrar tiempo de búsqueda. También puede distraerla con una pieza que ya descartó en una conversación anterior. La escena es hipotética y plantea una decisión concreta. ¿Cuánto trabajo queda realmente por hacer cuando el sistema propone una recomendación?
 
 En otra ciudad, una persona pregunta en una conversación digital por productos de belleza. Puede recibir opciones de Sephora, comparar alternativas y decidir si compra. El canal puede atraer a alguien que nunca habría abierto la aplicación de la tienda. También puede trasladar una compra que ya se habría producido por otra vía. Para la marca, el valor depende de lo que ocurre después de la recomendación y de cuánto margen queda al terminar la operación.
@@ -44,6 +46,8 @@ LVMH reúne ambos problemas. En Tiffany, una persona conserva la conversación y
 ## El valor económico de una relación con el cliente
 
 LVMH registró 80.807 millones de euros de ventas en 2025 y 17.755 millones de resultado operativo corriente. El margen correspondiente fue del 22,0 %, frente al 23,1 % en 2024. Al cierre del ejercicio el grupo reunía 75 maisons y 6.283 tiendas. De estas últimas, 2.242 correspondían a Sephora. Son cifras del conjunto comercial y de una red concreta. Ninguna indica cuántas tiendas utilizan un asistente de IA. [Documento de registro 2025, cifras clave y red comercial][urd]
+
+{{ include_html("snippets/analisis-de-empresas/europa/lvmh/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/europa/lvmh/tiendas.html", anim_shell="on") }}
 

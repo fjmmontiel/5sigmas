@@ -34,6 +34,8 @@ video_takeaways:
 
 # UniCredit · Preparar una compraventa y automatizar parte del trámite de cheques
 
+{{ include_html("snippets/analisis-de-empresas/europa/unicredit/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 Una empresa familiar quiere comprar un distribuidor en otra región. Tiene una idea del tamaño y del tipo de negocio que busca, pero conoce pocos propietarios dispuestos a vender. Su gestor puede abrir una conversación con los especialistas del banco. Esta escena es hipotética. El trabajo que ilustra sí aparece en el servicio de UniCredit. Hay que convertir una intención todavía amplia en una lista de posibles contrapartes, comprobar que tiene sentido acercarse a ellas y conseguir que ambas partes quieran hablar. El valor económico depende de todo lo que sucede después de entregar esa lista.
@@ -56,6 +58,8 @@ UniCredit obtiene ingresos por el margen de intereses, las comisiones y otros re
 La distinción entre beneficio declarado y beneficio ajustado importa al comparar titulares. El ajuste citado se refiere a activos fiscales diferidos derivados de pérdidas fiscales y a una prueba de recuperabilidad. Tiene una naturaleza diferente de los honorarios cobrados por asesorar una venta. Una mejora en el beneficio del grupo puede combinar cambios en ingresos, costes, provisiones y fiscalidad. Para evaluar una herramienta concreta hay que seguir la partida en la que podría tener efecto y encontrar una comparación que mantenga razonablemente constantes los demás factores.
 
 La actualización de noviembre de 2026 aporta contexto adicional. En el tercer trimestre UniCredit comunicó ingresos totales de 6.902 millones de euros, costes operativos de 2.261 millones y beneficio neto de 3.261 millones. En los nueve primeros meses fueron 20.296, 6.856 y 9.384 millones, respectivamente. El banco relacionó la evolución de costes con simplificación, automatización y rediseño apoyado por IA, entre otros elementos. Su explicación abarca el conjunto del modelo operativo. No ofrece una conciliación que permita asignar una parte concreta de esa variación a los dos procesos que examinamos aquí. [Resultados 3T y 9M de 2026, pp. 3 y 7–8][q3]
+
+{{ include_html("snippets/analisis-de-empresas/europa/unicredit/capital-publicado.html", anim_shell="on") }}
 
 El coste de atender a una empresa pequeña puede representar una parte relevante de la comisión de asesoramiento. Una operación compleja sigue requiriendo trabajo especializado aunque su importe sea modesto. Buscar candidatos, ordenar información y preparar materiales consume recursos antes de saber si habrá acuerdo. Una plataforma que reduzca esa preparación puede hacer viable atender más mandatos. El efecto depende de que el tiempo liberado sea aprovechable y de que los candidatos lleguen a convertirse en conversaciones útiles. Una lista más larga puede aumentar el trabajo si contiene muchas empresas poco adecuadas.
 

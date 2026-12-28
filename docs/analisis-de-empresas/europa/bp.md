@@ -33,6 +33,8 @@ video_chapters:
 
 # BP · Una alerta con 48 horas de margen y un repuesto que tarda 72
 
+{{ include_html("snippets/analisis-de-empresas/europa/bp/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 El miércoles termina una parada programada. El lunes, un asistente encuentra en el historial de mantenimiento un equipo que ha rendido por debajo de lo esperado en varias ocasiones. La pieza que permitiría aprovechar la parada tarda tres días en llegar. El diagnóstico puede ser correcto y llegar un día tarde.
@@ -48,6 +50,8 @@ BP describe dos aplicaciones en sus operaciones del golfo de México que permite
 BP explora y produce hidrocarburos, transforma materias primas y vende combustibles y otros productos. Si solo miramos la línea de ventas, es fácil imaginar que cada dólar procede de un barril extraído por la compañía. En 2025 las compras del grupo ascendieron a 110.640 millones de dólares. Los gastos de producción y fabricación fueron otros 25.646 millones. Son partidas distintas en un negocio que también procesa y comercializa lo que compra a terceros. [BP, cuenta de resultados de 2025, página 13](https://www.bp.com/api/files/6cqieuqhq4no/master/5sKIER14BbMWHkIyxKh70R/f740ab40cc0d4689454ee1c5cf850a58/bp-fourth-quarter-2025-results.pdf#page=13).
 
 Las ventas y otros ingresos operativos alcanzaron 189.335 millones de dólares. El año anterior habían sido 189.185 millones. La diferencia de apenas 150 millones oculta dos desplazamientos de más de dos mil millones en direcciones contrarias. Los ingresos procedentes de contratos con clientes bajaron de 161.064 a 158.879 millones. Los otros ingresos operativos subieron de 28.121 a 30.456 millones. BP explica que esta segunda partida está vinculada principalmente a derivados sobre materias primas e incluye ventas de producción propia en sus carteras de negociación. [BP, nota 5 sobre ingresos](https://www.bp.com/api/files/6cqieuqhq4no/master/5sKIER14BbMWHkIyxKh70R/f740ab40cc0d4689454ee1c5cf850a58/bp-fourth-quarter-2025-results.pdf#page=21).
+
+{{ include_html("snippets/analisis-de-empresas/europa/bp/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/europa/bp/ventas.html", anim_shell="on") }}
 

@@ -1,66 +1,51 @@
-<div class="siemens-energy-umbral" data-demo="siemens-energy-umbral" data-anim-fullscreen="on" data-anim-contrast="force">
+<figure id="p8-62-2-en" class="p8-plot" data-anim-fullscreen="on" data-anim-contrast="force" data-nosnippet>
 <style>
-@scope (.siemens-energy-umbral) {
- :scope { --paper:#f5f8ff; --ink:#17263d; --navy:#163a98; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
- h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
- p { margin:.6rem 0; line-height:1.42; }
-
- fieldset { display:flex; flex-wrap:wrap; border:none; gap:8px; padding:0; margin:1rem 0; min-width:0; }
- legend { font-weight:700; margin-bottom:.55rem; }
- label { position:relative; cursor:pointer; display:flex; }
- input { position:absolute; opacity:0; width:1px; height:1px; }
- label span { border:1px solid var(--muted); border-radius:6px; padding:.45rem .7rem; font-size:.8rem; font-weight:650; }
- input:checked + span { background:color-mix(in srgb,var(--navy) 12%,var(--paper)); border-color:var(--navy); box-shadow:inset 0 -4px var(--navy); }
- input:focus-visible + span { outline:2px solid var(--navy); outline-offset:2px; }
- .case { display:none; flex-basis:100%; min-width:0; }
- fieldset:has([value="0"]:checked) .case0,fieldset:has([value="1"]:checked) .case1,fieldset:has([value="2"]:checked) .case2 { display:block; }
- .scale { display:flex; justify-content:space-between; font-size:.75rem; }
- .bar { position:relative; display:flex; height:1.5rem; background:var(--track); }
- .bar i { display:block; background:var(--navy); width:var(--w); transform-origin:left; }
- .bar .trip { background:repeating-linear-gradient(130deg,var(--teal) 0 6px,var(--paper) 6px 8px); }
- .bar .redo { background:var(--rust); }
- .case strong { display:block; font-size:1.3rem; line-height:1.2; margin:.7rem 0; }
- @media(prefers-reduced-motion:no-preference) { .bar { animation:siemens-energy-umbral-reveal .38s ease-out both; } }
-
-}
-[data-md-color-scheme="slate"] .siemens-energy-umbral { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
-@keyframes siemens-energy-umbral-reveal { from { clip-path:inset(0 100% 0 0); } to { clip-path:inset(0); } }
-
- @scope (.siemens-energy-umbral) {
- .unit { margin:.6rem 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
- .bar { margin:.2rem 0 .4rem; border-radius:4px; overflow:hidden; }
- }
-
-
-@scope (.siemens-energy-umbral) {
- :scope { font-variant-numeric:tabular-nums; }
- .key {display:flex;justify-content:space-between;align-items:baseline;gap:.45rem;flex-wrap:wrap;margin:.62rem 0 .2rem;line-height:1.28;font-size:.86rem}
- .key b {color:var(--navy)}
- .bar {border-radius:3px;overflow:hidden;height:1.05rem}
- .bar .second {background:var(--teal)}
- .ref {font-size:.73rem;border-top:1px solid var(--muted);padding-top:.55rem;margin-top:1rem}
- .rows {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:1rem}
- .slots {display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin:.62em 0;}
- .slots i {display:block;border:1px solid var(--muted);border-radius:2px;height:1rem}
- .slots .filled {background:var(--navy);border-color:var(--navy)}
- .slots .other {background:var(--teal);border-color:var(--teal)}
- .row {border-top:1px solid var(--muted);padding:.4rem 0}
- .row b {color:var(--teal)}
- .outcome {font-weight:700;color:var(--navy);margin-top:.75em}
-
-}
+#p8-62-2-en{background:#f3f7f6;color:#102c44!important;display:block;margin:0 auto;width:100%;padding:clamp(12px,3vw,30px);box-sizing:border-box;text-align:left;font:normal 16px/1.42 Arial,sans-serif;--anim-content-fg:#102c44;--anim-content-link:#2745a2}
+#p8-62-2-en h3{margin:0 0 12px;color:#102c44!important;font:700 clamp(21px,3.8vw,33px)/1.12 Arial,sans-serif;letter-spacing:-.035em}
+#p8-62-2-en svg{max-width:100%;background:#f3f7f6;overflow:visible}
+#p8-62-2-en .p8-tools{display:flex;align-items:center;gap:12px;margin:12px 0}
+#p8-62-2-en button{font:600 14px/1.3 Arial,sans-serif;color:white!important;background:#203d7b;min-width:94px;padding:10px 12px;border-radius:20px;cursor:pointer}
+#p8-62-2-en input{flex:1;min-width:0;width:100%;accent-color:#007c70;cursor:ew-resize}
+#p8-62-2-en figcaption{font:normal clamp(15px,2.2vw,19px)/1.4 Arial,sans-serif;color:#102c44!important;text-align:left;max-width:none;padding:0;margin:0}
+#p8-62-2-en small{display:block;font:normal 13px/1.4 Arial,sans-serif;color:#40576a!important;margin-top:10px}
+#p8-62-2-en details{border:0;border-top:1px solid #b4c5cd;background:none;color:#20384b!important;box-shadow:none;padding:0;margin:15px 0 0;font:normal 14px/1.55 Arial,sans-serif}
+#p8-62-2-en summary{padding:10px 0;margin:0;background:transparent;color:#20384b!important;font-weight:600;cursor:pointer}
+#p8-62-2-en summary:before,#p8-62-2-en summary:after{display:none}
+#p8-62-2-en :focus-visible{outline:3px solid #b55113;outline-offset:3px}
+#p8-62-2-en details p{font:normal 14px/1.5 Arial,sans-serif;margin:8px 0 12px;color:#102c44!important}
+#p8-62-2-en details a{color:#20449f!important;overflow-wrap:anywhere}
+#p8-62-2-en details[open] summary{font-weight:bold}
+#p8-62-2-en .p8-tools[hidden]{display:none}
+#p8-62-2-en button{border:0}
 </style>
 <h3>The break-even point</h3>
-<p>Extra customer-minutes in the area that waits. Change the length of the small job.</p>
-<fieldset>
-<legend>Compare</legend>
-<label><input name="siemens-energy-umbral" type="radio" value="0" checked><span>30 min</span></label>
-<label><input name="siemens-energy-umbral" type="radio" value="1"><span>48 min</span></label>
-<label><input name="siemens-energy-umbral" type="radio" value="2"><span>50 min</span></label>
-<div class="case case0"><div class="key"><span>Delay if smaller area goes first</span><b>45,000</b></div><div class="bar" aria-hidden="true"><i class="" style="--w:60.0000%"></i></div><div class="key"><span>Delay if larger area goes first</span><b>72,000</b></div><div class="bar" aria-hidden="true"><i class="second" style="--w:96.0000%"></i></div><strong>Smaller area first</strong></div>
-<div class="case case1"><div class="key"><span>Delay if smaller area goes first</span><b>72,000</b></div><div class="bar" aria-hidden="true"><i class="" style="--w:96.0000%"></i></div><div class="key"><span>Delay if larger area goes first</span><b>72,000</b></div><div class="bar" aria-hidden="true"><i class="second" style="--w:96.0000%"></i></div><strong>Tie</strong></div>
-<div class="case case2"><div class="key"><span>Delay if smaller area goes first</span><b>75,000</b></div><div class="bar" aria-hidden="true"><i class="" style="--w:100.0000%"></i></div><div class="key"><span>Delay if larger area goes first</span><b>72,000</b></div><div class="bar" aria-hidden="true"><i class="second" style="--w:96.0000%"></i></div><strong>Larger area first</strong></div>
-</fieldset>
-<p class="outcome">At 48 minutes both orders add the same cumulative wait to the second area.</p>
-<p class="ref">5Sigmas example · No Omterra field data.</p>
-</div>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The break-even point" viewBox="0 0 680 338" style="font-family:Arial,sans-serif;display:block;width:100%;height:auto"><title>The break-even point</title><text x="24" y="29" font-size="22" fill="#546C7B" text-anchor="start" font-weight="650">Customer minutes avoided</text><text x="656" y="320" font-size="20" fill="#546C7B" text-anchor="end" font-weight="600">Short job duration · min</text><rect x="65" y="179.0" width="560" height="66.0" rx="0" fill="#F9E7D8" stroke="none" stroke-width="1"/><rect x="65" y="78" width="560" height="101.0" rx="0" fill="#D9EFE8" stroke="none" stroke-width="1"/><path d="M54 179.0L636 179.0" fill="none" stroke="#102C44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="40" y="185.0" font-size="18" fill="#102C44" text-anchor="middle" font-weight="650">0</text><g data-m="trace,0.3,4.3,0" opacity="1"><path d="M69.0 80.0L251.0 135.0L396.6 179.0L524.0 217.5L615.0 245.0" fill="none" stroke="#304CB5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/></g><path d="M69.0 80.0L69.0 252" fill="none" stroke="#546C7B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/><text x="69.0" y="283" font-size="21" fill="#102C44" text-anchor="middle" font-weight="650">30</text><g data-m="in,0.35,1.2,0" opacity="1"><circle cx="69.0" cy="80.0" r="8" fill="#007C70" stroke="#FFFFFF" stroke-width="3"/><text x="69.0" y="65.0" font-size="22" fill="#007C70" text-anchor="middle" font-weight="650">+27,000</text></g><path d="M251.0 135.0L251.0 252" fill="none" stroke="#546C7B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/><text x="251.0" y="283" font-size="21" fill="#102C44" text-anchor="middle" font-weight="650">40</text><g data-m="in,1.6,2.45,0" opacity="1"><circle cx="251.0" cy="135.0" r="8" fill="#007C70" stroke="#FFFFFF" stroke-width="3"/><text x="251.0" y="120.0" font-size="22" fill="#007C70" text-anchor="middle" font-weight="650">+12,000</text></g><path d="M396.6 179.0L396.6 252" fill="none" stroke="#546C7B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/><text x="396.6" y="283" font-size="21" fill="#102C44" text-anchor="middle" font-weight="650">48</text><g data-m="in,2.6,3.45,0" opacity="1"><circle cx="396.6" cy="179.0" r="8" fill="#007C70" stroke="#FFFFFF" stroke-width="3"/><text x="396.6" y="164.0" font-size="22" fill="#007C70" text-anchor="middle" font-weight="650">0</text></g><path d="M524.0 217.5L524.0 252" fill="none" stroke="#546C7B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/><text x="524.0" y="283" font-size="21" fill="#102C44" text-anchor="middle" font-weight="650">55</text><g data-m="in,3.475,4.325,0" opacity="1"><circle cx="524.0" cy="217.5" r="8" fill="#B55113" stroke="#FFFFFF" stroke-width="3"/><text x="524.0" y="202.5" font-size="22" fill="#B55113" text-anchor="middle" font-weight="650">-10,500</text></g><path d="M615.0 245.0L615.0 252" fill="none" stroke="#546C7B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/><text x="615.0" y="283" font-size="21" fill="#102C44" text-anchor="middle" font-weight="650">60</text><g data-m="in,4.1,4.949999999999999,0" opacity="1"><circle cx="615.0" cy="245.0" r="8" fill="#B55113" stroke="#FFFFFF" stroke-width="3"/><text x="615.0" y="230.0" font-size="22" fill="#B55113" text-anchor="middle" font-weight="650">-18,000</text></g></svg>
+<div class="p8-tools" hidden><button type="button">Play</button><input type="range" min="0" max="6000" value="6000" step="50" aria-label="Animation time"></div>
+<figcaption>At 48 minutes for the shorter task either order produces the same combined wait. Two more minutes favour starting with the larger district.<small>5sigmas · Hypothetical example</small></figcaption>
+<details><summary>Data and assumptions</summary>The break-even point Extra customer-minutes in the area that waits. Change the length of the small job. Compare 30 min 48 min 50 min Delay if smaller area goes first 45,000 Delay if larger area goes first 72,000 Smaller area first Delay if smaller area goes first 72,000 Delay if larger area goes first 72,000 Tie Delay if smaller area goes first 75,000 Delay if larger area goes first 72,000 Larger area first At 48 minutes both orders add the same cumulative wait to the second area. 5Sigmas example · No Omterra field data. </details>
+<script>
+(()=>{
+function animateDrawing(root,offset=0){
+ return [...root.querySelectorAll('[data-m]')].map(e=>{
+ let [kind,a,b,n]=e.dataset.m.split(',');a=+a;b=+b;
+ let frames={in:{opacity:[0,1]},out:{opacity:[1,0]},x:{transform:['translateX('+n+'px)','translateX(0px)']},y:{transform:['translateY('+n+'px)','translateY(0px)']},bar:{transform:['scaleX(0)','scaleX(1)']},rise:{transform:['scaleY(0)','scaleY(1)']},trace:{strokeDashoffset:[1.001,0]},pop:{transform:['scale(.02)','scale(1)'],opacity:[0,1]},spin:{transform:['rotate('+n+'deg)','rotate(0deg)']}}[kind];
+ if(kind==='trace')e=e.firstElementChild;
+ if(kind==='pop'||kind==='spin'){e.style.transformBox='fill-box';e.style.transformOrigin='center'}
+ let a1=e.animate(frames,{duration:1000*(b-a),delay:offset+1000*a,easing:kind==='x'||kind==='trace'?'linear':'cubic-bezier(.36,.03,.3,1)',fill:'both'});a1.pause();a1.currentTime=0;return a1
+ })
+}
+
+const root=document.currentScript.closest('figure'),tools=root.querySelector('.p8-tools'),button=tools.querySelector('button'),seek=tools.querySelector('input');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,anim=animateDrawing(root);
+let frame=0,t=0,last=0,used=false;
+function draw(ms){t=Math.min(ms,6000);anim.forEach(a=>a.currentTime=t);seek.value=t;seek.setAttribute('aria-valuetext',(t/1000).toFixed(1)+' s')}
+function stop(){cancelAnimationFrame(frame);frame=0;button.textContent=t>=6000?'Replay':'Play'}
+function tick(now){draw(now-last);if(t>=6000)stop();else frame=requestAnimationFrame(tick)}
+function play(){if(t>=6000)draw(0);last=performance.now()-t;frame=requestAnimationFrame(tick);button.textContent='Pause'}
+button.onclick=()=>{used=true;frame?stop():play()};
+seek.oninput=()=>{used=true;draw(+seek.value);stop()};
+tools.hidden=false;draw(6000);stop();
+new IntersectionObserver(([e])=>{if(e.isIntersecting&&!used&&!reduced){used=true;play()}else if(!e.isIntersecting&&frame){draw(6000);stop()}},{threshold:.25}).observe(root.querySelector('svg'));
+})()
+</script>
+</figure>
