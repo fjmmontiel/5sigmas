@@ -16,19 +16,46 @@ video: santander-brasil-video.mp4
 video_poster: santander-brasil-video.jpg
 video_title: Santander Brasil · ¿Qué fecha leyó la IA?
 video_summary: Santander Brasil usa IA para preparar mensajes a inversores. Qué pasa cuando cambia un dato del cliente entre una llamada y el envío.
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: santander-brasil-video-visual-text.vtt
 video_transcript: santander-brasil-video-transcript.html
 video_chapters:
-- name: Un dato del viernes
+- name: "La misma clienta en dos momentos"
   start: 0
-  end: 18
-- name: El borrador de Santander
-  start: 18
-  end: 36
-- name: Una comprobación antes del envío
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "La pista de la fecha"
+  start: 11.033333
+  end: 22.066667
+- name: "Los tres momentos de la actualización"
+  start: 22.066667
+  end: 33.1
+- name: "Un precedente en el control del gasto"
+  start: 33.1
+  end: 44.133333
+- name: "Cuatro mensajes con revisión"
+  start: 44.133333
+  end: 55.166667
+- name: "Margen después del coste fijo"
+  start: 55.166667
+  end: 66.2
+- name: "Margen para financiar el cambio inicial"
+  start: 66.2
+  end: 77.233333
+- name: "La dimensión de las incorporaciones previstas"
+  start: 77.233333
+  end: 88.266667
+- name: "De dónde vienen los ingresos"
+  start: 88.266667
+  end: 99.3
+- name: "Cada cien reales de ingresos"
+  start: 99.3
+  end: 110.133333
+- name: "Altas de desarrollo tecnológico"
+  start: 110.133333
+  end: 121.166667
+- name: "Saldo de tecnología al cierre del año"
+  start: 121.166667
+  end: 132.2
 ---
 
 # Santander Brasil · ¿Qué fecha leyó la IA?

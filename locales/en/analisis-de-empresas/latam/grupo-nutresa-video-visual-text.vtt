@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-What connects coffee, biscuits and a camera in a truck?
+00:00:00.000 --> 00:00:10.667
+The camera in the cab
+Nutresa reported that Opperar Colombia installed AI cameras in the cabs of ninety vehicles. They analyse driving and surroundings to generate alerts.
 
-00:00:06.000 --> 00:00:12.000
-Grupo Nutresa makes and distributes food.
+00:00:10.667 --> 00:00:21.700
+Which truck comes first
+Truck B records fifteen alerts over two hundred hours. A records ten over a hundred hours. At equal observation time A has the higher rate.
 
-00:00:12.000 --> 00:00:18.000
-In 2025 sales reached 20.6 trillion Colombian pesos.
+00:00:21.700 --> 00:00:32.733
+A hundred hours at the wheel
+The city rate falls from twenty to fifteen alerts per hundred hours and the highway rate from five to four. Route mix affects the combined result.
 
-00:00:18.000 --> 00:00:24.000
-In its 2024 report Nutresa described AI cameras in 90 vehicles in Colombia.
+00:00:32.733 --> 00:00:43.767
+What the camera could observe
+If the camera was active for only half of the hundred driving hours, ten alerts become twenty per hundred hours actually observed.
 
-00:00:24.000 --> 00:00:30.000
-They analyse driving and surroundings to issue preventive alerts.
+00:00:43.767 --> 00:00:54.800
+The missing events
+Twelve correct alerts out of twenty give 60% precision. With thirty actual events, eighteen would have gone without a warning.
 
-00:00:30.000 --> 00:00:36.000
-If alerts rise, how do we know whether the route has become riskier?
+00:00:54.800 --> 00:01:05.833
+Confirmed alerts per hundred hours
+With the camera active for a hundred hours, eight confirmed alerts are below a review threshold of ten. Twenty-five exceed it by fifteen.
 
-00:00:36.000 --> 00:00:42.000
-The first route has ten alerts in a hundred hours of driving.
+00:01:05.833 --> 00:01:16.867
+Required contribution per unit
+At forty thousand pesos for each administrative hour freed, three hundred hours cover twelve million pesos in yearly cost.
 
-00:00:42.000 --> 00:00:48.000
-The second has fifteen in two hundred hours. The rate is lower.
+00:01:16.867 --> 00:01:27.367
+Distance and emissions avoided
+Nutresa credited dynamic route planning in 2024 with reductions of 154,892 kilometres and 128 tonnes of carbon dioxide equivalent.
 
-00:00:48.000 --> 00:00:54.000
-What do reviewed trips with no alerts reveal?
+00:01:27.367 --> 00:01:37.867
+Electric trucks for chilled products
+In Medellín the partnership between Opperar and Renting Colombia enabled the acquisition of twelve electric trucks to transport chilled products.
+
+00:01:37.867 --> 00:01:47.867
+Nutresa’s two markets
+Nutresa sales rose 10.7% to 20.6 trillion Colombian pesos in 2025. Colombia accounted for 59.6% of revenue.
+
+00:01:47.867 --> 00:01:58.900
+Operating profit per hundred pesos
+Reported operating margin rose from 9.9% to 11.7%. Excluding non-recurring expenses for 2025 brought the adjusted margin to 14.3%.
+
+00:01:58.900 --> 00:02:09.933
+Property and equipment payments
+In the first nine months of 2025 the group paid 255,492 million pesos for property, plant and equipment. The previous figure was 353,162 million.

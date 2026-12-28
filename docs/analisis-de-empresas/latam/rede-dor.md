@@ -16,19 +16,46 @@ video: rede-dor-video.mp4
 video_poster: rede-dor-video.jpg
 video_title: Rede D’Or · La cita que se adelanta deja otro hueco
 video_summary: Rede D’Or usa IA para gestionar ausencias en consultas y pruebas. Dos semanas de agenda muestran cuándo adelantar una cita permite atender a más personas.
-video_duration: PT54S
+video_duration: PT132.333333S
 video_captions: rede-dor-video-visual-text.vtt
 video_transcript: rede-dor-video-transcript.html
 video_chapters:
-- name: El hueco de las diez
+- name: "Dos martes en la agenda"
   start: 0
-  end: 18
-- name: Una agenda imaginaria
-  start: 18
-  end: 36
-- name: La segunda cita
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Dora conecta el chat con la agenda"
+  start: 11.033333
+  end: 22.033333
+- name: "De la cancelación a la visita"
+  start: 22.033333
+  end: 33.066667
+- name: "Cuatro martes a las diez"
+  start: 33.066667
+  end: 44.1
+- name: "Un turno de llamadas"
+  start: 44.1
+  end: 55.133333
+- name: "Qué ocurre con los huecos liberados"
+  start: 55.133333
+  end: 66.166667
+- name: "El saldo a catorce días"
+  start: 66.166667
+  end: 77.2
+- name: "Cuatro visitas y dos semanas de seguimiento"
+  start: 77.2
+  end: 88.233333
+- name: "Las camas de la red"
+  start: 88.233333
+  end: 99.233333
+- name: "Las obras de la red hospitalaria"
+  start: 99.233333
+  end: 110.266667
+- name: "De la obra a la apertura"
+  start: 110.266667
+  end: 121.3
+- name: "Inversión de la red en 2025"
+  start: 121.3
+  end: 132.333333
 ---
 
 # Rede D’Or · La cita que se adelanta deja otro hueco

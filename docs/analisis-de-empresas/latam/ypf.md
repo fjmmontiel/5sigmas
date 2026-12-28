@@ -16,19 +16,46 @@ video: ypf-video.mp4
 video_poster: ypf-video.jpg
 video_title: YPF · ¿A qué hora se enteró el ingeniero?
 video_summary: YPF y Corva conectan especialistas con equipos de campo. Un ejemplo calcula cuánto tiempo se gana al detectar una desviación antes.
-video_duration: PT54S
+video_duration: PT131.666667S
 video_captions: ypf-video-visual-text.vtt
 video_transcript: ypf-video-transcript.html
 video_chapters:
-- name: Un pozo va más despacio
+- name: "Cuándo llega la información"
   start: 0
-  end: 18
-- name: El centro de YPF
-  start: 18
-  end: 36
-- name: La prueba del reloj
-  start: 36
-  end: 54
+  end: 10.666667
+- name: "La sala de Torre Madero"
+  start: 10.666667
+  end: 21.7
+- name: "Los minutos del aviso"
+  start: 21.7
+  end: 32.733333
+- name: "Ocho minutos menos"
+  start: 32.733333
+  end: 43.766667
+- name: "La unidad de campo"
+  start: 43.766667
+  end: 54.8
+- name: "Diez días repartidos entre dos pozos"
+  start: 54.8
+  end: 65.833333
+- name: "Recomendaciones para otro pozo"
+  start: 65.833333
+  end: 76.866667
+- name: "Margen después del coste fijo"
+  start: 76.866667
+  end: 87.9
+- name: "Saldo al repetir la campaña"
+  start: 87.9
+  end: 98.933333
+- name: "A quién vende YPF"
+  start: 98.933333
+  end: 109.966667
+- name: "Inversión sin operar el activo"
+  start: 109.966667
+  end: 120.633333
+- name: "Inversión trimestral y acumulada"
+  start: 120.633333
+  end: 131.666667
 ---
 
 # YPF · ¿A qué hora se enteró el ingeniero?

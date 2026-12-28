@@ -16,19 +16,46 @@ video: petrobras-video.mp4
 video_poster: petrobras-video.jpg
 video_title: Petrobras · Una imagen del fondo marino que llega el lunes
 video_summary: La primera fase del proyecto de Mero cubrió 222 km². Cómo distinguir el tiempo que gana una imagen del tiempo que gana el equipo que decide.
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: petrobras-video-visual-text.vtt
 video_transcript: petrobras-video-transcript.html
 video_chapters:
-- name: El negocio de Petrobras
+- name: "Una red en el fondo del mar"
   start: 0
-  end: 18
-- name: Los cables de Mero
-  start: 18
-  end: 36
-- name: A tiempo para decidir
-  start: 36
-  end: 54
+  end: 10.833333
+- name: "La red de sensores de Mero"
+  start: 10.833333
+  end: 21.866667
+- name: "Lectura de las señales con la UFRJ"
+  start: 21.866667
+  end: 32.9
+- name: "Dos visitas a las mismas diez estaciones"
+  start: 32.9
+  end: 43.933333
+- name: "La misma imagen en dos fechas"
+  start: 43.933333
+  end: 54.966667
+- name: "Ganar horas y llegar a tiempo"
+  start: 54.966667
+  end: 66
+- name: "Coste de repetir la campaña sísmica"
+  start: 66
+  end: 77.033333
+- name: "De la actividad al saldo"
+  start: 77.033333
+  end: 88.066667
+- name: "Qué cambia si hay pagos comprometidos"
+  start: 88.066667
+  end: 99.1
+- name: "Quién participa en Mero"
+  start: 99.1
+  end: 110.133333
+- name: "Qué compensaron las ventas exteriores"
+  start: 110.133333
+  end: 121.166667
+- name: "Dos destinos de las ventas"
+  start: 121.166667
+  end: 132.2
 ---
 
 # Petrobras · Una imagen del fondo marino que llega el lunes

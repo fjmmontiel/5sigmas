@@ -16,19 +16,46 @@ video: coca-cola-femsa-video.mp4
 video_poster: coca-cola-femsa-video.jpg
 video_title: Coca-Cola FEMSA · ¿Vendió más o vendió antes?
 video_summary: Coca-Cola FEMSA usa simulaciones con IA en Brasil, México y Colombia. ¿Cuánto volumen adicional queda una vez que termina la promoción?
-video_duration: PT54S
+video_duration: PT132S
 video_captions: coca-cola-femsa-video-visual-text.vtt
 video_transcript: coca-cola-femsa-video-transcript.html
 video_chapters:
-- name: Una semana con descuento
+- name: "La compra adelantada"
   start: 0
-  end: 18
-- name: La simulación
-  start: 18
-  end: 36
-- name: El verdadero incremento
-  start: 36
-  end: 54
+  end: 10.833333
+- name: "Alcance del asistente comercial"
+  start: 10.833333
+  end: 21.866667
+- name: "Dónde se simulan las promociones"
+  start: 21.866667
+  end: 32.7
+- name: "De la recomendación a la venta verificada"
+  start: 32.7
+  end: 43.733333
+- name: "El dinero que entra en la tienda"
+  start: 43.733333
+  end: 54.766667
+- name: "Ingresos pendientes de recuperar"
+  start: 54.766667
+  end: 65.8
+- name: "El gasto frente al valor recuperado"
+  start: 65.8
+  end: 76.833333
+- name: "Las cuentas de la embotelladora"
+  start: 76.833333
+  end: 87.866667
+- name: "Ingreso medio por caja unidad"
+  start: 87.866667
+  end: 98.9
+- name: "Dos cifras para la inversión"
+  start: 98.9
+  end: 109.933333
+- name: "Calendario de inversión de 2025"
+  start: 109.933333
+  end: 120.966667
+- name: "Presupuesto de inversión para 2026"
+  start: 120.966667
+  end: 132
 ---
 
 # Coca-Cola FEMSA · ¿Vendió más o vendió antes?

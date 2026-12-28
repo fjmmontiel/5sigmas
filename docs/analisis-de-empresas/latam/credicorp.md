@@ -16,19 +16,46 @@ video: credicorp-video.mp4
 video_poster: credicorp-video.jpg
 video_title: Credicorp · Un pago pendiente y dos consultas
 video_summary: Credicorp mide las consultas que resuelven los asistentes de BCP y Yape. Qué cambia cuando el cliente llama después por el mismo pago.
-video_duration: PT54S
+video_duration: PT132.166667S
 video_captions: credicorp-video-visual-text.vtt
 video_transcript: credicorp-video-transcript.html
 video_chapters:
-- name: Un mensaje en dos canales
+- name: "Dos contactos por el mismo pago"
   start: 0
-  end: 18
-- name: Lo que declara Credicorp
-  start: 18
-  end: 36
-- name: Siete días después
-  start: 36
-  end: 54
+  end: 11
+- name: "Qué cuentan los asistentes"
+  start: 11
+  end: 22.033333
+- name: "Después del chat"
+  start: 22.033333
+  end: 33.066667
+- name: "Cuando llaman los dos"
+  start: 33.066667
+  end: 44.1
+- name: "El punto de equilibrio"
+  start: 44.1
+  end: 55.133333
+- name: "Margen para financiar la integración"
+  start: 55.133333
+  end: 66.166667
+- name: "¿A quién llega la IA?"
+  start: 66.166667
+  end: 77.2
+- name: "El negocio de intereses"
+  start: 77.2
+  end: 88.233333
+- name: "Inversión consolidada en intangibles"
+  start: 88.233333
+  end: 99.066667
+- name: "Cómo se distribuyen las altas de 2025"
+  start: 99.066667
+  end: 110.1
+- name: "Transacciones trimestrales de Yape"
+  start: 110.1
+  end: 121.133333
+- name: "Peso de las operaciones con ingresos"
+  start: 121.133333
+  end: 132.166667
 ---
 
 # Credicorp · Un pago pendiente y dos consultas

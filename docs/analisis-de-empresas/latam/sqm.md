@@ -16,19 +16,46 @@ video: sqm-video.mp4
 video_poster: sqm-video.jpg
 video_title: SQM · La cola de camiones que desaparece de la báscula
 video_summary: SQM y Migtra llevaron las previsiones de llegada a la zona de descarga. Cuatro camiones muestran cómo distinguir el tiempo que se gana de la cola que se desplaza.
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: sqm-video-visual-text.vtt
 video_transcript: sqm-video-transcript.html
 video_chapters:
-- name: En la zona de descarga
+- name: "La fila a las ocho"
   start: 0
-  end: 18
-- name: Cuatro camiones
-  start: 18
-  end: 36
-- name: El turno completo
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Camiones hacia Coya Sur"
+  start: 11.033333
+  end: 22.066667
+- name: "El alcance anunciado en 2022"
+  start: 22.066667
+  end: 33.1
+- name: "El turno de las ocho"
+  start: 33.1
+  end: 44.133333
+- name: "La cola se mueve"
+  start: 44.133333
+  end: 55.166667
+- name: "Una hora de espera, tres facturas"
+  start: 55.166667
+  end: 66.2
+- name: "Consultas contrastadas con la carga"
+  start: 66.2
+  end: 77.233333
+- name: "Capacidad de financiar el servicio"
+  start: 77.233333
+  end: 88.266667
+- name: "Litio y derivados"
+  start: 88.266667
+  end: 99.3
+- name: "Ingresos hasta septiembre"
+  start: 99.3
+  end: 110.3
+- name: "Inversión de capital realizada"
+  start: 110.3
+  end: 121.333333
+- name: "Distribución del plan de inversión"
+  start: 121.333333
+  end: 132.366667
 ---
 
 # SQM · La cola de camiones que desaparece de la báscula

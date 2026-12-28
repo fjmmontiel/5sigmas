@@ -16,19 +16,46 @@ video: america-movil-video.mp4
 video_poster: america-movil-video.jpg
 video_title: América Móvil · La llamada que desaparece durante una avería
 video_summary: América Móvil usa IA en canales de atención digital. Cómo comprobar si un aviso de avería resolvió la duda del cliente o aplazó la llamada.
-video_duration: PT54S
+video_duration: PT131.833333S
 video_captions: america-movil-video-visual-text.vtt
 video_transcript: america-movil-video-transcript.html
 video_chapters:
-- name: Una avería y dos mensajes
+- name: "La misma avería vista desde casa"
   start: 0
-  end: 18
-- name: Antes de llamar
-  start: 18
-  end: 36
-- name: El segundo contacto
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Cuántos hogares llaman"
+  start: 11.033333
+  end: 21.866667
+- name: "Proporción de avisos innecesarios"
+  start: 21.866667
+  end: 32.9
+- name: "La hora que se promete al barrio"
+  start: 32.9
+  end: 43.933333
+- name: "Qué parte del coste se recupera"
+  start: 43.933333
+  end: 54.966667
+- name: "Resolución durante las siguientes 24 horas"
+  start: 54.966667
+  end: 66
+- name: "Cómo evolucionó la gestión en línea"
+  start: 66
+  end: 77.033333
+- name: "La factura llega al móvil"
+  start: 77.033333
+  end: 87.7
+- name: "Cuánto creció el grupo"
+  start: 87.7
+  end: 98.733333
+- name: "El peso de la red móvil"
+  start: 98.733333
+  end: 109.766667
+- name: "Inversión prevista y realizada"
+  start: 109.766667
+  end: 120.8
+- name: "Presupuesto de inversión para 2026"
+  start: 120.8
+  end: 131.833333
 ---
 
 # América Móvil · La llamada que desaparece durante una avería

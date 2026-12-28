@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Two batches of beer can have the same average temperature.
+00:00:00.000 --> 00:00:10.667
+Same average, different variation
+Both tanks average twenty degrees. In the green series the temperature swings four degrees either side of the average.
 
-00:00:06.000 --> 00:00:12.000
-One stays steady. The other fluctuates all day.
+00:00:10.667 --> 00:00:20.833
+From software to production equipment
+According to iSystems its Leaf software controls process variables on 77 Ambev machines. These include boilers, evaporators and refrigeration compressors.
 
-00:00:12.000 --> 00:00:18.000
-How much does the brewery spend correcting those swings?
+00:00:20.833 --> 00:00:31.667
+A change at the inlet
+As flow rises the controller requests more cooling. A subsequent temperature reading shows how long the line takes to respond.
 
-00:00:18.000 --> 00:00:24.000
-Supplier iSystems says its AI adjusts 77 machines in Ambev’s brewing process.
+00:00:31.667 --> 00:00:42.700
+Two separate reductions
+The supplier reported a 76% fall in the standard deviation of temperature and a 4% fall in energy consumed. Each series starts at a hundred.
 
-00:00:24.000 --> 00:00:30.000
-It reports a 76% fall in the standard deviation of process temperature.
+00:00:42.700 --> 00:00:53.733
+With 96 energy units
+If consumption falls from a hundred to 96 units and output falls from a hundred to ninety litres, energy per litre rises 6.7%.
 
-00:00:30.000 --> 00:00:36.000
-It also reports a 4% drop in energy use.
+00:00:53.733 --> 00:01:04.767
+Two motors, one bill
+As flow increases the compressor uses less energy and the pump more. In the middle scenario combined energy falls to 94 kilowatt-hours.
 
-00:00:36.000 --> 00:00:42.000
-To assess the saving we need to know how much beer the plant produced.
+00:01:04.767 --> 00:01:15.800
+Adjustments handled by plant staff
+After rehearsing the shift handover the plant would resolve 89 of a hundred adjustments. The remaining eleven would still require supplier help.
 
-00:00:42.000 --> 00:00:48.000
-If energy use and litres both fall 4%, energy per litre stays the same.
+00:01:15.800 --> 00:01:26.833
+The break-even point
+Each megawatt-hour the plant avoids buying frees up five hundred reais. Avoiding 120 a year would cover sixty thousand reais of control costs.
 
-00:00:48.000 --> 00:00:54.000
-What changes when the brewery makes the same volume with the same recipe?
+00:01:26.833 --> 00:01:37.867
+Surplus available to recover setup costs
+Saving 150 megawatt-hours a year at constant cost would build up 45,000 reais in three years to fund installation.
+
+00:01:37.867 --> 00:01:47.700
+Litres and sales
+Ambev sold 175.83 million hectolitres in 2025, down 3.3%. Revenue per hectolitre climbed 2.1% to 501.9 reais.
+
+00:01:47.700 --> 00:01:58.733
+Group sales and beer in Brazil
+Group net sales fell 1.4%. Beer sold in Brazil contributed 40,230.6 million reais in 2025.
+
+00:01:58.733 --> 00:02:09.567
+Tangible and intangible investment
+Consolidated investment fell while Brazil added 207.2 million reais. Spending elsewhere dropped by 365.8 million.

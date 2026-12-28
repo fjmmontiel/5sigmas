@@ -16,19 +16,46 @@ video: grupo-nutresa-video.mp4
 video_poster: grupo-nutresa-video.jpg
 video_title: Grupo Nutresa · Lo que ven las cámaras de 90 vehículos de reparto
 video_summary: Grupo Nutresa instaló cámaras con IA en 90 vehículos. Por qué el tiempo al volante cambia la lectura de los avisos que recibe cada conductor.
-video_duration: PT54S
+video_duration: PT131.7S
 video_captions: grupo-nutresa-video-visual-text.vtt
 video_transcript: grupo-nutresa-video-transcript.html
 video_chapters:
-- name: La cámara en la cabina
+- name: "La cámara en la cabina"
   start: 0
-  end: 18
-- name: El aviso durante la ruta
-  start: 18
-  end: 36
-- name: Dos recorridos imaginarios
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Qué camión aparece primero"
+  start: 11.033333
+  end: 22.066667
+- name: "Cien horas al volante"
+  start: 22.066667
+  end: 33.1
+- name: "Qué horas vio la cámara"
+  start: 33.1
+  end: 44.133333
+- name: "Los eventos que faltan"
+  start: 44.133333
+  end: 55.166667
+- name: "Avisos confirmados por cien horas"
+  start: 55.166667
+  end: 66.2
+- name: "Cuánto debe aportar cada unidad"
+  start: 66.2
+  end: 77.233333
+- name: "Distancia y emisiones evitadas"
+  start: 77.233333
+  end: 88.266667
+- name: "Camiones eléctricos para refrigerados"
+  start: 88.266667
+  end: 98.6
+- name: "Las dos geografías de Nutresa"
+  start: 98.6
+  end: 109.633333
+- name: "Resultado operativo por cada cien pesos"
+  start: 109.633333
+  end: 120.666667
+- name: "Pagos por propiedades y equipo"
+  start: 120.666667
+  end: 131.7
 ---
 
 # Grupo Nutresa · Lo que ven las cámaras de 90 vehículos de reparto

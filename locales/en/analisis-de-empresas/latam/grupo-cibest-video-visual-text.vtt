@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-A team reviews a hundred alerts and finds ten real incidents.
+00:00:00.000 --> 00:00:10.833
+The morning queue
+Out of a hundred alerts at the start of a shift only twenty reach the queue. Assessing the filter requires checking what was left out.
 
-00:00:06.000 --> 00:00:12.000
-A new filter sends it only twenty alerts.
+00:00:10.833 --> 00:00:21.867
+Hits among reviewed cases
+Previously a hundred reviews identified ten incidents. Now twenty reviews identify nine. The share of confirmed cases rises to 45%.
 
-00:00:12.000 --> 00:00:18.000
-How do we know what happened to the other eighty?
+00:00:21.867 --> 00:00:32.900
+The tenth incident
+The twenty visible alerts include nine incidents and eleven false alarms. A tenth incident sits among the eighty discarded alerts.
 
-00:00:18.000 --> 00:00:24.000
-Grupo Cibest uses AI in cybersecurity investigations.
+00:00:32.900 --> 00:00:43.933
+Chance of finding the missed incident
+In a random sample without replacement, checking forty discarded alerts gives a 50% chance of finding the single incident. Checking 76 raises it to 95%.
 
-00:00:24.000 --> 00:00:30.000
-Its 2025 report describes fewer false alarms.
+00:00:43.933 --> 00:00:54.967
+Share of cost recovered
+At a quarterly cost of 24 million pesos and eighty thousand per hour, eliminating three hundred hours of duplicate work pays for the review.
 
-00:00:30.000 --> 00:00:36.000
-It also says analysts have more time for in-depth work.
+00:00:54.967 --> 00:01:06.000
+Room after independent checks
+If a hundred of the 410 hours must remain for independent checks, the quarterly budget available for training falls from 8.8 to 0.8 million pesos.
 
-00:00:36.000 --> 00:00:42.000
-Back to our example. Nine of the twenty alerts were real incidents.
+00:01:06.000 --> 00:01:16.500
+The scope of Grupo Cibest
+Grupo Cibest became the parent company in May 2025. Bancolombia reported a customer base above 33 million across the businesses.
 
-00:00:42.000 --> 00:00:48.000
-The tenth was among the eighty discarded alerts.
+00:01:16.500 --> 00:01:27.533
+Group interest flows
+Interest expense fell faster than income. Reported net interest income from continuing operations increased by 259 billion Colombian pesos.
 
-00:00:48.000 --> 00:00:54.000
-Who checks a sample of the cases left out?
+00:01:27.533 --> 00:01:38.367
+Margin on interest-earning assets
+On interest-earning assets, net interest and valuation margin went from 6.39% to 6.13%. That represents a decline of 26 basis points.
+
+00:01:38.367 --> 00:01:49.200
+The Avista acquisition
+The Avista acquisition closed on August third for 175 billion pesos. Its business includes loans repaid through payroll or pension deductions.
+
+00:01:49.200 --> 00:02:00.233
+Assets included in the valuation
+The valuation allocated 131,988 million pesos to three intangible assets. Software accounted for 40,031 million within the Avista purchase.
+
+00:02:00.233 --> 00:02:10.900
+Net intangible assets excluding goodwill
+Group net intangibles rose by 179,776 million pesos in nine months. The figure excludes goodwill and includes acquisitions.

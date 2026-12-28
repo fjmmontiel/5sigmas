@@ -16,19 +16,46 @@ video: inbursa-video.mp4
 video_poster: inbursa-video.jpg
 video_title: Inbursa · Quién pone el reloj al abrir una cuenta
 video_summary: Apoint cifra en un 96 % la reducción de los plazos de apertura en Inbursa. Qué midió el proveedor y cuánto tiempo necesita el cliente para usar su cuenta.
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: inbursa-video-visual-text.vtt
 video_transcript: inbursa-video-transcript.html
 video_chapters:
-- name: Una cuenta nueva
+- name: "Qué mide el caso publicado por Apoint"
   start: 0
-  end: 18
-- name: Dónde empieza el reloj
-  start: 18
-  end: 36
-- name: La media de la oficina
-  start: 36
-  end: 54
+  end: 10.833333
+- name: "Las etapas de la automatización"
+  start: 10.833333
+  end: 21.866667
+- name: "Dónde termina la medición"
+  start: 21.866667
+  end: 32.9
+- name: "Tres caminos para ahorrar 96 minutos"
+  start: 32.9
+  end: 43.933333
+- name: "Dos fechas en un recibo"
+  start: 43.933333
+  end: 54.966667
+- name: "El expediente más lento"
+  start: 54.966667
+  end: 66
+- name: "Los que se marchan"
+  start: 66
+  end: 77.033333
+- name: "Tiempo hasta resolver una solicitud"
+  start: 77.033333
+  end: 88.066667
+- name: "El turno que se libera en la sucursal"
+  start: 88.066667
+  end: 99.1
+- name: "Volver a la sucursal"
+  start: 99.1
+  end: 110.133333
+- name: "Cartera y eficiencia del grupo"
+  start: 110.133333
+  end: 121.166667
+- name: "Valor neto de las licencias de software"
+  start: 121.166667
+  end: 132.2
 ---
 
 # Inbursa · Quién pone el reloj al abrir una cuenta

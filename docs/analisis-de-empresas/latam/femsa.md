@@ -16,19 +16,46 @@ video: femsa-video.mp4
 video_poster: femsa-video.jpg
 video_title: FEMSA · ¿Quién pagó la botella que cambió de manos?
 video_summary: Cómo funciona la tienda Grab & Go que OXXO abrió en Monterrey y por qué el inventario puede cuadrar aunque el recibo llegue al cliente equivocado.
-video_duration: PT54S
+video_duration: PT132.133333S
 video_captions: femsa-video-visual-text.vtt
 video_transcript: femsa-video-transcript.html
 video_chapters:
-- name: Dos clientes y una botella
+- name: "La botella cambia de manos"
   start: 0
-  end: 18
-- name: La cesta que ve la cámara
-  start: 18
-  end: 36
-- name: Una cuenta que sí cuadra
-  start: 36
-  end: 54
+  end: 11
+- name: "La prueba de compra en Monterrey"
+  start: 11
+  end: 22
+- name: "Entrar en Grab & Go"
+  start: 22
+  end: 33.033333
+- name: "¿Cuándo recuperas el tiempo?"
+  start: 33.033333
+  end: 44.066667
+- name: "Dos recibos para una botella"
+  start: 44.066667
+  end: 55.1
+- name: "La prueba de las dos cuentas"
+  start: 55.1
+  end: 66.133333
+- name: "Compras con recibo y cobro correctos"
+  start: 66.133333
+  end: 77.166667
+- name: "Cuánto debe aportar cada unidad"
+  start: 77.166667
+  end: 88.2
+- name: "Inversión que cubriría el excedente"
+  start: 88.2
+  end: 99.233333
+- name: "La red y el grupo"
+  start: 99.233333
+  end: 110.266667
+- name: "La red de Proximidad Américas"
+  start: 110.266667
+  end: 121.1
+- name: "Inversión de capital de FEMSA"
+  start: 121.1
+  end: 132.133333
 ---
 
 # FEMSA · ¿Quién pagó la botella que cambió de manos?

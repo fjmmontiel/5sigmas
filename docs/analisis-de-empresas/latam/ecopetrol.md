@@ -16,19 +16,46 @@ video: ecopetrol-video.mp4
 video_poster: ecopetrol-video.jpg
 video_title: Ecopetrol · Por qué la cuenta de la IA da un 7 %
 video_summary: Ecopetrol atribuye 3,5 millones de dólares a la IA en 2025. Una bomba de crudo explica por qué calcula el retorno a cinco años.
-video_duration: PT54S
+video_duration: PT131.866667S
 video_captions: ecopetrol-video-visual-text.vtt
 video_transcript: ecopetrol-video-transcript.html
 video_chapters:
-- name: La cuenta de la IA
+- name: "Qué suma Ecopetrol"
   start: 0
-  end: 18
-- name: El trabajo de una bomba
-  start: 18
-  end: 36
-- name: Cinco años en una cifra
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Qué cambió en el efecto de la IA"
+  start: 11.033333
+  end: 22.066667
+- name: "Ahorro energético comunicado por Cenit"
+  start: 22.066667
+  end: 32.566667
+- name: "El mismo contador, dos resultados"
+  start: 32.566667
+  end: 43.6
+- name: "Energía evitada al mismo caudal"
+  start: 43.6
+  end: 54.633333
+- name: "Qué parte del coste se recupera"
+  start: 54.633333
+  end: 65.666667
+- name: "Del ingreso al beneficio bruto"
+  start: 65.666667
+  end: 76.7
+- name: "La inversión y los efectos del año"
+  start: 76.7
+  end: 87.733333
+- name: "Cuatro ejercicios de inversión en IA"
+  start: 87.733333
+  end: 98.766667
+- name: "Cuánto queda de las ventas adicionales"
+  start: 98.766667
+  end: 109.8
+- name: "Umbral sobre las ventas adicionales"
+  start: 109.8
+  end: 120.833333
+- name: "Dos preguntas para dos periodos"
+  start: 120.833333
+  end: 131.866667
 ---
 
 # Ecopetrol · Por qué la cuenta de la IA da un 7 %

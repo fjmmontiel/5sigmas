@@ -16,19 +16,46 @@ video: gmexico-transportes-video.mp4
 video_poster: gmexico-transportes-video.jpg
 video_title: GMéxico Transportes · El diésel que cuesta mover una carga
 video_summary: GMXT instaló Trip Optimizer en 361 locomotoras en dos años. Cómo separar el efecto de ajustar la potencia del de llenar mejor los vagones.
-video_duration: PT54S
+video_duration: PT132.033333S
 video_captions: gmexico-transportes-video-visual-text.vtt
 video_transcript: gmexico-transportes-video-transcript.html
 video_chapters:
-- name: La pendiente del trayecto
+- name: "Control de potencia a bordo"
   start: 0
-  end: 18
-- name: El peso de la carga
-  start: 18
-  end: 36
-- name: La comparación
-  start: 36
-  end: 54
+  end: 10.666667
+- name: "Dos trenes en cien kilómetros"
+  start: 10.666667
+  end: 21.7
+- name: "La ruta de ida y vuelta"
+  start: 21.7
+  end: 32.733333
+- name: "El regreso vacío"
+  start: 32.733333
+  end: 43.766667
+- name: "Del equipo instalado al uso"
+  start: 43.766667
+  end: 54.8
+- name: "El mismo recorrido con control activo"
+  start: 54.8
+  end: 65.833333
+- name: "El margen de un recorrido"
+  start: 65.833333
+  end: 76.866667
+- name: "Ahorro anual para cubrir la instalación"
+  start: 76.866667
+  end: 87.9
+- name: "El año de GMXT"
+  start: 87.9
+  end: 98.933333
+- name: "La carga crece más que los ingresos"
+  start: 98.933333
+  end: 109.966667
+- name: "El recorrido de 838,9 millones de pesos"
+  start: 109.966667
+  end: 121
+- name: "Altas de equipos en 2025"
+  start: 121
+  end: 132.033333
 ---
 
 # GMéxico Transportes · El diésel que cuesta mover una carga

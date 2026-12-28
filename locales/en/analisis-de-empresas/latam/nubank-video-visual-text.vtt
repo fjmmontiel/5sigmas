@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-You disconnect AI from your bank. What happens to yesterday’s statement?
+00:00:00.000 --> 00:00:11.000
+What changes when access is revoked
+A statement is shared on Monday. Revoking permission on Tuesday blocks further requests. The copy sent on Monday may still be held by the recipient.
 
-00:00:06.000 --> 00:00:12.000
-Nubank offers accounts, cards and loans.
+00:00:11.000 --> 00:00:21.500
+What customers authorise
+Nubank distinguishes looking up transactions from requesting a Pix payment. Before connecting an assistant the customer can check which capability is being granted.
 
-00:00:12.000 --> 00:00:18.000
-In 2025 Nu recorded revenue of US$15.775 billion.
+00:00:21.500 --> 00:00:32.533
+Where each record sits
+Action history is available in Nubank. Requests to delete a copy already delivered go to the AI provider that received the data.
 
-00:00:18.000 --> 00:00:24.000
-In Brazil Nubank lets customers authorise queries from an external AI.
+00:00:32.533 --> 00:00:43.567
+The statement changes on Wednesday
+After disconnection a fifteen-real credit arrives on Wednesday. Spending at the bank falls to 65 while Monday’s copy still shows eighty.
 
-00:00:24.000 --> 00:00:30.000
-With the right permission, the assistant can check transactions.
+00:00:43.567 --> 00:00:54.600
+Did people understand both effects?
+Ninety of a hundred people understand that future access ends. Only sixty also answer correctly about data shared before disconnection.
 
-00:00:30.000 --> 00:00:36.000
-An assisted Pix payment needs approval in the bank’s app.
+00:00:54.600 --> 00:01:05.633
+Share of cost recovered
+Preparing a receipt costs 24,000 reais per quarter. If each avoided enquiry frees sixteen reais it takes 1,500 to cover the investment.
 
-00:00:36.000 --> 00:00:42.000
-Nubank says revoking the connection prevents new requests.
+00:01:05.633 --> 00:01:16.667
+Annual margin from receipts
+Avoiding two thousand enquiries would leave eight thousand reais per quarter after preparing receipts. Repeating that result would yield 32,000 reais a year.
 
-00:00:42.000 --> 00:00:48.000
-Data the provider has already received may remain in its systems.
+00:01:16.667 --> 00:01:27.700
+Nu Holdings at a glance
+Nu revenue reached 15,775 million dollars in 2025, up 37%. Interest and related results accounted for 85.2% of the total.
 
-00:00:48.000 --> 00:00:54.000
-Can the customer see that distinction before sharing a first statement?
+00:01:27.700 --> 00:01:38.533
+Customer base growth
+Nu ended 2025 with 131 million customers. It added 3.7 million in the third quarter of 2026 to reach 143 million worldwide.
+
+00:01:38.533 --> 00:01:49.533
+Use of agents inside the app
+In December Nu reported eighteen million customers using AI agents in its app. The number of third-party connections remains unknown.
+
+00:01:49.533 --> 00:02:00.567
+Carrying value of internal intangibles
+Nu recorded internal intangible additions of 285.7 million dollars and a positive currency effect of 64.6 million. The balance closed at 492 million.
+
+00:02:00.567 --> 00:02:11.067
+Customer support and operating costs
+Customer support and operating expenses rose 47.2 million dollars in a year. The category includes other banking activities.

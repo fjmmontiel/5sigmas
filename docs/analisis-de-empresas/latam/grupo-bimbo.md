@@ -16,19 +16,46 @@ video: grupo-bimbo-video.mp4
 video_poster: grupo-bimbo-video.jpg
 video_title: Grupo Bimbo · La norma que cambió ayer
 video_summary: Grupo Bimbo describe un agente de IA para consultar políticas en GB On. Una devolución permite probar si el sistema encuentra la versión vigente.
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: grupo-bimbo-video-visual-text.vtt
 video_transcript: grupo-bimbo-video-transcript.html
 video_chapters:
-- name: La norma que cambió ayer
+- name: "La versión vigente"
   start: 0
-  end: 18
-- name: El portal interno
-  start: 18
-  end: 36
-- name: La prueba de la versión
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Doce paquetes de vuelta"
+  start: 11.033333
+  end: 22.033333
+- name: "Una semana con dos calendarios"
+  start: 22.033333
+  end: 33.066667
+- name: "Cómo se ocultan dos errores"
+  start: 33.066667
+  end: 44.1
+- name: "Respuestas con cita y versión correctas"
+  start: 44.1
+  end: 55.133333
+- name: "El gasto frente al valor recuperado"
+  start: 55.133333
+  end: 66.166667
+- name: "Margen para preparar el catálogo"
+  start: 66.166667
+  end: 77.2
+- name: "Formación digital en Bimbo"
+  start: 77.2
+  end: 88.233333
+- name: "Diez años de ventas"
+  start: 88.233333
+  end: 99.266667
+- name: "En cuántos países opera"
+  start: 99.266667
+  end: 110.3
+- name: "Azcapotzalco del anuncio a la apertura"
+  start: 110.3
+  end: 121.333333
+- name: "Salida neta de caja por inversión"
+  start: 121.333333
+  end: 132.366667
 ---
 
 # Grupo Bimbo · La norma que cambió ayer

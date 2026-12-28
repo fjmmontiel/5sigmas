@@ -16,19 +16,46 @@ video: vale-video.mp4
 video_poster: vale-video.jpg
 video_title: Vale · Tres horas para el motor del molino 03
 video_summary: En Vale Day 2026 un asistente relacionó el consumo eléctrico y la vibración de un motor en Tubarão. Qué ocurrió en la simulación y qué queda por medir.
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: vale-video-visual-text.vtt
 video_transcript: vale-video-transcript.html
 video_chapters:
-- name: El motor del molino 03
+- name: "Tres pistas sobre el molino"
   start: 0
-  end: 18
-- name: La pista de la vibración
-  start: 18
-  end: 36
-- name: Tres horas para intervenir
-  start: 36
-  end: 54
+  end: 11
+- name: "La misma producción consume más"
+  start: 11
+  end: 22.033333
+- name: "Dos caminos a 11,3 kWh por tonelada"
+  start: 22.033333
+  end: 33.066667
+- name: "Quién da el siguiente paso"
+  start: 33.066667
+  end: 44.1
+- name: "Tiempo hasta la inspección documentada"
+  start: 44.1
+  end: 55.133333
+- name: "Una parte del coste mensual"
+  start: 55.133333
+  end: 66.166667
+- name: "Qué parte del coste se recupera"
+  start: 66.166667
+  end: 77.2
+- name: "Sensores al paso del tren"
+  start: 77.2
+  end: 88.233333
+- name: "Qué movió los ingresos"
+  start: 88.233333
+  end: 99.266667
+- name: "Resultados de los pellets"
+  start: 99.266667
+  end: 110.3
+- name: "Destino de la inversión trimestral"
+  start: 110.3
+  end: 121.333333
+- name: "Reparto del presupuesto de crecimiento"
+  start: 121.333333
+  end: 132.366667
 ---
 
 # Vale · Tres horas para el motor del molino 03

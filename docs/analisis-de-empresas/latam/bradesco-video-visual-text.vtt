@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Pides una transferencia de quince reales y corriges el importe a cincuenta.
+00:00:00.000 --> 00:00:11.033
+La última instrucción
+Una persona pide preparar quince reales para A y luego corrige el importe a cincuenta. El borrador debe conservar el destinatario mientras cambia la cifra.
 
-00:00:06.000 --> 00:00:12.000
-¿Qué cantidad debería aparecer antes de confirmar?
+00:00:11.033 --> 00:00:21.867
+Cómo evolucionó BIA
+BIA nació en 2016 para atender consultas. En 2025 Bradesco describe su plataforma propia con modelos generativos para responder a los clientes.
 
-00:00:12.000 --> 00:00:18.000
-En el banco brasileño Bradesco, BIA entiende peticiones por voz y texto.
+00:00:21.867 --> 00:00:32.700
+La actividad acumulada de BIA
+Al publicar su informe de 2024 Bradesco comunicó 2.600 millones de interacciones acumuladas con BIA. El recuento incluye distintos tipos de consulta.
 
-00:00:18.000 --> 00:00:24.000
-Bradesco creó su asistente en 2016 para atender consultas.
+00:00:32.700 --> 00:00:43.733
+¿Qué ve el cliente al final?
+Para comprobar un borrador de cincuenta reales para A se comparan tres salidas. Solo la primera conserva tanto el destinatario como la última cantidad.
 
-00:00:24.000 --> 00:00:30.000
-En 2025 incorporó modelos generativos en su propia plataforma.
+00:00:43.733 --> 00:00:54.767
+Una rectificación a medias
+Si la voz se corta después de pedir una corrección, falta el nuevo importe. El asistente puede conservar a Rosa y preguntar cuánto se quiere enviar.
 
-00:00:30.000 --> 00:00:36.000
-Entre las funciones de BIA está enviar dinero por Pix.
+00:00:54.767 --> 00:01:05.800
+Cuándo volver a preguntar
+Entre cien peticiones completas y diez rectificaciones a medias, una pregunta en cada caso dudoso permite conservar el resto del recorrido.
 
-00:00:36.000 --> 00:00:42.000
-Probaríamos la misma corrección por escrito y en voz alta.
+00:01:05.800 --> 00:01:16.833
+De la actividad al saldo
+Con treinta reales por investigación evitada hacen falta quinientas para cubrir el coste mensual. Con 640 queda un excedente de 4.200 reales.
 
-00:00:42.000 --> 00:00:48.000
-En ambos casos revisaríamos el importe y el destinatario.
+00:01:16.833 --> 00:01:27.867
+Saldo anual de revisar las correcciones
+Si se mantiene el ahorro de 4.200 reales al mes durante todo un año, quedarían 50.400 reales después de pagar la revisión del diálogo.
 
-00:00:48.000 --> 00:00:54.000
-Si queda alguna duda, ¿pregunta antes de preparar el pago?
+00:01:27.867 --> 00:01:38.533
+Ingresos y gastos por intereses
+En 2025 los ingresos por intereses y conceptos similares alcanzaron 267.113 millones de reales y los gastos correspondientes 193.844 millones.
+
+00:01:38.533 --> 00:01:49.567
+La escala de Bradesco
+Bradesco comunicó un crecimiento del 8,6 % en el margen de intereses y del 9,7 % en comisiones. Los importes se redondean por separado.
+
+00:01:49.567 --> 00:02:00.600
+Inversión y amortización de software
+En software, las altas netas de reducciones crecieron en unos 1.297 millones de reales. La amortización aumentó en 1.003 millones en el mismo periodo.
+
+00:02:00.600 --> 00:02:11.633
+Valor contable al cierre del ejercicio
+El saldo contable de software al cierre de diciembre fue de 12.441 millones de reales para el conjunto del banco. La parte de BIA queda sin identificar.

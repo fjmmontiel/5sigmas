@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Un equipo revisa cien alertas y encuentra diez incidentes reales.
+00:00:00.000 --> 00:00:11.033
+Los avisos de la mañana
+De cien avisos que entran al comenzar el turno solo veinte llegan a la bandeja. Para evaluar el filtro hay que averiguar qué quedó fuera.
 
-00:00:06.000 --> 00:00:12.000
-Con un filtro nuevo solo le llegan veinte avisos.
+00:00:11.033 --> 00:00:22.067
+Aciertos entre los casos revisados
+Antes se encontraban diez incidentes en cien revisiones. Después aparecen nueve en veinte. La proporción de aciertos sube al 45 %.
 
-00:00:12.000 --> 00:00:18.000
-¿Cómo sabemos qué pasó con los otros ochenta?
+00:00:22.067 --> 00:00:33.100
+El décimo incidente
+Entre los veinte avisos visibles hay nueve incidentes y once falsas alarmas. Un décimo incidente se encuentra en el grupo de ochenta descartes.
 
-00:00:18.000 --> 00:00:24.000
-Grupo Cibest usa IA en las investigaciones de ciberseguridad.
+00:00:33.100 --> 00:00:44.133
+Probabilidad de localizar el descarte crítico
+Si se toma una muestra aleatoria sin repetición, revisar cuarenta descartes da un 50 % de opciones de encontrar el único incidente. Con 76 se llega al 95 %.
 
-00:00:24.000 --> 00:00:30.000
-En su informe de 2025 comunica menos falsas alarmas.
+00:00:44.133 --> 00:00:55.167
+Qué parte del coste se recupera
+Con un coste trimestral de 24 millones de pesos y ochenta mil por hora, la revisión se cubre al eliminar trescientas horas de trabajo duplicado.
 
-00:00:30.000 --> 00:00:36.000
-También dice que sus analistas ganan tiempo para investigar.
+00:00:55.167 --> 00:01:06.200
+Margen después del control independiente
+Si cien de las 410 horas deben mantenerse por independencia del control, el margen trimestral para formación se reduce de 8,8 a 0,8 millones de pesos.
 
-00:00:36.000 --> 00:00:42.000
-Volvamos al ejemplo. De los veinte avisos, nueve eran incidentes.
+00:01:06.200 --> 00:01:17.233
+El alcance de Grupo Cibest
+En mayo de 2025 Grupo Cibest asumió la función de matriz. Bancolombia describió una base de más de 33 millones de clientes en los distintos negocios.
 
-00:00:42.000 --> 00:00:48.000
-El décimo estaba entre los ochenta descartados.
+00:01:17.233 --> 00:01:28.267
+Los intereses del grupo
+El gasto por intereses bajó más que los ingresos. El margen neto publicado de operaciones continuadas avanzó en 259.000 millones de pesos colombianos.
 
-00:00:48.000 --> 00:00:54.000
-¿Quién revisa una muestra de los casos que se quedan fuera?
+00:01:28.267 --> 00:01:39.300
+Margen sobre activos que generan intereses
+Sobre los activos que generan intereses, el margen neto de intereses y valorización pasó del 6,39 al 6,13 %. La caída fue de 26 puntos básicos.
+
+00:01:39.300 --> 00:01:50.333
+La adquisición de Avista
+El tres de agosto se completó la adquisición de Avista por 175.000 millones de pesos. Su negocio incluye créditos con descuento por nómina o pensión.
+
+00:01:50.333 --> 00:02:01.367
+Activos incluidos en la valoración
+La valoración asignó 131.988 millones de pesos a tres intangibles. El software recibió 40.031 millones dentro de la compra de Avista.
+
+00:02:01.367 --> 00:02:12.400
+Intangibles netos sin fondo de comercio
+Los intangibles netos del grupo crecieron 179.776 millones de pesos en nueve meses. La cifra excluye el fondo de comercio e incluye adquisiciones.

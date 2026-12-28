@@ -16,19 +16,46 @@ video: caixa-seguridade-video.mp4
 video_poster: caixa-seguridade-video.jpg
 video_title: Caixa Seguridade · La cláusula que cambia en julio
 video_summary: Caixa Vida e Previdência probó ChatCVP con sus empleados. Dos contratos separados por un día permiten comprobar si la IA consulta la versión correcta.
-video_duration: PT54S
+video_duration: PT132.166667S
 video_captions: caixa-seguridade-video-visual-text.vtt
 video_transcript: caixa-seguridade-video-transcript.html
 video_chapters:
-- name: El procedimiento correcto
+- name: "Qué podían consultar los empleados"
   start: 0
-  end: 18
-- name: Dos fechas
-  start: 18
-  end: 36
-- name: Antes de responder
-  start: 36
-  end: 54
+  end: 11
+- name: "La fecha decisiva"
+  start: 11
+  end: 22.033333
+- name: "La prueba del día siguiente"
+  start: 22.033333
+  end: 33.066667
+- name: "Dos familias de documentos"
+  start: 33.066667
+  end: 43.9
+- name: "El documento y su versión"
+  start: 43.9
+  end: 54.933333
+- name: "Consultas resueltas sin volver a llamar"
+  start: 54.933333
+  end: 65.966667
+- name: "El coste de volver a llamar"
+  start: 65.966667
+  end: 77
+- name: "Cuánto tiempo deja libre el chat"
+  start: 77
+  end: 88.033333
+- name: "Tiempo para invertir en revisión"
+  start: 88.033333
+  end: 99.066667
+- name: "Los cambios en la atención telefónica"
+  start: 99.066667
+  end: 110.1
+- name: "Las cuentas de Caixa Seguridade"
+  start: 110.1
+  end: 121.133333
+- name: "Dividendos sobre resultado ajustado"
+  start: 121.133333
+  end: 132.166667
 ---
 
 # Caixa Seguridade · La cláusula que cambia en julio

@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Honda’s Manaus plant makes motorcycles and parts across three shifts.
+00:00:00.000 --> 00:00:09.133
+Remote monitoring
+Sensors installed at Honda’s Manaus factory measure vibration, temperature and running hours. A gateway sends readings to the cloud.
 
-00:00:06.000 --> 00:00:12.000
-How can you inspect a machine without climbing onto it while it runs?
+00:00:09.133 --> 00:00:20.167
+What does each source show?
+Honda documented the use of WEGscan100 and Motion Fleet Management. Whether it also used the Motor Specialist diagnostic module remains unconfirmed.
 
-00:00:12.000 --> 00:00:18.000
-WEG says Honda installed its sensors to track equipment remotely.
+00:00:20.167 --> 00:00:30.333
+How inspections changed at Honda
+Honda’s electrical lead explained that staff could carry out certain inspections without climbing onto equipment while it was running.
 
-00:00:18.000 --> 00:00:24.000
-The equipment sends vibration, temperature and running hours.
+00:00:30.333 --> 00:00:41.167
+Two motors on one frame
+Two motors share a mount. If one starts vibrating the other sensor could pick up that movement too. The workshop would need to locate its source.
 
-00:00:24.000 --> 00:00:30.000
-A separate WEG product uses AI to flag possible mechanical faults.
+00:00:41.167 --> 00:00:52.167
+Ten minutes of vibration
+A vibration episode lasts from minute 22 to minute 32. With readings every fifteen minutes, the sample at minute thirty detects it.
 
-00:00:30.000 --> 00:00:36.000
-It can distinguish misalignment from an external vibration.
+00:00:52.167 --> 00:01:03.200
+Motors ready for alert testing
+In the best trial scenario ninety installations out of a hundred have stable signals, identified assets and verified mounting. Ten need corrections.
 
-00:00:36.000 --> 00:00:42.000
-The Honda case documents remote monitoring.
+00:01:03.200 --> 00:01:14.200
+A timely diagnosis
+The workshop confirms 24 of forty alerts. Twelve arrive in time to act, half of confirmed alerts and 30% of all alerts.
 
-00:00:42.000 --> 00:00:48.000
-Which automated diagnoses the factory used remains an open question.
+00:01:14.200 --> 00:01:25.233
+Required contribution per unit
+Avoiding an express shipment saves 2,400 reais. Covering the annual fee of 48,000 reais takes twenty switches to standard delivery.
 
-00:00:48.000 --> 00:00:54.000
-How many alerts matched what the workshop team found?
+00:01:25.233 --> 00:01:36.267
+Accumulated margin for sensor installation
+At twenty-six shipment changes per year and stable costs, three years would leave 43,200 reais to cover the initial installation.
+
+00:01:36.267 --> 00:01:47.300
+WEG at a glance
+WEG ended 2025 with net revenue of 40.8 billion reais, factories in eighteen countries and more than 1,500 product lines.
+
+00:01:47.300 --> 00:01:57.467
+Group investment in innovation
+The group spent 1.4 billion reais on research, development and innovation in 2025. The amount equals roughly 3.4% of sales.
+
+00:01:57.467 --> 00:02:08.500
+Generator manufacturing expansion
+The North American generator plan includes 24 million dollars for the first phase in Mexico and 141 million to build two facilities later.

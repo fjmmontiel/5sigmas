@@ -16,19 +16,46 @@ video: axia-energia-video.mp4
 video_poster: axia-energia-video.jpg
 video_title: AXIA Energia · Cuatro mil obligaciones y una fecha que cambia
 video_summary: AXIA Energia invirtió 1,8 millones de reales en Sigma para seguir unas 4.000 obligaciones ambientales. ¿Cómo detectaría una fecha nueva?
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: axia-energia-video-visual-text.vtt
 video_transcript: axia-energia-video-transcript.html
 video_chapters:
-- name: Una fecha en un anexo
+- name: "La visita que cambia de día"
   start: 0
-  end: 18
-- name: La red de AXIA
-  start: 18
-  end: 36
-- name: Una prueba para Sigma
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Qué acredita el anexo"
+  start: 11.033333
+  end: 22.066667
+- name: "El anexo del día ocho"
+  start: 22.066667
+  end: 33.1
+- name: "Expedientes completos antes de vencer"
+  start: 33.1
+  end: 44.133333
+- name: "La documentación que integra Sigma"
+  start: 44.133333
+  end: 55.166667
+- name: "Dos presupuestos distintos"
+  start: 55.166667
+  end: 66.2
+- name: "Cuánto debe aportar cada unidad"
+  start: 66.2
+  end: 77.233333
+- name: "De la central a la red"
+  start: 77.233333
+  end: 88.266667
+- name: "Drones y sensores sobre la red eléctrica"
+  start: 88.266667
+  end: 99.3
+- name: "La transmisión gana peso"
+  start: 99.3
+  end: 110.333333
+- name: "Inversión acumulada en cada periodo"
+  start: 110.333333
+  end: 121.366667
+- name: "Proyección para la red de transmisión"
+  start: 121.366667
+  end: 132.4
 ---
 
 # AXIA Energia · Cuatro mil obligaciones y una fecha que cambia

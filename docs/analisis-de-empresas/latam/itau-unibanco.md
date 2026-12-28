@@ -16,19 +16,46 @@ video: itau-unibanco-video.mp4
 video_poster: itau-unibanco-video.jpg
 video_title: Itaú Unibanco · ¿Gasté 100 reales en transporte u 85?
 video_summary: Un reembolso que llega al mes siguiente cambia la respuesta del asistente de Itaú. Cómo verificar cada cifra con los movimientos de la cuenta.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: itau-unibanco-video-visual-text.vtt
 video_transcript: itau-unibanco-video-transcript.html
 video_chapters:
-- name: Una pregunta sobre transporte
+- name: "Qué se puede preguntar a ia.i"
   start: 0
-  end: 18
-- name: Dos cargos y una devolución
-  start: 18
-  end: 36
-- name: Las cuentas detrás de la frase
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Los dos viajes de noviembre"
+  start: 11.033333
+  end: 22.066667
+- name: "Un extracto, dos preguntas"
+  start: 22.066667
+  end: 33.1
+- name: "Un billete, cinco cuotas"
+  start: 33.1
+  end: 44.133333
+- name: "El trabajo que llega después del chat"
+  start: 44.133333
+  end: 55.166667
+- name: "Margen después del coste fijo"
+  start: 55.166667
+  end: 66.2
+- name: "Inversión recuperable en doce meses"
+  start: 66.2
+  end: 77.233333
+- name: "El efecto de las pérdidas esperadas"
+  start: 77.233333
+  end: 88.266667
+- name: "De los segmentos al consolidado"
+  start: 88.266667
+  end: 99.3
+- name: "Inversión en software en tres ejercicios"
+  start: 99.3
+  end: 110.333333
+- name: "Qué parte se desarrolla dentro del banco"
+  start: 110.333333
+  end: 121.366667
+- name: "Acceso inicial y objetivo anunciado"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Itaú Unibanco · ¿Gasté 100 reales en transporte u 85?

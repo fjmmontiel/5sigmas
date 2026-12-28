@@ -16,19 +16,46 @@ video: sabesp-video.mp4
 video_poster: sabesp-video.jpg
 video_title: Sabesp · Dos llamadas por la misma fuga
 video_summary: Sabesp utiliza IA de IBM Watson en su centralita. Dos llamadas por una sola fuga muestran cómo medir la atención que recibe cada vecino.
-video_duration: PT54S
+video_duration: PT131.666667S
 video_captions: sabesp-video-visual-text.vtt
 video_transcript: sabesp-video-transcript.html
 video_chapters:
-- name: La segunda llamada
+- name: "La unidad de medida"
   start: 0
-  end: 18
-- name: La voz de Sabesp
-  start: 18
-  end: 36
-- name: La pista del expediente
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "La búsqueda de fugas desde el espacio"
+  start: 11.033333
+  end: 21.366667
+- name: "El tiempo total en el teléfono"
+  start: 21.366667
+  end: 32.4
+- name: "Cierres verificados en un día"
+  start: 32.4
+  end: 43.433333
+- name: "Cuánto debe aportar cada unidad"
+  start: 43.433333
+  end: 54.466667
+- name: "Qué llega al regulador de São Paulo"
+  start: 54.466667
+  end: 65.5
+- name: "La opinión del cliente"
+  start: 65.5
+  end: 76.533333
+- name: "La cuenta de ingresos"
+  start: 76.533333
+  end: 87.566667
+- name: "Dos fuerzas opuestas"
+  start: 87.566667
+  end: 98.6
+- name: "Inversión preliminar en infraestructura"
+  start: 98.6
+  end: 109.6
+- name: "Inversión y obras contratadas"
+  start: 109.6
+  end: 120.633333
+- name: "El alcance del plan de modernización"
+  start: 120.633333
+  end: 131.666667
 ---
 
 # Sabesp · Dos llamadas por la misma fuga
