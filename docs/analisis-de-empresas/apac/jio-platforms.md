@@ -33,6 +33,8 @@ video_chapters:
 
 # Jio Platforms · La antena que se satura al terminar el partido
 
+{{ include_html("snippets/analisis-de-empresas/apac/jio-platforms/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Termina un partido y miles de personas salen a la vez. Unas piden un coche y otras mandan un vídeo. La antena de la salida recibe más peticiones de las que puede atender. A dos calles hay capacidad libre. Un panel que muestre la carga media de toda la zona podría seguir en verde.
@@ -58,6 +60,8 @@ Para el ingeniero del estadio, el dato anual aún es demasiado grande. Una red q
 ### El coste que acompaña a cada gigabyte
 
 La [cuenta consolidada de Jio Platforms](https://www.ril.com/ar2025-26/pdf/07_RIL_IAR_2025-26_Consolidated_22-05-26.pdf#page=105) da una primera pista sobre la economía de ese crecimiento. En el ejercicio que terminó en marzo de 2026 los gastos de operación de red fueron de 34.492 crore de rupias, frente a 33.355 crore un año antes. Un crore equivale a diez millones de rupias. El gasto de esa línea creció un 3,4 % en un año en que el volumen de datos aumentó casi un tercio.
+
+{{ include_html("snippets/analisis-de-empresas/apac/jio-platforms/capital-publicado.html", anim_shell="on") }}
 
 Al dividir esa partida por el tráfico anual de cada ejercicio salen unas 1,81 rupias por gigabyte el primer año y 1,43 el segundo. La reducción aproximada del 21 % ayuda a ver el efecto de repartir costes entre más tráfico. Es una razón entre dos totales de la empresa. Incluye costes de una red que también presta voz y deja fuera conceptos importantes para fijar el precio de los datos.
 

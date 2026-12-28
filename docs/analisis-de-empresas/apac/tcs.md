@@ -33,6 +33,8 @@ video_chapters:
 
 # TCS · Qué miden los ingresos anualizados de IA
 
+{{ include_html("snippets/analisis-de-empresas/apac/tcs/laboratorio.html", anim_shell="on") }}
+
 Tata Consultancy Services cerró el ejercicio de marzo de 2026 con [30.017 millones de dólares de ingresos](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-financial-results-q4-fy-2026). En el mismo comunicado señaló que durante el cuarto trimestre los ingresos anualizados de IA superaron los 2.300 millones de dólares. Si alguien coloca ambas cifras en un gráfico circular, habrá mezclado un año de facturación con el ritmo de ventas al final de ese año.
 
 {{ include_html("snippets/analisis-de-empresas/apac/tcs/ritmo.html", anim_shell="on") }}
@@ -76,6 +78,8 @@ Eso cambia cómo leer un anuncio de varios años. Una migración puede concentra
 ### El dinero que ya llegó a HyperVault
 
 La inversión en centros de datos permite seguir la secuencia con mayor precisión. En [noviembre de 2025](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-secures-1bn-investment-from-tpg-accelerate-ai-data-center-business-hypervault), TCS y TPG anunciaron que aportarían en conjunto hasta 180.000 millones de rupias durante varios años a HyperVault, su negocio de infraestructura para IA. El diseño combinaba capital de los dos socios con deuda. En las cuentas de la matriz hay una forma de comprobar cuánto había avanzado esa promesa.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tcs/capital-publicado.html", anim_shell="on") }}
 
 La [nota de las cuentas individuales a marzo de 2026](https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2025-26/q4/IND%20AS/Standalone.pdf#page=15) asigna a TCS hasta 91.800 millones de rupias y a TPG hasta 88.200 millones. A esa fecha TCS ya había invertido 2.080 millones en acciones ordinarias y preferentes de conversión obligatoria. Eso equivalía a cerca del 2,3 % de su propio compromiso máximo. Es una fotografía de marzo y deja abiertas las aportaciones posteriores.
 

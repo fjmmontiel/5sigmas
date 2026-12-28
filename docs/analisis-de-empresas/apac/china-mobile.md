@@ -33,6 +33,8 @@ video_chapters:
 
 # China Mobile · El coste de contar dos veces la misma avería
 
+{{ include_html("snippets/analisis-de-empresas/apac/china-mobile/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Ayer vino el técnico, reinició el rúter y dejó la conexión funcionando. Esta mañana la luz ha vuelto a ponerse roja. Cuando llamas, ¿sabe la operadora que ya has probado a reiniciarlo? La respuesta puede ahorrarte cinco minutos. Para China Mobile puede cambiar también el número de visitas que necesita para arreglar la línea.
@@ -84,6 +86,8 @@ Si repartiéramos ese dinero entre los usuarios de Lingxi, acabaríamos atribuye
 ### Cuánto invirtió la operadora y cuánto prevé invertir
 
 La operadora declaró [164.000 millones de yuanes de inversión de capital en 2024](https://www.chinamobileltd.com/en/media/press/p250320.pdf#page=4) y [150.900 millones en 2025](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042300752.pdf#page=26). La diferencia de 13.100 millones equivale a una reducción aproximada del 8 %. Para 2026 la memoria apuntaba a unos 136.600 millones. Esta última cifra es la previsión que acompañaba al cierre de 2025 y habrá que contrastarla con lo que finalmente se ejecute.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-mobile/capital-publicado.html", anim_shell="on") }}
 
 El presupuesto abarca redes de comunicaciones, capacidad informática, experimentación con IA y mejoras de servicio. En el mismo balance de actividad, China Mobile menciona más de 2,77 millones de estaciones 5G en funcionamiento y una capacidad de computación inteligente de 92,5 exaflops. Son inventarios técnicos de distinta naturaleza. Para imputar una fracción al resumen de averías habría que saber cuánta capacidad utiliza cuando coinciden miles de llamadas.
 

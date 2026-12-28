@@ -33,6 +33,8 @@ video_chapters:
 
 # Advantest · ¿Falla el chip o el equipo de prueba?
 
+{{ include_html("snippets/analisis-de-empresas/apac/advantest/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 De cien chips que salen de una estación de prueba, diez tienen que volver. En el lote anterior habían vuelto dos. El responsable de la línea puede abrir una investigación sobre la fabricación de los chips o mandar a alguien a comprobar el puesto. ¿Por dónde empezarías?
@@ -60,6 +62,8 @@ Conviene abrir la [nota de segmentos del semestre](https://www.advantest.com/doc
 La diferencia importa en una negociación. Un fabricante de chips que necesita ampliar capacidad este año puede aceptar una licencia incluida en la compra y decidir dentro de dos años si la quiere renovar. El pedido de máquinas aparece enseguida en la cartera comercial. La voluntad de pagar por la recomendación automática solo se observa con claridad cuando el cliente puede conservar el equipo y renunciar a la ayuda.
 
 Hay otras dos cantidades con fechas distintas. En el [informe semestral, apartado de investigación y desarrollo](https://www.advantest.com/document/en/investors/ir-library/report/IR_SecuritiesReport_85th_1H_en.pdf#page=8), Advantest contabilizó 44.900 millones de yenes de gasto en I+D, aproximadamente el 5,3 % de las ventas de esos seis meses. Abarca el conjunto de la empresa. En cambio, los 1.863.000 millones de yenes que figuran en la [revisión de previsiones](https://www.advantest.com/en/investors/financial-highlights/forecast/) son ventas esperadas para el ejercicio completo que termina en marzo de 2027. La empresa había previsto 1.714.000 millones en julio. La revisión al alza refleja cómo veía la demanda después del verano. Ninguna de esas cifras permite asignar un presupuesto al modelo que aconseja cuándo limpiar las sondas.
+
+{{ include_html("snippets/analisis-de-empresas/apac/advantest/capital-publicado.html", anim_shell="on") }}
 
 ### El dinero que quedó en la fábrica
 

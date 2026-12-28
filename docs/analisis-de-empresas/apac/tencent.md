@@ -33,6 +33,8 @@ video_chapters:
 
 # Tencent · El anuncio que interrumpe el mejor minuto
 
+{{ include_html("snippets/analisis-de-empresas/apac/tencent/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una persona ve una serie corta en el móvil. El protagonista está a punto de abrir una carta. En ese instante aparece un anuncio de seis segundos. La persona espera, descubre qué dice la carta y abandona la aplicación. Si el anuncio hubiese aparecido al terminar el capítulo, quizá habría seguido viendo el siguiente. ¿En qué momento conviene cobrar por esa interrupción?
@@ -72,6 +74,8 @@ En la [primera página de sus resultados](https://www.tencent.com/wp-content/upl
 Esta comparación responde a cuánto cambia el resultado bajo el criterio elegido por la dirección. Un producto puede generar ventas y tener costes superiores a esas ventas. Para averiguar el gasto bruto habría que recuperar ambos lados de la cuenta. Además, la herramienta que decide la pausa del episodio forma parte de una actividad publicitaria ya existente y Tencent deja sin cuantificar su resultado individual.
 
 El mismo trimestre registró pagos por inversiones de capital de 65.100 millones. En el [desglose de gastos administrativos](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800448.pdf#page=8) figuran 44.100 millones, que se reducen a 11.700 millones al excluir I+D. La diferencia aproxima el gasto de investigación y desarrollo a 32.400 millones. Sumarlos a la diferencia anterior cargaría dos veces cualquier gasto de desarrollo de los nuevos productos que ya esté reflejado en el beneficio.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tencent/capital-publicado.html", anim_shell="on") }}
 
 ## Hay dos maneras de ganar más con los mismos espectadores
 
