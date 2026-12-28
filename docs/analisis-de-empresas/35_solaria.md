@@ -34,6 +34,8 @@ video_takeaways:
 
 # Solaria: qué sabemos del retorno de una batería
 
+{{ include_html("snippets/analisis-de-empresas/solaria/laboratorio.html", anim_shell="on") }}
+
 _Corte documental · 21 de diciembre de 2026._
 
 ## La decisión tiene un precio
@@ -49,6 +51,8 @@ Solaria ofrece un caso con cifras de explotación. En noviembre de 2026 present�
 ## Una planta y diez meses de datos
 
 La presentación del Capital Markets Day identifica una potencia nominal de 12,5 MW y una capacidad útil de 50 MWh. También comunica 1,3 ciclos diarios, un diferencial de arbitraje realizado de 115,6 euros por MWh y un ingreso medio de arbitraje de 6.500 euros al día durante enero–octubre. El CAPEX indicado es de 4,5 millones de euros. La diapositiva sitúa el plazo de recuperación de dos años entre los retornos estimados del proyecto. [Solaria, caso de Castilla y León, diap. 20][case]
+
+{{ include_html("snippets/analisis-de-empresas/solaria/capital-publicado.html", anim_shell="on") }}
 
 Las unidades ayudan a leer el resultado. Los MW describen potencia, es decir, la velocidad a la que puede entregarse o absorberse energía. Los MWh expresan una cantidad de energía. Dividir 50 MWh entre 12,5 MW da cuatro horas teóricas a potencia nominal. Esa relación describe el tamaño del almacenamiento bajo esos supuestos. La duración real de una entrega depende del estado de carga y de las restricciones aplicables. Tampoco determina cuántos ciclos completos económicamente rentables puede realizar la planta cada día.
 

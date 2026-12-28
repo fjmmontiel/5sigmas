@@ -14,6 +14,8 @@ video_takeaways:
 
 # MERLIN Properties: what turns reserved capacity into rental income
 
+{{ include_html("snippets/analisis-de-empresas/merlin/laboratorio.html", anim_shell="on") }}
+
 *Evidence cut-off · 21 December 2026*
 
 At Bilbao-Arasur, two buildings may look alike in a presentation but call for a closer look at different schedules. Imagine a weekly meeting at which the asset manager reviews the operational centre and the two buildings in the next phase. The first file shows installed equipment and rents that MERLIN says are already generating cash. The second covers two fully let 48 MW buildings, with delivery forecast for different dates. The discussion does not end with adding up the megawatts. When can the customer accept each building, and from what date does rent accrue?
@@ -66,6 +68,8 @@ A signed contract reduces commercial uncertainty over the space committed. Outst
 The 160 MW IT let reported by MERLIN reconciles to 64 MW in phase I and 96 MW in the two Bilbao buildings. The update also distinguishes 206 MW in advanced negotiations and 68 MW booked. Each category represents a different degree of commitment. Price, configuration or dates may change in a negotiation. A booking alone does not establish that delivery has been accepted. [MERLIN, 9M26 summary, pp. 1 and 6–7][M7]
 
 The full plan sets out 704 MW IT across three phases, with estimated total investment of €7,671 million. Phase I comprises 64 MW and €614 million, phase II 254 MW and €2,756 million, and phase III 386 MW and €4,302 million. The presentation rounds the investment figures. The forecast stabilisation years are 2027, 2030 and 2031 respectively. These development estimates depend on construction, permits, financing and contracting. [MERLIN, 9M26 update, p. 7][M7]
+
+{{ include_html("snippets/analisis-de-empresas/merlin/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/merlin/renta-y-capacidad.html", anim_shell="on") }}
 

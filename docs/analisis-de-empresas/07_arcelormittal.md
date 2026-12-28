@@ -30,6 +30,8 @@ video_chapters:
 
 # ArcelorMittal: medir el acero a tiempo para decidir en planta
 
+{{ include_html("snippets/analisis-de-empresas/arcelormittal/laboratorio.html", anim_shell="on") }}
+
 **07 · IBEX 35 e inteligencia artificial · Corte de evidencia: 21 de diciembre de 2026**
 
 Una palanquilla sale de la colada y se prepara para pasar al laminado. El equipo necesita saber qué pieza es y si su sección tiene la geometría prevista. Si la medida llega tarde, una desviación puede descubrirse después de consumir tiempo y recursos en la línea. Si la identidad es incorrecta, incluso una medida precisa puede llevar a una decisión sobre el bloque equivocado. El responsable de producción necesita relacionar la lectura con la pieza antes de decidir cómo continuar.
@@ -102,6 +104,8 @@ La información de noviembre preveía la puesta en marcha del horno eléctrico d
 La capacidad anunciada de la instalación es de 1,1 millones de toneladas anuales para abastecer los trenes de carril y alambrón. Las primeras entregas acreditan un inicio comercial declarado, con controles de calidad superados según la empresa. La curva de producción y la homologación de productos continuaban durante los meses siguientes. La capacidad nominal no representa el volumen producido en diciembre ni la utilización estabilizada. [A10][A10], [A11][A11]
 
 El informe financiero de 2024 situaba la inversión del horno en 213 millones de euros y preveía la primera colada en el primer trimestre de 2026. La fecha real comunicada en diciembre permite ver por qué una previsión de inversión y un hito de operación necesitan seguimiento separado. Los 213 millones corresponden al proyecto industrial físico. No son un presupuesto de IA ni el coste de ATRACKSYST. [A12]
+
+{{ include_html("snippets/analisis-de-empresas/arcelormittal/capital-publicado.html", anim_shell="on") }}
 
 **Interpretación propia.** La nueva ruta puede modificar la mezcla de material, el consumo energético y las condiciones de operación. Para medir el efecto de la trazabilidad habría que separar el periodo de arranque del funcionamiento estable y comparar piezas bajo condiciones equivalentes. Las reducciones de emisiones anunciadas para el horno dependen de la ruta y de su desarrollo previsto. La empresa señala una reducción superior al 80 % para los productos frente al proceso anterior al completar la curva y superior al 35 % para la huella del conjunto de Asturias. La disponibilidad de electricidad renovable condiciona la operación descrita. Esas cifras no miden el impacto ambiental del algoritmo. [A10][A10], [A11][A11]
 

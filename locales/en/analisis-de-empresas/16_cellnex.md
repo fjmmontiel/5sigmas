@@ -14,6 +14,8 @@ video_takeaways:
 
 # Cellnex. When can another antenna fit on the same tower?
 
+{{ include_html("snippets/analisis-de-empresas/cellnex/laboratorio.html", anim_shell="on") }}
+
 _Documentary cut-off · 21 December 2026._
 
 ## A request for an existing tower
@@ -46,6 +48,8 @@ A new presence does not always mean a new tower either. Cellnex distinguishes co
 The 2023 integrated report described a digital twin pilot with more than 3,000 sites characterised in a BIM platform. The company cited documentation, drawings, drone captures and laser sensors among its sources. The figure establishes the reported scope of the pilot. Characterised sites may contain information at different levels of detail. The number does not count approved co-location decisions. [Cellnex, 2023 integrated report, p. 27][pilot]
 
 In its 2025 report Cellnex refers to more than 8,000 sites modelled in Spain. It describes a virtual replica of a tower or rooftop installation that enables visualisation, analysis and simulation of the site. Proposed uses include antenna placement, load checks and coverage impact. The company plans to invest more than €30 million to extend the solution initially to France, Poland, Italy and the UK. The amount is a forecast for expansion. It does not measure actual expenditure per site. [Cellnex, 2025 integrated report, p. 19][annual]
+
+{{ include_html("snippets/analisis-de-empresas/cellnex/capital-publicado.html", anim_shell="on") }}
 
 The November 2026 presentation puts the twin at around 10,000 Spanish sites. It describes a dynamic representation combining data, connected devices, AI and analytics. The figure does not specify which AI functions were active at each site. Nor does it establish how many customers consulted the model, how many requests were approved using it or how many visits were avoided. Comparison with the more than 8,000 sites in 2025 indicates progress in deployment. The published thresholds and dates do not allow an exact rate of additions to be calculated. [Cellnex, 9M 2026 results, slide 32][results]
 

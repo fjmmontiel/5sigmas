@@ -34,6 +34,8 @@ video_takeaways:
 
 # Acerinox · Inspección de superficie y calidad predictiva
 
+{{ include_html("snippets/analisis-de-empresas/acerinox/laboratorio.html", anim_shell="on") }}
+
 **30 · IBEX 35 e inteligencia artificial · Corte de evidencia: 21 de diciembre de 2026.**
 
 Una banda de acero inoxidable pasa delante de una cámara. En la imagen aparece una marca. Si el equipo la interpreta como un defecto y detiene la línea, puede evitar que continúe saliendo material fuera de especificación. Si era un reflejo propio del acabado, la parada puede costar más que dejar pasar la banda. La decisión exige saber qué se ha visto, dónde está y qué ocurre después de la señal.
@@ -124,6 +126,8 @@ Para una inversión real separaría el coste variable de cada decisión y el cos
 ## Qué muestran las cuentas del grupo
 
 En 2025 Acerinox comunicó 42 millones de euros de contribución de Beyond Excellence durante el ejercicio. El acumulado del programa alcanzó 83 millones frente al objetivo de 100 millones de mejora recurrente de EBITDA en el periodo 2024–2026. Dentro del desglose anual, el pilar Cliente suma 17 millones. La empresa menciona allí mejoras de calidad predictiva mediante analítica de datos y la instalación de sistemas de agitación en colada continua, entre otras actuaciones. La agitación modifica la estructura interna del acero mediante un mecanismo físico distinto de la detección de una marca. [Acerinox, informe de gestión 2025][A9]
+
+{{ include_html("snippets/analisis-de-empresas/acerinox/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/acerinox/programa.html", anim_shell="on") }}
 

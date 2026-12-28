@@ -14,6 +14,8 @@ video_takeaways:
 
 # Indra. How does a vehicle get from the road to the bill?
 
+{{ include_html("snippets/analisis-de-empresas/indra/laboratorio.html", anim_shell="on") }}
+
 **20 · IBEX 35 and artificial intelligence · Evidence cutoff: 21 December 2026**
 
 A driver enters a barrier-free toll lane on I-485 in North Carolina. She sees the posted price and continues. Her car passes through the detection zone. Days later she checks the charge and finds that the extended-vehicle rate was applied. If she believes it is wrong, she can dispute the transaction with NC Quick Pass. Resolving it requires linking the passage, vehicle class, applicable rate and issued charge.
@@ -104,6 +106,8 @@ Opening a corridor also differs from signing a contract. Installation, testing, 
 Indra reported €264m in Mobility revenue in the first nine months of 2026, compared with €258m in the same period of 2025. EBIT margin went from 3.7% to 2.2%. Reported EBIT was €9m and €6m respectively. Amounts are rounded. The margin reflects the segment's result, including businesses and projects other than the North Carolina tolling system. [I8]
 
 Over the same period net order intake went from €292m to €942m. Closing backlog rose from €976m to €1,699m. Indra identifies €605m from Transport for London, TfL, within order intake. Order intake captures new commitments during the period. Backlog represents contracted work remaining. Revenue corresponds to work recognized during the period under the applicable accounting conditions. A multi-year signature can increase orders and backlog before generating revenue throughout delivery. [I8]
+
+{{ include_html("snippets/analisis-de-empresas/indra/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/indra/negocio.html", anim_shell="on") }}
 

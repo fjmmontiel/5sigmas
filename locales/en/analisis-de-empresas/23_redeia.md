@@ -14,6 +14,8 @@ video_takeaways:
 
 # Redeia: forecasting how much wind power reaches the grid
 
+{{ include_html("snippets/analisis-de-empresas/redeia/laboratorio.html", anim_shell="on") }}
+
 *Evidence cut-off · 21 December 2026*
 
 It is ten in the morning in a control room. Imagine two wind farms with enough wind to deliver 100 megawatts each over the next hour. Their generation schedules differ. One expects to deliver its full capacity. The other has reduced its schedule in response to a very low market price. A forecast based solely on the wind puts their combined output at 200 megawatts. If the second farm delivers the 40 it has scheduled, the total will fall 60 short of that first estimate. The operator wants to know before the hour begins.
@@ -90,6 +92,8 @@ There is an important limit to any interpretation of the safety implications. EN
 ## System costs and the operator’s revenue
 
 In the first nine months of 2026, Redeia reported €1,139 million of investment across the group. Red Eléctrica accounted for €1,092 million. The 2026–2029 strategic plan envisages €6,500 million across the group and €6,000 million in the national system and transmission operator. Elewit, the group’s technology platform, plans around €40 million for innovation and digitalisation over the period. That figure covers a portfolio of projects. The share spent on developing, integrating and maintaining RedEOL is unpublished. [Redeia, 9M26 results][R8] · [Redeia, 2026–2029 strategic plan][R9]
+
+{{ include_html("snippets/analisis-de-empresas/redeia/capital-publicado.html", anim_shell="on") }}
 
 Another figure measures system operation on a different scale. According to REE’s 1 December release, the estimated cost of technical restrictions between January and November 2026 was around €4,358 million. Red Eléctrica’s regulated remuneration as system operator amounted to €98.77 million over those eleven months. The first amount pays for energy offered and supplied mainly by generators. The second is the operator’s regulated remuneration. Confusing the two would distort any estimate of Redeia’s business.
 

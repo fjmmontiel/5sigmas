@@ -14,6 +14,8 @@ video_takeaways:
 
 # Grifols. What does AI save when it controls a building's climate?
 
+{{ include_html("snippets/analisis-de-empresas/grifols/laboratorio.html", anim_shell="on") }}
+
 *Evidence cut-off · 21 December 2026*
 
 An electricity bill in Parets del Vallès can fall for several reasons. The building may have needed less cooling, the equipment may have run for fewer hours or the price of electricity may have changed. The way air conditioning is managed may also have changed. For the manager comparing that bill with the one from the building in Clayton, North Carolina, the distinction matters. A reduction in consumption that recurs under equivalent conditions provides a basis for deciding where to extend an investment. A reduction in the amount paid can disappear at the next price review.
@@ -102,6 +104,8 @@ Suppose a hypothetical building's air conditioning consumes 1,000,000 kWh in a r
 The decision depends on what would have happened with alternative control. Suppose an improved conventional configuration would have reduced consumption to 900,000 kWh. Against that alternative, the additional system would avoid 50,000 kWh, equivalent to €6,000 at the same price. If licences, maintenance and system review add €4,000 over the period, €2,000 would remain before recovering the initial investment. The difference from the old situation is still €18,000 gross, while the incremental comparison provides a narrower measure of the additional system's value.
 
 If the additional costs were €7,000, the incremental balance would be negative by €1,000 before investment. It would also change if the variable price were €0.08 per kWh. The 50,000 kWh would then avoid €4,000 of expenditure, enough to cover the costs in the first scenario with no margin to recover the investment. Sensitivity to price does not alter the physical saving. It does change the economics of installing and maintaining the solution.
+
+{{ include_html("snippets/analisis-de-empresas/grifols/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/grifols/coste.html", anim_shell="on") }}
 

@@ -14,6 +14,8 @@ video_takeaways:
 
 # ACCIONA Energía · How much wind power can an existing line take?
 
+{{ include_html("snippets/analisis-de-empresas/acciona-energia/laboratorio.html", anim_shell="on") }}
+
 *Evidence cut-off · 21 December 2026*
 
 On 19 March 2026, the Chilean electricity operator's records noted trial operations at the Tolpan Sur and San Gabriel wind farms. The automated scheme on the Charrúa–Mulchén corridor could observe conditions and calculate its response. Regulation and disconnection functions were disabled during the trial. For an electricity seller, the distinction is decisive. A signal anticipating a constraint makes it possible to see it coming. Additional electricity reaches the buyer only if the grid can accommodate it and the equipment operates within its limits. [Coordinador Eléctrico Nacional, EAF 137/2026, p. 121][A8]
@@ -98,6 +100,8 @@ In another ten hours of the example, 80 MW is available. The previous 100 MW lim
 {{ include_html("snippets/analisis-de-empresas/acciona-energia/viento.html", anim_shell="on") }}
 
 The economic calculation depends on price. If the 150 MWh recovered are sold at an assumed net price of €50 per MWh, they would yield €7,500 before system costs. If the attributable share of communications, maintenance and operating costs over that period totals €3,000, €4,500 would remain before initial investment and other contractual adjustments. Assessing the full investment would require accumulating revenues and costs over its useful life and considering when they occur.
+
+{{ include_html("snippets/analisis-de-empresas/acciona-energia/capital-publicado.html", anim_shell="on") }}
 
 If excess generation occurred during only two of the ten hours, with the same power differences, 30 MWh would be recovered. At €50 per MWh that would be €1,500. With the same €3,000 period cost, the balance would be negative by €1,500 before investment. The example shows why the frequency of congestion and available wind matter as much as the announced capacity percentage.
 

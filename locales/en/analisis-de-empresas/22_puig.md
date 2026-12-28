@@ -14,6 +14,8 @@ video_takeaways:
 
 # Puig: what shoppers buy after a suggestion
 
+{{ include_html("snippets/analisis-de-empresas/puig/laboratorio.html", anim_shell="on") }}
+
 _Evidence cut-off · 21 December 2026._
 
 A customer takes a photo of herself in the bathroom, gets a Charlotte Tilbury concealer suggestion and closes the page. The next morning she visits a shop, tries two shades along her jawline and takes the second one home. Imagine it matches the suggestion on screen. The recommendation would have been right, the website would have lost a sale and the brand might have gained a customer. If she chooses the other shade, the same shop visit could tell a different story. From the browser, the two journeys look much the same.
@@ -94,6 +96,8 @@ The chart fixes a hypothetical 40% acceptance rate for the usual selection and v
 ## Which part of the business reaches the accounts
 
 Puig acquired a majority stake in Charlotte Tilbury in 2020 and reports that the brand accounts for most of its Makeup segment. Makeup revenue was €844.8 million in 2025 compared with €763.0 million in 2024. Puig cites new products, the US launch on Amazon, entry into Mexico and an easier prior-year comparison. It estimates that digital accounted for 27% of net revenue in 2025, up from 26% in 2024. That scope includes owned e-commerce, online sales by distributors and online-only retailers. A change in channel or range can raise the share with no change in a recommendation tool. [Puig, Charlotte Tilbury acquisition][P8] · [Puig, 2025 consolidated accounts, business evolution][P9] · [Puig, 2025 integrated report, digital channels][P10]
+
+{{ include_html("snippets/analisis-de-empresas/puig/capital-publicado.html", anim_shell="on") }}
 
 Through September 2026 Puig reported €3,745 million in net sales and 4.8% like-for-like growth. In November it announced an agreement to acquire 75% of the parent company of Parfums de Marly and Initio. The transaction is subject to conditions and closing. The company’s CNMV presentation states that Artessence is still outside its consolidated results. Brand launches, access to a retailer and a potential acquisition all change the business while the contribution of any recommendation remains unmeasured. [Puig, 9M26 sales][P11] · [Puig filing with CNMV, Artessence transaction, slide 9][P12]
 

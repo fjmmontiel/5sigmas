@@ -34,6 +34,8 @@ video_takeaways:
 
 # ACCIONA Energía · ¿Cuánto viento puede aceptar una línea ya construida?
 
+{{ include_html("snippets/analisis-de-empresas/acciona-energia/laboratorio.html", anim_shell="on") }}
+
 *Corte de evidencia · 21 de diciembre de 2026*
 
 El 19 de marzo de 2026, los registros del operador eléctrico chileno anotaron pruebas de marcha blanca en los parques eólicos Tolpan Sur y San Gabriel. El automatismo del corredor Charrúa–Mulchén podía observar las condiciones y calcular su respuesta. Las funciones de regulación y desconexión estaban deshabilitadas durante el ensayo. Para quien vende electricidad, la diferencia es decisiva. Una señal que anticipa una restricción permite conocerla. La energía adicional solo llega al comprador si la red puede admitirla y los equipos operan dentro de sus límites. [Coordinador Eléctrico Nacional, EAF 137/2026, p. 121][A8]
@@ -118,6 +120,8 @@ En otras diez horas del ejemplo hay 80 MW disponibles. El límite anterior de 10
 {{ include_html("snippets/analisis-de-empresas/acciona-energia/viento.html", anim_shell="on") }}
 
 La cuenta económica depende del precio. Si los 150 MWh recuperados se venden a un precio neto supuesto de 50 euros por MWh, aportarían 7.500 euros antes de costes del sistema. Si la parte imputable de comunicaciones, mantenimiento y operación en ese periodo suma 3.000 euros, quedarían 4.500 euros antes de inversión inicial y otros ajustes contractuales. Para valorar la inversión completa habría que acumular los ingresos y costes durante su vida útil y considerar cuándo se producen.
+
+{{ include_html("snippets/analisis-de-empresas/acciona-energia/capital-publicado.html", anim_shell="on") }}
 
 Si solo hubiera exceso de generación durante dos de las diez horas, con las mismas diferencias de potencia se recuperarían 30 MWh. A 50 euros por MWh serían 1.500 euros. Con los mismos 3.000 euros de coste del periodo, el saldo sería negativo en 1.500 euros antes de inversión. El ejemplo muestra por qué la frecuencia de congestión y el viento disponible pesan tanto como el porcentaje de capacidad anunciado.
 

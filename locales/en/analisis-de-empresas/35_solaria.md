@@ -14,6 +14,8 @@ video_takeaways:
 
 # Solaria: what do we know about a battery’s return?
 
+{{ include_html("snippets/analisis-de-empresas/solaria/laboratorio.html", anim_shell="on") }}
+
 _Documentary cut-off · 21 December 2026._
 
 ## The decision has a price
@@ -29,6 +31,8 @@ Solaria offers a case with operating figures. In November 2026 it presented a ba
 ## One plant and ten months of data
 
 The Capital Markets Day presentation identifies rated power of 12.5 MW and usable capacity of 50 MWh. It also reports 1.3 cycles a day, a realised arbitrage spread of €115.6 per MWh and average arbitrage revenue of €6,500 a day during January–October. The stated capex is €4.5 million. The slide places the two-year payback period among estimated project returns. [Solaria, Castile and León case study, slide 20][case]
+
+{{ include_html("snippets/analisis-de-empresas/solaria/capital-publicado.html", anim_shell="on") }}
 
 The units help interpret the result. MW measure power, the rate at which energy can be delivered or absorbed. MWh measure a quantity of energy. Dividing 50 MWh by 12.5 MW gives four theoretical hours at rated power. That relationship describes the size of the storage under those assumptions. The actual duration of a delivery depends on the state of charge and applicable constraints. Nor does it determine how many economically profitable full cycles the plant can perform each day.
 

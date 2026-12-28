@@ -34,6 +34,8 @@ video_takeaways:
 
 # Redeia: prever cuánta eólica llegará a la red
 
+{{ include_html("snippets/analisis-de-empresas/redeia/laboratorio.html", anim_shell="on") }}
+
 *Corte documental · 21 de diciembre de 2026*
 
 Son las diez de la mañana en una sala de control. Imaginemos dos parques con viento suficiente para entregar 100 megavatios cada uno durante la próxima hora. Sus programas de generación son distintos. Uno espera entregar toda su potencia. El otro ha reducido su programa ante un precio de mercado muy bajo. Si la previsión se limita al viento, los dos parecen aportar 200 megavatios. Si el segundo entrega los 40 que ha programado, faltarán 60 respecto a esa primera estimación. Al operador le interesa saberlo antes de que llegue la hora.
@@ -110,6 +112,8 @@ Hay un límite importante para cualquier interpretación de seguridad. La invest
 ## El coste del sistema y los ingresos del operador
 
 En los nueve primeros meses de 2026 Redeia comunicó inversiones de 1.139 millones de euros en el grupo. Red Eléctrica recibió 1.092 millones. El plan estratégico 2026–2029 prevé 6.500 millones en el conjunto del grupo y 6.000 millones en el operador y transportista nacional. Elewit, la plataforma tecnológica del grupo, contempla unos 40 millones de euros para innovación y digitalización durante el periodo. La cifra abarca una cartera de proyectos. No se publica qué parte corresponde a desarrollar, integrar y mantener RedEOL. [Redeia, resultados 9M26][R8] · [Redeia, plan estratégico 2026–2029][R9]
+
+{{ include_html("snippets/analisis-de-empresas/redeia/capital-publicado.html", anim_shell="on") }}
 
 Otra cifra mide el funcionamiento del sistema en una escala distinta. Según la nota de REE del 1 de diciembre, el coste estimado de las restricciones técnicas entre enero y noviembre de 2026 fue de unos 4.358 millones de euros. La retribución regulada de Red Eléctrica como operador del sistema ascendió a 98,77 millones en esos once meses. La primera cantidad remunera energía ofertada y proporcionada principalmente por generadores. La segunda corresponde al operador y está regulada. Confundir ambas magnitudes distorsionaría cualquier estimación del negocio de Redeia. [REE, servicios de ajuste a noviembre de 2026, pp. 1–2][R10]
 

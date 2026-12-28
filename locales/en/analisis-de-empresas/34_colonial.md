@@ -14,6 +14,8 @@ video_takeaways:
 
 # Colonial SFL · Measuring savings from fan motor upgrades
 
+{{ include_html("snippets/analisis-de-empresas/colonial-sfl/laboratorio.html", anim_shell="on") }}
+
 **34 · IBEX 35 and artificial intelligence · Evidence cut-off 21 December 2026**
 
 A facilities manager receives a proposal to replace the motors supplying and extracting air in an office building. The supplier promises to adapt operation to demand. To decide whether it is worthwhile, the manager needs to know how much electricity the motors currently use, what airflow they deliver and whether occupants will continue to receive the required service. Lower consumption can result from more efficient equipment, fewer operating hours or a change in building use.
@@ -42,6 +44,8 @@ The public profile gives no measurement interval, occupancy during the trial or 
 Colonial was founded in 1946 to manage property assets. In the 1990s it shifted towards prime office rentals, and in 2004 it acquired SFL, gaining a presence in Paris. The absorption of Société Foncière Lyonnaise was registered on 1 October 2025. The listed company became Colonial SFL, SOCIMI, S.A., and retained ticker COL and ISIN ES0139140174. [Colonial history][C3] · [BME, company name][C4] · [CNMV, merger registration][C5]
 
 In the nine months to September 2026, the company recorded €310.5 million in rental income against €295.7 million in the same period of 2025. It reported growth of 5%, or 4% on a like-for-like portfolio basis. In Madrid it linked part of the growth to Madnum entering operation. In Barcelona it highlighted higher rents and occupancy at several assets. The Madrid figure includes income from the Spanish residential business. [Colonial SFL, 9M26 results][C6]
+
+{{ include_html("snippets/analisis-de-empresas/colonial-sfl/capital-publicado.html", anim_shell="on") }}
 
 These figures provide context for investment in building systems. The landlord earns rental income and may bear maintenance, refurbishment and management costs. Occupants may pay for some utilities through service charges or their own contracts. The financial effect of an improvement depends on who pays for electricity and how costs are shared. Rental income does not measure the motors' electricity savings or ED-I's return.
 
