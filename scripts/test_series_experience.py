@@ -21,7 +21,12 @@ def check_lessons(site, locale):
         figures = article.select('[data-anim-shell][data-anim-fullscreen="on"] .lesson-diagram')
         assert len(figures) == len(examples), path
         assert not article.select('blockquote .lesson-diagram'), path
-        if src.endswith('/00_presentacion_serie.md'):
+        if src.startswith('videos/'):
+            assert article.select_one('.s5-video-watch__player video'), path
+            assert article.select_one('.s5-video-watch__player ~ .anim-brand-shell + .s5-video-watch__summary'), path
+        elif src.startswith('herramientas/'):
+            assert article.select_one('.s5-tool-workbench + .anim-brand-shell'), path
+        elif src.endswith('/00_presentacion_serie.md'):
             assert article.select_one('.s5-reader-context'), path
         elif src.startswith('series/'):
             assert article.select_one('.s5-reading-meta'), path
