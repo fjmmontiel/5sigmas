@@ -72,6 +72,12 @@
     const ordered = primary.map(route => mainLinks.get(route));
     nav.append(...ordered, more);
 
+    for (const crumb of document.querySelectorAll('.md-path__link')) {
+      const section = ordered.find(link => link.href === crumb.href);
+      const label = crumb.querySelector('.md-ellipsis');
+      if (section && label) label.textContent = section.textContent;
+    }
+
     // Reuse Material's real items, including their nested chapter toggles.
     const drawer = document.querySelector('.md-nav--primary > .md-nav__list');
     if (drawer) {
