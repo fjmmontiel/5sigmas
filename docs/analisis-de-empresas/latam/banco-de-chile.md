@@ -16,19 +16,46 @@ video: banco-de-chile-video.mp4
 video_poster: banco-de-chile-video.jpg
 video_title: Banco de Chile · La prueba de la segunda sucursal
 video_summary: Banco de Chile dio acceso a Copilot Chat a unos 12.000 empleados. ¿Cuánto cuesta trasladar una aplicación de una sucursal a otra?
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: banco-de-chile-video-visual-text.vtt
 video_transcript: banco-de-chile-video-transcript.html
 video_chapters:
-- name: La segunda sucursal
+- name: "La adaptación de la segunda oficina"
   start: 0
-  end: 18
-- name: Lo que anunció el banco
-  start: 18
-  end: 36
-- name: El tiempo que cuesta copiar
-  start: 36
-  end: 54
+  end: 11
+- name: "Qué cuenta cada grupo"
+  start: 11
+  end: 22.033333
+- name: "Cuándo se recupera el tiempo"
+  start: 22.033333
+  end: 33.066667
+- name: "Margen después del coste fijo"
+  start: 33.066667
+  end: 44.1
+- name: "La decimoquinta petición"
+  start: 44.1
+  end: 55.133333
+- name: "El valor de compartir una modificación"
+  start: 55.133333
+  end: 66.166667
+- name: "Presupuesto disponible después del cambio"
+  start: 66.166667
+  end: 77.2
+- name: "Resultados del banco"
+  start: 77.2
+  end: 88.233333
+- name: "Adquisiciones y amortización de intangibles"
+  start: 88.233333
+  end: 99.266667
+- name: "Valor neto de los intangibles del banco"
+  start: 99.266667
+  end: 110.3
+- name: "Reparto de la inversión prevista"
+  start: 110.3
+  end: 121.333333
+- name: "La proporción del plan de inversión"
+  start: 121.333333
+  end: 132.366667
 ---
 
 # Banco de Chile · La prueba de la segunda sucursal

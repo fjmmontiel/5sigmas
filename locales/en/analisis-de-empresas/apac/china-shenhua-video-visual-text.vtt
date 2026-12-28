@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-A board displays a gas reading at a mine.
+00:00:00.000 --> 00:00:10.667
+Where coal goes inside Shenhua
+China Shenhua sold 430.9 million tonnes of coal during 2025. Some of that output appears again in other businesses within the group.
 
-00:00:06.000 --> 00:00:12.000
-Imagine the number is right but the report assigns it to the last shift.
+00:00:10.667 --> 00:00:21.700
+Where coal ends up
+Just over eight tonnes in ten went to outside customers. Group power plants took 73.2 million tonnes and chemicals another five million.
 
-00:00:12.000 --> 00:00:18.000
-How do you catch that error if you only check the digits?
+00:00:21.700 --> 00:00:32.733
+Who pays for transport?
+Rail revenue reached 43,710 million yuan in 2025. The group accounted for 31,301 million in transport between its own businesses.
 
-00:00:18.000 --> 00:00:24.000
-China Shenhua’s 2025 report explains how Shendong Coal uses AI.
+00:00:32.733 --> 00:00:43.767
+Reconciling reported revenue
+Eliminating 75,896 million yuan in internal sales left 294,916 million in revenue. That was 13.2% below restated 2024 figures.
 
-00:00:24.000 --> 00:00:30.000
-The system collects and identifies readings from gas monitoring boards.
+00:00:43.767 --> 00:00:53.600
+A robot above the conveyor
+At Bulianta an inspection robot covers a 3,100-metre stretch of conveyor 203. Operators can check the images remotely.
 
-00:00:30.000 --> 00:00:36.000
-It also stores the readings and generates reports automatically.
+00:00:53.600 --> 00:01:04.633
+Every reading needs context
+Two boards may show the same reading. Keeping the image, equipment identifier and time makes it possible to retrieve the correct record.
 
-00:00:36.000 --> 00:00:42.000
-To test it, I would compare the reports with the original boards.
+00:01:04.633 --> 00:01:15.667
+One thousand historical records
+Twenty records in a thousand contain errors. Reviewing only five of those twenty lets fifteen incorrect readings enter the shift report.
 
-00:00:42.000 --> 00:00:48.000
-I would check the value, location and shift for each reading.
+00:01:15.667 --> 00:01:26.700
+The same unit shows up three times
+Six alerts correspond to three events. An independent inspection finds a fourth event without an alert, putting detection at 75%.
 
-00:00:48.000 --> 00:00:54.000
-What happens when the system finds two conflicting records?
+00:01:26.700 --> 00:01:37.733
+Records with a verifiable source
+Joining equipment and time helps verify 84 in a hundred records. A cross-shift review adds twelve and leaves four to reconstruct.
+
+00:01:37.733 --> 00:01:48.767
+Margin after fixed cost
+Each manual search avoided frees forty yuan. Covering the index requires 240 per quarter. Three hundred leave a surplus of 2,400 yuan.
+
+00:01:48.767 --> 00:01:59.800
+Actual spending and approved plan
+The group invested 44,686 million yuan in 2025 excluding mining rights. It approved 38,023 million on the same basis for 2026.
+
+00:01:59.800 --> 00:02:10.800
+Breakdown of the coal spending plan
+The 2026 coal plan totals 11,859 million yuan. Equipment purchases account for 2,842 million across several uses.

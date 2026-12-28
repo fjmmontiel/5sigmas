@@ -16,19 +16,46 @@ video: cxmt-video.mp4
 video_poster: cxmt-video.jpg
 video_title: CXMT · ¿Cuánta batería cuesta resumir una reunión en el móvil?
 video_summary: CXMT comunicó un 20 % menos de potencia en pruebas de memoria LPDDR6. Un resumen de voz sirve para calcular cuánto podría ganar la batería del móvil.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: cxmt-video-visual-text.vtt
 video_transcript: cxmt-video-transcript.html
 video_chapters:
-- name: Un resumen en el móvil
+- name: "Qué parte de la batería usa la memoria"
   start: 0
-  end: 18
-- name: Una pieza dentro del teléfono
-  start: 18
-  end: 36
-- name: Un ejemplo con cien unidades
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "El ahorro de todo el teléfono"
+  start: 11.033333
+  end: 22.066667
+- name: "Qué compara cada porcentaje"
+  start: 22.066667
+  end: 33.1
+- name: "La comparación entre máximos"
+  start: 33.1
+  end: 44.133333
+- name: "¿Cuánto se acorta la respuesta?"
+  start: 44.133333
+  end: 55.166667
+- name: "La batería también paga los segundos intentos"
+  start: 55.166667
+  end: 66.2
+- name: "Ciclos que sostienen el rendimiento"
+  start: 66.2
+  end: 77.233333
+- name: "Qué parte del coste se recupera"
+  start: 77.233333
+  end: 88.266667
+- name: "Saldo al vender 240.000 terminales"
+  start: 88.266667
+  end: 99.3
+- name: "Los nueve primeros meses"
+  start: 99.3
+  end: 110.333333
+- name: "Cobertura de pagos por activos"
+  start: 110.333333
+  end: 121.366667
+- name: "Los pagos por activos a largo plazo"
+  start: 121.366667
+  end: 132.4
 ---
 
 # CXMT · ¿Cuánta batería cuesta resumir una reunión en el móvil?

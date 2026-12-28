@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-A shiny surface may look damaged under a lamp.
+00:00:00.000 --> 00:00:10.500
+The board stays still
+The board stays in the fixture as the lamp moves. The reflection travels with the light while the dark mark stays in place.
 
-00:00:06.000 --> 00:00:12.000
-When the light moves, the reflection shifts.
+00:00:10.500 --> 00:00:21.167
+One board under two lamps
+Two photographs with light coming from different sides help identify marks that stay at the same coordinates on the circuit board.
 
-00:00:12.000 --> 00:00:18.000
-What if the system learned to recognise that glint?
+00:00:21.167 --> 00:00:32.167
+Inspection on the AION platform
+Foxconn Industrial Internet lists optical inspection as an application of AION. The platform supports developing, deploying and monitoring models.
 
-00:00:18.000 --> 00:00:24.000
-Foxconn Industrial Internet describes its AION AI platform.
+00:00:32.167 --> 00:00:43.200
+Holding back one line
+Parts from one camera are held out for testing while the other two train the model. Each line can take a turn as the test set.
 
-00:00:24.000 --> 00:00:30.000
-Its applications include automated optical inspection.
+00:00:43.200 --> 00:00:54.233
+Images with a confirmed reference
+Among a hundred photos, twelve labels may still await review. If four remain, 96 photos are ready for testing.
 
-00:00:30.000 --> 00:00:36.000
-A demanding test holds out a whole line to evaluate the model.
+00:00:54.233 --> 00:01:05.267
+What the detector learns from the same board
+Mixing shots of the same board may put familiar boards in 32 of forty test photos. Splitting by board avoids that repetition.
 
-00:00:36.000 --> 00:00:42.000
-Suppose ten parts out of a thousand are defective.
+00:01:05.267 --> 00:01:16.300
+Two ways to count nine hits
+The system catches nine out of ten defects. Among all 54 alerts issued, just 16.7% correspond to confirmed defects.
 
-00:00:42.000 --> 00:00:48.000
-The system finds nine and also flags 45 good parts.
+00:01:16.300 --> 00:01:27.333
+Reviews avoided
+At two minutes per alert, reducing checks from 54 to twenty frees 68 minutes. The adjustment lets one more defect pass.
 
-00:00:48.000 --> 00:00:54.000
-Only one in six parts sent for review actually has a defect.
+00:01:27.333 --> 00:01:38.367
+Where the defect surfaces
+Saving 68 yuan leaves 48 if a factory fix costs twenty. If the fault reaches the customer and costs five hundred, the loss is 432.
+
+00:01:38.367 --> 00:01:49.400
+One year within the total
+FII recorded 11,151 million yuan of research and development in 2025. The cumulative total for the programme started in 2024 reached 21,780 million.
+
+00:01:49.400 --> 00:02:00.433
+Progress against the investment floor
+The commitment exceeds fifty billion yuan over five years. Reaching that floor would require another 28,220 million after the second year.
+
+00:02:00.433 --> 00:02:11.467
+Results for the first nine months
+In the nine months through September 2026 revenue rose 55.88%. FII reported attributable profit of 40,375 million yuan.

@@ -16,19 +16,46 @@ video: pdd-holdings-video.mp4
 video_poster: pdd-holdings-video.jpg
 video_title: PDD Holdings · ¿Cuánto vale la segunda cosecha de fresas?
 video_summary: Pinduoduo organizó una prueba de cultivo con IA. Comparamos el peso de las fresas, la fruta vendida y el coste de repetir la cosecha.
-video_duration: PT54S
+video_duration: PT131.5S
 video_captions: pdd-holdings-video-visual-text.vtt
 video_transcript: pdd-holdings-video-transcript.html
 video_chapters:
-- name: Fresas en el invernadero
+- name: "La cosecha de siete equipos"
   start: 0
-  end: 18
-- name: Una decisión de riego
-  start: 18
-  end: 36
-- name: La segunda cosecha
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "La misma válvula para tres plantas"
+  start: 11.033333
+  end: 21.866667
+- name: "Camas de cultivo para repetir la prueba"
+  start: 21.866667
+  end: 32.9
+- name: "De los 500 kilos extra, ¿cuántos se venden?"
+  start: 32.9
+  end: 43.933333
+- name: "El día en que se recupera el equipo"
+  start: 43.933333
+  end: 54.966667
+- name: "El umbral de venta en seis ciclos"
+  start: 54.966667
+  end: 66
+- name: "Diez cajas, dos precios"
+  start: 66
+  end: 77.033333
+- name: "Qué cobra la finca por esperar"
+  start: 77.033333
+  end: 88.066667
+- name: "Dos vías de ingreso"
+  start: 88.066667
+  end: 99.1
+- name: "El compromiso para agricultura"
+  start: 99.1
+  end: 109.433333
+- name: "Inversión en investigación del grupo"
+  start: 109.433333
+  end: 120.466667
+- name: "Saldo al completar seis cosechas"
+  start: 120.466667
+  end: 131.5
 ---
 
 # PDD Holdings · ¿Cuánto vale la segunda cosecha de fresas?

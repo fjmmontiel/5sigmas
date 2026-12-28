@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-A factory needs a material that can withstand a given temperature.
+00:00:00.000 --> 00:00:09.833
+From specification to available material
+Plastics Material Finder compares the technical specification with supplier inventory. ITOCHU also includes lead times and tariffs in its cost calculation.
 
-00:00:06.000 --> 00:00:12.000
-Two suppliers describe the test differently.
+00:00:09.833 --> 00:00:20.867
+Two temperature tests
+One datasheet says ninety degrees and another a hundred. If the loads differed, repeat the comparison at equal pressure before choosing.
 
-00:00:12.000 --> 00:00:18.000
-Are the numbers comparable?
+00:00:20.867 --> 00:00:31.900
+What the seller can promise
+Out of a hundred bags, twenty are reserved. Another fifteen lack a certificate for this order. The salesperson can offer the remaining 65.
 
-00:00:18.000 --> 00:00:24.000
-ITOCHU trained a model on material specifications.
+00:00:31.900 --> 00:00:42.933
+Are they the same eighty bags?
+With eighty bags reserved and eighty certified, between zero and twenty could be both available and documented at the same time.
 
-00:00:24.000 --> 00:00:30.000
-Its tool also checks inventory and calculates costs.
+00:00:42.933 --> 00:00:53.967
+When the last bag arrives
+A split delivery brings eighty bags on day one. The final twenty arrive on day ten. The alternative delivers the entire order on day four.
 
-00:00:30.000 --> 00:00:36.000
-A salesperson can look for the fastest delivery.
+00:00:53.967 --> 00:01:05.000
+When to pay the premium
+If each day without material costs eighty euros, paying three hundred to gain four days leaves twenty euros. Gaining two days loses 140.
 
-00:00:36.000 --> 00:00:42.000
-Imagine an order for a hundred bags and a warehouse with eighty.
+00:01:05.000 --> 00:01:16.033
+Margin after transport
+A hundred-bag order requires a minimum margin of fifteen thousand yen. Of three offers, only the first clears that threshold.
 
-00:00:42.000 --> 00:00:48.000
-The first delivery could arrive tomorrow and the rest in ten days.
+00:01:16.033 --> 00:01:27.067
+More quotes in ten hours
+Over ten hours, selling six orders with 150 euros of correction costs leaves 45 per hour. Five orders with no corrections leave fifty.
 
-00:00:48.000 --> 00:00:54.000
-If production needs all of them, the last bag sets the start date.
+00:01:27.067 --> 00:01:38.100
+Where the hours come from
+ITOCHU estimates about 370,000 hours saved annually through automation and analytics and over 2.27 million more through generative AI.
+
+00:01:38.100 --> 00:01:49.133
+The scale of estimated time savings
+Dividing 2.27 million hours by the 26,000 users reported in September gives about 87 hours per person as an indication of scale.
+
+00:01:49.133 --> 00:01:59.967
+The trading group’s scale
+In March 2026 ITOCHU revenue reached 14,823,087 million yen. Attributable profit totalled 900,283 million yen for the year.
+
+00:01:59.967 --> 00:02:11.000
+Planned contribution to the sixth fund
+ITOCHU planned to contribute 2,500 million yen to the sixth Technology Ventures fund. The commitment represents 15.5% of the 16,100 million yen fund.

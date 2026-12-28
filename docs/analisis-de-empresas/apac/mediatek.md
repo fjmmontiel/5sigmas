@@ -16,19 +16,46 @@ video: mediatek-video.mp4
 video_poster: mediatek-video.jpg
 video_title: MediaTek · El chip que todavía espera una revisión
 video_summary: MediaTek comunicó un 30 % más de productividad en diseños de dos nanómetros. Qué parte del trabajo cambia al acelerar la simulación con GPU.
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: mediatek-video-visual-text.vtt
 video_transcript: mediatek-video-transcript.html
 video_chapters:
-- name: Dos velocidades para un chip
+- name: "El circuito antes de fabricar el chip"
   start: 0
-  end: 18
-- name: El simulador y el equipo
-  start: 18
-  end: 36
-- name: El tiempo de revisión
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Dos cifras con alcances distintos"
+  start: 11.033333
+  end: 22.066667
+- name: "Siete horas siguen intactas"
+  start: 22.066667
+  end: 33.1
+- name: "La primera decisión del día"
+  start: 33.1
+  end: 44.133333
+- name: "Las dos firmas que necesita el diseño"
+  start: 44.133333
+  end: 55.166667
+- name: "Ocho revisiones por turno"
+  start: 55.166667
+  end: 66.2
+- name: "Tiempo hasta aceptar el bloque"
+  start: 66.2
+  end: 77.233333
+- name: "Margen después del coste fijo"
+  start: 77.233333
+  end: 88.266667
+- name: "Presupuesto disponible para integrar"
+  start: 88.266667
+  end: 99.266667
+- name: "Qué mueve una hora de diseño"
+  start: 99.266667
+  end: 110.3
+- name: "El gasto acumulado en I+D"
+  start: 110.3
+  end: 121.333333
+- name: "Pagos por activos de MediaTek"
+  start: 121.333333
+  end: 132.366667
 ---
 
 # MediaTek · El chip que todavía espera una revisión

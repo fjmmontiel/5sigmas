@@ -16,19 +16,46 @@ video: jio-platforms-video.mp4
 video_poster: jio-platforms-video.jpg
 video_title: Jio Platforms · La antena que se satura al terminar el partido
 video_summary: Jio atendía a 524,4 millones de clientes en marzo de 2026. La salida de un estadio ilustra el problema de repartir capacidad con IA.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: jio-platforms-video-visual-text.vtt
 video_transcript: jio-platforms-video-transcript.html
 video_chapters:
-- name: La salida del estadio
+- name: "Dos tareas en la misma red"
   start: 0
-  end: 18
-- name: Una red que cambia
-  start: 18
-  end: 36
-- name: La antena vecina
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "La media oculta la cola"
+  start: 11.033333
+  end: 22.066667
+- name: "El cuarto de hora que parece tranquilo"
+  start: 22.066667
+  end: 33.1
+- name: "Cuánta carga mover"
+  start: 33.1
+  end: 44.133333
+- name: "Mejoras verificadas tras el ajuste"
+  start: 44.133333
+  end: 55.166667
+- name: "De la actividad al saldo"
+  start: 55.166667
+  end: 66.2
+- name: "Inversión recuperable en una temporada"
+  start: 66.2
+  end: 77.233333
+- name: "La operadora y la matriz"
+  start: 77.233333
+  end: 88.266667
+- name: "Dos medidas del uso de datos"
+  start: 88.266667
+  end: 99.3
+- name: "Cuánto cuesta operar la red"
+  start: 99.3
+  end: 110.333333
+- name: "Otras partidas de la red"
+  start: 110.333333
+  end: 121.366667
+- name: "El paso de obra a activo operativo"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Jio Platforms · La antena que se satura al terminar el partido

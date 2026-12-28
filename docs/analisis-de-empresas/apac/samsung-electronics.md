@@ -16,19 +16,46 @@ video: samsung-electronics-video.mp4
 video_poster: samsung-electronics-video.jpg
 video_title: Samsung Electronics · El tren que sale de la mejor antena
 video_summary: Samsung y KDDI ajustaron celdas 5G con IA en Japón. El recorrido de un tren ayuda a interpretar el 31 % de mejora en la velocidad media en hora punta.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: samsung-electronics-video-visual-text.vtt
 video_transcript: samsung-electronics-video-transcript.html
 video_chapters:
-- name: Del teléfono a la red
+- name: "Ajustar la red durante la hora punta"
   start: 0
-  end: 18
-- name: La prueba con KDDI
-  start: 18
-  end: 36
-- name: El reloj del pasajero
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Qué ocurrió en hora punta"
+  start: 11.033333
+  end: 22.066667
+- name: "Ajustes para tres entornos"
+  start: 22.066667
+  end: 33.1
+- name: "El reloj de una descarga"
+  start: 33.1
+  end: 44.133333
+- name: "Elegir dónde duplicar la velocidad"
+  start: 44.133333
+  end: 55.166667
+- name: "La última parada antes del túnel"
+  start: 55.166667
+  end: 66.2
+- name: "El objetivo de velocidad de cada celda"
+  start: 66.2
+  end: 77.233333
+- name: "Margen después del coste fijo"
+  start: 77.233333
+  end: 88.266667
+- name: "La factura depende de la ruta"
+  start: 88.266667
+  end: 99.3
+- name: "El margen de todo el grupo"
+  start: 99.3
+  end: 110.333333
+- name: "El perímetro de móviles y redes"
+  start: 110.333333
+  end: 121.366667
+- name: "La inversión del operador japonés"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Samsung Electronics · El tren que sale de la mejor antena

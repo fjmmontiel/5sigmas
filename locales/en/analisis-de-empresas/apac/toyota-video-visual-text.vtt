@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Toyota wanted to put three AI models on a factory floor.
+00:00:00.000 --> 00:00:10.167
+From trial to deployment in Miyoshi
+In 2018 a quality team at Miyoshi created a test environment to bring three AI models onto a Toyota production line.
 
-00:00:06.000 --> 00:00:12.000
-An outside quote came in at over a hundred million yen.
+00:00:10.167 --> 00:00:21.200
+Quote and delivery
+The external quote exceeded a hundred million yen. The team delivered all three deployments within six months. Its working hours still need costing.
 
-00:00:12.000 --> 00:00:18.000
-Two colleagues in quality control at Miyoshi decided to try it themselves.
+00:00:21.200 --> 00:00:32.233
+The D-ROOM network of test sites
+D-ROOM had eighteen physical hubs by April 2026. Toyota reports that one technical question from the community drew 79 responses.
 
-00:00:18.000 --> 00:00:24.000
-A camera can recognise a part on a test bench.
+00:00:32.233 --> 00:00:43.267
+Lighting and false alarms
+With a thousand parts and twenty defects, adjusting the lamp cuts false alarms from twelve to four. Two faulty parts still get through.
 
-00:00:24.000 --> 00:00:30.000
-In the plant each part moves at the speed of the line.
+00:00:43.267 --> 00:00:54.300
+Thirty alerts in one hour
+If fifteen alerts arrive in the last ten minutes of the hour the inspector can handle only five in time. Ten more require twenty extra minutes.
 
-00:00:30.000 --> 00:00:36.000
-Toyota says the team completed all three installations within six months.
+00:00:54.300 --> 00:01:05.333
+The cost of adding another line
+After a hundred hours of preparation each line adds twenty hours. Going from one to four lines cuts the average from 120 hours to 45.
 
-00:00:36.000 --> 00:00:42.000
-Toyota generated 50.68 trillion yen in the year to March 2026.
+00:01:05.333 --> 00:01:16.367
+Installations ready for handover
+Ten installation packs go through three checks. Nine are ready at the end and one stays blocked until a process change is resolved.
 
-00:00:42.000 --> 00:00:48.000
-Estimating savings requires installation and maintenance hours.
+00:01:16.367 --> 00:01:27.400
+Margin after fixed cost
+At 150,000 yen per hour of extra cover avoided, it takes forty hours to recover adaptation costs. At 52 the surplus is 1.8 million yen.
 
-00:00:48.000 --> 00:00:54.000
-How much work would a team at another plant need to repeat?
+00:01:27.400 --> 00:01:38.433
+Sales and profitability
+Toyota annual revenue grew 5.5% in March 2026 while operating income fell 21.5%. The gap between the two measures widened.
+
+00:01:38.433 --> 00:01:48.767
+Two businesses inside Toyota
+Automotive operating income fell 29.5%. Financial services advanced 24.6% and contributed 851.7 billion yen in operating income.
+
+00:01:48.767 --> 00:01:58.767
+Toyota capital investment
+Capital spending rose by 255.8 billion yen using unrounded figures. Toyota discloses the consolidated amount for the group.
+
+00:01:58.767 --> 00:02:09.600
+A precedent on the engine line
+At another factory a karakuri mechanism checked crankshaft rotation. The conventional alternative cost about twenty million yen.

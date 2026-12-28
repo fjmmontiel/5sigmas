@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Un tablero muestra la lectura de gas de una mina.
+00:00:00.000 --> 00:00:11.033
+El viaje del carbón dentro de Shenhua
+China Shenhua vendió 430,9 millones de toneladas de carbón durante 2025. Parte de la producción vuelve a aparecer en otros negocios del grupo.
 
-00:00:06.000 --> 00:00:12.000
-Imagina que la cifra es correcta y el informe la asigna al turno anterior.
+00:00:11.033 --> 00:00:22.067
+Dónde termina el carbón
+Algo más de ocho de cada diez toneladas fueron a clientes externos. Las centrales del grupo absorbieron 73,2 millones y química otros cinco.
 
-00:00:12.000 --> 00:00:18.000
-¿Cómo detectas el error si solo compruebas los dígitos?
+00:00:22.067 --> 00:00:33.100
+Quién paga el transporte
+En 2025 los ingresos ferroviarios alcanzaron 43.710 millones de yuanes. El grupo pagó 31.301 millones por el transporte entre sus propios negocios.
 
-00:00:18.000 --> 00:00:24.000
-China Shenhua describe en su informe de 2025 cómo usa IA Shendong Coal.
+00:00:33.100 --> 00:00:44.133
+Cómo se llega a los ingresos publicados
+Tras eliminar ventas internas por 75.896 millones de yuanes quedaron ingresos de 294.916 millones. La cifra cayó un 13,2 % sobre 2024 reexpresado.
 
-00:00:24.000 --> 00:00:30.000
-El sistema recoge e identifica las lecturas de los tableros de gas.
+00:00:44.133 --> 00:00:55.167
+Un robot sobre la cinta de transporte
+En Bulianta un robot de inspección recorre la cinta 203 a lo largo de 3.100 metros. El operador puede consultar las imágenes a distancia.
 
-00:00:30.000 --> 00:00:36.000
-También las almacena y genera informes automáticamente.
+00:00:55.167 --> 00:01:06.200
+Cada lectura necesita contexto
+Dos tableros pueden mostrar la misma lectura. Conservar la imagen, el identificador de equipo y la hora permite volver al documento correcto.
 
-00:00:36.000 --> 00:00:42.000
-Para probarlo compararía los informes con los tableros de origen.
+00:01:06.200 --> 00:01:17.233
+Mil registros históricos
+Entre mil registros hay veinte con errores. Si se revisan solo cinco de los veinte, quince lecturas incorrectas pasan al informe del turno.
 
-00:00:42.000 --> 00:00:48.000
-Revisaría la cifra, la ubicación y el turno de cada lectura.
+00:01:17.233 --> 00:01:28.267
+El mismo equipo aparece tres veces
+Seis avisos corresponden a tres episodios. La inspección independiente encuentra un cuarto sin alerta y sitúa la detección en el 75 %.
 
-00:00:48.000 --> 00:00:54.000
-¿Qué ocurre si el sistema encuentra dos registros incompatibles?
+00:01:28.267 --> 00:01:39.300
+Registros con origen verificable
+Unir equipo y hora facilita verificar 84 registros de cien. Una revisión entre turnos añade doce y deja cuatro pendientes de reconstrucción.
+
+00:01:39.300 --> 00:01:50.333
+Margen después del coste fijo
+Cada búsqueda manual evitada libera cuarenta yuanes. Para cubrir el índice hacen falta 240 por trimestre. Con trescientas quedan 2.400 yuanes.
+
+00:01:50.333 --> 00:02:01.367
+Inversión ejecutada y plan aprobado
+El grupo invirtió 44.686 millones de yuanes en 2025 sin derechos mineros. Para 2026 aprobó 38.023 millones sobre esa misma base.
+
+00:02:01.367 --> 00:02:12.400
+Cómo se distribuye el plan de carbón
+El plan de carbón para 2026 asciende a 11.859 millones de yuanes. La compra de equipos agrupa 2.842 millones para distintos usos.

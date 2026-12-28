@@ -16,19 +16,46 @@ video: catl-video.mp4
 video_poster: catl-video.jpg
 video_title: CATL · Siete candidatos entre más de 1.600 compuestos
 video_summary: CATL eligió siete candidatos entre más de 1.600 compuestos. El coste de descartar materiales muestra cómo evaluar la IA en el laboratorio.
-video_duration: PT54S
+video_duration: PT132.033333S
 video_captions: catl-video-visual-text.vtt
 video_transcript: catl-video-transcript.html
 video_chapters:
-- name: Siete materiales
+- name: "De los compuestos a los candidatos"
   start: 0
-  end: 18
-- name: Del modelo a la celda
-  start: 18
-  end: 36
-- name: La prueba del laboratorio
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Qué obtiene el ingeniero"
+  start: 11.033333
+  end: 21.7
+- name: "Turnos de ensayo por cada cien candidatos"
+  start: 21.7
+  end: 32.733333
+- name: "Diez turnos de laboratorio"
+  start: 32.733333
+  end: 43.766667
+- name: "El gasto frente al valor recuperado"
+  start: 43.766667
+  end: 54.8
+- name: "Inversión recuperable por campaña"
+  start: 54.8
+  end: 65.833333
+- name: "Dos medidas del crecimiento"
+  start: 65.833333
+  end: 76.866667
+- name: "Qué negocios venden las baterías"
+  start: 76.866667
+  end: 87.9
+- name: "El margen visto desde cada negocio"
+  start: 87.9
+  end: 98.933333
+- name: "El margen de materiales y reciclaje"
+  start: 98.933333
+  end: 109.966667
+- name: "La investigación en las cuentas"
+  start: 109.966667
+  end: 121
+- name: "El alcance de la inversión en I+D"
+  start: 121
+  end: 132.033333
 ---
 
 # CATL · Siete candidatos entre más de 1.600 compuestos

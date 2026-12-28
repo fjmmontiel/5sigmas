@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Una simulación puede ir seis veces más rápido.
+00:00:00.000 --> 00:00:11.033
+El circuito antes de fabricar el chip
+MediaTek combinó Virtuoso Studio con Spectre X de Cadence y procesadores H100 para agilizar el diseño analógico y la simulación de circuitos.
 
-00:00:06.000 --> 00:00:12.000
-¿Significa que el equipo termina el chip en una sexta parte del tiempo?
+00:00:11.033 --> 00:00:22.067
+Dos cifras con alcances distintos
+MediaTek comunicó hasta seis veces más velocidad de simulación y un 30 % más de productividad en diseños de dos nanómetros. Las medidas cubren trabajos distintos.
 
-00:00:12.000 --> 00:00:18.000
-MediaTek publicó dos cifras para sus diseños de dos nanómetros.
+00:00:22.067 --> 00:00:33.100
+Siete horas siguen intactas
+De diez horas iniciales solo tres se dedican a simular. Acelerar esa parte por seis deja media hora de cómputo y siete de otras tareas.
 
-00:00:18.000 --> 00:00:24.000
-MediaTek incorporó herramientas de Cadence con IA al diseño de circuitos.
+00:00:33.100 --> 00:00:44.133
+La primera decisión del día
+El diseñador lanza el trabajo a las seis de la tarde. Tanto si termina a las siete como a medianoche, la revisión empieza a las nueve de la mañana.
 
-00:00:24.000 --> 00:00:30.000
-En GPU de NVIDIA declaró hasta seis veces más rendimiento en simulación.
+00:00:44.133 --> 00:00:55.167
+Las dos firmas que necesita el diseño
+Si la verificación baja de veinte horas a diez y el encapsulado tarda dieciséis, la entrega se adelanta cuatro horas. Ambas firmas son necesarias.
 
-00:00:30.000 --> 00:00:36.000
-La mejora de productividad que comunicó fue del 30 %.
+00:00:55.167 --> 00:01:06.200
+Ocho revisiones por turno
+Un equipo valida ocho resultados por turno. Si el simulador entrega veinte, doce pasan al turno siguiente aunque haya terminado el cálculo.
 
-00:00:36.000 --> 00:00:42.000
-Imagina un proyecto de diez horas. El simulador ocupa tres.
+00:01:06.200 --> 00:01:17.233
+Tiempo hasta aceptar el bloque
+Un bloque con veinte horas de simulación puede exigir otras veinte de revisión. Si necesita más correcciones, el plazo total puede alcanzar 64 horas.
 
-00:00:42.000 --> 00:00:48.000
-Si esas tres horas se reducen a media, aún quedan otras siete de trabajo.
+00:01:17.233 --> 00:01:28.267
+Margen después del coste fijo
+El entorno cuesta 120.000 dólares por proyecto. Con seiscientos por bloque externo cancelado hacen falta doscientos para cubrirlo.
 
-00:00:48.000 --> 00:00:54.000
-¿Cuántos diseños puede revisar el equipo antes de enviarlos a fábrica?
+00:01:28.267 --> 00:01:39.267
+Presupuesto disponible para integrar
+Con 260 bloques cancelados se evitarían 156.000 dólares de gasto. Descontado el entorno quedarían 36.000 para financiar la integración.
+
+00:01:39.267 --> 00:01:50.300
+Qué mueve una hora de diseño
+MediaTek destinó a investigación y desarrollo el 24,9 % de las ventas de 2025. El beneficio operativo se situó en 103.470 millones de dólares taiwaneses.
+
+00:01:50.300 --> 00:02:01.333
+El gasto acumulado en I+D
+En los nueve meses hasta septiembre el gasto en I+D aumentó en 10.885 millones de dólares taiwaneses frente al mismo periodo de 2025.
+
+00:02:01.333 --> 00:02:12.367
+Pagos por activos de MediaTek
+Hasta septiembre de 2026 se pagaron 21.846 millones de dólares taiwaneses por activos materiales y 12.189 millones por intangibles.

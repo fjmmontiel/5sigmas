@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Imagina dos tiendas que esperan vender cien juegos de neumáticos.
+00:00:00.000 --> 00:00:11.033
+Cien juegos, dos destinos
+Cada rueda representa diez juegos. Al trasladar veinte de la segunda tienda a la primera, las existencias coinciden con los pedidos en ambas.
 
-00:00:06.000 --> 00:00:12.000
-Cada una recibe cincuenta. Una necesita setenta y la otra treinta.
+00:00:11.033 --> 00:00:22.067
+Dos errores que se cancelan
+Con cincuenta juegos por tienda sobran veinte en B y faltan veinte en A. El error conjunto es cero y la suma de desviaciones absolutas es cuarenta.
 
-00:00:12.000 --> 00:00:18.000
-El total coincide y aun así faltan veinte juegos en una tienda.
+00:00:22.067 --> 00:00:33.100
+Cuando las ventas ocultan demanda
+Si los clientes se van al agotarse el producto, registrar solo las ventas deja veinte peticiones fuera del historial que alimenta la previsión.
 
-00:00:18.000 --> 00:00:24.000
-Para Bridgestone, MCD3 combina datos del tiempo y envíos anteriores.
+00:00:33.100 --> 00:00:43.433
+Cómo anticipar la primera nevada
+La filial MCD3 combina el tiempo previsto y los despachos anteriores para anticipar la demanda de neumáticos de invierno de Bridgestone.
 
-00:00:24.000 --> 00:00:30.000
-Mitsubishi cita al menos un 80 % de precisión en productos principales.
+00:00:43.433 --> 00:00:54.467
+Qué cambió en la red de Bridgestone
+MCD3 comunicó que los neumáticos pendientes y el coste de traslados entre almacenes se redujeron aproximadamente a la mitad frente a 2021.
 
-00:00:30.000 --> 00:00:36.000
-¿Cuánto cuesta llevar las ruedas al lugar correcto?
+00:00:54.467 --> 00:01:05.500
+Pedidos retenidos por antigüedad del dato
+Exigir un inventario del día deja 32 de cien pedidos en espera. Si el equipo revisa veinte por jornada, doce pasarían al día siguiente.
 
-00:00:36.000 --> 00:00:42.000
-En el ejemplo, trasladar veinte juegos vale 400 euros.
+00:01:05.500 --> 00:01:16.533
+El coste de dejar vacía la otra tienda
+Doce ventas con cincuenta euros de margen por juego aportan seiscientos. El transporte cuesta cuatrocientos y quedan doscientos para cubrir imprevistos.
 
-00:00:42.000 --> 00:00:48.000
-Si cada venta aporta 50 euros, ocho ventas recuperan el transporte.
+00:01:16.533 --> 00:01:27.567
+La apuesta por la nieve
+Si la tienda de origen mantiene todas sus ventas, hace falta una probabilidad de nieve superior a dos tercios para que compense el viaje.
 
-00:00:48.000 --> 00:00:54.000
-Solo cuentan las ventas que se habrían perdido sin el traslado.
+00:01:27.567 --> 00:01:38.600
+El coste en la tienda de origen
+Con nieve, cuatro ventas perdidas en la tienda de salida agotan la ventaja. Perder seis llevaría el saldo a cien euros negativos.
+
+00:01:38.600 --> 00:01:49.633
+Las ventas y el beneficio divergen
+Los ingresos consolidados crecieron en 298.400 millones de yenes. El beneficio atribuible bajó en 150.200 millones en el ejercicio cerrado en marzo.
+
+00:01:49.633 --> 00:02:00.667
+Beneficio atribuible sobre ingresos
+El beneficio atribuible equivale a unos 4,2 yenes por cada cien de ingresos en el ejercicio de 2026, frente a 5,1 un año antes.
+
+00:02:00.667 --> 00:02:11.700
+El capital de la filial tecnológica
+MCD3 declara unos 280 empleados y un capital de 560 millones de yenes para toda su actividad. El coste del proyecto sigue sin desglosarse.

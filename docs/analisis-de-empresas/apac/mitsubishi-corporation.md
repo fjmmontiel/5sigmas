@@ -16,19 +16,46 @@ video: mitsubishi-corporation-video.mp4
 video_poster: mitsubishi-corporation-video.jpg
 video_title: Mitsubishi Corporation · Neumáticos antes de la primera nevada
 video_summary: MCD3 anticipa la demanda de neumáticos de invierno para Bridgestone. ¿Cuándo compensa trasladar existencias entre dos tiendas?
-video_duration: PT54S
+video_duration: PT131.7S
 video_captions: mitsubishi-corporation-video-visual-text.vtt
 video_transcript: mitsubishi-corporation-video-transcript.html
 video_chapters:
-- name: La primera nevada
+- name: "Cien juegos, dos destinos"
   start: 0
-  end: 18
-- name: La previsión de MCD3
-  start: 18
-  end: 36
-- name: Antes de que salga el camión
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Dos errores que se cancelan"
+  start: 11.033333
+  end: 22.066667
+- name: "Cuando las ventas ocultan demanda"
+  start: 22.066667
+  end: 33.1
+- name: "Cómo anticipar la primera nevada"
+  start: 33.1
+  end: 43.433333
+- name: "Qué cambió en la red de Bridgestone"
+  start: 43.433333
+  end: 54.466667
+- name: "Pedidos retenidos por antigüedad del dato"
+  start: 54.466667
+  end: 65.5
+- name: "El coste de dejar vacía la otra tienda"
+  start: 65.5
+  end: 76.533333
+- name: "La apuesta por la nieve"
+  start: 76.533333
+  end: 87.566667
+- name: "El coste en la tienda de origen"
+  start: 87.566667
+  end: 98.6
+- name: "Las ventas y el beneficio divergen"
+  start: 98.6
+  end: 109.633333
+- name: "Beneficio atribuible sobre ingresos"
+  start: 109.633333
+  end: 120.666667
+- name: "El capital de la filial tecnológica"
+  start: 120.666667
+  end: 131.7
 ---
 
 # Mitsubishi Corporation · Neumáticos antes de la primera nevada

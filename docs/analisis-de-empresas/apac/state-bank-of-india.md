@@ -16,19 +16,46 @@ video: state-bank-of-india-video.mp4
 video_poster: state-bank-of-india-video.jpg
 video_title: State Bank of India · El pago que sigue pendiente
 video_summary: El asistente de State Bank of India atiende a empresas a cualquier hora. ¿Cómo distinguir una consulta cerrada de un pago resuelto?
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: state-bank-of-india-video-visual-text.vtt
 video_transcript: state-bank-of-india-video-transcript.html
 video_chapters:
-- name: Un pago que sigue pendiente
+- name: "Tres preguntas sobre un pago"
   start: 0
-  end: 18
-- name: Tres preguntas distintas
-  start: 18
-  end: 36
-- name: ¿Se resolvió la consulta?
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "La plataforma y el asistente de SBI"
+  start: 11.033333
+  end: 22.066667
+- name: "Mismo importe, dos órdenes"
+  start: 22.066667
+  end: 33.1
+- name: "Qué hora recibe el proveedor"
+  start: 33.1
+  end: 44.133333
+- name: "Órdenes conciliadas con el extracto"
+  start: 44.133333
+  end: 55.166667
+- name: "El seguimiento reduce el recuento"
+  start: 55.166667
+  end: 66.2
+- name: "Comprobar el resultado"
+  start: 66.2
+  end: 77.233333
+- name: "El coste de volver a llamar"
+  start: 77.233333
+  end: 88.266667
+- name: "Diez abonos pendientes entre mil nóminas"
+  start: 88.266667
+  end: 99.3
+- name: "Tiempo para desplegar el servicio"
+  start: 99.3
+  end: 110.333333
+- name: "El crédito crece más que los depósitos"
+  start: 110.333333
+  end: 121.366667
+- name: "Beneficio y altas en otros activos fijos"
+  start: 121.366667
+  end: 132.4
 ---
 
 # State Bank of India · El pago que sigue pendiente

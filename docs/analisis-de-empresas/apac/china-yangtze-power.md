@@ -16,19 +16,46 @@ video: china-yangtze-power-video.mp4
 video_poster: china-yangtze-power-video.jpg
 video_title: China Yangtze Power · El robot que bajó a Xiluodu
 video_summary: En Xiluodu un robot tardó menos de veinte días en una inspección que llevaba cuarenta. ¿Qué se puede atribuir a la IA?
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: china-yangtze-power-video-visual-text.vtt
 video_transcript: china-yangtze-power-video-transcript.html
 video_chapters:
-- name: Bajo el agua en Xiluodu
+- name: "Bajo la superficie de Xiluodu"
   start: 0
-  end: 18
-- name: Quién interpreta la señal
-  start: 18
-  end: 36
-- name: Una prueba para el modelo
-  start: 36
-  end: 54
+  end: 11
+- name: "La inspección de Xiluodu"
+  start: 11
+  end: 22.033333
+- name: "Tres superficies para un robot"
+  start: 22.033333
+  end: 33.066667
+- name: "Una flota compartida entre seis centrales"
+  start: 33.066667
+  end: 44.1
+- name: "Inspecciones con equipo y técnico"
+  start: 44.1
+  end: 55.133333
+- name: "Tiempo para la segunda central"
+  start: 55.133333
+  end: 66.166667
+- name: "Cuánta pared se pudo ver"
+  start: 66.166667
+  end: 77.2
+- name: "Diez avisos en cuarenta zonas"
+  start: 77.2
+  end: 88.233333
+- name: "Los defectos que faltaban"
+  start: 88.233333
+  end: 99.266667
+- name: "La I+D crece más que la generación"
+  start: 99.266667
+  end: 110.3
+- name: "Dos destinos de la I+D de 2025"
+  start: 110.3
+  end: 121.333333
+- name: "Pagos por activos a largo plazo"
+  start: 121.333333
+  end: 132.366667
 ---
 
 # China Yangtze Power · El robot que bajó a Xiluodu

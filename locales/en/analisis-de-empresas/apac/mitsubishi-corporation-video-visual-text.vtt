@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Imagine two shops expecting to sell a hundred sets of tyres between them.
+00:00:00.000 --> 00:00:11.033
+A hundred sets, two destinations
+Each wheel represents ten sets. Moving twenty from the second shop to the first matches supply to orders at both shops.
 
-00:00:06.000 --> 00:00:12.000
-Each gets fifty. One needs seventy and the other thirty.
+00:00:11.033 --> 00:00:22.067
+Two errors cancel out
+With fifty sets per shop B has twenty extra and A is twenty short. The combined error is zero and absolute deviations add up to forty.
 
-00:00:12.000 --> 00:00:18.000
-The total is right, yet one shop falls twenty sets short.
+00:00:22.067 --> 00:00:33.100
+When sales hide demand
+When customers leave after a stockout, recording just sales leaves twenty requests out of the history used to forecast demand.
 
-00:00:18.000 --> 00:00:24.000
-MCD3 combines weather data and past shipments for Bridgestone.
+00:00:33.100 --> 00:00:42.233
+Anticipating the first snowfall
+Subsidiary MCD3 combines weather forecasts and past shipments to predict winter tyre demand for Bridgestone.
 
-00:00:24.000 --> 00:00:30.000
-Mitsubishi reports at least 80% accuracy for key products.
+00:00:42.233 --> 00:00:53.267
+What changed across Bridgestone’s network
+MCD3 reported that tyres on back order and the cost of transfers between warehouses both fell by around half relative to 2021.
 
-00:00:30.000 --> 00:00:36.000
-What does it cost to get the tyres to the right place?
+00:00:53.267 --> 00:01:04.300
+Orders held for stale data
+Requiring same-day inventory puts 32 of a hundred orders on hold. If the team reviews twenty per day, twelve would carry over.
 
-00:00:36.000 --> 00:00:42.000
-In our example, moving twenty sets costs 400 euros.
+00:01:04.300 --> 00:01:15.333
+The cost of a shortage at the other shop
+Twelve sales at fifty euros per set contribute six hundred euros. Transport costs four hundred, leaving two hundred to cover contingencies.
 
-00:00:42.000 --> 00:00:48.000
-At 50 euros per sale, eight sales cover the trip.
+00:01:15.333 --> 00:01:26.367
+Betting on snow
+If the sending shop keeps all its sales, the probability of snow must exceed two thirds for the trip to pay off.
 
-00:00:48.000 --> 00:00:54.000
-Only sales that would have been lost without the move count.
+00:01:26.367 --> 00:01:37.400
+The cost at the sending store
+With snow, four lost sales at the sending shop exhaust the gain. Losing six would take the balance to a loss of one hundred euros.
+
+00:01:37.400 --> 00:01:48.433
+Revenue and profit diverge
+Consolidated revenue grew by 298,400 million yen. Attributable profit fell by 150,200 million in the year to March.
+
+00:01:48.433 --> 00:01:59.467
+Attributable profit over revenue
+Attributable profit was equivalent to about 4.2 yen for every hundred yen in revenue in the 2026 financial year, down from 5.1 a year earlier.
+
+00:01:59.467 --> 00:02:10.500
+Capital of the technology subsidiary
+MCD3 reports around 280 employees and capital of 560 million yen across all its activities. The cost of this project remains undisclosed.

@@ -16,19 +16,46 @@ video: sony-group-video.mp4
 video_poster: sony-group-video.jpg
 video_title: Sony · Seis cámaras en una casa de cristal
 video_summary: TVI y EMAV emitieron 48 horas de directo. Cuatro cámaras de Sony usaban IA para seguir a los participantes de una casa de cristal en Lisboa.
-video_duration: PT54S
+video_duration: PT132S
 video_captions: sony-group-video-visual-text.vtt
 video_transcript: sony-group-video-transcript.html
 video_chapters:
-- name: Una casa de cristal
+- name: "El reparto de cámaras"
   start: 0
-  end: 18
-- name: Un plano en movimiento
-  start: 18
-  end: 36
-- name: Desde la unidad móvil
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Las cámaras de las 48 horas de emisión"
+  start: 11.033333
+  end: 22.066667
+- name: "Tres movimientos de cámara"
+  start: 22.066667
+  end: 32.733333
+- name: "El recorrido de cada señal"
+  start: 32.733333
+  end: 43.766667
+- name: "Una reacción de dos segundos"
+  start: 43.766667
+  end: 54.8
+- name: "Seis segundos para un corte"
+  start: 54.8
+  end: 65.833333
+- name: "Cuándo interviene el operador"
+  start: 65.833333
+  end: 76.866667
+- name: "De la actividad al saldo"
+  start: 76.866667
+  end: 87.9
+- name: "El margen por producción"
+  start: 87.9
+  end: 98.933333
+- name: "Las cuentas tras la escisión"
+  start: 98.933333
+  end: 109.966667
+- name: "Investigación durante el semestre"
+  start: 109.966667
+  end: 120.966667
+- name: "La revisión de la previsión de I+D"
+  start: 120.966667
+  end: 132
 ---
 
 # Sony · Seis cámaras en una casa de cristal

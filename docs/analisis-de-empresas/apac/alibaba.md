@@ -16,19 +16,46 @@ video: alibaba-video.mp4
 video_poster: alibaba-video.jpg
 video_title: Alibaba · El otro extremo del cable
 video_summary: Alibaba mejoró la relevancia de las búsquedas complejas. El cable que acaba de vuelta en el almacén explica qué falta medir después del clic.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: alibaba-video-visual-text.vtt
 video_transcript: alibaba-video-transcript.html
 video_chapters:
-- name: El cable que no encaja
+- name: "Un móvil y dos tomas"
   start: 0
-  end: 18
-- name: La búsqueda de Alibaba
-  start: 18
-  end: 36
-- name: Después del clic
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "La escala del catálogo de Alibaba"
+  start: 11.033333
+  end: 22.066667
+- name: "La mejora comunicada por Alibaba"
+  start: 22.066667
+  end: 33.1
+- name: "Qué significa ganar 20 puntos"
+  start: 33.1
+  end: 44.133333
+- name: "Tres cables bajo un anuncio"
+  start: 44.133333
+  end: 55.166667
+- name: "¿Qué comprador se queda el cable?"
+  start: 55.166667
+  end: 66.2
+- name: "Devoluciones por incompatibilidad"
+  start: 66.2
+  end: 77.233333
+- name: "Qué parte del coste se recupera"
+  start: 77.233333
+  end: 88.266667
+- name: "El negocio de Alibaba"
+  start: 88.266667
+  end: 99.3
+- name: "¿Quién paga por la nube?"
+  start: 99.3
+  end: 110.333333
+- name: "Compromiso para nube e IA"
+  start: 110.333333
+  end: 121.366667
+- name: "Primeras compras con ayuda de Qwen"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Alibaba · El otro extremo del cable

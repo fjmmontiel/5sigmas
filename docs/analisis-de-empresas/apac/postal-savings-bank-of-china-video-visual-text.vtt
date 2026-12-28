@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Una empresa pide crédito y envía al banco una foto del balance.
+00:00:00.000 --> 00:00:11.033
+La misma casilla, dos deudas
+El valor de una casilla depende de la cabecera. Un cincuenta en una hoja expresada en miles representa cincuenta mil yuanes de deuda.
 
-00:00:06.000 --> 00:00:12.000
-Postal Savings Bank of China usa IA para revisar cuentas de pymes.
+00:00:11.033 --> 00:00:22.067
+El balance visto por una ventana
+Al abrir la hoja completa aparece el año. Cincuenta corresponde a 2024 y la deuda de 2025 alcanza 65.000 yuanes, un 30 % más.
 
-00:00:12.000 --> 00:00:18.000
-¿Qué ocurre si el modelo lee el importe pero pierde la unidad?
+00:00:22.067 --> 00:00:33.100
+Un balance que cuadra dos veces
+La deuda pesa el 62,5 % en ambas lecturas del balance. Con un activo de ochenta mil yuanes, el crédito solicitado equivale al 12,5 %.
 
-00:00:18.000 --> 00:00:24.000
-En su centro de revisión, PSBC clasifica imágenes.
+00:00:33.100 --> 00:00:44.133
+Dos tareas del centro de revisión
+El centro de PSBC presta servicio a más de veinte usos internos. Declara cerca del 98 % de aciertos al clasificar imágenes y del 92 % al extraer datos.
 
-00:00:24.000 --> 00:00:30.000
-El banco comunica cerca de un 98 % de aciertos al clasificarlas.
+00:00:44.133 --> 00:00:55.167
+Ocho fallos en cien campos
+Diez filas representan diez expedientes. Ocho errores en una misma fila dejan nueve expedientes limpios. Si se reparten entre ocho, solo quedan dos.
 
-00:00:30.000 --> 00:00:36.000
-Al extraer información clave, la precisión ronda el 92 %.
+00:00:55.167 --> 00:01:06.200
+Expedientes con evidencia completa
+Un expediente completo exige campos correctos y un enlace a la página original. Al pasar de 55 a noventa completos, la cola baja a diez.
 
-00:00:36.000 --> 00:00:42.000
-Imagina un balance que expresa la deuda en miles de yuanes.
+00:01:06.200 --> 00:01:17.233
+Minutos del turno
+Se ahorran doscientos minutos al transcribir cien solicitudes. Con seis minutos por revisión adicional, el control número 34 consume todo el margen.
 
-00:00:42.000 --> 00:00:48.000
-La cifra de 50 en la casilla equivale a 50.000 yuanes.
+00:01:17.233 --> 00:01:28.267
+Tiempo disponible al cabo de veinte turnos
+Treinta revisiones adicionales dejan veinte minutos libres en cada turno. En veinte turnos se acumularían seis horas y cuarenta minutos.
 
-00:00:48.000 --> 00:00:54.000
-¿Puede el analista ver la cabecera junto a la cifra antes de firmar?
+00:01:28.267 --> 00:01:39.300
+El balance de PSBC
+PSBC cerró 2025 con activos de 18,68 billones de yuanes, un 9,35 % más. Los créditos crecieron un 8,25 % hasta 9,65 billones.
+
+00:01:39.300 --> 00:01:50.333
+Evolución de los préstamos a clientes
+A septiembre de 2026 los préstamos habían aumentado 743.470 millones de yuanes desde diciembre. El valor medio por operación también afecta al saldo.
+
+00:01:50.333 --> 00:02:01.367
+Tres ejercicios de inversión tecnológica
+La inversión tecnológica cayó en 505 millones de yuanes en 2025 tras subir en 2024. El importe del último ejercicio sigue por encima de 2023.
+
+00:02:01.367 --> 00:02:12.400
+Tecnología sobre ingresos operativos
+El presupuesto tecnológico equivale al 3,31 % de los ingresos operativos. El banco publica el importe para toda la tecnología de la entidad.

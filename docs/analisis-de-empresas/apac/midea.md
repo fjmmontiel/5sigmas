@@ -16,19 +16,46 @@ video: midea-video.mp4
 video_poster: midea-video.jpg
 video_title: Midea · La fábrica que consume menos por unidad
 video_summary: En Jingzhou, Midea combinó IA y automatización. ¿Cómo puede bajar un 20 % el consumo por unidad y aumentar el gasto total de recursos?
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: midea-video-visual-text.vtt
 video_transcript: midea-video-transcript.html
 video_chapters:
-- name: La fábrica de Jingzhou
+- name: "Tres medidas en Jingzhou"
   start: 0
-  end: 18
-- name: Por unidad fabricada
-  start: 18
-  end: 36
-- name: Cuando sube el volumen
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "La factura física de fabricar más"
+  start: 11.033333
+  end: 22.066667
+- name: "Qué se mantiene constante"
+  start: 22.066667
+  end: 33.1
+- name: "Seis lotes en una línea"
+  start: 33.1
+  end: 44.133333
+- name: "El primer pedido de B"
+  start: 44.133333
+  end: 55.166667
+- name: "Dos pruebas en 45 minutos"
+  start: 55.166667
+  end: 66.2
+- name: "Dos fábricas con la misma factura mensual"
+  start: 66.2
+  end: 77.233333
+- name: "Turnos con consumos comparables"
+  start: 77.233333
+  end: 88.266667
+- name: "Las ventas de Midea en 2025"
+  start: 88.266667
+  end: 99.3
+- name: "Inversión digital del grupo"
+  start: 99.3
+  end: 110.333333
+- name: "Inversión en investigación y plan trienal"
+  start: 110.333333
+  end: 121.366667
+- name: "Resultados de los proyectos energéticos"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Midea · La fábrica que consume menos por unidad

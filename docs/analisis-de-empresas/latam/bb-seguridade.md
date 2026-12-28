@@ -16,19 +16,46 @@ video: bb-seguridade-video.mp4
 video_poster: bb-seguridade-video.jpg
 video_title: BB Seguridade · Qué llega del laboratorio al campo
 video_summary: Brasilseg agrupó doce experimentos de IA en dos proyectos. Qué puede medir BB Seguridade cuando su aseguradora prueba inspecciones agrícolas a distancia.
-video_duration: PT54S
+video_duration: PT131.666667S
 video_captions: bb-seguridade-video-visual-text.vtt
 video_transcript: bb-seguridade-video-transcript.html
 video_chapters:
-- name: Del experimento al seguro
+- name: "La parcela vista desde el satélite"
   start: 0
-  end: 18
-- name: Una parcela vista desde arriba
-  start: 18
-  end: 36
-- name: La segunda revisión
-  start: 36
-  end: 54
+  end: 10.666667
+- name: "Dos programas de Brasilseg"
+  start: 10.666667
+  end: 21.333333
+- name: "El recorrido de las ideas en Impulso Lab"
+  start: 21.333333
+  end: 32.366667
+- name: "La participación de BB Seguros"
+  start: 32.366667
+  end: 43.4
+- name: "El día de la imagen"
+  start: 43.4
+  end: 54.433333
+- name: "Después de reabrir el expediente"
+  start: 54.433333
+  end: 65.466667
+- name: "El plano que falta"
+  start: 65.466667
+  end: 76.5
+- name: "Margen para invertir en imágenes"
+  start: 76.5
+  end: 87.533333
+- name: "El ramo rural de Brasilseg"
+  start: 87.533333
+  end: 98.566667
+- name: "Qué cubren las primas rurales"
+  start: 98.566667
+  end: 109.6
+- name: "La parte agrícola de las primas rurales"
+  start: 109.6
+  end: 120.633333
+- name: "Cambios en los gastos administrativos"
+  start: 120.633333
+  end: 131.666667
 ---
 
 # BB Seguridade · Qué llega del laboratorio al campo

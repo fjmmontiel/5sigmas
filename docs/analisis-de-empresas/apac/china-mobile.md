@@ -16,19 +16,46 @@ video: china-mobile-video.mp4
 video_poster: china-mobile-video.jpg
 video_title: China Mobile · El coste de contar dos veces la misma avería
 video_summary: China Mobile conecta los datos de las tiendas, el teléfono y los técnicos. Cómo comprobar si la IA evita una segunda llamada por la misma avería.
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: china-mobile-video-visual-text.vtt
 video_transcript: china-mobile-video-transcript.html
 video_chapters:
-- name: Una llamada repetida
+- name: "La historia de una avería"
   start: 0
-  end: 18
-- name: Dos medidas del servicio
-  start: 18
-  end: 36
-- name: Una prueba con dos equipos
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Una vivienda y dos partes abiertos"
+  start: 11.033333
+  end: 22.066667
+- name: "Resultados de atención"
+  start: 22.066667
+  end: 33.066667
+- name: "¿Cuánto tiempo cabe en una llamada?"
+  start: 33.066667
+  end: 44.1
+- name: "Cuánto debe aportar cada unidad"
+  start: 44.1
+  end: 55.133333
+- name: "Inversión cubierta por las visitas"
+  start: 55.133333
+  end: 66.166667
+- name: "Actividad en tres ventanas de tiempo"
+  start: 66.166667
+  end: 77.2
+- name: "Dos perímetros de IA"
+  start: 77.2
+  end: 88.233333
+- name: "Servicios de IA dentro de los ingresos"
+  start: 88.233333
+  end: 99.266667
+- name: "La red y la factura"
+  start: 99.266667
+  end: 110.3
+- name: "Dos años de inversión de capital"
+  start: 110.3
+  end: 121.333333
+- name: "El plan de inversión para 2026"
+  start: 121.333333
+  end: 132.366667
 ---
 
 # China Mobile · El coste de contar dos veces la misma avería

@@ -16,19 +16,46 @@ video: softbank-group-video.mp4
 video_poster: softbank-group-video.jpg
 video_title: SoftBank Group · ¿Quién volvió a usar los agentes del verano?
 video_summary: SoftBank Corp. creó más de 2,5 millones de agentes en diez semanas. La encuesta posterior explica qué aprendió la plantilla y qué queda por medir.
-video_duration: PT54S
+video_duration: PT132.033333S
 video_captions: softbank-group-video-visual-text.vtt
 video_transcript: softbank-group-video-transcript.html
 video_chapters:
-- name: Cien agentes por persona
+- name: "Diez semanas de pruebas"
   start: 0
-  end: 18
-- name: Lo que midió la encuesta
-  start: 18
-  end: 36
-- name: El segundo usuario
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Qué dijeron los participantes"
+  start: 11.033333
+  end: 22.066667
+- name: "Cuatro informes semanales"
+  start: 22.066667
+  end: 33.1
+- name: "¿Quién aceptó el informe?"
+  start: 33.1
+  end: 44.133333
+- name: "Uso por una segunda persona"
+  start: 44.133333
+  end: 55.166667
+- name: "Qué parte del coste se recupera"
+  start: 55.166667
+  end: 66.2
+- name: "Inversión cubierta por la reutilización"
+  start: 66.2
+  end: 77.233333
+- name: "Tres relaciones con la IA"
+  start: 77.233333
+  end: 87.9
+- name: "Compromiso para el despliegue interno"
+  start: 87.9
+  end: 98.933333
+- name: "Los dos pagos de Vision Fund 2"
+  start: 98.933333
+  end: 109.966667
+- name: "La inversión acumulada en OpenAI"
+  start: 109.966667
+  end: 121
+- name: "Ventas y ganancias de inversión"
+  start: 121
+  end: 132.033333
 ---
 
 # SoftBank Group · ¿Quién volvió a usar los agentes del verano?

@@ -16,19 +16,46 @@ video: kweichow-moutai-video.mp4
 video_poster: kweichow-moutai-video.jpg
 video_title: Kweichow Moutai · Destilación y costes de desarrollo
 video_summary: Cómo llegó un proyecto de aprendizaje automático a los activos intangibles de Kweichow Moutai y qué puede comprobar una prueba por lotes.
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: kweichow-moutai-video-visual-text.vtt
 video_transcript: kweichow-moutai-video-transcript.html
 video_chapters:
-- name: La cifra de una destilería
+- name: "La destilería y su proyecto de aprendizaje"
   start: 0
-  end: 18
-- name: Del saldo inicial al activo
-  start: 18
-  end: 36
-- name: La prueba en producción
-  start: 36
-  end: 54
+  end: 11
+- name: "La fila del proyecto"
+  start: 11
+  end: 22.033333
+- name: "De qué año procedían los 51,53 millones"
+  start: 22.033333
+  end: 33.066667
+- name: "Cuánto procedía de años anteriores"
+  start: 33.066667
+  end: 44.1
+- name: "Dos destinos para la inversión en I+D"
+  start: 44.1
+  end: 55.133333
+- name: "Ingresos de explotación de la destilería"
+  start: 55.133333
+  end: 66.166667
+- name: "Ventas por producto"
+  start: 66.166667
+  end: 77.2
+- name: "Ingresos similares con márgenes distintos"
+  start: 77.2
+  end: 88.233333
+- name: "Recomendaciones con origen conocido"
+  start: 88.233333
+  end: 99.266667
+- name: "El tiempo de verificar las recomendaciones"
+  start: 99.266667
+  end: 110.3
+- name: "Coste anual en un escenario a cinco años"
+  start: 110.3
+  end: 121.333333
+- name: "Cuánto debe aportar cada unidad"
+  start: 121.333333
+  end: 132.366667
 ---
 
 # Kweichow Moutai · Los 51,53 millones de yuanes que pasaron a ser un activo

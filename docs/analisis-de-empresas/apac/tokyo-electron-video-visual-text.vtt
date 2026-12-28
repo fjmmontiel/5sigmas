@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Limpiar una cámara detiene la producción de chips en esa herramienta.
+00:00:00.000 --> 00:00:10.333
+Tres formas de recuperar disponibilidad
+Epsira combina el análisis de intervalos de limpieza, el desarrollo de mantenimiento robótico y el diagnóstico de averías en equipos de fabricación.
 
-00:00:06.000 --> 00:00:12.000
-Si se espera demasiado, puede aumentar el riesgo de defectos.
+00:00:10.333 --> 00:00:21.367
+Dos formas de ganar tiempo
+Cuatro limpiezas de dos horas suman ocho horas de parada. Se recuperan dos horas al eliminar una intervención o acortar cada una media hora.
 
-00:00:12.000 --> 00:00:18.000
-¿Cuándo conviene parar?
+00:00:21.367 --> 00:00:32.400
+Una avería se come el ahorro
+En quinientas horas, recortar las limpiezas elevaría la disponibilidad de 488 a 490 horas. Una avería extra de tres horas la deja en 487.
 
-00:00:18.000 --> 00:00:24.000
-Tokyo Electron estudia el intervalo entre limpiezas con IA.
+00:00:32.400 --> 00:00:43.233
+La misma trayectoria en dos máquinas
+El brazo repite la aproximación en dos máquinas. Con el soporte más alto, la herramienta encuentra un obstáculo antes de alcanzar el punto previsto.
 
-00:00:24.000 --> 00:00:30.000
-Con NVIDIA trabaja también en simular el mantenimiento robótico.
+00:00:43.233 --> 00:00:54.267
+Recorridos de mantenimiento validados
+Un equipo prueba diez configuraciones en un gemelo digital y contrasta el recorrido en una máquina representativa. Una variante pendiente exige revisión.
 
-00:00:30.000 --> 00:00:36.000
-Cambiar la posición de una pieza puede invalidar el movimiento previsto.
+00:00:54.267 --> 00:01:05.300
+La producción que supera el control
+Dos horas a cincuenta obleas por hora permiten producir cien más. Si también aparecen 120 rechazos adicionales, el saldo aceptado cae en veinte.
 
-00:00:36.000 --> 00:00:42.000
-Imaginemos que evitamos una parada y procesamos cien obleas más.
+00:01:05.300 --> 00:01:16.333
+Qué parte del servicio creció
+Las ventas de piezas y servicios crecieron de 324,4 a 435,9 miles de millones de yenes en dos años. También aumentaron los equipos usados y las modificaciones.
 
-00:00:42.000 --> 00:00:48.000
-Si perdemos cien obleas buenas por defectos, se agota la ventaja.
+00:01:16.333 --> 00:01:27.367
+Qué vendió el servicio posventa
+En el semestre siguiente piezas y servicios alcanzaron 280.000 millones de yenes. Usados y modificaciones bajaron a 98.900 millones.
 
-00:00:48.000 --> 00:00:54.000
-El recuento termina después de la inspección.
+00:01:27.367 --> 00:01:38.400
+Ventas de equipos y servicios del grupo
+Las ventas de Tokyo Electron subieron de 2.431.568 a 2.443.533 millones de yenes entre los dos últimos ejercicios cerrados en marzo.
+
+00:01:38.400 --> 00:01:49.433
+Cuánto absorbe la investigación
+Por cada cien yenes vendidos, el grupo destinó 11,4 a investigación en FY2026. El año anterior esa proporción era de 10,3 yenes.
+
+00:01:49.433 --> 00:02:00.467
+Presupuestos que siguen caminos distintos
+En abril la dirección estimó para FY2027 un gasto de I+D de 330.000 millones de yenes y una inversión de capital de 190.000 millones.
+
+00:02:00.467 --> 00:02:11.500
+La inversión prevista para FY2027
+El plan de abril reduciría en 26.000 millones de yenes la inversión de capital. El importe previsto abarca las instalaciones del grupo.

@@ -16,19 +16,46 @@ video: tencent-video.mp4
 video_poster: tencent-video.jpg
 video_title: Tencent · El anuncio que interrumpe el mejor minuto
 video_summary: Cómo usa Tencent la IA para colocar anuncios y por qué el margen de un episodio depende también de cuántas personas vuelven a ver el siguiente.
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: tencent-video-visual-text.vtt
 video_transcript: tencent-video-transcript.html
 video_chapters:
-- name: El negocio de Tencent
+- name: "Un anuncio, dos momentos"
   start: 0
-  end: 18
-- name: El momento del anuncio
-  start: 18
-  end: 36
-- name: Qué gana el editor
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Cómo se elige una pausa publicitaria"
+  start: 11.033333
+  end: 22.066667
+- name: "Tres pausas para un episodio"
+  start: 22.066667
+  end: 33.1
+- name: "Dos caminos al mismo ingreso"
+  start: 33.1
+  end: 44.133333
+- name: "Quién decide qué medir"
+  start: 44.133333
+  end: 54.966667
+- name: "Cuándo deja de compensar la pausa"
+  start: 54.966667
+  end: 66
+- name: "Campañas aprobadas de cada cien"
+  start: 66
+  end: 77.033333
+- name: "Cuánto debe aportar cada unidad"
+  start: 77.033333
+  end: 88.066667
+- name: "El lugar del marketing en el grupo"
+  start: 88.066667
+  end: 99.1
+- name: "Un año de cambio en marketing"
+  start: 99.1
+  end: 110.133333
+- name: "Dos vistas del beneficio ajustado"
+  start: 110.133333
+  end: 121.166667
+- name: "Capital e investigación del grupo"
+  start: 121.166667
+  end: 132.2
 ---
 
 # Tencent · El anuncio que interrumpe el mejor minuto

@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Samsung Electronics fabrica teléfonos, chips y equipos de red.
+00:00:00.000 --> 00:00:11.033
+Ajustar la red durante la hora punta
+Samsung y KDDI probaron el ajuste de red con IA en la red comercial 5G de Japón. La escena ilustra un cambio de cobertura durante un viaje.
 
-00:00:06.000 --> 00:00:12.000
-En 2025 facturó 333,6 billones de wones surcoreanos.
+00:00:11.033 --> 00:00:22.067
+Qué ocurrió en hora punta
+La velocidad media de descarga en hora punta mejoró un 31 % en la zona de prueba. En entornos urbanos densos el máximo comunicado fue del 52 %.
 
-00:00:12.000 --> 00:00:18.000
-En un tren, el teléfono pasa de una celda de la red a otra.
+00:00:22.067 --> 00:00:33.100
+Ajustes para tres entornos
+Un andén, un edificio de oficinas y una zona residencial reciben la misma configuración inicial. Ajustar cada celda permite probar tres variantes.
 
-00:00:18.000 --> 00:00:24.000
-Samsung y KDDI probaron RSO en cientos de celdas 5G en Japón.
+00:00:33.100 --> 00:00:44.133
+El reloj de una descarga
+Un archivo de 1.310 megabits tarda 13,1 segundos a cien megabits por segundo. A 131 tarda diez segundos y la espera cae un 23,7 %.
 
-00:00:24.000 --> 00:00:30.000
-La IA recomienda ajustes para el entorno de cada celda.
+00:00:44.133 --> 00:00:55.167
+Elegir dónde duplicar la velocidad
+Duplicar la velocidad en el tramo de cinco segundos ahorra dos y medio. Hacerlo en el tramo de treinta segundos libera quince.
 
-00:00:30.000 --> 00:00:36.000
-Samsung comunicó un 31 % más de velocidad media de descarga en hora punta.
+00:00:55.167 --> 00:01:06.200
+La última parada antes del túnel
+Priorizar el andén permite que diez personas terminen a tiempo allí. Al salir del túnel solo dos de las otras diez lo consiguen.
 
-00:00:36.000 --> 00:00:42.000
-Un tramo lento puede consumir casi todo el tiempo de una descarga.
+00:01:06.200 --> 00:01:17.233
+El objetivo de velocidad de cada celda
+Con un objetivo de 120 megabits por segundo, el primer ajuste supera el umbral. El segundo mejora sin alcanzarlo y el tercero pierde velocidad.
 
-00:00:42.000 --> 00:00:48.000
-Seguiría cada descarga a través de todas las celdas del viaje.
+00:01:17.233 --> 00:01:28.267
+Margen después del coste fijo
+El ajuste anual cuesta 7,2 millones de yenes. Con sesenta mil yenes por visita completa evitada, se necesitan 120 visitas para cubrirlo.
 
-00:00:48.000 --> 00:00:54.000
-¿Cuántos pasajeros reciben el archivo antes de entrar en el túnel?
+00:01:28.267 --> 00:01:39.300
+La factura depende de la ruta
+Con 145 visitas evitadas sobran 1,5 millones de yenes. Si treinta se compartían y solo liberan cinco mil cada una, faltan 150.000 yenes.
+
+00:01:39.300 --> 00:01:50.333
+El margen de todo el grupo
+En 2025 Samsung registró ingresos de 333,61 billones de wones y beneficio operativo de 43,6 billones. El margen del grupo llegó al 13,1 %.
+
+00:01:50.333 --> 00:02:01.367
+El perímetro de móviles y redes
+En el tercer trimestre de 2026 Mobile eXperience y Networks sumaron ingresos de 37,7 billones de wones y una pérdida operativa de 0,6 billones.
+
+00:02:01.367 --> 00:02:12.400
+La inversión del operador japonés
+KDDI, el operador japonés, invirtió 683.749 millones de yenes en el ejercicio cerrado en marzo. El presupuesto incluye software y redes fijas y móviles.

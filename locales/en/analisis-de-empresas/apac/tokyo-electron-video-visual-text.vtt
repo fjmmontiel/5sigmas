@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Cleaning a chamber interrupts chip production on that tool.
+00:00:00.000 --> 00:00:09.667
+Three ways to recover availability
+Epsira combines analysis of cleaning intervals, the development of robotic maintenance and fault diagnosis for semiconductor manufacturing equipment.
 
-00:00:06.000 --> 00:00:12.000
-Waiting too long can increase the risk of defects.
+00:00:09.667 --> 00:00:20.700
+Two ways to free up time
+Four two-hour cleans mean eight hours of downtime. Removing one intervention or shortening each by half an hour recovers two hours.
 
-00:00:12.000 --> 00:00:18.000
-When should the tool stop?
+00:00:20.700 --> 00:00:31.733
+A breakdown consumes the saving
+Across five hundred hours, shorter cleaning would lift availability from 488 to 490 hours. An extra three-hour fault brings it down to 487.
 
-00:00:18.000 --> 00:00:24.000
-Tokyo Electron uses AI to study the interval between wet cleans.
+00:00:31.733 --> 00:00:42.233
+One path on two machines
+A robot arm repeats the approach on two machines. With the taller support, the tool hits an obstacle before reaching the intended position.
 
-00:00:24.000 --> 00:00:30.000
-It also works with NVIDIA to simulate robotic maintenance.
+00:00:42.233 --> 00:00:53.267
+Validated maintenance paths
+A team tests ten configurations in a digital twin and checks the path on a representative machine. Any remaining variant needs review.
 
-00:00:30.000 --> 00:00:36.000
-Moving a component can invalidate a planned motion.
+00:00:53.267 --> 00:01:04.300
+Output that passes inspection
+Two hours at fifty wafers per hour yield a hundred extra wafers. With 120 additional rejects, accepted output falls by twenty.
 
-00:00:36.000 --> 00:00:42.000
-Suppose we skip a stop and process a hundred extra wafers.
+00:01:04.300 --> 00:01:15.333
+Which service line grew
+Parts and services sales grew from 324.4 to 435.9 billion yen over two years. Used equipment and modification sales also increased.
 
-00:00:42.000 --> 00:00:48.000
-Losing a hundred good wafers to defects wipes out that gain.
+00:01:15.333 --> 00:01:26.367
+What the service business sold
+Over the following half year parts and services reached 280 billion yen. Used equipment and modifications declined to 98.9 billion.
 
-00:00:48.000 --> 00:00:54.000
-Counting ends after inspection.
+00:01:26.367 --> 00:01:37.367
+Group equipment and service sales
+Tokyo Electron sales rose from 2,431,568 to 2,443,533 million yen over the last two completed fiscal years ending in March.
+
+00:01:37.367 --> 00:01:48.400
+How much goes to research
+For every hundred yen in sales, the group spent 11.4 on research in FY2026. That share had been 10.3 yen the previous year.
+
+00:01:48.400 --> 00:01:59.433
+Budgets moving in opposite directions
+In April management estimated FY2027 research spending at 330 billion yen and capital expenditure at 190 billion yen.
+
+00:01:59.433 --> 00:02:10.467
+Planned capital spending for FY2027
+The April plan would reduce capital spending by 26 billion yen. The projected amount covers facilities across the group.
