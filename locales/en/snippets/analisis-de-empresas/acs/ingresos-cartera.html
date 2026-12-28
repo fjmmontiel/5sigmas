@@ -1,110 +1,51 @@
-<div class="acs-capital" data-demo="acs-capital" data-anim-fullscreen="on" data-anim-contrast="force">
+<figure id="p8-12-4-en" class="p8-plot" data-anim-fullscreen="on" data-anim-contrast="force" data-nosnippet>
 <style>
-
-@scope (.acs-capital) {
-  :scope {
-    --ink: #0f172a;
-    --canvas: #f7f9fc;
-    --blue: #324ab2;
-    --teal: #16786f;
-    --amber: #ffb343;
-    --amber-text: #8a5000;
-    --rule: color-mix(in srgb, var(--ink) 23%, transparent);
-    background: var(--canvas);
-    color: var(--ink);
-    box-sizing: border-box;
-    padding: clamp(17px, 3vw, 32px);
-    border-top: 4px solid var(--blue);
-    margin-block: 1.65rem;
-    font-family: Inter, "Avenir Next", Avenir, "Segoe UI", sans-serif;
-  }
-  * { box-sizing: border-box; }
-  h3 { margin: 0 0 7px; color: inherit; font-size: clamp(22px, 3vw, 32px); line-height: 1.12; font-weight: 780; letter-spacing: -.025em; }
-  h4 { margin: 0 0 8px; color: inherit; font-size: 19px; line-height: 1.25; }
-  p { margin: 0 0 8px; font-size: 16px; line-height: 1.45; }
-  .source { color: inherit; margin: 16px 0 0; font-size: 14px; }
-  .source a { color: inherit; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: .17em; }
-  .source a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
-}
-[data-md-color-scheme="slate"] .acs-capital {
-  --ink: #e2e8f0;
-  --canvas: #0b1220;
-  --blue: #97a8ff;
-  --teal: #61c5b9;
-  --amber-text: #ffd18b;
-}
-
-@scope (.acs-capital) {
-  .sales, .orders { margin-top: 18px; }
-  .orders { padding-top: 17px; border-top: 2px solid var(--rule); }
-  .unit { font-size: 14px; margin-bottom: 12px; }
-  .plot { margin: 0; padding: 0; list-style: none; }
-  .plot > li {
-    display: grid;
-    grid-template-columns: minmax(110px, 1fr) minmax(0, 3fr);
-    gap: 5px 16px;
-    align-items: center;
-    margin: 0 0 9px;
-  }
-  .row-label { display: flex; justify-content: space-between; gap: .45em; font-weight: 640; font-size: 15px; }
-  .row-label b { font-size: 17px; font-variant-numeric: tabular-nums; white-space: nowrap; }
-  .bar {
-    display: block;
-    overflow: hidden;
-    height: 15px;
-    background: color-mix(in srgb, var(--ink) 8%, transparent);
-    border-left: 1px solid var(--ink);
-  }
-  .bar i {
-    display: block;
-    height: 100%;
-    width: var(--amount);
-    background: var(--blue);
-  }
-  .forecast .bar i {
-    border: 1px dashed var(--amber-text);
-    background: repeating-linear-gradient(130deg, transparent 0 6px, color-mix(in srgb, var(--amber) 38%, transparent) 6px 9px);
-  }
-  .forecast .bar { position: relative; }
-  .forecast .range {
-    position: absolute;
-    inset: 0 0 0 94.444%;
-    border-left: 1px dashed var(--amber-text);
-    background: color-mix(in srgb, var(--amber) 42%, transparent);
-  }
-  .signed .bar i { background: var(--teal); }
-  .progress .bar i {
-    background: repeating-linear-gradient(130deg, transparent 0 6px, color-mix(in srgb, var(--amber) 38%, transparent) 6px 9px);
-    border: 1px dashed var(--amber-text);
-  }
-  .axis { display: flex; justify-content: space-between; margin-left: calc(25% + 13px); font-size: 14px; font-variant-numeric: tabular-nums; }
-  .fact { border-left: 4px solid var(--teal); padding-left: 10px; margin-top: 10px; }
-  @media (max-width: 640px) {
-    .plot > li { grid-template-columns: minmax(0, 1fr); gap: 4px; }
-    .axis { margin-left: 0; }
-  }
-}
+#p8-12-4-en{background:#f3f7f6;color:#102c44!important;display:block;margin:0 auto;width:100%;padding:clamp(12px,3vw,30px);box-sizing:border-box;text-align:left;font:normal 16px/1.42 Arial,sans-serif;--anim-content-fg:#102c44;--anim-content-link:#2745a2}
+#p8-12-4-en h3{margin:0 0 12px;color:#102c44!important;font:700 clamp(21px,3.8vw,33px)/1.12 Arial,sans-serif;letter-spacing:-.035em}
+#p8-12-4-en svg{max-width:100%;background:#f3f7f6;overflow:visible}
+#p8-12-4-en .p8-tools{display:flex;align-items:center;gap:12px;margin:12px 0}
+#p8-12-4-en button{font:600 14px/1.3 Arial,sans-serif;color:white!important;background:#203d7b;min-width:94px;padding:10px 12px;border-radius:20px;cursor:pointer}
+#p8-12-4-en input{flex:1;min-width:0;width:100%;accent-color:#007c70;cursor:ew-resize}
+#p8-12-4-en figcaption{font:normal clamp(15px,2.2vw,19px)/1.4 Arial,sans-serif;color:#102c44!important;text-align:left;max-width:none;padding:0;margin:0}
+#p8-12-4-en small{display:block;font:normal 13px/1.4 Arial,sans-serif;color:#40576a!important;margin-top:10px}
+#p8-12-4-en details{border:0;border-top:1px solid #b4c5cd;background:none;color:#20384b!important;box-shadow:none;padding:0;margin:15px 0 0;font:normal 14px/1.55 Arial,sans-serif}
+#p8-12-4-en summary{padding:10px 0;margin:0;background:transparent;color:#20384b!important;font-weight:600;cursor:pointer}
+#p8-12-4-en summary:before,#p8-12-4-en summary:after{display:none}
+#p8-12-4-en :focus-visible{outline:3px solid #b55113;outline-offset:3px}
+#p8-12-4-en details p{font:normal 14px/1.5 Arial,sans-serif;margin:8px 0 12px;color:#102c44!important}
+#p8-12-4-en details a{color:#20449f!important;overflow-wrap:anywhere}
+#p8-12-4-en details[open] summary{font-weight:bold}
+#p8-12-4-en .p8-tools[hidden]{display:none}
+#p8-12-4-en button{border:0}
 </style>
-  <h3>ACS sales, backlog and prospective work</h3>
-  <section class="sales">
-    <h4>Data centre sales</h4>
-    <p class="unit">ACS Group · € billion</p>
-    <ul class="plot">
-      <li class=""><span class="row-label">2024<b>4</b></span><span class="bar" aria-hidden="true"><i style="--amount:22.222%"></i></span></li>
-<li class=""><span class="row-label">2025<b>9</b></span><span class="bar" aria-hidden="true"><i style="--amount:50%"></i></span></li>
-<li class="forecast"><span class="row-label">2026 · forecast<b>17–18</b></span><span class="bar" aria-hidden="true"><i style="--amount:100%"></i><span class="range"></span></span></li>
-    </ul>
-    <div class="axis" aria-hidden="true"><span>0</span><span>18</span></div>
-  </section>
-  <section class="orders">
-    <h4>Future work as of September 2026</h4>
-    <p class="unit">€ billion</p>
-    <ul class="plot">
-      <li class="signed"><span class="row-label">Backlog<b>26</b></span><span class="bar" aria-hidden="true"><i style="--amount:72.222%"></i></span></li>
-<li class="progress"><span class="row-label">Prospective work<b>36</b></span><span class="bar" aria-hidden="true"><i style="--amount:100%"></i></span></li>
-    </ul>
-    <div class="axis" aria-hidden="true"><span>0</span><span>36</span></div>
-    <p class="fact">67% of the backlog comes directly from hyperscalers. ACS classes the prospective projects as likely. They sit outside the backlog.</p>
-  </section>
-  <p class="source"><a href="https://edge.sitecorecloud.io/cimicgroupleb2c-acs8077-prod0c04-cac2/media/project/acs/corp/acs_corp/shareholders-and-investors/capital-markets-day-2026/acs-cmd-2026--ai-digital--tech.pdf#page=3">ACS · Capital Markets Day, slide 31</a> · <a href="https://edge.sitecorecloud.io/cimicgroupleb2c-acs8077-prod0c04-cac2/media/project/acs/corp/acs_corp/shareholders-and-investors/capital-markets-day-2026/acs-cmd-2026--ai-digital--tech.pdf#page=6">ACS · Capital Markets Day, slide 34</a></p>
-</div>
+<h3>From sales to forecasts</h3>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="From sales to forecasts" viewBox="0 0 680 338" style="font-family:Arial,sans-serif;display:block;width:100%;height:auto"><title>From sales to forecasts</title><text x="25" y="45.0" font-size="24" fill="#102C44" text-anchor="start" font-weight="650">2024</text><text x="654" y="45.0" font-size="27" fill="#304CB5" text-anchor="end" font-weight="760">€4bn</text><rect x="25" y="63.0" width="629" height="19" rx="6" fill="#D8E3E6" stroke="none" stroke-width="1"/><g transform="translate(25 63.0) scale(1)" ><g data-m="bar,0.15,2.4,0" opacity="1"><rect x="0" y="0" width="139.77777777777777" height="19" rx="6" fill="#304CB5" stroke="none" stroke-width="1"/></g></g><text x="25" y="143.0" font-size="24" fill="#102C44" text-anchor="start" font-weight="650">2025</text><text x="654" y="143.0" font-size="27" fill="#007C70" text-anchor="end" font-weight="760">€9bn</text><rect x="25" y="161.0" width="629" height="19" rx="6" fill="#D8E3E6" stroke="none" stroke-width="1"/><g transform="translate(25 161.0) scale(1)" ><g data-m="bar,0.7000000000000001,2.95,0" opacity="1"><rect x="0" y="0" width="314.5" height="19" rx="6" fill="#007C70" stroke="none" stroke-width="1"/></g></g><text x="25" y="241.0" font-size="24" fill="#102C44" text-anchor="start" font-weight="650">2026 · estimate</text><text x="654" y="241.0" font-size="27" fill="#B55113" text-anchor="end" font-weight="760">€17–18bn</text><rect x="25" y="259.0" width="629" height="19" rx="6" fill="#D8E3E6" stroke="none" stroke-width="1"/><g transform="translate(25 259.0) scale(1)" ><g data-m="bar,1.25,3.5,0" opacity="1"><rect x="0" y="0" width="594.0555555555555" height="19" rx="6" fill="#B55113" stroke="none" stroke-width="1"/></g></g></svg>
+<div class="p8-tools" hidden><button type="button">Play</button><input type="range" min="0" max="6000" value="6000" step="50" aria-label="Animation time"></div>
+<figcaption>Data centre sales grew from 2024 to 2025. In November ACS estimated €17 billion to €18 billion for 2026.<small>ACS · Capital Markets Day · 2026</small></figcaption>
+<details><summary>Data and assumptions</summary>ACS sales, backlog and prospective work Data centre sales ACS Group · € billion 2024 4 2025 9 2026 · forecast 17–18 0 18 Future work as of September 2026 € billion Backlog 26 Prospective work 36 0 36 67% of the backlog comes directly from hyperscalers. ACS classes the prospective projects as likely. They sit outside the backlog. ACS · Capital Markets Day, slide 31 · ACS · Capital Markets Day, slide 34 <br><a href="https://edge.sitecorecloud.io/cimicgroupleb2c-acs8077-prod0c04-cac2/media/project/acs/corp/acs_corp/shareholders-and-investors/capital-markets-day-2026/acs-cmd-2026--ai-digital--tech.pdf#page=3">ACS · Capital Markets Day, slide 31</a><br><a href="https://edge.sitecorecloud.io/cimicgroupleb2c-acs8077-prod0c04-cac2/media/project/acs/corp/acs_corp/shareholders-and-investors/capital-markets-day-2026/acs-cmd-2026--ai-digital--tech.pdf#page=6">ACS · Capital Markets Day, slide 34</a></details>
+<script>
+(()=>{
+function animateDrawing(root,offset=0){
+ return [...root.querySelectorAll('[data-m]')].map(e=>{
+ let [kind,a,b,n]=e.dataset.m.split(',');a=+a;b=+b;
+ let frames={in:{opacity:[0,1]},out:{opacity:[1,0]},x:{transform:['translateX('+n+'px)','translateX(0px)']},y:{transform:['translateY('+n+'px)','translateY(0px)']},bar:{transform:['scaleX(0)','scaleX(1)']},rise:{transform:['scaleY(0)','scaleY(1)']},trace:{strokeDashoffset:[1.001,0]},pop:{transform:['scale(.02)','scale(1)'],opacity:[0,1]},spin:{transform:['rotate('+n+'deg)','rotate(0deg)']}}[kind];
+ if(kind==='trace')e=e.firstElementChild;
+ if(kind==='pop'||kind==='spin'){e.style.transformBox='fill-box';e.style.transformOrigin='center'}
+ let a1=e.animate(frames,{duration:1000*(b-a),delay:offset+1000*a,easing:kind==='x'||kind==='trace'?'linear':'cubic-bezier(.36,.03,.3,1)',fill:'both'});a1.pause();a1.currentTime=0;return a1
+ })
+}
+
+const root=document.currentScript.closest('figure'),tools=root.querySelector('.p8-tools'),button=tools.querySelector('button'),seek=tools.querySelector('input');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,anim=animateDrawing(root);
+let frame=0,t=0,last=0,used=false;
+function draw(ms){t=Math.min(ms,6000);anim.forEach(a=>a.currentTime=t);seek.value=t;seek.setAttribute('aria-valuetext',(t/1000).toFixed(1)+' s')}
+function stop(){cancelAnimationFrame(frame);frame=0;button.textContent=t>=6000?'Replay':'Play'}
+function tick(now){draw(now-last);if(t>=6000)stop();else frame=requestAnimationFrame(tick)}
+function play(){if(t>=6000)draw(0);last=performance.now()-t;frame=requestAnimationFrame(tick);button.textContent='Pause'}
+button.onclick=()=>{used=true;frame?stop():play()};
+seek.oninput=()=>{used=true;draw(+seek.value);stop()};
+tools.hidden=false;draw(6000);stop();
+new IntersectionObserver(([e])=>{if(e.isIntersecting&&!used&&!reduced){used=true;play()}else if(!e.isIntersecting&&frame){draw(6000);stop()}},{threshold:.25}).observe(root.querySelector('svg'));
+})()
+</script>
+</figure>

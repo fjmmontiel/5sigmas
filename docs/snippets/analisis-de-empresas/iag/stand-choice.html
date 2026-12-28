@@ -1,116 +1,51 @@
-<div class="iag-stand" data-demo="iag-stand" data-anim-fullscreen="on" data-anim-contrast="force">
+<figure id="p8-14-0-es" class="p8-plot" data-anim-fullscreen="on" data-anim-contrast="force" data-nosnippet>
 <style>
-@scope (.iag-stand) {
- :scope { --ink:#17243b; --bg:#f7f9fc; --line:#b7c3d4; --blue:#324ab2; --teal:#16786f; --warn:#934b12; background:var(--bg); color:var(--ink); border-top:4px solid var(--blue); padding:clamp(16px,3vw,30px); margin:1.6rem 0; font-family:Inter,"Segoe UI",sans-serif; }
- * { box-sizing:border-box; }
- h3 { font-size:clamp(22px,3vw,30px); line-height:1.16; color:inherit; margin:0 0 8px; }
- p { color:inherit; margin:0 0 10px; line-height:1.45; }
- .sub,.note { font-size:14px; }
- .choices { position:relative; margin:16px 0; display:flex; flex-wrap:wrap; gap:8px; }
- input { position:absolute; opacity:0; width:1px; height:1px; }
- label { cursor:pointer; padding:9px 13px; border:1px solid var(--line); border-radius:6px; font-size:15px; font-weight:650; }
- input:checked + label { background:color-mix(in srgb,var(--blue) 12%,var(--bg)); color:var(--ink); border-color:var(--blue); box-shadow:inset 0 -3px var(--blue); }
- input:focus-visible + label { outline:3px solid var(--teal); outline-offset:3px; }
- .panel { display:none; flex-basis:100%; }
- #iag-near:checked ~ .near, #iag-remote:checked ~ .remote { display:block; }
- .map { width:100%; display:block; background:color-mix(in srgb,var(--ink) 4%,transparent); border:1px solid var(--line); border-radius:8px; }
- svg text { fill:var(--ink); font-family:inherit; font-size:15px; font-weight:600; }
- .structure { fill:color-mix(in srgb,var(--blue) 12%,var(--bg)); stroke:var(--blue); stroke-width:1.5; }
- .route { fill:none; stroke:var(--teal); stroke-width:4; stroke-linecap:round; stroke-dasharray:8 7; animation:iagStandFlow 1.4s linear 3; }
- .remote .route { stroke:var(--warn); }
- @keyframes iagStandFlow { to { stroke-dashoffset:-30; } }
- .metrics { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin:14px 0; }
- .metric { border-left:3px solid var(--teal); padding-left:10px; }
- .remote .metric:first-child { border-color:var(--warn); }
- .metric strong { display:block; font-size:clamp(20px,3vw,27px); line-height:1.2; font-variant-numeric:tabular-nums; }
- .metric span { font-size:14px; }
- .timeline { border-top:1px solid var(--line); padding-top:12px; }
- .track { height:16px; background:color-mix(in srgb,var(--ink) 9%,transparent); position:relative; margin:5px 0 8px; border-radius:3px; overflow:hidden; }
- .track i { position:absolute; height:100%; left:var(--start); width:var(--length); background:var(--blue); }
- .axis { display:flex; justify-content:space-between; font-size:12px; font-variant-numeric:tabular-nums; }
- .track .arrival { width:3px; background:var(--teal); }
- .track .wait { background:repeating-linear-gradient(135deg,transparent 0 4px,var(--warn) 4px 7px); }
- .note { margin:12px 0 0; }
- @media(max-width:640px) { svg text { font-size:18px; } }
- @media(max-width:420px) { .metrics { grid-template-columns:1fr; } }
- @media(prefers-reduced-motion:reduce) { .route { animation:none; } }
-}
-[data-md-color-scheme="slate"] .iag-stand { --ink:#e2e8f0; --bg:#0b1220; --line:#526176; --blue:#97a8ff; --teal:#61c5b9; --warn:#ffd18b; }
-
-[data-demo="iag-stand"] h3 { margin:0 0 12px; font-size:clamp(23px,3vw,34px); line-height:1.13; text-wrap:balance; }
-[data-demo="iag-stand"] p { margin:8px 0; font-size:16px; line-height:1.4; }
-[data-demo="iag-stand"] details[data-proof] { font-size:15px; margin:14px 0 0; border:0; border-top:1px solid currentColor; padding:0; background:none; box-shadow:none; }
-[data-demo="iag-stand"] details[data-proof] > summary { cursor:pointer; padding:13px 0 5px; background:none; display:list-item; list-style:revert; margin:0; color:inherit; font-size:15px; }
-[data-demo="iag-stand"] details[data-proof] > summary::before, [data-demo="iag-stand"] details[data-proof] > summary::after { display:none; }
-
-[data-demo="iag-stand"] .choices { margin:12px 0; }
-[data-demo="iag-stand"] .choices label { padding:10px 8px; font-size:15px; min-height:44px; }
-[data-demo="iag-stand"] .map { max-width:620px; margin:auto; }
-[data-demo="iag-stand"] .metrics { grid-template-columns:repeat(2,minmax(0,1fr)); margin:12px 0 6px; }
-[data-demo="iag-stand"] .metric strong { font-size:clamp(18px,3vw,24px); }
-[data-demo="iag-stand"] .sub { font-size:15px; }
-[data-demo="iag-stand"] .timeline p { font-size:15px; }
-@media(max-width:359px) { [data-demo="iag-stand"] .choices label { font-size:14px; padding:10px 5px; } }
+#p8-14-0-es{background:#f3f7f6;color:#102c44!important;display:block;margin:0 auto;width:100%;padding:clamp(12px,3vw,30px);box-sizing:border-box;text-align:left;font:normal 16px/1.42 Arial,sans-serif;--anim-content-fg:#102c44;--anim-content-link:#2745a2}
+#p8-14-0-es h3{margin:0 0 12px;color:#102c44!important;font:700 clamp(21px,3.8vw,33px)/1.12 Arial,sans-serif;letter-spacing:-.035em}
+#p8-14-0-es svg{max-width:100%;background:#f3f7f6;overflow:visible}
+#p8-14-0-es .p8-tools{display:flex;align-items:center;gap:12px;margin:12px 0}
+#p8-14-0-es button{font:600 14px/1.3 Arial,sans-serif;color:white!important;background:#203d7b;min-width:94px;padding:10px 12px;border-radius:20px;cursor:pointer}
+#p8-14-0-es input{flex:1;min-width:0;width:100%;accent-color:#007c70;cursor:ew-resize}
+#p8-14-0-es figcaption{font:normal clamp(15px,2.2vw,19px)/1.4 Arial,sans-serif;color:#102c44!important;text-align:left;max-width:none;padding:0;margin:0}
+#p8-14-0-es small{display:block;font:normal 13px/1.4 Arial,sans-serif;color:#40576a!important;margin-top:10px}
+#p8-14-0-es details{border:0;border-top:1px solid #b4c5cd;background:none;color:#20384b!important;box-shadow:none;padding:0;margin:15px 0 0;font:normal 14px/1.55 Arial,sans-serif}
+#p8-14-0-es summary{padding:10px 0;margin:0;background:transparent;color:#20384b!important;font-weight:600;cursor:pointer}
+#p8-14-0-es summary:before,#p8-14-0-es summary:after{display:none}
+#p8-14-0-es :focus-visible{outline:3px solid #b55113;outline-offset:3px}
+#p8-14-0-es details p{font:normal 14px/1.5 Arial,sans-serif;margin:8px 0 12px;color:#102c44!important}
+#p8-14-0-es details a{color:#20449f!important;overflow-wrap:anywhere}
+#p8-14-0-es details[open] summary{font-weight:bold}
+#p8-14-0-es .p8-tools[hidden]{display:none}
+#p8-14-0-es button{border:0}
 </style>
-<h3>¿Quién espera si cambia el puesto?</h3>
-<p class="sub">Puesto del primer avión · Ejemplo hipotético en hora local</p>
-<div class="choices" role="group" aria-label="Selecciona el puesto para el primer avión">
-<input type="radio" name="iag-stand-choice" id="iag-near" checked><label for="iag-near">Cercano</label>
-<input type="radio" name="iag-stand-choice" id="iag-remote"><label for="iag-remote">Remoto</label>
-<section class="panel near">
-  <svg class="map" viewBox="0 0 480 212" role="img" aria-label="Ruta de pasajeros: Puesto cercano">
-    <rect class="structure" x="202" y="18" width="258" height="92" rx="8"/>
-    <text x="217" y="40">Terminal</text>
-    <text x="305" y="86">Puerta de salida</text>
-    <rect x="14" y="74" width="105" height="43" rx="6" fill="none" stroke="var(--line)"/>
-    <text x="20" y="68">Puesto cercano</text>
-    <rect x="14" y="151" width="105" height="43" rx="6" fill="none" stroke="var(--line)"/>
-    <text x="20" y="145">Puesto remoto</text>
-    <g transform="translate(40 98)" fill="var(--blue)" aria-hidden="true">
-      <path d="M0 -3 L22 -3 L31 -16 L36 -16 L31 -3 L46 -3 Q54 0 46 3 L31 3 L36 16 L31 16 L22 3 L0 3 L-5 9 L-9 9 L-6 0 L-9 -9 L-5 -9 Z"/>
-    </g>
-    <path class="route" d="M 94 98 L 220 98 L 220 58 L 418 58"/>
-    <circle cx="418" cy="58" r="5" fill="var(--teal)"/>
-    <text x="238" y="139">A pie</text>
-  </svg>
-  <div class="metrics">
-   <div class="metric"><span>Conexión</span><strong>10:14 · a tiempo</strong><span>Cierre · 10:20</span></div>
-   <div class="metric"><span>Segundo avión</span><strong>Espera 14 min</strong><span>Llega a las 10:08</span></div>
-  </div>
-  <div class="timeline"><p><b>Ocupación del puesto cercano</b></p>
-  <div class="track" aria-hidden="true"><i style="--start:6.667%;--length:66.667%"></i></div>
-  <p class="sub">Espera del segundo avión</p><div class="track" aria-hidden="true"><i class="wait" style="--start:26.667%;--length:46.666%"></i></div>
-  <div class="axis" aria-hidden="true"><span>10:00</span><span>10:15</span><span>10:30</span></div>
-  <p class="sub">El primer avión ocupa el puesto cercano de 10:02 a 10:22. El segundo llega a las 10:08 y espera hasta las 10:22.</p></div>
-  </section>
-<section class="panel remote">
-  <svg class="map" viewBox="0 0 480 212" role="img" aria-label="Ruta de pasajeros: Puesto remoto">
-    <rect class="structure" x="202" y="18" width="258" height="92" rx="8"/>
-    <text x="217" y="40">Terminal</text>
-    <text x="305" y="86">Puerta de salida</text>
-    <rect x="14" y="74" width="105" height="43" rx="6" fill="none" stroke="var(--line)"/>
-    <text x="20" y="68">Puesto cercano</text>
-    <rect x="14" y="151" width="105" height="43" rx="6" fill="none" stroke="var(--line)"/>
-    <text x="20" y="145">Puesto remoto</text>
-    <g transform="translate(40 174)" fill="var(--blue)" aria-hidden="true">
-      <path d="M0 -3 L22 -3 L31 -16 L36 -16 L31 -3 L46 -3 Q54 0 46 3 L31 3 L36 16 L31 16 L22 3 L0 3 L-5 9 L-9 9 L-6 0 L-9 -9 L-5 -9 Z"/>
-    </g>
-    <path class="route" d="M 94 174 L 158 174 L 158 98 L 220 98 L 220 58 L 418 58"/>
-    <circle cx="418" cy="58" r="5" fill="var(--teal)"/>
-    <text x="238" y="139">En autobús</text>
-  </svg>
-  <div class="metrics">
-   <div class="metric"><span>Conexión</span><strong>10:23 · puerta cerrada</strong><span>Cierre · 10:20</span></div>
-   <div class="metric"><span>Segundo avión</span><strong>Accede a las 10:08</strong><span>Sin espera</span></div>
-  </div>
-  <div class="timeline"><p><b>Puesto cercano · segundo avión</b></p>
-  <div class="track" aria-hidden="true"><i class="arrival" style="--start:26.667%;--length:3px"></i></div>
-  <div class="axis" aria-hidden="true"><span>10:00</span><span>10:15</span><span>10:30</span></div>
-  <p class="sub">El primer avión ocupa un puesto remoto de 10:03 a 10:25. El segundo usa el cercano desde las 10:08.</p></div>
-  </section>
-</div>
-<details data-proof>
-<summary>Cómo se calculan los tiempos</summary>
-<p class="note">Supuestos ilustrativos, sin datos operativos de IAG. Llegada a las 10:00. El pasajero llega a la terminal a las 10:02 desde el puesto cercano o a las 10:11 desde el remoto. Desde allí tarda 12 min a pie hasta la puerta. La espera del segundo avión supone que no hay otro puesto compatible disponible.</p>
-</details>
-</div>
+<h3>Nueve minutos deciden el enlace</h3>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nueve minutos deciden el enlace" viewBox="0 0 680 338" style="font-family:Arial,sans-serif;display:block;width:100%;height:auto"><title>Nueve minutos deciden el enlace</title><path d="M24 16L24 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M56 16L56 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M88 16L88 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M120 16L120 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M152 16L152 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M184 16L184 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M216 16L216 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M248 16L248 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M280 16L280 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M312 16L312 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M344 16L344 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M376 16L376 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M408 16L408 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M440 16L440 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M472 16L472 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M504 16L504 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M536 16L536 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M568 16L568 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M600 16L600 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M632 16L632 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M664 16L664 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 20L664 20" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 52L664 52" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 84L664 84" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 116L664 116" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 148L664 148" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 180L664 180" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 212L664 212" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 244L664 244" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 276L664 276" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 308L664 308" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><rect x="455" y="35" width="92" height="265" rx="8" fill="#102C44" stroke="none" stroke-width="1"/><rect x="446" y="139" width="112" height="57" rx="6" fill="#007C70" stroke="none" stroke-width="1"/><text x="502" y="175" font-size="25" fill="#FFFFFF" text-anchor="middle" font-weight="650">10:20</text><g transform="translate(254 67) scale(1)" ><path d="M0 -47L7 -38 11 -9 48 13 48 22 9 10 5 31 19 43 19 48 0 42 -19 48 -19 43 -5 31 -9 10 -48 22 -48 13 -11 -9 -7 -38Z" fill="#007C70" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g><g data-m="trace,0.3,2.1,0" opacity="1"><path d="M306 67H407V167H448" fill="none" stroke="#007C70" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/></g><text x="357" y="43" font-size="22" fill="#007C70" text-anchor="middle" font-weight="650">10:14</text><g transform="translate(78 232) scale(1)" ><path d="M0 -47L7 -38 11 -9 48 13 48 22 9 10 5 31 19 43 19 48 0 42 -19 48 -19 43 -5 31 -9 10 -48 22 -48 13 -11 -9 -7 -38Z" fill="#B55113" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g><g data-m="trace,1.1,4.5,0" opacity="1"><path d="M130 232H407V167H448" fill="none" stroke="#B55113" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/></g><text x="181" y="208" font-size="22" fill="#B55113" text-anchor="middle" font-weight="650">10:23</text><text x="623" y="174" font-size="21" fill="#102C44" text-anchor="middle" font-weight="650">Cierre</text><text x="206" y="319" font-size="22" fill="#102C44" text-anchor="middle" font-weight="650">Ruta según el puesto</text></svg>
+<div class="p8-tools" hidden><button type="button">Reproducir</button><input type="range" min="0" max="6000" value="6000" step="50" aria-label="Tiempo de la animación"></div>
+<figcaption>Con el puesto cercano el pasajero llega a las 10:14. Desde el remoto alcanzaría la puerta tres minutos después del cierre.<small>5sigmas · Simulación hipotética</small></figcaption>
+<details><summary>Datos y supuestos</summary>¿Quién espera si cambia el puesto? Puesto del primer avión · Ejemplo hipotético en hora local Cercano Remoto Conexión 10:14 · a tiempo Cierre · 10:20 Segundo avión Espera 14 min Llega a las 10:08 Ocupación del puesto cercano Espera del segundo avión 10:00 10:15 10:30 El primer avión ocupa el puesto cercano de 10:02 a 10:22. El segundo llega a las 10:08 y espera hasta las 10:22. Conexión 10:23 · puerta cerrada Cierre · 10:20 Segundo avión Accede a las 10:08 Sin espera Puesto cercano · segundo avión 10:00 10:15 10:30 El primer avión ocupa un puesto remoto de 10:03 a 10:25. El segundo usa el cercano desde las 10:08. Cómo se calculan los tiempos Supuestos ilustrativos, sin datos operativos de IAG. Llegada a las 10:00. El pasajero llega a la terminal a las 10:02 desde el puesto cercano o a las 10:11 desde el remoto. Desde allí tarda 12 min a pie hasta la puerta. La espera del segundo avión supone que no hay otro puesto compatible disponible. Terminal Puerta de salida Puesto cercano Puesto remoto A pie Terminal Puerta de salida Puesto cercano Puesto remoto En autobús</details>
+<script>
+(()=>{
+function animateDrawing(root,offset=0){
+ return [...root.querySelectorAll('[data-m]')].map(e=>{
+ let [kind,a,b,n]=e.dataset.m.split(',');a=+a;b=+b;
+ let frames={in:{opacity:[0,1]},out:{opacity:[1,0]},x:{transform:['translateX('+n+'px)','translateX(0px)']},y:{transform:['translateY('+n+'px)','translateY(0px)']},bar:{transform:['scaleX(0)','scaleX(1)']},rise:{transform:['scaleY(0)','scaleY(1)']},trace:{strokeDashoffset:[1.001,0]},pop:{transform:['scale(.02)','scale(1)'],opacity:[0,1]},spin:{transform:['rotate('+n+'deg)','rotate(0deg)']}}[kind];
+ if(kind==='trace')e=e.firstElementChild;
+ if(kind==='pop'||kind==='spin'){e.style.transformBox='fill-box';e.style.transformOrigin='center'}
+ let a1=e.animate(frames,{duration:1000*(b-a),delay:offset+1000*a,easing:kind==='x'||kind==='trace'?'linear':'cubic-bezier(.36,.03,.3,1)',fill:'both'});a1.pause();a1.currentTime=0;return a1
+ })
+}
+
+const root=document.currentScript.closest('figure'),tools=root.querySelector('.p8-tools'),button=tools.querySelector('button'),seek=tools.querySelector('input');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,anim=animateDrawing(root);
+let frame=0,t=0,last=0,used=false;
+function draw(ms){t=Math.min(ms,6000);anim.forEach(a=>a.currentTime=t);seek.value=t;seek.setAttribute('aria-valuetext',(t/1000).toFixed(1)+' s')}
+function stop(){cancelAnimationFrame(frame);frame=0;button.textContent=t>=6000?'Repetir':'Reproducir'}
+function tick(now){draw(now-last);if(t>=6000)stop();else frame=requestAnimationFrame(tick)}
+function play(){if(t>=6000)draw(0);last=performance.now()-t;frame=requestAnimationFrame(tick);button.textContent='Pausa'}
+button.onclick=()=>{used=true;frame?stop():play()};
+seek.oninput=()=>{used=true;draw(+seek.value);stop()};
+tools.hidden=false;draw(6000);stop();
+new IntersectionObserver(([e])=>{if(e.isIntersecting&&!used&&!reduced){used=true;play()}else if(!e.isIntersecting&&frame){draw(6000);stop()}},{threshold:.25}).observe(root.querySelector('svg'));
+})()
+</script>
+</figure>

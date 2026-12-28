@@ -34,6 +34,8 @@ video_takeaways:
 
 # Bankinter y la IA que prioriza las gestiones de empresa
 
+{{ include_html("snippets/analisis-de-empresas/bankinter/laboratorio.html", anim_shell="on") }}
+
 Una responsable de tesorería abre la web de su banco antes de que salga una remesa. Hay una firma pendiente, un adeudo devuelto y una alerta de seguridad. Las tres cosas pueden aparecer en el mismo día y exigir personas distintas. Bankinter dice que sus agentes de inteligencia artificial reúnen acontecimientos de la actividad de cada empresa, los ordenan y proponen acciones. La empresa decide qué transacciones realiza. El resultado que interesa medir empieza cuando alguien recibe esa lista y termina cuando la gestión queda resuelta o se deriva a quien tiene autoridad para hacerlo. [B3]
 
 La escena es un ejemplo construido para examinar el servicio anunciado. No describe una empresa identificada ni una operación observada. Permite distinguir tres cuestiones que suelen mezclarse al hablar de banca digital. ¿Puede el cliente encontrar el asunto? ¿Puede resolverlo con los permisos disponibles? ¿Ha reducido el banco el coste de atenderlo sin trasladar más trabajo al cliente? La respuesta pública es más clara sobre la disponibilidad de la función que sobre sus resultados económicos.
@@ -78,6 +80,8 @@ La sección de preguntas frecuentes informa de más de 10.000 peticiones diarias
 {{ include_html("snippets/analisis-de-empresas/bankinter/avisos.html", anim_shell="on") }}
 
 La ampliación prevista a la página principal de posición global podría alcanzar hasta 60 millones de comunicaciones basadas en IA al año, según el banco. Cambian la unidad y el lugar de exposición. Una comunicación mostrada en la portada puede llegar a un usuario que nunca abra el detalle. Dividir 60 millones entre cuatro millones no daría una medida válida de crecimiento de uso, porque las cifras describen actividades distintas y una de ellas corresponde a un objetivo futuro. [B3]
+
+{{ include_html("snippets/analisis-de-empresas/bankinter/capital-publicado.html", anim_shell="on") }}
 
 Para evaluar el despliegue convendría seguir una secuencia por sociedad y por tipo de evento. Primero, cuántas sociedades elegibles recibieron el resumen. Después, cuántas abrieron un asunto y cuántas llegaron a una decisión válida. Por último, cuántas gestiones quedaron resueltas dentro del plazo. Cada paso necesita un denominador explícito. Si la misma incidencia aparece varios días, el registro debe permitir contarla una sola vez cuando se mida resolución.
 

@@ -10,6 +10,8 @@ video_date: 2026-12-21
 
 # Ferrovial N.V. and the AI that adjusts a toll
 
+{{ include_html("snippets/analisis-de-empresas/ferrovial/laboratorio.html", anim_shell="on") }}
+
 _Documentary cut-off · 21 December 2026._
 
 ## A decision before entering the lane
@@ -94,6 +96,8 @@ Vehicle classification illustrates the problem. If a vehicle is identified more 
 ## How much would the model need to generate?
 
 Ferrovial’s profile identifies $1.5 million of innovation investment and a payback period of two to four years. The heading dates the project to 2019. The company does not publish on that page the timing of outlays, the net flows used to calculate the period or the split between licences, integration, data and maintenance. The period expresses an expected payback whose basis cannot be reconstructed from the available information. [Ferrovial, RTPF profile metrics][rtpf]
+
+{{ include_html("snippets/analisis-de-empresas/ferrovial/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/ferrovial/limites.html", anim_shell="on") }}
 

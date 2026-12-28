@@ -34,6 +34,8 @@ video_takeaways:
 
 # Unicaja. De la consulta en NICA a la gestión resuelta
 
+{{ include_html("snippets/analisis-de-empresas/unicaja/laboratorio.html", anim_shell="on") }}
+
 *Corte de evidencia · 21 de diciembre de 2026*
 
 Una empresa prepara el pago de una remesa a sus proveedores. La empleada que la ha preparado encuentra la orden en la banca digital, pero uno de los dos firmantes pregunta dónde puede consultar las autorizaciones pendientes. El segundo firmante no está disponible hasta la tarde. Desde la pantalla, la empleada pregunta al asistente cómo seguir la gestión. Imaginemos que recibe una explicación clara y encuentra la opción correspondiente. Aún queda saber si la orden está correctamente preparada, si los dos autorizan lo que les corresponde y si el banco termina procesándola.
@@ -150,6 +152,8 @@ El seguimiento distinguiría orientación recibida, consulta completada, orden p
 Publicaría resultados por tipo de tarea y nivel de dificultad, con el número de casos y la incertidumbre de las diferencias. Los casos sin seguimiento figurarían como tales. Si la mejora desaparece al incluir recontactos, la hipótesis de ahorro quedaría debilitada. Si mejora la resolución sin bajar el coste, el banco podría valorar la utilidad para el cliente y el esfuerzo adicional necesario para prestarla. Un aumento de errores en operaciones sensibles exigiría revisar la ampliación aunque el promedio general resultara favorable.
 
 El plan 2025–2027 prevé cerca de 250 millones de euros adicionales en tecnología e IA. La información pública agrupa infraestructura, modernización y datos. Unicaja describe una combinación de infraestructura propia y capacidades de terceros, y colaboraciones con Deloitte y NVIDIA en banca conversacional. Ese presupuesto cubre una transformación más amplia. Los informes consultados carecen de un coste separado para NICA o de ingresos atribuidos a sus sesiones. [Unicaja, resultados 2024 y plan estratégico][U13] · [Unicaja, tecnología y centro de datos][U14] · [Unicaja, colaboración tecnológica][U15]
+
+{{ include_html("snippets/analisis-de-empresas/unicaja/capital-publicado.html", anim_shell="on") }}
 
 En los primeros nueve meses de 2026 el grupo comunicó 543 millones de euros de resultado consolidado y una ratio de eficiencia del 45,8 %, redondeada al 46 % en sus destacados. El margen de intereses aumentó un 3 % y las pérdidas por deterioro de activos financieros bajaron un 21,6 % interanual. Estos movimientos ayudan a explicar el resultado financiero. La ratio de eficiencia agrega ingresos y gastos del grupo. Para medir el rendimiento de NICA habría que separar los costes atribuibles y observar qué gestiones cambiaron gracias a la ayuda. [Unicaja, informe 3T26, pp. 4–5 y 14][U12]
 

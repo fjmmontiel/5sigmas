@@ -34,6 +34,8 @@ video_takeaways:
 
 # Banco Sabadell y la IA que ayuda a decidir qué transferencia revisar
 
+{{ include_html("snippets/analisis-de-empresas/sabadell/laboratorio.html", anim_shell="on") }}
+
 Corte documental · 21 de diciembre de 2026.
 
 A una analista le queda tiempo para revisar una transferencia antes de que termine el turno. Una regla del banco marca la primera de la cola. Un modelo propone adelantar otra. Si la analista cambia el orden y descubre una estafa, el hallazgo se puede contar. Lo difícil es averiguar qué pasó con la operación que dejó esperando.
@@ -111,6 +113,8 @@ Una segunda prueba retiraría del entorno de ensayo una de las fuentes de datos.
 ## El perímetro del banco cambió por otras decisiones
 
 **Hecho documentado.** El 16 de octubre de 2025 la CNMV comunicó el resultado negativo de la oferta de BBVA: las aceptaciones representaban un 25,33 % del capital y un 25,47 % de los derechos de voto tras excluir la autocartera. El 30 de abril de 2026 Sabadell transmitió el 100 % del capital de TSB a Santander UK por £2.863 millones. La operación excluyó la plataforma de Sabadell Digital que daba servicio a TSB. Las cuentas semestrales preveían que la filial tecnológica siguiera prestando ese servicio hasta su migración. En octubre de 2026 BPCE y Sabadell anunciaron una participación equivalente a aproximadamente el 7 % del capital mediante compras e instrumentos financieros y la intención de explorar posibilidades de cooperación. Son cambios distintos en control, cartera y prestación de servicios. [CNMV, resultado de la OPA](https://www.cnmv.es/webservices/verdocumento/ver?t=%7Bcdbb4756-47cb-4b72-b808-4ed9411037e1%7D#page=1) · [Sabadell ante CNMV, cuentas 1S26, p. 28](https://www.cnmv.es/webservices/verdocumento/ver?e=Muv9M9FmQrdtfbFirHdGawelbg%2FFuXyP5lbuHqrsJXv1xVx9TYwe6nqlQTLZolJy#page=28) · [BPCE y Sabadell ante CNMV, 6 de octubre](https://www.cnmv.es/webservices/verdocumento/ver?t=%7Ba0bcce20-30fb-4081-93bb-dfdbba584752%7D#page=2)
+
+{{ include_html("snippets/analisis-de-empresas/sabadell/capital-publicado.html", anim_shell="on") }}
 
 **Hecho documentado e interpretación propia.** La FCA y la PRA impusieron a TSB una multa conjunta de £48,65 millones en 2022 por fallos de gobierno y resiliencia operativa relacionados con su migración informática de 2018. El episodio pertenece a TSB y a esa migración. Muestra el coste que puede sobrevivir a un cambio de plataforma cuando los servicios bancarios sufren interrupciones. En 9M26, Sabadell reportó €2.694 millones de margen de intereses, un 0,6 % menos interanual, y €1.297 millones de beneficio neto sin la aportación neta operativa de TSB. Con los €79 millones que aportó TSB en cuatro meses, el total ascendió a €1.376 millones. El resultado sin aportación de TSB todavía incorpora la plusvalía por la venta. Estos datos económicos tienen un perímetro y unos determinantes distintos de los del modelo antifraude. [FCA y PRA, 20 de diciembre de 2022](https://www.fca.org.uk/news/press-releases/tsb-fined-48m-operational-resilience-failings) · [Sabadell ante CNMV, 9M26, p. 8](https://www.cnmv.es/webservices/verdocumento/ver?t=%7Bc8700906-0265-4809-b902-0b178e3f931e%7D#page=8) · [Sabadell, 3T26, cuenta de resultados y ajustes, p. 14](https://comunicacion.grupbancsabadell.com/wp-content/uploads/Presentacion-resultados-prensa-3T26_Banco-Sabadell.pdf#page=14)
 

@@ -30,6 +30,8 @@ video_chapters:
 
 # IAG: quién decide dónde aparca el avión cuando peligra una conexión
 
+{{ include_html("snippets/analisis-de-empresas/iag/laboratorio.html", anim_shell="on") }}
+
 _Corte de evidencia: 21 de diciembre de 2026._
 
 ## La decisión llega antes que el avión
@@ -72,6 +74,8 @@ El pasajero puede tener que cambiar de terminal y pasar un control de seguridad.
 British Airways e Iberia constituyeron el grupo mediante su fusión en enero de 2011. IAG incorporó Vueling en 2013 y Aer Lingus en 2015. El grupo también incluye LEVEL, IAG Loyalty e IAG Cargo. IAG reportó 33.213 millones de euros de ingresos y 5.024 millones de resultado de explotación antes de excepcionales en 2025. En una red de conexiones se vende el itinerario completo, mientras aviones, tripulaciones, puestos y franjas horarias tienen restricciones locales. IATA formaliza el intervalo mínimo estándar para transferir pasajero y equipaje entre vuelos. Ese umbral limita qué conexiones pueden programarse. La decisión de tierra responde a lo que sucede ese día. [IAG, historia societaria][I2] · [IAG, perímetro actual][I3] · [IAG, cuentas 2025, destacados financieros][I4] · [IATA, tiempos mínimos de conexión][I5]
 
 La base digital precede a la capa predictiva. British Airways atribuyó parte de la mejora de 2025 a la modernización de sistemas de facturación, planificación de vuelos y control de carga. El comunicado de mayo enmarca las herramientas en una inversión de 100 millones de libras en resiliencia operativa, junto con cambios de prácticas en Heathrow y 600 puestos operativos adicionales. Con menos fallos de sistemas y más capacidad del equipo para actuar, una misma alerta puede tener efectos distintos. [IAG, cuentas 2025, British Airways][I6] · [British Airways, mayo de 2025][I1]
+
+{{ include_html("snippets/analisis-de-empresas/iag/capital-publicado.html", anim_shell="on") }}
 
 ## Dónde empieza la IA y dónde termina la evidencia
 

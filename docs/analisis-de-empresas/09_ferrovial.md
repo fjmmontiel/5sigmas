@@ -30,6 +30,8 @@ video_chapters:
 
 # Ferrovial N.V. y la IA que ajusta un peaje
 
+{{ include_html("snippets/analisis-de-empresas/ferrovial/laboratorio.html", anim_shell="on") }}
+
 _Corte documental · 21 de diciembre de 2026._
 
 ## Una decisión antes de entrar al carril
@@ -114,6 +116,8 @@ La clasificación de vehículos ilustra el problema. Si un vehículo se identifi
 ## Cuánto tendría que producir el modelo
 
 La ficha de Ferrovial identifica 1,5 millones de dólares de inversión en innovación y un plazo de recuperación de dos a cuatro años. La cabecera sitúa el proyecto en 2019. La empresa no publica en esa ficha el calendario de desembolsos, los flujos netos utilizados para calcular el plazo ni el reparto entre licencias, integración, datos y mantenimiento. El plazo expresa una expectativa de recuperación cuya base no puede reconstruirse con la información disponible. [Ferrovial, cabecera de métricas RTPF][rtpf]
+
+{{ include_html("snippets/analisis-de-empresas/ferrovial/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/ferrovial/limites.html", anim_shell="on") }}
 

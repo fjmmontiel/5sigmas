@@ -32,6 +32,8 @@ video_takeaways:
 
 # BBVA: de digitalizar canales a reorganizar el trabajo alrededor de IA
 
+{{ include_html("snippets/analisis-de-empresas/bbva/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 3 de diciembre de 2026.
 
 ## Tesis de trabajo
@@ -124,6 +126,8 @@ El mismo artículo describe una generación diaria con Spark y PyTorch para unos
 ## Dinero y desempeño
 
 **Hecho documentado.** Los aproximadamente 800 millones de euros anuales que BBVA reportó en 2015 cubrían innovación y tecnología desde 2011. El informe no desglosa IA ni separa el despliegue del coste recurrente. [S01](https://shareholdersandinvestors.bbva.com/microsites/bbvain2015/en/performance-in-2015/bbva-group/innovation-and-technology-the-digital-transformation/)
+
+{{ include_html("snippets/analisis-de-empresas/bbva/capital-publicado.html", anim_shell="on") }}
 
 **Incógnita material.** Las fuentes públicas revisadas no cuantifican gasto anual de IA, coste total de ADA, importe de acuerdos cloud y de modelos ni retorno neto de The Eight. **Interpretación propia.** Para convertir minutos ahorrados en retorno habría que medir los expedientes resueltos con calidad equivalente y valorar la capacidad liberada o el ingreso incremental. El coste incluiría licencias, inferencia, integración, supervisión y corrección de fallos. [S06](https://shareholdersandinvestors.bbva.com/wp-content/uploads/2026/03/Annual-Report-BBVA-2025_ENG.pdf), [S09](https://www.bbva.com/en/innovation/bbva-drives-ai-adoption-through-talent/), [S10](https://www.bbva.com/en/innovation/bbva-develops-a-new-technology-architecture-with-aws-to-accelerate-its-ai-solutions/), [S11](https://www.bbva.com/en/innovation/bbva-creates-a-model-to-scale-ai-across-the-group-and-drive-its-customer-centric-transformation/), [S18](https://shareholdersandinvestors.bbva.com/informes/3q26-report-highlights/), [S19](https://accionistaseinversores.bbva.com/wp-content/uploads/2026/03/Informe-Anual-BBVA-2025_esp.pdf)
 
