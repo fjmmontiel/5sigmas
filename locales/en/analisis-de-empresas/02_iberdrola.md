@@ -14,6 +14,8 @@ video_takeaways:
 
 # How Iberdrola uses AI in the electricity grid
 
+{{ include_html("snippets/analisis-de-empresas/iberdrola/laboratorio.html", anim_shell="on") }}
+
 A maintenance manager receives two reports about a transmission line in Brazil. One arrives with recent images and a sign of a possible anomaly. The other comes from an earlier review. The team has limited time to assess both and must decide which file to examine first. This is a hypothetical scene. The economic question it raises can be measured. If a tool shortens the wait for assessment, does it also reduce the work required and interruptions to service?
 
 Iberdrola offers a concrete lead. Neoenergia, its Brazilian subsidiary, reports that in 2025 it expanded the combined use of drones and artificial intelligence in transmission-line maintenance and cut inspection response time by 75%. The report mentions lower operating costs and more accurate detection. The published figure measures response time. The document does not establish how many working hours were saved, how many inspections entered the comparison or what share of the change came from the algorithm. [Neoenergia’s 2025 sustainability report][neo]
@@ -116,6 +118,8 @@ Transferring a tool between subsidiaries adds work. Equipment histories may use 
 ## The money in the accounts
 
 The 2025–2028 strategic plan envisages €58 billion in gross investment, including around €8 billion contributed by partners. Iberdrola allocates €37 billion to networks and €21 billion to generation and customers. Around €1 billion for innovation and digital transformation remains without geographic allocation within the plan. The company also announces €1.6 billion in R&D through 2028. The categories may overlap and neither constitutes an AI-only budget. [Strategic plan][plan] · [Plan presentation][planpdf]
+
+{{ include_html("snippets/analisis-de-empresas/iberdrola/capital-publicado.html", anim_shell="on") }}
 
 The consolidated accounts record €425 million of R&D expenditure and investment in 2025, compared with €403 million in 2024. These are group R&D amounts. Calculating the return on AI would require separating development, licences, computing, integration, training and supervision, alongside realised benefits in each activity. The 2018 announcement of €4.8 billion for digital transformation between 2018 and 2022 was an investment target. It does not provide a figure for actual spending exclusively on AI either. [2025 accounts][cuentas] · [Digital transformation announcement][digital]
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # Banco do Brasil · From 40 to 4 minutes to book an FX trade
 
+{{ include_html("snippets/analisis-de-empresas/latam/banco-do-brasil/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A Brazilian company sends the bank the paperwork for a foreign exchange transaction. Someone at the other end has to read the documents, gather the relevant details and check that the trade can be booked. Where could the bank save 36 minutes?
@@ -35,6 +37,8 @@ The first two items add up to R&#36;137,941 million. Moving from bank scale to s
 ### Infrastructure and the FX desk
 
 In its [account of the branch network upgrade](https://imprensa.bb.com.br/bb-moderniza-conectividade-de-suas-agencias-para-impulsionar-estrategia-figital/), the bank put cumulative technology investment since 2016 at BRL 43.7 billion, including BRL 6.8 billion in 2025. The same release estimated monthly savings of around BRL 3.8 million already flowing from new connectivity. Those savings belong to a specific project. Allocating them to invoice reading would fundamentally distort the FX desk’s economics.
+
+{{ include_html("snippets/analisis-de-empresas/latam/banco-do-brasil/inversion.html", anim_shell="on") }}
 
 The bank also expected monthly network savings to more than double. That part needs another check once rollout finishes. For the FX agent I would look for a similarly precise disclosure with three separate lines covering the added cost of processing files, overtime savings already reflected in payroll and the proposed extension to opening hours.
 

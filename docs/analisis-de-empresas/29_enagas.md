@@ -34,6 +34,8 @@ video_takeaways:
 
 # Enagás: qué añade una alerta al mantenimiento que ya existía
 
+{{ include_html("snippets/analisis-de-empresas/enagas/laboratorio.html", anim_shell="on") }}
+
 _Corte documental · 21 de diciembre de 2026._
 
 ## Una señal llega a la mesa del técnico
@@ -128,6 +130,8 @@ Enagás ejerce la gestión técnica del sistema gasista desde 2000, según su pr
 La Circular 4/2026 de la CNMC establece la metodología de retribución de instalaciones de transporte y plantas de gas natural licuado para el marco 2027–2032. La regulación distingue conceptos y condiciones de remuneración. Por ello, una estimación de valor operativo debe identificar qué coste cambia y si existe algún efecto regulatorio aplicable. No hay en las fuentes consultadas una relación publicada entre un aviso de Keepler y un ingreso regulado específico. [CNMC, Circular 4/2026][E8]
 
 En los nueve meses hasta septiembre de 2026, Enagás comunicó un beneficio después de impuestos de 204,1 millones de euros y un beneficio recurrente de 195,8 millones. El EBITDA fue de 491,5 millones. La compañía atribuyó al marco regulatorio un impacto de −45,1 millones en ingresos regulados, parcialmente compensado por otros ingresos. Los gastos operativos recurrentes sin nuevos negocios se situaron en 213,4 millones, un 0,4 % menos. [Enagás, resultados de nueve meses de 2026][E9]
+
+{{ include_html("snippets/analisis-de-empresas/enagas/capital-publicado.html", anim_shell="on") }}
 
 El descenso de gastos merece atención, pero el dato agregado no aísla el mantenimiento predictivo. Puede incorporar movimientos de otras partidas. El comunicado no ofrece una conciliación que permita asignar una parte concreta a Keepler o a la iniciativa de metano. Tampoco sería correcto multiplicar el número hipotético de avisos útiles por un coste supuesto y presentar el resultado como explicación del beneficio comunicado.
 

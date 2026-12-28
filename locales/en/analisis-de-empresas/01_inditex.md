@@ -14,6 +14,8 @@ video_takeaways:
 
 # Inditex and AI: coordinating the business, reshaping the experience
 
+{{ include_html("snippets/analisis-de-empresas/inditex/laboratorio.html", anim_shell="on") }}
+
 **Our interpretation.** Our hypothesis is that AI could strengthen two valuable capabilities at Inditex: coordinating decisions across an integrated commercial system and presenting its offering visually in new ways. The latter already has concrete public examples. The former is supported by indications of technical capability and intent, but still needs public evidence of operational use and impact. The available evidence does not allow us to calculate a standalone return on AI or describe an autonomous fashion company. An alternative explanation remains open: what we are seeing may primarily be defensive efficiency and wider internal adoption than the company describes.
 
 *Research cutoff and access date: 21 December 2026. Labels distinguish reported facts, company statements, announced targets, our interpretation and our own scenarios.*
@@ -44,6 +46,8 @@ The decision is where to expand an application and what evidence to require of i
 **Documented fact.** Reported FY2025 capital expenditure was €2,712 million, including extraordinary investment. The company had allocated €900 million a year in FY2024 and FY2025 to an extraordinary logistics expansion programme. That allocation sits within the reported investment context: it should not automatically be added to total capex or treated as AI spending. [Inditex, FY2025 results, cash table and “Outlook”](https://www.inditex.com/itxcomweb/se/en/press/news-detail/b870d5ec-6b7e-491d-b38e-340cd69036df/fy2025-results).
 
 **Announced target.** For FY2026, the company estimated approximately €2,300 million in ordinary capex and close to €200 million in extraordinary investment in corporate facilities. [Inditex, H1 2026 results, “Outlook”](https://www.inditex.com/itxcomweb/km/en/press/news-detail/a2c9b82b-1e27-4582-a7c9-746bc88b744e/interim-half-year-2026-results).
+
+{{ include_html("snippets/analisis-de-empresas/inditex/inversion.html", anim_shell="on") }}
 
 **Documented fact.** For H1, Inditex reported €1,307 million in capex, while its half-year report recorded €1,541 million in asset additions, principally in stores, logistics and corporate assets. These are different measures: accounting additions do not automatically equal cash capex. [Inditex, H1 2026 results, cash table and “Outlook”](https://www.inditex.com/itxcomweb/km/en/press/news-detail/a2c9b82b-1e27-4582-a7c9-746bc88b744e/interim-half-year-2026-results) · [CNMV, H1 2026 financial report, note 5, p. 11](https://www.cnmv.es/webservices/verdocumento/ver?e=x2nr8h8c2xhhP723fHLUSFzWKkWgDybUdOsLCgb8yTD1xVx9TYwe6nqlQTLZolJy).
 

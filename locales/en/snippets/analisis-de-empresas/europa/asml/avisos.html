@@ -1,50 +1,51 @@
-<div class="asml-avisos" data-demo="asml-avisos" data-anim-fullscreen="on" data-anim-contrast="force">
+<figure id="p8-36-1-en" class="p8-plot" data-anim-fullscreen="on" data-anim-contrast="force" data-nosnippet>
 <style>
-@scope (.asml-avisos) {
- :scope { --paper:#f3f6fe; --ink:#17263d; --navy:#18439e; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
- h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
- p { margin:.6rem 0; line-height:1.42; }
-
- fieldset { display:flex; flex-wrap:wrap; border:none; gap:8px; padding:0; margin:1rem 0; min-width:0; }
- legend { font-weight:700; margin-bottom:.55rem; }
- label { position:relative; cursor:pointer; display:flex; }
- input { position:absolute; opacity:0; width:1px; height:1px; }
- label span { border:1px solid var(--muted); border-radius:6px; padding:.45rem .7rem; font-size:.8rem; font-weight:650; }
- input:checked + span { background:color-mix(in srgb,var(--navy) 12%,var(--paper)); border-color:var(--navy); box-shadow:inset 0 -4px var(--navy); }
- input:focus-visible + span { outline:2px solid var(--navy); outline-offset:2px; }
- .case { display:none; flex-basis:100%; min-width:0; }
- fieldset:has([value="0"]:checked) .case0,fieldset:has([value="1"]:checked) .case1,fieldset:has([value="2"]:checked) .case2 { display:block; }
- .scale { display:flex; justify-content:space-between; font-size:.75rem; }
- .bar { position:relative; display:flex; height:1.5rem; background:var(--track); }
- .bar i { display:block; background:var(--navy); width:var(--w); transform-origin:left; }
- .bar .trip { background:repeating-linear-gradient(130deg,var(--teal) 0 6px,var(--paper) 6px 8px); }
- .bar .redo { background:var(--rust); }
- .case strong { display:block; font-size:1.3rem; line-height:1.2; margin:.7rem 0; }
- @media(prefers-reduced-motion:no-preference) { .bar { animation:asml-avisos-reveal .38s ease-out both; } }
-
-}
-[data-md-color-scheme="slate"] .asml-avisos { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
-@keyframes asml-avisos-reveal { from { clip-path:inset(0 100% 0 0); } to { clip-path:inset(0); } }
-
- @scope (.asml-avisos) {
- .unit { margin:.6rem 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
- .bar { margin:.2rem 0 .4rem; border-radius:4px; overflow:hidden; }
- }
-
- @scope (.asml-avisos) {
- .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
- }
+#p8-36-1-en{background:#f3f7f6;color:#102c44!important;display:block;margin:0 auto;width:100%;padding:clamp(12px,3vw,30px);box-sizing:border-box;text-align:left;font:normal 16px/1.42 Arial,sans-serif;--anim-content-fg:#102c44;--anim-content-link:#2745a2}
+#p8-36-1-en h3{margin:0 0 12px;color:#102c44!important;font:700 clamp(21px,3.8vw,33px)/1.12 Arial,sans-serif;letter-spacing:-.035em}
+#p8-36-1-en svg{max-width:100%;background:#f3f7f6;overflow:visible}
+#p8-36-1-en .p8-tools{display:flex;align-items:center;gap:12px;margin:12px 0}
+#p8-36-1-en button{font:600 14px/1.3 Arial,sans-serif;color:white!important;background:#203d7b;min-width:94px;padding:10px 12px;border-radius:20px;cursor:pointer}
+#p8-36-1-en input{flex:1;min-width:0;width:100%;accent-color:#007c70;cursor:ew-resize}
+#p8-36-1-en figcaption{font:normal clamp(15px,2.2vw,19px)/1.4 Arial,sans-serif;color:#102c44!important;text-align:left;max-width:none;padding:0;margin:0}
+#p8-36-1-en small{display:block;font:normal 13px/1.4 Arial,sans-serif;color:#40576a!important;margin-top:10px}
+#p8-36-1-en details{border:0;border-top:1px solid #b4c5cd;background:none;color:#20384b!important;box-shadow:none;padding:0;margin:15px 0 0;font:normal 14px/1.55 Arial,sans-serif}
+#p8-36-1-en summary{padding:10px 0;margin:0;background:transparent;color:#20384b!important;font-weight:600;cursor:pointer}
+#p8-36-1-en summary:before,#p8-36-1-en summary:after{display:none}
+#p8-36-1-en :focus-visible{outline:3px solid #b55113;outline-offset:3px}
+#p8-36-1-en details p{font:normal 14px/1.5 Arial,sans-serif;margin:8px 0 12px;color:#102c44!important}
+#p8-36-1-en details a{color:#20449f!important;overflow-wrap:anywhere}
+#p8-36-1-en details[open] summary{font-weight:bold}
+#p8-36-1-en .p8-tools[hidden]{display:none}
+#p8-36-1-en button{border:0}
 </style>
-<h3>What changes in YieldStar 1390</h3>
-<p>Product description and proposed test to isolate the model’s contribution.</p>
-<fieldset><legend>Choose a layer</legend><label><input type="radio" name="asml-avisos" value="0" checked><span>Light</span></label>
-<label><input type="radio" name="asml-avisos" value="1"><span>Model</span></label>
-<label><input type="radio" name="asml-avisos" value="2"><span>Test</span></label>
-<div class="case case0"><strong>More intense light</strong><p>The source affects throughput and measurement accuracy. Comparing two entire tools mixes this change with the algorithm’s effect.</p></div>
-<div class="case case1"><strong>Optical signal</strong><p>After etching, the aim is to estimate tilt and critical dimension. The system combines signal information with machine learning.</p></div>
-<div class="case case2"><strong>Independent check</strong><p>Compare against a reference measurement while holding optics and wafer sample constant.</p></div>
-</fieldset>
-</div>
+<h3>From light to model</h3>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="From light to model" viewBox="0 0 680 338" style="font-family:Arial,sans-serif;display:block;width:100%;height:auto"><title>From light to model</title><path d="M24 16L24 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M56 16L56 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M88 16L88 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M120 16L120 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M152 16L152 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M184 16L184 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M216 16L216 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M248 16L248 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M280 16L280 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M312 16L312 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M344 16L344 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M376 16L376 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M408 16L408 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M440 16L440 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M472 16L472 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M504 16L504 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M536 16L536 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M568 16L568 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M600 16L600 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M632 16L632 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M664 16L664 321" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 20L664 20" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 52L664 52" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 84L664 84" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 116L664 116" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 148L664 148" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 180L664 180" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 212L664 212" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 244L664 244" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 276L664 276" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 308L664 308" fill="none" stroke="#e5edec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><rect x="110" y="45" width="95" height="39" rx="5" fill="#102C44" stroke="none" stroke-width="1"/><rect x="133" y="83" width="49" height="22" rx="3" fill="#304CB5" stroke="none" stroke-width="1"/><rect x="63" y="251" width="197" height="17" rx="5" fill="#102C44" stroke="none" stroke-width="1"/><g data-m="in,0.15,1.0,0" opacity="1"><path d="M140 107H177L232 250H80Z" fill="#FFB449" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".45"/><path d="M155 102L155 250" fill="none" stroke="#B55113" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g><rect x="78" y="236" width="163" height="14" rx="4" fill="#007C70" stroke="none" stroke-width="1"/><rect x="88" y="224" width="10" height="12" rx="0" fill="#304CB5" stroke="none" stroke-width="1"/><rect x="105" y="224" width="10" height="12" rx="0" fill="#304CB5" stroke="none" stroke-width="1"/><rect x="122" y="224" width="10" height="12" rx="0" fill="#304CB5" stroke="none" stroke-width="1"/><rect x="139" y="224" width="10" height="12" rx="0" fill="#304CB5" stroke="none" stroke-width="1"/><rect x="156" y="224" width="10" height="12" rx="0" fill="#304CB5" stroke="none" stroke-width="1"/><rect x="173" y="224" width="10" height="12" rx="0" fill="#304CB5" stroke="none" stroke-width="1"/><rect x="190" y="224" width="10" height="12" rx="0" fill="#304CB5" stroke="none" stroke-width="1"/><rect x="207" y="224" width="10" height="12" rx="0" fill="#304CB5" stroke="none" stroke-width="1"/><rect x="224" y="224" width="10" height="12" rx="0" fill="#304CB5" stroke="none" stroke-width="1"/><g data-m="trace,1.1,2.55,0" opacity="1"><path d="M161 232L272 135L312 135" fill="none" stroke="#007C70" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/></g><rect x="311" y="117" width="43" height="37" rx="3" fill="#102C44" stroke="none" stroke-width="1"/><text x="158" y="30" font-size="21" fill="#102C44" text-anchor="middle" font-weight="650">Light</text><text x="159" y="306" font-size="22" fill="#102C44" text-anchor="middle" font-weight="650">Wafer</text><text x="330" y="188" font-size="20" fill="#102C44" text-anchor="middle" font-weight="650">Sensor</text><path d="M371 136L411 136" fill="none" stroke="#546C7B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M-12 -7L0 0 -12 7" fill="none" stroke="#546C7B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(411 136) rotate(0.0)"/><path d="M427 111L646 111" fill="none" stroke="#D8E3E6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><g data-m="trace,1.9,3.5999999999999996,0" opacity="1"><path d="M427 84.0L431 88.53443442371012L435 92.74031185810293L439 96.31288196429242L443 98.99328271704411L447 100.5872970830532L451 100.9794256389989L455 100.14125545269872L459 98.13351883323762L463 95.1016927767285L467 91.26545796397511L471 86.90278109216948L475 82.32977390633316L479 77.87778830897653L483 73.86940719526801L487 70.59507067475468L491 68.2920313017058L495 67.12716318036063L499 67.18487056649572L503 68.46097208636559L507 70.86300371154822L511 74.2169185366813L515 78.27969790620543L519 82.75696011047854L523 87.32429075670925L527 91.6507492542705L531 95.42284817660865L535 98.36726799817271L539 100.27066133724709L543 100.99511172475624L547 100.48812678436646L551 98.78644173597039L555 96.01335762750992L559 92.36980716208811L563 88.1197954745207L567 83.57127079255777L571 79.05381106036965L575 74.89474331155705L579 71.39542613910595L583 68.80941379199511L587 67.32408408886964L591 67.04706135722024L595 67.99841816755477L599 70.109220910924L603 73.22652460464651L607 77.12445501156462L611 81.52057508233676L615 86.09634983769891L619 90.52022684201437L623 94.47165989837535L627 97.66433525137755L631 99.86691736855303L635 100.91981109833017" fill="none" stroke="#304CB5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/></g><path d="M427 180L646 180" fill="none" stroke="#D8E3E6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><g data-m="trace,2.25,3.95,0" opacity="1"><path d="M427 167.30500674173425L431 169.23671454493976L435 169.99193912029315L439 169.51595824897936L443 167.8432606516278L447 165.09504699744434L451 161.47044792100127L455 157.2320953734436L459 152.68709278213808L463 148.16476288688014L467 143.99278560455562L471 140.47345492980548L475 137.8617752541062L479 136.34698420471776L483 136.0388408254648L487 136.9596726331896L491 139.0427578059088L495 142.1371597264202L499 146.0186635789962L503 150.40602255297446L507 154.9813364824584L511 159.41308632242826L515 163.38015542441863L519 166.59509707319017L523 168.82496236040095L527 169.90817924489L531 169.76625977312463L535 168.40948717560536L539 165.93617076241915L543 162.5255226068725L547 158.42467215993895L551 153.93075969327845L555 149.36940604784544L559 145.0711187315044L563 141.34734393752112L567 138.46789971173817L571 136.64142542068467L575 136.0002641171118L579 136.59087319964624L583 138.3704581929712L587 141.2100735587889L591 144.90396585836095L595 149.18448227781846L599 153.74146427122537L603 158.24472109278585L607 162.36795482634122L611 165.81240334741028L615 168.32848809112866L619 169.7338980676316L623 169.92679978954484L627 168.8932159439196L631 166.70803816327128L635 163.52960051214797" fill="none" stroke="#007C70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/></g><path d="M427 249L646 249" fill="none" stroke="#D8E3E6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><g data-m="trace,2.5999999999999996,4.3,0" opacity="1"><path d="M427 237.4580562560366L431 235.0110341929973L435 231.62125591762793L439 227.53433868679852L443 223.04641319630852L447 218.4826664815522L451 214.17377944790704L455 210.4319663251522L459 207.52835218409524L463 205.67332769999575L467 205.00130462141027L471 205.56097653585599L475 207.31179061975374L479 210.12688602332437L483 213.80228598033617L487 218.07167759891036L491 222.62570841623906L495 227.13440152345444L499 231.27106510088512L503 234.73596392163873L507 237.27803762879765L511 238.71309211879753L515 238.9371459159607L519 237.93396448381316L523 235.77623655049302L527 232.62030721382126L531 228.69484945579828L535 224.28429490827753L539 219.70822444683108L543 215.29821193342838L547 211.37379896882098L551 208.21934148100453L555 206.06340580445L559 205.06220717326613L563 205.2882906453879L567 206.7252746177324L571 209.26903780779034L575 212.73526369509526L579 216.8727957658664L583 221.38183586374086L587 225.93566702672615L591 230.20432681255025L595 233.87851578569436L599 236.69200879999983L603 238.4409451954884L607 238.99860017631684L611 238.32456706230016L615 236.46768508451936L619 233.56250058219317L623 229.8195180161435L627 225.50994719294255L631 220.9460518885348L635 216.45852377483766" fill="none" stroke="#B55113" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/></g><text x="535" y="306" font-size="23" fill="#102C44" text-anchor="middle" font-weight="650">Model</text></svg>
+<div class="p8-tools" hidden><button type="button">Play</button><input type="range" min="0" max="6000" value="6000" step="50" aria-label="Animation time"></div>
+<figcaption>YieldStar 1390 changes the light source and the model. Comparing complete machines combines both contributions.<small>ASML · YieldStar 1390</small></figcaption>
+<details><summary>Data and assumptions</summary><strong>Choose a layer</strong><p><b>Light</b><br>More intense light · The source affects throughput and measurement accuracy. Comparing two entire tools mixes this change with the algorithm’s effect.</p><p><b>Model</b><br>Optical signal · After etching, the aim is to estimate tilt and critical dimension. The system combines signal information with machine learning.</p><p><b>Test</b><br>Independent check · Compare against a reference measurement while holding optics and wafer sample constant.</p><p>Product description and proposed test to isolate the model’s contribution.</p></details>
+<script>
+(()=>{
+function animateDrawing(root,offset=0){
+ return [...root.querySelectorAll('[data-m]')].map(e=>{
+ let [kind,a,b,n]=e.dataset.m.split(',');a=+a;b=+b;
+ let frames={in:{opacity:[0,1]},out:{opacity:[1,0]},x:{transform:['translateX('+n+'px)','translateX(0px)']},y:{transform:['translateY('+n+'px)','translateY(0px)']},bar:{transform:['scaleX(0)','scaleX(1)']},rise:{transform:['scaleY(0)','scaleY(1)']},trace:{strokeDashoffset:[1.001,0]},pop:{transform:['scale(.02)','scale(1)'],opacity:[0,1]},spin:{transform:['rotate('+n+'deg)','rotate(0deg)']}}[kind];
+ if(kind==='trace')e=e.firstElementChild;
+ if(kind==='pop'||kind==='spin'){e.style.transformBox='fill-box';e.style.transformOrigin='center'}
+ let a1=e.animate(frames,{duration:1000*(b-a),delay:offset+1000*a,easing:kind==='x'||kind==='trace'?'linear':'cubic-bezier(.36,.03,.3,1)',fill:'both'});a1.pause();a1.currentTime=0;return a1
+ })
+}
+
+const root=document.currentScript.closest('figure'),tools=root.querySelector('.p8-tools'),button=tools.querySelector('button'),seek=tools.querySelector('input');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,anim=animateDrawing(root);
+let frame=0,t=0,last=0,used=false;
+function draw(ms){t=Math.min(ms,6000);anim.forEach(a=>a.currentTime=t);seek.value=t;seek.setAttribute('aria-valuetext',(t/1000).toFixed(1)+' s')}
+function stop(){cancelAnimationFrame(frame);frame=0;button.textContent=t>=6000?'Replay':'Play'}
+function tick(now){draw(now-last);if(t>=6000)stop();else frame=requestAnimationFrame(tick)}
+function play(){if(t>=6000)draw(0);last=performance.now()-t;frame=requestAnimationFrame(tick);button.textContent='Pause'}
+button.onclick=()=>{used=true;frame?stop():play()};
+seek.oninput=()=>{used=true;draw(+seek.value);stop()};
+tools.hidden=false;draw(6000);stop();
+new IntersectionObserver(([e])=>{if(e.isIntersecting&&!used&&!reduced){used=true;play()}else if(!e.isIntersecting&&frame){draw(6000);stop()}},{threshold:.25}).observe(root.querySelector('svg'));
+})()
+</script>
+</figure>

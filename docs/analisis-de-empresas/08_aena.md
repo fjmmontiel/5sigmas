@@ -30,6 +30,8 @@ video_chapters:
 
 # Aena: observar la escala para decidir antes
 
+{{ include_html("snippets/analisis-de-empresas/aena/laboratorio.html", anim_shell="on") }}
+
 _Corte documental · 21 de diciembre de 2026._
 
 ## Una decisión en Barcelona
@@ -110,6 +112,8 @@ Estos importes describen un negocio que incluye operaciones internacionales y ac
 El tráfico ofrece una actualización posterior. En diciembre Aena informó de 374.834.800 pasajeros del grupo entre enero y noviembre, un 3,8 % más que un año antes, y 3.181.204 movimientos de aeronaves, un 3,5 % más. El crecimiento puede modificar la utilización de las instalaciones y el volumen potencial de escalas. Los movimientos del grupo incluyen operaciones fuera de los tres aeropuertos del proyecto. Tampoco equivalen a escalas observadas. Para evaluar el sistema haría falta el volumen correspondiente a sus puestos y fechas de funcionamiento. [Aena, tráfico de noviembre, p. 1][traffic]
 
 El marco regulatorio introduce otra separación. En septiembre de 2026 el Consejo de Ministros aprobó DORA III para la red española durante 2027–2031. El documento reconoce 9.991,1 millones de euros de inversión asociada a servicios aeroportuarios y fija en el 0,33 % anual el componente X del ingreso máximo anual por pasajero. Se trata de un programa amplio de infraestructura y servicios. El importe no representa una asignación al vídeo. [BOE, acuerdo de aprobación de DORA III][dora]
+
+{{ include_html("snippets/analisis-de-empresas/aena/inversion.html", anim_shell="on") }}
 
 En junio la CNMC había recomendado una variación tarifaria anual del −0,59 %, frente al +3,82 % planteado por Aena. La discrepancia incluía supuestos sobre tráfico, gastos de explotación y coste de capital. Las cifras de junio pertenecen a la discusión previa al acuerdo de septiembre. La diferencia ilustra cuánto puede importar la elección de supuestos al evaluar el negocio regulado. Una reducción de costes en una operación concreta debe analizarse dentro de ese marco y de los acuerdos aplicables antes de traducirse en una previsión de caja para Aena. [CNMC, informe de junio][cnmc] · [DORA III aprobado][dora]
 

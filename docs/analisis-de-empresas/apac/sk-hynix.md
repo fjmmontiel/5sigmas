@@ -33,6 +33,8 @@ video_chapters:
 
 # SK hynix · La memoria que espera en la siguiente máquina
 
+{{ include_html("snippets/analisis-de-empresas/apac/sk-hynix/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una fábrica puede mejorar un 31 % la productividad de su operación más lenta y entregar a sus clientes apenas un 5 % más de unidades. Basta con que el equipo que recibe las piezas a continuación tenga poco margen libre. Al acelerar la primera operación, la cola de trabajo cambia de sitio.
@@ -58,6 +60,8 @@ Comparar un trimestre con un año sirve aquí para visualizar la escala. Para ca
 ### Qué compran los 54 billones de wones
 
 El 7 de agosto de 2026 [SK hynix comunicó la aprobación de dos inversiones](https://news.skhynix.com/en/fab-facility-investment-2026/). El consejo asignó 35,2 billones de wones a Y2 en Yongin, dedicada a DRAM, y 19,1 billones a M17 en Cheongju, destinada a NAND. El presupuesto de Yongin incluye hasta el edificio de servicios para el personal. El detalle importa si alguien quiere sumar el gasto mundial en IA a partir de los anuncios de los fabricantes.
+
+{{ include_html("snippets/analisis-de-empresas/apac/sk-hynix/inversion.html", anim_shell="on") }}
 
 Haría dos anotaciones en esa suma. La primera es temporal. El consejo ha autorizado una obra que se irá pagando a medida que avance. La segunda tiene que ver con el destino del dinero. La empresa puede levantar la fábrica porque anticipa más demanda de memoria para IA y contratar a la vez un sistema de predicción de calidad para la línea. El valor de la obra entera dice muy poco sobre lo que ha pagado por el sistema. Las cifras publicadas no permiten aislar esa factura.
 
