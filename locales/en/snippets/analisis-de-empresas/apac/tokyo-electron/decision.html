@@ -1,50 +1,51 @@
-<div class="tokyo-electron-decision" data-demo="tokyo-electron-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<figure id="p8-161-7-en" class="p8-plot" data-anim-fullscreen="on" data-anim-contrast="force" data-nosnippet>
 <style>
-@scope (.tokyo-electron-decision) {
-
- :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
- h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
- p {margin:.7rem 0;line-height:1.45}
- fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
- legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
- label {cursor:pointer;position:relative;display:flex;max-width:100%}
- label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
- input {position:absolute;width:1px;height:1px;opacity:0}
- input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
- input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
- .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
- .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
-.row {padding:.4rem 0}
-.num {display:flex;justify-content:space-between;font-weight:bold}
-.parts {display:flex;min-height:42px;text-align:center;margin-top:6px;align-items:stretch;font-size:.81rem}
-.parts strong {display:grid;place-items:center;color:var(--paper);background:var(--a)}
-.parts strong+strong{background:var(--b)}
-.key {display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.77rem;margin:.5rem 0}
-.key b {border-left:10px solid var(--a);padding-left:6px}
-.key b+b {border-color:var(--b)}
- fieldset:has(input[value="0"]:checked) .case0 {display:block}
- fieldset:has(input[value="1"]:checked) .case1 {display:block}
- fieldset:has(input[value="2"]:checked) .case2 {display:block}
-}
-[data-md-color-scheme="slate"] .tokyo-electron-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+#p8-161-7-en{background:#f3f7f6;color:#102c44!important;display:block;margin:0 auto;width:100%;padding:clamp(12px,3vw,30px);box-sizing:border-box;text-align:left;font:normal 16px/1.42 Arial,sans-serif;--anim-content-fg:#102c44;--anim-content-link:#2745a2}
+#p8-161-7-en h3{margin:0 0 12px;color:#102c44!important;font:700 clamp(21px,3.8vw,33px)/1.12 Arial,sans-serif;letter-spacing:-.035em}
+#p8-161-7-en svg{max-width:100%;background:#f3f7f6;overflow:visible}
+#p8-161-7-en .p8-tools{display:flex;align-items:center;gap:12px;margin:12px 0}
+#p8-161-7-en button{font:600 14px/1.3 Arial,sans-serif;color:white!important;background:#203d7b;min-width:94px;padding:10px 12px;border-radius:20px;cursor:pointer}
+#p8-161-7-en input{flex:1;min-width:0;width:100%;accent-color:#007c70;cursor:ew-resize}
+#p8-161-7-en figcaption{font:normal clamp(15px,2.2vw,19px)/1.4 Arial,sans-serif;color:#102c44!important;text-align:left;max-width:none;padding:0;margin:0}
+#p8-161-7-en small{display:block;font:normal 13px/1.4 Arial,sans-serif;color:#40576a!important;margin-top:10px}
+#p8-161-7-en details{border:0;border-top:1px solid #b4c5cd;background:none;color:#20384b!important;box-shadow:none;padding:0;margin:15px 0 0;font:normal 14px/1.55 Arial,sans-serif}
+#p8-161-7-en summary{padding:10px 0;margin:0;background:transparent;color:#20384b!important;font-weight:600;cursor:pointer}
+#p8-161-7-en summary:before,#p8-161-7-en summary:after{display:none}
+#p8-161-7-en :focus-visible{outline:3px solid #b55113;outline-offset:3px}
+#p8-161-7-en details p{font:normal 14px/1.5 Arial,sans-serif;margin:8px 0 12px;color:#102c44!important}
+#p8-161-7-en details a{color:#20449f!important;overflow-wrap:anywhere}
+#p8-161-7-en details[open] summary{font-weight:bold}
+#p8-161-7-en .p8-tools[hidden]{display:none}
+#p8-161-7-en button{border:0}
 </style>
 <h3>What the service business sold</h3>
-<p>Compare the same period in two fiscal years. Figures in billions of yen.</p>
-<fieldset><legend>Fiscal period</legend>
-<label><input type="radio" name="tokyo-electron-decision" value="0" checked><span>First quarter</span></label>
-<label><input type="radio" name="tokyo-electron-decision" value="1"><span>Second quarter</span></label>
-<label><input type="radio" name="tokyo-electron-decision" value="2"><span>First half</span></label>
-<div class="case case0"><div class="key"><b>Parts and services</b><b>Used and modified</b></div>
-<div class="row"><div class="num"><span>FY2026</span><span>141.2</span></div><div class="parts"><strong style="width:52.5%">98.7</strong><strong style="width:22.606382978723406%">42.5</strong></div></div>
-<div class="row"><div class="num"><span>FY2027</span><span>188.0</span></div><div class="parts"><strong style="width:72.18085106382978%">135.7</strong><strong style="width:27.819148936170212%">52.3</strong></div></div>
-<p>Change in used equipment and modifications <b>+9.8</b></p></div>
-<div class="case case1"><div class="key"><b>Parts and services</b><b>Used and modified</b></div>
-<div class="row"><div class="num"><span>FY2026</span><span>160.3</span></div><div class="parts"><strong style="width:53.45549738219895%">102.1</strong><strong style="width:30.471204188481675%">58.2</strong></div></div>
-<div class="row"><div class="num"><span>FY2027</span><span>191.0</span></div><div class="parts"><strong style="width:75.54973821989529%">144.3</strong><strong style="width:24.397905759162306%">46.6</strong></div></div>
-<p>Change in used equipment and modifications <b>-11.6</b></p></div>
-<div class="case case2"><div class="key"><b>Parts and services</b><b>Used and modified</b></div>
-<div class="row"><div class="num"><span>FY2026</span><span>301.5</span></div><div class="parts"><strong style="width:52.98153034300792%">200.8</strong><strong style="width:26.56992084432718%">100.7</strong></div></div>
-<div class="row"><div class="num"><span>FY2027</span><span>379.0</span></div><div class="parts"><strong style="width:73.87862796833772%">280.0</strong><strong style="width:26.094986807387865%">98.9</strong></div></div>
-<p>Change in used equipment and modifications <b>-1.8</b></p></div>
-</fieldset>
-<p class="source">Tokyo Electron, 30 October 2026, page 9. Half-year values add the published quarters. Components may differ from totals due to rounding.</p></div>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="What the service business sold" viewBox="0 0 680 338" style="font-family:Arial,sans-serif;display:block;width:100%;height:auto"><title>What the service business sold</title><text x="30" y="33" font-size="23" fill="#304CB5" text-anchor="start" font-weight="650">H1 2026</text><text x="648" y="33" font-size="23" fill="#007C70" text-anchor="end" font-weight="650">H1 2027</text><text x="340" y="33" font-size="20" fill="#546C7B" text-anchor="middle" font-weight="650">JPY bn</text><text x="340" y="76" font-size="23" fill="#102C44" text-anchor="middle" font-weight="650">Parts and services</text><text x="22" y="76" font-size="24" fill="#304CB5" text-anchor="start" font-weight="650">200.8</text><text x="658" y="76" font-size="24" fill="#007C70" text-anchor="end" font-weight="650">280</text><g transform="translate(333 93) scale(-1 1)"><g data-m="bar,0.25,2.6,0" opacity="1"><rect x="0" y="0" width="218.72857142857143" height="21" rx="4" fill="#304CB5" stroke="none" stroke-width="1"/></g></g><g transform="translate(347 93) scale(1)" ><g data-m="bar,0.25,2.6,0" opacity="1"><rect x="0" y="0" width="305.0" height="21" rx="4" fill="#007C70" stroke="none" stroke-width="1"/></g></g><text x="340" y="167" font-size="23" fill="#102C44" text-anchor="middle" font-weight="650">Used and upgrades</text><text x="22" y="167" font-size="24" fill="#304CB5" text-anchor="start" font-weight="650">100.7</text><text x="658" y="167" font-size="24" fill="#007C70" text-anchor="end" font-weight="650">98.9</text><g transform="translate(333 184) scale(-1 1)"><g data-m="bar,0.77,3.12,0" opacity="1"><rect x="0" y="0" width="109.69107142857143" height="21" rx="4" fill="#304CB5" stroke="none" stroke-width="1"/></g></g><g transform="translate(347 184) scale(1)" ><g data-m="bar,0.77,3.12,0" opacity="1"><rect x="0" y="0" width="107.73035714285714" height="21" rx="4" fill="#007C70" stroke="none" stroke-width="1"/></g></g></svg>
+<div class="p8-tools" hidden><button type="button">Play</button><input type="range" min="0" max="6000" value="6000" step="50" aria-label="Animation time"></div>
+<figcaption>Over the following half year parts and services reached 280 billion yen. Used equipment and modifications declined to 98.9 billion.<small>Tokyo Electron · 30/10/2026</small></figcaption>
+<details><summary>Data and assumptions</summary>What the service business sold Compare the same period in two fiscal years. Figures in billions of yen. Fiscal period First quarter Second quarter First half Parts and services Used and modified FY2026 141.2 98.7 42.5 FY2027 188.0 135.7 52.3 Change in used equipment and modifications +9.8 Parts and services Used and modified FY2026 160.3 102.1 58.2 FY2027 191.0 144.3 46.6 Change in used equipment and modifications -11.6 Parts and services Used and modified FY2026 301.5 200.8 100.7 FY2027 379.0 280.0 98.9 Change in used equipment and modifications -1.8 Tokyo Electron, 30 October 2026, page 9. Half-year values add the published quarters. Components may differ from totals due to rounding. </details>
+<script>
+(()=>{
+function animateDrawing(root,offset=0){
+ return [...root.querySelectorAll('[data-m]')].map(e=>{
+ let [kind,a,b,n]=e.dataset.m.split(',');a=+a;b=+b;
+ let frames={in:{opacity:[0,1]},out:{opacity:[1,0]},x:{transform:['translateX('+n+'px)','translateX(0px)']},y:{transform:['translateY('+n+'px)','translateY(0px)']},bar:{transform:['scaleX(0)','scaleX(1)']},rise:{transform:['scaleY(0)','scaleY(1)']},trace:{strokeDashoffset:[1.001,0]},pop:{transform:['scale(.02)','scale(1)'],opacity:[0,1]},spin:{transform:['rotate('+n+'deg)','rotate(0deg)']}}[kind];
+ if(kind==='trace')e=e.firstElementChild;
+ if(kind==='pop'||kind==='spin'){e.style.transformBox='fill-box';e.style.transformOrigin='center'}
+ let a1=e.animate(frames,{duration:1000*(b-a),delay:offset+1000*a,easing:kind==='x'||kind==='trace'?'linear':'cubic-bezier(.36,.03,.3,1)',fill:'both'});a1.pause();a1.currentTime=0;return a1
+ })
+}
+
+const root=document.currentScript.closest('figure'),tools=root.querySelector('.p8-tools'),button=tools.querySelector('button'),seek=tools.querySelector('input');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,anim=animateDrawing(root);
+let frame=0,t=0,last=0,used=false;
+function draw(ms){t=Math.min(ms,6000);anim.forEach(a=>a.currentTime=t);seek.value=t;seek.setAttribute('aria-valuetext',(t/1000).toFixed(1)+' s')}
+function stop(){cancelAnimationFrame(frame);frame=0;button.textContent=t>=6000?'Replay':'Play'}
+function tick(now){draw(now-last);if(t>=6000)stop();else frame=requestAnimationFrame(tick)}
+function play(){if(t>=6000)draw(0);last=performance.now()-t;frame=requestAnimationFrame(tick);button.textContent='Pause'}
+button.onclick=()=>{used=true;frame?stop():play()};
+seek.oninput=()=>{used=true;draw(+seek.value);stop()};
+tools.hidden=false;draw(6000);stop();
+new IntersectionObserver(([e])=>{if(e.isIntersecting&&!used&&!reduced){used=true;play()}else if(!e.isIntersecting&&frame){draw(6000);stop()}},{threshold:.25}).observe(root.querySelector('svg'));
+})()
+</script>
+</figure>

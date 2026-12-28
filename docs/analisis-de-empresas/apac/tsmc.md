@@ -33,6 +33,8 @@ video_chapters:
 
 # TSMC · La IA que trabaja lejos de los chips
 
+{{ include_html("snippets/analisis-de-empresas/apac/tsmc/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Imagina que en una fábrica de chips se apaga una máquina durante el tiempo que tarda en llegar el siguiente lote de obleas. Su contador eléctrico baja enseguida. En otra sala, el circuito que retira el calor de la fábrica también recibe menos trabajo. Si los responsables de ambas salas presentan su ahorro por separado, ¿cómo averiguamos qué parte se debe a cada cambio?
@@ -62,6 +64,8 @@ Una oblea que requiere más etapas de proceso puede pasar por el equipo durante 
 ### La inversión que paga los edificios y la que se ahorra en la sala de máquinas
 
 En la [conferencia de resultados de octubre de 2026](https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf#page=4), la dirección mantuvo un presupuesto de inversión de entre 60.000 y 64.000 millones de dólares estadounidenses para el conjunto del año. Explicó su decisión en relación con la demanda que espera de sus clientes, incluidos los que desarrollan aplicaciones de IA. Esa es una forma en que la IA afecta al capital de TSMC. Un cliente necesita chips más avanzados y la empresa destina dinero a poder fabricarlos. La factura de instalar un sistema para gastar menos electricidad en los edificios responde a otra decisión.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tsmc/capital-publicado.html", anim_shell="on") }}
 
 Hay una comprobación útil para quien prepara una hoja de cálculo sobre el tema. En el [informe de gestión del tercer trimestre](https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf#page=5), TSMC presenta 919.770 millones de dólares taiwaneses de efectivo generado por las operaciones y 443.210 millones de desembolso de capital. La resta da los 476.560 millones de flujo de caja libre del trimestre. El segundo número expresa un desembolso ya efectuado en moneda local. El intervalo que dio la dirección se refiere al año entero, en dólares estadounidenses. Habría que elegir una misma moneda y un mismo periodo incluso para estudiar la ejecución del presupuesto general.
 

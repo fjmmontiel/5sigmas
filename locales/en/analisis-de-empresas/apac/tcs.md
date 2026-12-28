@@ -16,6 +16,8 @@ video_takeaways:
 
 # TCS · What annualised AI revenue measures
 
+{{ include_html("snippets/analisis-de-empresas/apac/tcs/laboratorio.html", anim_shell="on") }}
+
 Tata Consultancy Services ended the year to March 2026 with [30,017 million dollars in revenue](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-financial-results-q4-fy-2026). In the same release it said annualised AI revenue exceeded 2.3 billion dollars in the fourth quarter. Put both figures into one pie chart and a full year of sales gets mixed up with the pace of sales at year end.
 
 {{ include_html("snippets/analisis-de-empresas/apac/tcs/ritmo.html", anim_shell="on") }}
@@ -59,6 +61,8 @@ That changes how to read a multiyear announcement. A migration can concentrate e
 ### How much money reached HyperVault
 
 Data centres offer a more precise sequence. In [November 2025](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-secures-1bn-investment-from-tpg-accelerate-ai-data-center-business-hypervault), TCS and TPG announced combined commitments of up to 180 billion rupees over several years to HyperVault, the AI infrastructure business. The financing design combined capital from the two partners with debt. The parent’s accounts offer a way to check how far that promise had progressed.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tcs/capital-publicado.html", anim_shell="on") }}
 
 The [parent company note for March 2026](https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2025-26/q4/IND%20AS/Standalone.pdf#page=15) sets out up to 91.8 billion rupees for TCS and 88.2 billion for TPG. By then TCS had invested 2.08 billion in equity shares and compulsorily convertible preference shares. That was about 2.3% of its own maximum commitment. This March snapshot leaves subsequent contributions open.
 

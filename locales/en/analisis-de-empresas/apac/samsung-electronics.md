@@ -16,6 +16,8 @@ video_takeaways:
 
 # Samsung Electronics · The train leaving the fastest cell
 
+{{ include_html("snippets/analisis-de-empresas/apac/samsung-electronics/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 As the train leaves the station, a passenger starts downloading a file. On the platform the phone receives data at a terrific speed. A minute later, as it moves between coverage areas, the progress indicator barely moves. If we could improve just one of the two stretches, which would let the passenger finish the download sooner?
@@ -41,6 +43,8 @@ In the third quarter of 2026 Mobile eXperience and Networks together recorded re
 ### The number the buyer knows
 
 There is a second set of accounts worth reading, those of the Japanese buyer. For the year to March 2026, [KDDI reported capital expenditure of 683,749 million yen](https://www.kddi.com/content/dam/kddi-com/extlib/files/english/corporate/ir/ir-library/security/pdf/yuho_2026_4q_e_UQl2L4.pdf#page=67). That figure includes software, radio sites, switching equipment and work on the fixed network that carries mobile traffic. Where facilities are shared, KDDI excludes amounts paid by other operators.
+
+{{ include_html("snippets/analisis-de-empresas/apac/samsung-electronics/capital-publicado.html", anim_shell="on") }}
 
 [Management described a shift in the mix](https://www.kddi.com/english/corporate/ir/finance/report) that disappears in the total. Spending increased by about 4.8 billion yen while mobile investment declined, particularly in 5G. Investment in growth areas including AI rose. A radio equipment vendor and a computing services provider could come out of the same presentation with different expectations and both have good grounds.
 

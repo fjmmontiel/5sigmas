@@ -16,6 +16,8 @@ video_takeaways:
 
 # Advantest · Is it the chip or the tester?
 
+{{ include_html("snippets/analisis-de-empresas/apac/advantest/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Ten out of a hundred chips coming off a test station have to go back. In the previous batch only two went back. The line manager could open an investigation into how the chips were made or send someone to check the station. Where would you start?
@@ -43,6 +45,8 @@ Start with the [interim segment note](https://www.advantest.com/document/en/inve
 The distinction matters in a negotiation. A chipmaker expanding capacity this year might accept a licence bundled into the purchase and decide two years later whether to renew. The machine order enters the commercial pipeline straight away. Willingness to pay for an automated recommendation becomes easier to observe when the customer can keep the equipment and decline the assistance.
 
 Two more figures belong on different timelines. In the [research and development section of its interim report](https://www.advantest.com/document/en/investors/ir-library/report/IR_SecuritiesReport_85th_1H_en.pdf#page=8), Advantest recorded ¥44.9 billion of R&D expense, about 5.3% of sales over those six months. It covers the whole business. The ¥1,863 billion in the [revised outlook](https://www.advantest.com/en/investors/financial-highlights/forecast/) represents expected sales for the full fiscal year ending in March 2027, up from ¥1,714 billion projected in July. That revision reflects the company’s view of demand after the summer. Neither figure tells us the budget for the model that advises when to clean the probes.
+
+{{ include_html("snippets/analisis-de-empresas/apac/advantest/capital-publicado.html", anim_shell="on") }}
 
 ### The cash that stayed on the factory floor
 

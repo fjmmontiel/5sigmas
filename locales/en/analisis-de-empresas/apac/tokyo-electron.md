@@ -16,6 +16,8 @@ video_takeaways:
 
 # Tokyo Electron · When to stop a chamber for cleaning
 
+{{ include_html("snippets/analisis-de-empresas/apac/tokyo-electron/laboratorio.html", anim_shell="on") }}
+
 An extra hour of production can destroy value if wafers coming out of the chamber fail inspection. A semiconductor line manager considering when to clean has to estimate two losses. A scheduled stop consumes machine time. Delaying it exposes subsequent batches to possible process deterioration.
 
 [Tokyo Electron describes three related uses in Epsira](https://www.tel.com/news/topics/2026/20260716_001.html). It applies AI to studying how far it can extend the mean time between wet cleans, develops robotic maintenance and uses AI in troubleshooting. Each affects availability through a different route. A tool that stops less frequently might take longer to recover each time.
@@ -29,6 +31,8 @@ Tokyo Electron sells semiconductor production equipment. Its [consolidated accou
 {{ include_html("snippets/analisis-de-empresas/apac/tokyo-electron/escala.html", anim_shell="on") }}
 
 The [30 April presentation, page 19](https://www.tel.com/ir/library/report/pjuomj00000000tf-att/fy26q4presentations-e.pdf#page=19), puts capital expenditure for the year at 216 billion yen. For the year ending March 2027 the company then estimated 190 billion yen in capital expenditure and 330 billion in R&D expenses. The same slide shows development, production and logistics facilities. The budget spans very different technologies and assets.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tokyo-electron/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/apac/tokyo-electron/plan.html", anim_shell="on") }}
 

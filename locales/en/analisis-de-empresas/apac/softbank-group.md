@@ -16,6 +16,8 @@ video_takeaways:
 
 # SoftBank Group · Who used the summer’s AI agents again?
 
+{{ include_html("snippets/analisis-de-empresas/apac/softbank-group/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 In June 2025 SoftBank Corp. asked each employee to try building a hundred AI agents over the summer. Ten weeks later they had made more than 2.5 million. The [project review](https://www.softbank.jp/en/sbnews/entry/20251217_01) describes how the company got so many people experimenting. It leaves a question for September. How many of those agents came back to work on Monday?
@@ -31,6 +33,8 @@ In the year ended March 2026, [group net sales](https://group.softbank/media/Pro
 {{ include_html("snippets/analisis-de-empresas/apac/softbank-group/cuentas.html", anim_shell="on") }}
 
 There is a third dimension to the relationship. In [February 2025](https://group.softbank/en/news/press/20250203_0) SoftBank Group announced plans to spend US$3 billion annually deploying OpenAI products across its companies. That is a spending commitment expressed in dollars. Establishing how much it spent in any particular year would require purchasing data for that period.
+
+{{ include_html("snippets/analisis-de-empresas/apac/softbank-group/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/apac/softbank-group/papeles.html", anim_shell="on") }}
 

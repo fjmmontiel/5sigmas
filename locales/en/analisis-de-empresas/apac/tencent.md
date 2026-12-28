@@ -16,6 +16,8 @@ video_takeaways:
 
 # Tencent · The ad that interrupts the best minute
 
+{{ include_html("snippets/analisis-de-empresas/apac/tencent/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Someone is watching a short drama on a phone. The main character is about to open a letter. A six-second ad appears. The viewer waits, finds out what the letter says and leaves the app. Had the ad appeared at the end of the episode, the viewer might have stayed for the next one. When is the best time to charge for that interruption?
@@ -55,6 +57,8 @@ On the [first page of its results](https://www.tencent.com/wp-content/uploads/20
 This comparison tells us how profit changes under management’s definition. A product can generate revenue and incur costs greater than those sales. Measuring gross spending would require both sides of that account. The tool choosing an episode break also operates inside an existing advertising business, and Tencent leaves its individual result unquantified.
 
 Capital expenditure payments for the same quarter were 65.1 billion yuan. The [administrative expense breakdown](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800448.pdf#page=8) shows 44.1 billion, falling to 11.7 billion when R&D is excluded. The gap puts research and development expense at roughly 32.4 billion. Adding that to the earlier profit difference would double count any development expense for new products already reflected in profit.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tencent/capital-publicado.html", anim_shell="on") }}
 
 ## Two ways to earn more from the same viewers
 

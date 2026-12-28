@@ -33,6 +33,8 @@ video_chapters:
 
 # Foxconn Industrial Internet · ¿Defecto o reflejo?
 
+{{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/laboratorio.html", anim_shell="on") }}
+
 En una fotografía de una placa electrónica aparece un punto brillante sobre una soldadura. Al cambiar la luz de sitio también se mueve el punto. La pieza es la misma. Si para entrenar un detector se fotografiaron todas las placas rechazadas bajo una lámpara y las buenas bajo otra, el sistema podría aprender qué lámpara se usó.
 
 {{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/luz.html", anim_shell="on") }}
@@ -79,6 +81,8 @@ Desplazaría la placa unos milímetros y tomaría una tercera fotografía. Si la
 [FII declaró en 2025](https://panel.fii-foxconn.com/static/upload/2026/06/30/202606302260.pdf#page=6) ingresos de 902.887 millones de yuanes y activos totales de 456.224 millones. El primer importe acumula ventas de un ejercicio y el segundo mide recursos en una fecha. Ninguno permite calcular el margen que aporta una cámara o la inversión dedicada a AION. Es importante conservar el perímetro de FII al leer las cifras de otras empresas del grupo Foxconn.
 
 La [página 72 del informe](https://panel.fii-foxconn.com/static/upload/2026/06/30/202606302260.pdf#page=72) recoge 11.151 millones de yuanes en I+D durante el ejercicio y un acumulado de 21.780 millones en el programa que arrancó en 2024. El compromiso supera 50.000 millones en cinco años. La empresa expone estas cantidades al hablar de tecnología limpia y productos sostenibles. Sería incorrecto registrarlas como gasto exclusivo en IA o sumar el ejercicio al acumulado.
+
+{{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/presupuesto.html", anim_shell="on") }}
 

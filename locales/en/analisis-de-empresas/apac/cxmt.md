@@ -16,6 +16,8 @@ video_takeaways:
 
 # CXMT · How much battery does it take to summarise a meeting on a phone?
 
+{{ include_html("snippets/analisis-de-empresas/apac/cxmt/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 You walk out of a meeting and ask your phone to summarise an hour of conversation without sending the transcript to the cloud. The phone needs to read the text, generate a reply and keep the data that the model needs close at hand. How much battery could you save by changing just the memory?
@@ -47,6 +49,8 @@ On 20 September 2026, just thirteen days after the LPDDR6 launch, [CXMT unveiled
 ## Cash coming in and cash spent on long-term assets
 
 Cash flows offer another perspective on the scale of the change. From January through September 2025, operations generated 12.968 billion yuan in cash. Payments for fixed assets, intangible assets and other long-term assets reached 36.191 billion. Over the same period in 2026, the two amounts were 254.751 billion and 36.998 billion yuan respectively. [Cash flow statement, page 12](https://www.cxmt.com/uploadfile/2026/1130/20261130055323658.pdf#page=12).
+
+{{ include_html("snippets/analisis-de-empresas/apac/cxmt/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/apac/cxmt/caja.html", anim_shell="on") }}
 

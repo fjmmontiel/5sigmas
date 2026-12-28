@@ -16,6 +16,8 @@ video_takeaways:
 
 # TSMC · The AI at work away from the chips
 
+{{ include_html("snippets/analisis-de-empresas/apac/tsmc/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Imagine a chip factory powering down a machine while it waits for the next batch of wafers. Its electricity meter drops straight away. In another room the system that removes heat from the factory also has less work to do. If the managers of both rooms report their savings separately, how do we work out which change deserves credit for what?
@@ -45,6 +47,8 @@ A wafer that requires more processing steps may spend longer in equipment. Compa
 ### Paying for a fab and saving in its plant room
 
 On the [October 2026 earnings call](https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf#page=4), management maintained its full-year capital budget of US&#36;60 billion to US&#36;64 billion. It discussed the decision in relation to expected customer demand, including customers developing AI applications. This is one way AI affects capital allocation at TSMC. A customer needs more advanced chips and the company commits money to be able to make them. The bill for installing a system to lower electricity use in those buildings arises from a separate decision.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tsmc/capital-publicado.html", anim_shell="on") }}
 
 There is a useful check for anyone building a spreadsheet on this subject. In its [third-quarter management report](https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf#page=5), TSMC shows NT&#36;919.77 billion in cash generated from operations and NT&#36;443.21 billion of capital expenditure. Subtraction gives quarterly free cash flow of NT&#36;476.56 billion. The second figure records an actual outlay in local currency. Management’s range covers the whole year in US dollars. Even to study progress against the overall budget, both time period and currency would need to match.
 

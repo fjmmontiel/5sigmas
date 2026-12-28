@@ -16,6 +16,8 @@ video_takeaways:
 
 # China Mobile · Counting the same fault twice
 
+{{ include_html("snippets/analisis-de-empresas/apac/china-mobile/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 The engineer came yesterday, restarted the router and got you back online. This morning the light is red again. When you call, does the agent know you have already tried restarting it? That might save you five minutes. It might also change how many visits China Mobile needs to fix the line.
@@ -67,6 +69,8 @@ Spreading that money across Lingxi users would assign some of a corporate buyer�
 ### What the operator spent and what it expects to invest
 
 The operator reported [164 billion yuan of capital expenditure in 2024](https://www.chinamobileltd.com/en/media/press/p250320.pdf#page=4) and [150.9 billion in 2025](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042300752.pdf#page=26). The 13.1 billion difference is a decline of roughly 8%. For 2026 the annual report indicated around 136.6 billion. That last figure was the forecast accompanying the 2025 results and needs checking against eventual spending.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-mobile/capital-publicado.html", anim_shell="on") }}
 
 The budget covers communications networks, computing capacity, AI experimentation and service improvements. In the same operating review China Mobile mentions more than 2.77 million active 5G base stations and 92.5 exaflops of intelligent computing capacity. These are different kinds of technical inventory. Allocating a share to fault summaries would require knowing capacity used when thousands of calls arrive together.
 
