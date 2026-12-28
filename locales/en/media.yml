@@ -2148,22 +2148,46 @@ analisis-de-empresas/europa/asml.md:
   video_poster: asml-video.jpg
   video_title: ASML and lithography
   video_summary: How computational lithography and YieldStar work together, what machine learning measures and what ASML has disclosed about its Mistral investment.
-  video_duration: PT1M0S
+  video_duration: PT129.6S
   video_captions: asml-video-visual-text.vtt
   video_transcript: asml-video-transcript.html
   video_chapters:
-  - name: Wafers don’t print perfect lines.
+  - name: "A pattern out of place"
     start: 0
-    end: 15
-  - name: Measure to correct the mask.
-    start: 15
-    end: 30
-  - name: Light and software do different jobs.
-    start: 30
-    end: 45
-  - name: The investment opens another route.
-    start: 45
-    end: 60
+    end: 11
+  - name: "From light to model"
+    start: 11
+    end: 20.5
+  - name: "Services grow but lose share"
+    start: 20.5
+    end: 31.533333
+  - name: "The equipment mix shifts"
+    start: 31.533333
+    end: 42.566667
+  - name: "The outlook for year-end"
+    start: 42.566667
+    end: 53.6
+  - name: "A stake in Mistral"
+    start: 53.6
+    end: 64.633333
+  - name: "An earlier diagnosis"
+    start: 64.633333
+    end: 75.3
+  - name: "From a hundred ideas to testing"
+    start: 75.3
+    end: 86.333333
+  - name: "More hits and more false alerts"
+    start: 86.333333
+    end: 97.366667
+  - name: "Four extra reviews"
+    start: 97.366667
+    end: 108.4
+  - name: "The price of an avoided error"
+    start: 108.4
+    end: 119.433333
+  - name: "Measure the next layer again"
+    start: 119.433333
+    end: 129.6
 
 analisis-de-empresas/sp500/apple.md:
   video: apple-video.mp4
@@ -2214,19 +2238,46 @@ analisis-de-empresas/sp500/nvidia.md:
   video_poster: nvidia-video.jpg
   video_title: NVIDIA and compute deployments
   video_summary: What changes when NVIDIA systems are deployed, how they are measured and what remains to establish workload return.
-  video_duration: PT51S
+  video_duration: PT130.566667S
   video_captions: nvidia-video-visual-text.vtt
   video_transcript: nvidia-video-transcript.html
   video_chapters:
-  - name: A system becomes usable
+  - name: "What happens when a rack waits?"
     start: 0
-    end: 17
-  - name: Compare generations with SWE-2
-    start: 17
-    end: 34
-  - name: The accepted task matters
-    start: 34
-    end: 51
+    end: 10.833333
+  - name: "The scale of Data Center"
+    start: 10.833333
+    end: 21.866667
+  - name: "Margins and research spending"
+    start: 21.866667
+    end: 32.866667
+  - name: "Committed capacity"
+    start: 32.866667
+    end: 43.7
+  - name: "The Cognition test"
+    start: 43.7
+    end: 54.733333
+  - name: "Two different measurements"
+    start: 54.733333
+    end: 65.766667
+  - name: "Roche infrastructure"
+    start: 65.766667
+    end: 76.433333
+  - name: "The same hour of service"
+    start: 76.433333
+    end: 87.466667
+  - name: "Cost per accepted task"
+    start: 87.466667
+    end: 98.5
+  - name: "Higher spending, lower unit cost"
+    start: 98.5
+    end: 109.533333
+  - name: "From shipment to service"
+    start: 109.533333
+    end: 120.566667
+  - name: "The customer’s test"
+    start: 120.566667
+    end: 130.566667
 
 analisis-de-empresas/europa/astrazeneca.md:
   video: astrazeneca-video.mp4
@@ -2518,19 +2569,46 @@ analisis-de-empresas/europa/siemens.md:
   video_poster: siemens-video.jpg
   video_title: Siemens and engineering and inspection review
   video_summary: Engineering · From draft to validated change · Inspection · Distinguishing defects from normal variation
-  video_duration: PT54S
+  video_duration: PT131.066667S
   video_captions: siemens-video-visual-text.vtt
   video_transcript: siemens-video-transcript.html
   video_chapters:
-  - name: Engineering · Review the draft
+  - name: "The change the machine rejects"
     start: 0
-    end: 18
-  - name: Inspection · Distinguish variations
-    start: 18
-    end: 36
-  - name: What to measure · Changes and scrap
-    start: 36
-    end: 54
+    end: 10.833333
+  - name: "Where the business is growing"
+    start: 10.833333
+    end: 21.866667
+  - name: "Digital Industries software"
+    start: 21.866667
+    end: 32.533333
+  - name: "From draft to approval"
+    start: 32.533333
+    end: 43.566667
+  - name: "The simulation gate"
+    start: 43.566667
+    end: 54.6
+  - name: "Each revision adds two hours"
+    start: 54.6
+    end: 65.633333
+  - name: "The camera on the P&G line"
+    start: 65.633333
+    end: 76.633333
+  - name: "What fewer rejects means"
+    start: 76.633333
+    end: 87.666667
+  - name: "The defect that slips through"
+    start: 87.666667
+    end: 98.7
+  - name: "Investment in Erlangen"
+    start: 98.7
+    end: 109.7
+  - name: "Test the plan before the shift"
+    start: 109.7
+    end: 120.733333
+  - name: "The unit worth measuring"
+    start: 120.733333
+    end: 131.066667
 
 analisis-de-empresas/sp500/visa.md:
   video: visa-video.mp4
@@ -3487,19 +3565,46 @@ analisis-de-empresas/01_inditex.md:
   video_poster: 01_inditex-video.jpg
   video_title: 'Inditex and AI: coordinating the business, reshaping the experience'
   video_summary: 'A dossier on Inditex''s AI strategy: decisions, capabilities, applications, risks and scenarios, with public sources and clearly identified independent analysis.'
-  video_duration: PT54S
+  video_duration: PT130.766667S
   video_captions: 01_inditex-video-visual-text.vtt
   video_transcript: 01_inditex-video-transcript.html
   video_chapters:
-  - name: Zara Try-on · See the garment
+  - name: "Trying on a garment by phone"
     start: 0
-    end: 18
-  - name: Distribution · Rotate tasks
-    start: 18
-    end: 36
-  - name: What to measure · Purchases and ergonomics
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "From avatar to purchase"
+    start: 11.033333
+    end: 21.866667
+  - name: "Online sales within the group"
+    start: 21.866667
+    end: 32.9
+  - name: "Nine months of sales"
+    start: 32.9
+    end: 43.566667
+  - name: "Investment behind the network"
+    start: 43.566667
+    end: 54.6
+  - name: "Where the margin turns positive"
+    start: 54.6
+    end: 65.633333
+  - name: "What is retained in Ireland"
+    start: 65.633333
+    end: 76.666667
+  - name: "From warehouse to committee"
+    start: 76.666667
+    end: 87.7
+  - name: "What the evidence supports"
+    start: 87.7
+    end: 98.733333
+  - name: "A shared strategy?"
+    start: 98.733333
+    end: 109.066667
+  - name: "A test in the store"
+    start: 109.066667
+    end: 120.1
+  - name: "The purchase that stays sold"
+    start: 120.1
+    end: 130.766667
 
 analisis-de-empresas/sp500/micron.md:
   video: micron-video.mp4
@@ -4500,22 +4605,46 @@ analisis-de-empresas/08_aena.md:
   video_poster: 08_aena-video.jpg
   video_title: 'Aena: observing the turnaround to make earlier decisions'
   video_summary: "What video analytics can contribute to turnaround coordination and how to measure its economic value for Aena."
-  video_duration: PT1M12S
+  video_duration: PT132S
   video_captions: 08_aena-video-visual-text.vtt
   video_transcript: 08_aena-video-transcript.html
   video_chapters:
-  - name: "Aena · During turnaround"
+  - name: "The camera sees a turnaround"
     start: 0
-    end: 18
-  - name: "Three airports"
-    start: 18
-    end: 36
-  - name: "The Indra contract"
-    start: 36
-    end: 54
-  - name: "Which minutes count"
-    start: 54
-    end: 72
+    end: 11
+  - name: "The last task sets the pace"
+    start: 11
+    end: 22.033333
+  - name: "Three airports, one unknown"
+    start: 22.033333
+    end: 33.066667
+  - name: "The scale of the group"
+    start: 33.066667
+    end: 44.1
+  - name: "The contract we can identify"
+    start: 44.1
+    end: 55.133333
+  - name: "The Spanish network programme"
+    start: 55.133333
+    end: 66.166667
+  - name: "From the signal to departure"
+    start: 66.166667
+    end: 77.2
+  - name: "How many turnarounds are usable?"
+    start: 77.2
+    end: 88.233333
+  - name: "What half a minute is worth"
+    start: 88.233333
+    end: 99.266667
+  - name: "The second that changes the balance"
+    start: 99.266667
+    end: 110.3
+  - name: "Eighteen reviews in a hundred turns"
+    start: 110.3
+    end: 121.333333
+  - name: "Did the aircraft leave earlier?"
+    start: 121.333333
+    end: 132
 
 analisis-de-empresas/09_ferrovial.md:
   video: 09_ferrovial-video.mp4
@@ -4864,19 +4993,46 @@ analisis-de-empresas/latam/banco-do-brasil.md:
   video_poster: banco-do-brasil-video.jpg
   video_title: Banco do Brasil · From 40 to 4 minutes to book an FX trade
   video_summary: Banco do Brasil reports cutting FX booking time from 40 to 4 minutes. What work does its AI agent do and what do specialists check?
-  video_duration: PT54S
+  video_duration: PT132.2S
   video_captions: banco-do-brasil-video-visual-text.vtt
   video_transcript: banco-do-brasil-video-transcript.html
   video_chapters:
-  - name: Thirty-six minutes
+  - name: "A thirty-six minute difference"
     start: 0
-    end: 18
-  - name: The paperwork
-    start: 18
-    end: 36
-  - name: What remains to be measured
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "The scale of the FX desk"
+    start: 11.033333
+    end: 22.066667
+  - name: "Technology spending across the bank"
+    start: 22.066667
+    end: 33.1
+  - name: "From document to approval"
+    start: 33.1
+    end: 43.933333
+  - name: "Ten consecutive bookings"
+    start: 43.933333
+    end: 54.966667
+  - name: "Four minutes plus a queue"
+    start: 54.966667
+    end: 66
+  - name: "A four o’clock cut-off"
+    start: 66
+    end: 77.033333
+  - name: "Arrival time matters"
+    start: 77.033333
+    end: 88.066667
+  - name: "When does the cost pay off?"
+    start: 88.066667
+    end: 99.1
+  - name: "One transaction at a time"
+    start: 99.1
+    end: 110.133333
+  - name: "Savings from a different project"
+    start: 110.133333
+    end: 121.166667
+  - name: "Did the money arrive on time?"
+    start: 121.166667
+    end: 132.2
 analisis-de-empresas/apac/bank-of-china.md:
   video: bank-of-china-video.mp4
   video_poster: bank-of-china-video.jpg
@@ -5800,19 +5956,46 @@ analisis-de-empresas/apac/sk-hynix.md:
   video_poster: sk-hynix-video.jpg
   video_title: SK hynix · The memory waiting at the next machine
   video_summary: How SK hynix changed its factories to meet demand for HBM and how to measure the number of finished units passing tests at the end of the line.
-  video_duration: PT54S
+  video_duration: PT132.4S
   video_captions: sk-hynix-video-visual-text.vtt
   video_transcript: sk-hynix-video-transcript.html
   video_chapters:
-  - name: Memory for AI systems
+  - name: "The machine that sets the limit"
     start: 0
-    end: 18
-  - name: The packaging line
-    start: 18
-    end: 36
-  - name: The next machine
-    start: 36
-    end: 54
+    end: 11.033333
+  - name: "A local result in HBM"
+    start: 11.033333
+    end: 22.066667
+  - name: "The manufacturer’s financials"
+    start: 22.066667
+    end: 33.1
+  - name: "Two plants, two investments"
+    start: 33.1
+    end: 44.133333
+  - name: "The Indiana timetable"
+    start: 44.133333
+    end: 55.166667
+  - name: "The group’s GPU project"
+    start: 55.166667
+    end: 66.2
+  - name: "Twenty-six more units every hour"
+    start: 66.2
+    end: 77.233333
+  - name: "Percent or percentage points?"
+    start: 77.233333
+    end: 88.266667
+  - name: "The alert on wafer nine"
+    start: 88.266667
+    end: 99.3
+  - name: "Units that fill the order"
+    start: 99.3
+    end: 110.333333
+  - name: "When rescheduling pays off"
+    start: 110.333333
+    end: 121.366667
+  - name: "Output from the final machine"
+    start: 121.366667
+    end: 132.4
 analisis-de-empresas/apac/smbc-group.md:
   video: smbc-group-video.mp4
   video_poster: smbc-group-video.jpg
@@ -5962,19 +6145,46 @@ analisis-de-empresas/latam/walmex.md:
   video_poster: walmex-video.jpg
   video_title: Walmex · The six bottles that exist only on screen
   video_summary: How Walmex piloted Smart Receiving to prioritise stock counts and how to estimate discrepancies that went undetected.
-  video_duration: PT54S
+  video_duration: PT131.966667S
   video_captions: walmex-video-visual-text.vtt
   video_transcript: walmex-video-transcript.html
   video_chapters:
-  - name: What is missing from the box?
+  - name: "Six phantom bottles"
     start: 0
-    end: 18
-  - name: A decision at the loading dock
-    start: 18
-    end: 36
-  - name: The box nobody opens
-    start: 36
-    end: 54
+    end: 10.833333
+  - name: "A gap that scales"
+    start: 10.833333
+    end: 21.866667
+  - name: "Plan versus actual spending"
+    start: 21.866667
+    end: 32.9
+  - name: "Where will the money go in 2026?"
+    start: 32.9
+    end: 43.933333
+  - name: "From truck to stock record"
+    start: 43.933333
+    end: 54.933333
+  - name: "Which box should we open first?"
+    start: 54.933333
+    end: 65.766667
+  - name: "Five reference stores"
+    start: 65.766667
+    end: 76.8
+  - name: "The error outside the alert"
+    start: 76.8
+    end: 87.833333
+  - name: "A sample of ninety boxes"
+    start: 87.833333
+    end: 98.866667
+  - name: "What does counting recover?"
+    start: 98.866667
+    end: 109.9
+  - name: "What the check misses"
+    start: 109.9
+    end: 120.933333
+  - name: "Correct the record before acting"
+    start: 120.933333
+    end: 131.966667
 analisis-de-empresas/latam/weg.md:
   video: weg-video.mp4
   video_poster: weg-video.jpg

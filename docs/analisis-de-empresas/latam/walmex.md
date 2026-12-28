@@ -16,22 +16,51 @@ video: walmex-video.mp4
 video_poster: walmex-video.jpg
 video_title: Walmex · Las seis botellas que solo existen en el ordenador
 video_summary: Cómo Walmex probó Smart Receiving para elegir qué artículos contar y cómo estimar los errores que quedaron fuera de las alertas.
-video_duration: PT54S
+video_duration: PT131.866667S
 video_captions: walmex-video-visual-text.vtt
 video_transcript: walmex-video-transcript.html
 video_chapters:
-- name: Lo que falta en la caja
+- name: "Seis botellas fantasma"
   start: 0
-  end: 18
-- name: La decisión en el muelle
-  start: 18
-  end: 36
-- name: La caja que nadie abre
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Una diferencia que se multiplica"
+  start: 11.033333
+  end: 22.066667
+- name: "El plan y el desembolso"
+  start: 22.066667
+  end: 33.1
+- name: "¿Dónde irá el dinero en 2026?"
+  start: 33.1
+  end: 44.133333
+- name: "Del camión al inventario"
+  start: 44.133333
+  end: 55.166667
+- name: "¿Qué caja abrimos primero?"
+  start: 55.166667
+  end: 65.666667
+- name: "Cinco tiendas de referencia"
+  start: 65.666667
+  end: 76.7
+- name: "El error fuera de la alerta"
+  start: 76.7
+  end: 87.733333
+- name: "Una muestra de noventa cajas"
+  start: 87.733333
+  end: 98.766667
+- name: "¿Cuánto recupera el recuento?"
+  start: 98.766667
+  end: 109.8
+- name: "Lo que el control deja pasar"
+  start: 109.8
+  end: 120.833333
+- name: "Corregir antes de decidir"
+  start: 120.833333
+  end: 131.866667
 ---
 
 # Walmex · Las seis botellas que solo existen en el ordenador
+
+{{ include_html("snippets/analisis-de-empresas/latam/walmex/laboratorio.html", anim_shell="on") }}
 
 **Corte de investigación · 22 de diciembre de 2026**
 
@@ -56,6 +85,8 @@ Los gastos generales crecieron un 7,7 %. La compañía menciona inversiones en a
 La [presentación de Walmex del cuarto trimestre de 2025](https://files.walmex.mx/upload/files/2025/EN/Quarterly/4Q25/Walmex_Overview_4Q25.pdf#page=39) conserva una diapositiva titulada en inglés «Investment Plan 2025». La barra de 2025 llega a 41.800 millones de pesos. A su lado, un gráfico reparte el importe entre remodelaciones, aperturas, cadena de suministro y tecnología. La proximidad al cierre del año puede hacer pensar al lector que está mirando el dinero ya invertido.
 
 [En la página 131 de su reporte anual para la Bolsa Mexicana de Valores](https://files.walmex.mx/upload/files/2025/ES/Anual/Walmex_Reporte_Anual_BMV_2025.pdf#page=131), la empresa cifra la inversión de capital realizada en 39.000 millones. Explica que quedó por debajo de lo anunciado por un desfase en la inversión de tiendas y por retrasos en algunos proyectos tecnológicos. Con los importes redondeados, la distancia es de 2.800 millones, alrededor del 6,7 % del programa inicial.
+
+{{ include_html("snippets/analisis-de-empresas/latam/walmex/inversion.html", anim_shell="on") }}
 
 En aquella diapositiva correspondían a tecnología el 11 % del presupuesto y a la cadena de suministro el 18 %. Eso arroja importes previstos de unos 4.598 y 7.524 millones de pesos. Aplicar los mismos porcentajes a los 39.000 millones supondría que todas las áreas sufrieron retrasos proporcionales. La explicación que da la empresa invita precisamente a investigar en qué partidas se concentraron.
 

@@ -1,66 +1,51 @@
-<div class="banco-do-brasil-serie" data-demo="banco-do-brasil-serie" data-anim-fullscreen="on" data-anim-contrast="force">
+<figure id="p8-186-4-en" class="p8-plot" data-anim-fullscreen="on" data-anim-contrast="force" data-nosnippet>
 <style>
-@scope (.banco-do-brasil-serie) {
- :scope { --paper:#f5f8ff; --ink:#17263d; --navy:#163a98; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
- h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
- p { margin:.6rem 0; line-height:1.42; }
-
- fieldset { display:flex; flex-wrap:wrap; border:none; gap:8px; padding:0; margin:1rem 0; min-width:0; }
- legend { font-weight:700; margin-bottom:.55rem; }
- label { position:relative; cursor:pointer; display:flex; }
- input { position:absolute; opacity:0; width:1px; height:1px; }
- label span { border:1px solid var(--muted); border-radius:6px; padding:.45rem .7rem; font-size:.8rem; font-weight:650; }
- input:checked + span { background:color-mix(in srgb,var(--navy) 12%,var(--paper)); border-color:var(--navy); box-shadow:inset 0 -4px var(--navy); }
- input:focus-visible + span { outline:2px solid var(--navy); outline-offset:2px; }
- .case { display:none; flex-basis:100%; min-width:0; }
- fieldset:has([value="0"]:checked) .case0,fieldset:has([value="1"]:checked) .case1,fieldset:has([value="2"]:checked) .case2 { display:block; }
- .scale { display:flex; justify-content:space-between; font-size:.75rem; }
- .bar { position:relative; display:flex; height:1.5rem; background:var(--track); }
- .bar i { display:block; background:var(--navy); width:var(--w); transform-origin:left; }
- .bar .trip { background:repeating-linear-gradient(130deg,var(--teal) 0 6px,var(--paper) 6px 8px); }
- .bar .redo { background:var(--rust); }
- .case strong { display:block; font-size:1.3rem; line-height:1.2; margin:.7rem 0; }
- @media(prefers-reduced-motion:no-preference) { .bar { animation:banco-do-brasil-serie-reveal .38s ease-out both; } }
-
-}
-[data-md-color-scheme="slate"] .banco-do-brasil-serie { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
-@keyframes banco-do-brasil-serie-reveal { from { clip-path:inset(0 100% 0 0); } to { clip-path:inset(0); } }
-
- @scope (.banco-do-brasil-serie) {
- .unit { margin:.6rem 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
- .bar { margin:.2rem 0 .4rem; border-radius:4px; overflow:hidden; }
- }
-
-
-@scope (.banco-do-brasil-serie) {
- :scope { font-variant-numeric:tabular-nums; }
- .key {display:flex;justify-content:space-between;align-items:baseline;gap:.45rem;flex-wrap:wrap;margin:.62rem 0 .2rem;line-height:1.28;font-size:.86rem}
- .key b {color:var(--navy)}
- .bar {border-radius:3px;overflow:hidden;height:1.05rem}
- .bar .second {background:var(--teal)}
- .ref {font-size:.73rem;border-top:1px solid var(--muted);padding-top:.55rem;margin-top:1rem}
- .rows {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:1rem}
- .slots {display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin:.62em 0;}
- .slots i {display:block;border:1px solid var(--muted);border-radius:2px;height:1rem}
- .slots .filled {background:var(--navy);border-color:var(--navy)}
- .slots .other {background:var(--teal);border-color:var(--teal)}
- .row {border-top:1px solid var(--muted);padding:.4rem 0}
- .row b {color:var(--teal)}
- .outcome {font-weight:700;color:var(--navy);margin-top:.75em}
-
-}
+#p8-186-4-en{background:#f3f7f6;color:#102c44!important;display:block;margin:0 auto;width:100%;padding:clamp(12px,3vw,30px);box-sizing:border-box;text-align:left;font:normal 16px/1.42 Arial,sans-serif;--anim-content-fg:#102c44;--anim-content-link:#2745a2}
+#p8-186-4-en h3{margin:0 0 12px;color:#102c44!important;font:700 clamp(21px,3.8vw,33px)/1.12 Arial,sans-serif;letter-spacing:-.035em}
+#p8-186-4-en svg{max-width:100%;background:#f3f7f6;overflow:visible}
+#p8-186-4-en .p8-tools{display:flex;align-items:center;gap:12px;margin:12px 0}
+#p8-186-4-en button{font:600 14px/1.3 Arial,sans-serif;color:white!important;background:#203d7b;min-width:94px;padding:10px 12px;border-radius:20px;cursor:pointer}
+#p8-186-4-en input{flex:1;min-width:0;width:100%;accent-color:#007c70;cursor:ew-resize}
+#p8-186-4-en figcaption{font:normal clamp(15px,2.2vw,19px)/1.4 Arial,sans-serif;color:#102c44!important;text-align:left;max-width:none;padding:0;margin:0}
+#p8-186-4-en small{display:block;font:normal 13px/1.4 Arial,sans-serif;color:#40576a!important;margin-top:10px}
+#p8-186-4-en details{border:0;border-top:1px solid #b4c5cd;background:none;color:#20384b!important;box-shadow:none;padding:0;margin:15px 0 0;font:normal 14px/1.55 Arial,sans-serif}
+#p8-186-4-en summary{padding:10px 0;margin:0;background:transparent;color:#20384b!important;font-weight:600;cursor:pointer}
+#p8-186-4-en summary:before,#p8-186-4-en summary:after{display:none}
+#p8-186-4-en :focus-visible{outline:3px solid #b55113;outline-offset:3px}
+#p8-186-4-en details p{font:normal 14px/1.5 Arial,sans-serif;margin:8px 0 12px;color:#102c44!important}
+#p8-186-4-en details a{color:#20449f!important;overflow-wrap:anywhere}
+#p8-186-4-en details[open] summary{font-weight:bold}
+#p8-186-4-en .p8-tools[hidden]{display:none}
+#p8-186-4-en button{border:0}
 </style>
-<h3>Serial processing minutes</h3>
-<p>Four minutes against forty.</p>
-<fieldset>
-<legend>Compare</legend>
-<label><input name="banco-do-brasil-serie" type="radio" value="0" checked><span>2 cases</span></label>
-<label><input name="banco-do-brasil-serie" type="radio" value="1"><span>5 cases</span></label>
-<label><input name="banco-do-brasil-serie" type="radio" value="2"><span>10 cases</span></label>
-<div class="case case0"><div class="key"><span>Before</span><b>80 min</b></div><div class="bar" aria-hidden="true"><i class="" style="--w:100.0000%"></i></div><div class="key"><span>After</span><b>8 min</b></div><div class="bar" aria-hidden="true"><i class="second" style="--w:10.0000%"></i></div></div>
-<div class="case case1"><div class="key"><span>Before</span><b>200 min</b></div><div class="bar" aria-hidden="true"><i class="" style="--w:100.0000%"></i></div><div class="key"><span>After</span><b>20 min</b></div><div class="bar" aria-hidden="true"><i class="second" style="--w:10.0000%"></i></div></div>
-<div class="case case2"><div class="key"><span>Before</span><b>400 min</b></div><div class="bar" aria-hidden="true"><i class="" style="--w:100.0000%"></i></div><div class="key"><span>After</span><b>40 min</b></div><div class="bar" aria-hidden="true"><i class="second" style="--w:10.0000%"></i></div></div>
-</fieldset>
-<p class="outcome">Ten cases save 360 processing minutes in the example.</p>
-<p class="ref">Illustrative figures from 5Sigmas.</p>
-</div>
+<h3>Ten consecutive bookings</h3>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ten consecutive bookings" viewBox="0 0 680 338" style="font-family:Arial,sans-serif;display:block;width:100%;height:auto"><title>Ten consecutive bookings</title><text x="30" y="33" font-size="23" fill="#304CB5" text-anchor="start" font-weight="650">Before</text><text x="648" y="33" font-size="23" fill="#007C70" text-anchor="end" font-weight="650">After</text><text x="340" y="33" font-size="20" fill="#546C7B" text-anchor="middle" font-weight="650">Minutes · in sequence</text><text x="340" y="76" font-size="23" fill="#102C44" text-anchor="middle" font-weight="650">2 cases</text><text x="22" y="76" font-size="24" fill="#304CB5" text-anchor="start" font-weight="650">80</text><text x="658" y="76" font-size="24" fill="#007C70" text-anchor="end" font-weight="650">8</text><g transform="translate(333 93) scale(-1 1)"><g data-m="bar,0.25,2.6,0" opacity="1"><rect x="0" y="0" width="305.0" height="21" rx="4" fill="#304CB5" stroke="none" stroke-width="1"/></g></g><g transform="translate(347 93) scale(1)" ><g data-m="bar,0.25,2.6,0" opacity="1"><rect x="0" y="0" width="30.5" height="21" rx="4" fill="#007C70" stroke="none" stroke-width="1"/></g></g><text x="340" y="167" font-size="23" fill="#102C44" text-anchor="middle" font-weight="650">5 cases</text><text x="22" y="167" font-size="24" fill="#304CB5" text-anchor="start" font-weight="650">200</text><text x="658" y="167" font-size="24" fill="#007C70" text-anchor="end" font-weight="650">20</text><g transform="translate(333 184) scale(-1 1)"><g data-m="bar,0.77,3.12,0" opacity="1"><rect x="0" y="0" width="305.0" height="21" rx="4" fill="#304CB5" stroke="none" stroke-width="1"/></g></g><g transform="translate(347 184) scale(1)" ><g data-m="bar,0.77,3.12,0" opacity="1"><rect x="0" y="0" width="30.5" height="21" rx="4" fill="#007C70" stroke="none" stroke-width="1"/></g></g><text x="340" y="258" font-size="23" fill="#102C44" text-anchor="middle" font-weight="650">10 cases</text><text x="22" y="258" font-size="24" fill="#304CB5" text-anchor="start" font-weight="650">400</text><text x="658" y="258" font-size="24" fill="#007C70" text-anchor="end" font-weight="650">40</text><g transform="translate(333 275) scale(-1 1)"><g data-m="bar,1.29,3.64,0" opacity="1"><rect x="0" y="0" width="305.0" height="21" rx="4" fill="#304CB5" stroke="none" stroke-width="1"/></g></g><g transform="translate(347 275) scale(1)" ><g data-m="bar,1.29,3.64,0" opacity="1"><rect x="0" y="0" width="30.5" height="21" rx="4" fill="#007C70" stroke="none" stroke-width="1"/></g></g></svg>
+<div class="p8-tools" hidden><button type="button">Play</button><input type="range" min="0" max="6000" value="6000" step="50" aria-label="Animation time"></div>
+<figcaption>Ten consecutive bookings would take 40 minutes instead of 400. Six hours of elapsed time do not automatically mean six hours of staff time.<small>5sigmas simulation · Illustrative figures</small></figcaption>
+<details><summary>Data and assumptions</summary><strong>Compare</strong><p><b>2 cases</b><br>Before · 80 min · After · 8 min</p><p><b>5 cases</b><br>Before · 200 min · After · 20 min</p><p><b>10 cases</b><br>Before · 400 min · After · 40 min</p><p>Four minutes against forty.</p><p>Ten cases save 360 processing minutes in the example.</p><p>Illustrative figures from 5Sigmas.</p></details>
+<script>
+(()=>{
+function animateDrawing(root,offset=0){
+ return [...root.querySelectorAll('[data-m]')].map(e=>{
+ let [kind,a,b,n]=e.dataset.m.split(',');a=+a;b=+b;
+ let frames={in:{opacity:[0,1]},out:{opacity:[1,0]},x:{transform:['translateX('+n+'px)','translateX(0px)']},y:{transform:['translateY('+n+'px)','translateY(0px)']},bar:{transform:['scaleX(0)','scaleX(1)']},rise:{transform:['scaleY(0)','scaleY(1)']},trace:{strokeDashoffset:[1.001,0]},pop:{transform:['scale(.02)','scale(1)'],opacity:[0,1]},spin:{transform:['rotate('+n+'deg)','rotate(0deg)']}}[kind];
+ if(kind==='trace')e=e.firstElementChild;
+ if(kind==='pop'||kind==='spin'){e.style.transformBox='fill-box';e.style.transformOrigin='center'}
+ let a1=e.animate(frames,{duration:1000*(b-a),delay:offset+1000*a,easing:kind==='x'||kind==='trace'?'linear':'cubic-bezier(.36,.03,.3,1)',fill:'both'});a1.pause();a1.currentTime=0;return a1
+ })
+}
+
+const root=document.currentScript.closest('figure'),tools=root.querySelector('.p8-tools'),button=tools.querySelector('button'),seek=tools.querySelector('input');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,anim=animateDrawing(root);
+let frame=0,t=0,last=0,used=false;
+function draw(ms){t=Math.min(ms,6000);anim.forEach(a=>a.currentTime=t);seek.value=t;seek.setAttribute('aria-valuetext',(t/1000).toFixed(1)+' s')}
+function stop(){cancelAnimationFrame(frame);frame=0;button.textContent=t>=6000?'Replay':'Play'}
+function tick(now){draw(now-last);if(t>=6000)stop();else frame=requestAnimationFrame(tick)}
+function play(){if(t>=6000)draw(0);last=performance.now()-t;frame=requestAnimationFrame(tick);button.textContent='Pause'}
+button.onclick=()=>{used=true;frame?stop():play()};
+seek.oninput=()=>{used=true;draw(+seek.value);stop()};
+tools.hidden=false;draw(6000);stop();
+new IntersectionObserver(([e])=>{if(e.isIntersecting&&!used&&!reduced){used=true;play()}else if(!e.isIntersecting&&frame){draw(6000);stop()}},{threshold:.25}).observe(root.querySelector('svg'));
+})()
+</script>
+</figure>

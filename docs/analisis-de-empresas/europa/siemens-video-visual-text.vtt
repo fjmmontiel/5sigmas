@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Industrial Copilot prepara borradores en TIA Portal.
+00:00:00.000 --> 00:00:11.033
+El cambio que la máquina rechaza
+Un asistente prepara el código. En este ejemplo, la máquina virtual detecta un fallo que obliga al ingeniero a revisar la propuesta antes de usarla.
 
-00:00:06.250 --> 00:00:12.050
-También ayuda a consultar documentación técnica.
+00:00:11.033 --> 00:00:22.067
+Qué parte del negocio crece
+Los ingresos digitales alcanzaron 10.900 millones de euros. Incluyen actividad que se solapa con el software industrial. Sumarlos contaría algunas ventas dos veces.
 
-00:00:12.050 --> 00:00:18.000
-Un ingeniero prueba el cambio antes de aceptarlo.
+00:00:22.067 --> 00:00:33.100
+El software de Digital Industries
+El crecimiento nominal fue del 16,8 % y el comparable del 13 %. Las adquisiciones también modificaron la composición del negocio.
 
-00:00:18.650 --> 00:00:24.250
-P&G amplía el uso de visión en líneas rápidas.
+00:00:33.100 --> 00:00:44.133
+Desde el borrador a la aprobación
+La propuesta necesita validación en el entorno de pruebas. Para medir el ahorro cuenta el tiempo hasta aceptar el cambio, incluidas las correcciones.
 
-00:00:24.250 --> 00:00:30.050
-El sistema analiza imágenes mientras pasa el material.
+00:00:44.133 --> 00:00:55.167
+El filtro del simulador
+De cien cambios sugeridos, solo pasan a ingeniería los que cumplen las condiciones de la prueba. Una tasa alta puede esconder pruebas demasiado fáciles.
 
-00:00:30.050 --> 00:00:36.000
-Siemens declara un 10–20 % menos de descartes, según el producto.
+00:00:55.167 --> 00:01:06.200
+Cada corrección añade dos horas
+Cada revisión extra cuesta cien euros. Si veinte cambios necesitan ese trabajo adicional, el coste del lote supera en dos mil euros el proceso habitual.
 
-00:00:36.650 --> 00:00:42.250
-Compara horas por cambio aprobado.
+00:01:06.200 --> 00:01:17.233
+La cámara de la línea de P&amp;G
+En otra aplicación, los materiales se estiran y arrugan. El sistema de visión tiene que distinguir una variación aceptable de un defecto real.
 
-00:00:42.250 --> 00:00:48.050
-En producción, mide descartes por mil unidades.
+00:01:17.233 --> 00:01:28.267
+Qué significa reducir descartes
+Las empresas comunicaron entre un 10 % y un 20 % menos de descartes según producto. La base cien ilustra los extremos del intervalo.
 
-00:00:48.050 --> 00:00:54.000
-Revisa si aumentan los defectos que llegan al cliente.
+00:01:28.267 --> 00:01:39.300
+El defecto que logra pasar
+Una comprobación completa sigue también las piezas aceptadas. Si aumentan las reclamaciones, un menor descarte puede estar trasladando costes al cliente.
+
+00:01:39.300 --> 00:01:50.333
+La apuesta por Erlangen
+Siemens prevé invertir 500 millones de euros hasta 2030 en transformar la planta. El proyecto abarca producción, logística, calidad y mantenimiento.
+
+00:01:50.333 --> 00:02:01.367
+Probar el plan antes del turno
+En Erlangen se prueban escenarios de producción en un gemelo digital. Siemens menciona un ahorro potencial de hasta el 20 % en planificación.
+
+00:02:01.367 --> 00:02:11.700
+La unidad que vale la pena medir
+El coste por mil piezas conformes incluye revisión, desperdicio y fallos posteriores. Permite valorar otra instalación.

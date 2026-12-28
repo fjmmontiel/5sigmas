@@ -16,6 +16,8 @@ video_takeaways:
 
 # Siemens · When industrial AI reduces work or waste
 
+{{ include_html("snippets/analisis-de-empresas/europa/siemens/laboratorio.html", anim_shell="on") }}
+
 An engineer receives a change request for a machine due for delivery in two weeks. The customer has changed a project requirement and the code needs reviewing before the new version can be accepted. An assistant prepares a draft in minutes. The review uncovers an exception that requires some of the work to be redone. This hypothetical scene captures a specific question for anyone buying industrial software. How long does it take before the person responsible can approve the change, and what does it cost to get there?
 
 Siemens sells tools designed for precisely this part of the work. Its strategy combines engineering software, automation and services with artificial intelligence applications. It also offers a platform for inspecting products as they move along a line. In that second business, an improvement may be visible in scrap and in defects reaching customers. The two applications have different measures and involve different costs. The available evidence allows both journeys to be followed, while the profitability of each application remains open. [Industrial Copilot and TIA Portal][copilot] · [Inspection with P&G][pg]
@@ -96,6 +98,8 @@ Commissioning time deserves its own measure. The comparison should begin when re
 ## Erlangen as a test bed
 
 Siemens also uses its own factories to develop and test technology. In October 2026, together with Nvidia, it described the Erlangen electronics plant, with around 1,000 employees. According to the announcement, more than 100 AI algorithms were active in production, logistics, quality inspection and maintenance. The company plans to invest €500 million in transforming the site through 2030. That investment covers the site transformation as a whole. [Siemens and Nvidia, October 2026][nvidia]
+
+{{ include_html("snippets/analisis-de-empresas/europa/siemens/inversion.html", anim_shell="on") }}
 
 One application described is production planning. An agent generates scenarios when new orders arrive and presents their effects on defined indicators to planners. Proposals are validated using a digital twin before implementation. Siemens mentions potential savings of up to 20% for agent-based planning. The source does not establish a realised 20% reduction in total factory costs.
 

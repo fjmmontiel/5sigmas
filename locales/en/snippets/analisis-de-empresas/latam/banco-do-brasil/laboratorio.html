@@ -1,0 +1,50 @@
+<figure class="pilot-lab" id="lab-186-en" data-anim-fullscreen="on" data-anim-contrast="off" data-nosnippet>
+<style>
+#lab-186-en{display:block;width:100%;margin:0;padding:clamp(14px,3vw,30px);box-sizing:border-box;background:#0d2435;--anim-content-fg:#f1faf9;color:#f1faf9!important;font:normal 16px/1.45 Arial,sans-serif;text-align:left;overflow:hidden}
+#lab-186-en h3{margin:8px 0;color:#f4faf8!important;font:bold clamp(23px,3.8vw,36px)/1.07 Arial,sans-serif;letter-spacing:-.03em}
+#lab-186-en small{font:600 12px/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.07em;color:#71e1cf}
+#lab-186-en svg{display:block;margin:10px auto;width:100%;height:auto;font-family:Arial,sans-serif}
+#lab-186-en figcaption{font:normal clamp(15px,2vw,18px)/1.45 Arial,sans-serif;color:#E5F2F7!important;text-align:left;max-width:none;padding:0;margin:14px 0 0}
+#lab-186-en label{font:600 16px/1.3 Arial,sans-serif;color:#f4faf8!important;display:block}
+#lab-186-en input{width:100%;display:block;cursor:ew-resize;accent-color:#69ded1;min-width:0;height:32px;margin:6px 0;padding:0}
+#lab-186-en button{color:#93e5d7;border:0;background:transparent;font:normal 14px/1.4 Arial,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:8px 0}
+#lab-186-en :focus-visible{outline:2px solid #ffc861;outline-offset:3px}
+#lab-186-en output{color:#ffcb78!important;font:bold 18px/1.35 Arial,sans-serif}
+#lab-186-en .lab-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#lab-186-en .lab-info{font-size:13px;color:#b8cbda;margin-top:8px}
+.md-typeset article:has(#lab-186-en) figure:has(>img),article.md-typeset:has(#lab-186-en) figure:has(>img){display:grid;grid-template-columns:1.55fr 1fr;gap:24px;align-items:center;margin:2.2rem auto;border-block:1px solid #8396a655;padding-block:1.1rem;width:100%;max-width:100%}
+article.md-typeset:has(#lab-186-en) figure:has(>img) figcaption{font:normal 16px/1.45 Arial,sans-serif;text-align:left;border-left:3px solid #159383;padding:0 0 0 16px;margin:0;overflow-wrap:anywhere;max-width:100%}
+article.md-typeset:has(#lab-186-en) table:not([class]) tr:last-child{background-color:#168c7a20}
+@media(max-width:680px){article.md-typeset:has(#lab-186-en) figure:has(>img){display:block}article.md-typeset:has(#lab-186-en) figure:has(>img) figcaption{margin-top:16px}}
+#lab-186-en small,#lab-186-en button{color:#91ecdd!important}
+#lab-186-en .lab-row span,#lab-186-en label{color:#f4faf8!important}
+</style>
+<small>Explore the mechanism</small><h3>The minute that changes settlement</h3>
+<svg viewBox="0 0 680 350" role="img" aria-label="The minute that changes settlement"><defs><pattern id="grid-lab-186-en" patternUnits="userSpaceOnUse" width="32" height="32"><path d="M32 0H0V32" stroke="#1b384a" stroke-width="1" fill="none"/></pattern></defs><rect width="680" height="350" fill="url(#grid-lab-186-en)"/><rect x="354" y="16" width="307" height="244" rx="9" fill="#443531" stroke="none" stroke-width="1"/><path d="M354 15L354 273" fill="none" stroke="#FFB449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/><text x="354" y="308" font-size="27" fill="#FFB449" text-anchor="middle" font-weight="650">16:00</text><text x="24" y="53" font-size="23" fill="#FFFFFF" text-anchor="start" font-weight="650">40 min</text><path d="M29 89L645 89" fill="none" stroke="#546C7B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><g data-k="old"><rect x="0" y="80" width="256.0" height="18" rx="9" fill="#AFC5FF" stroke="none" stroke-width="1"/><circle cx="256.0" cy="89" r="12" fill="#FFFFFF" stroke="none" stroke-width="1"/></g><text data-k="oldt" x="640" y="54" font-size="24" fill="#FFFFFF" text-anchor="end" font-weight="650"></text><text x="24" y="167" font-size="23" fill="#FFFFFF" text-anchor="start" font-weight="650">4 min</text><path d="M29 203L645 203" fill="none" stroke="#546C7B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><g data-k="new"><rect x="0" y="194" width="25.6" height="18" rx="9" fill="#64D8BC" stroke="none" stroke-width="1"/><circle cx="25.6" cy="203" r="12" fill="#FFFFFF" stroke="none" stroke-width="1"/></g><text data-k="newt" x="640" y="168" font-size="24" fill="#FFFFFF" text-anchor="end" font-weight="650"></text><text x="87" y="304" font-size="23" fill="#64D8BC" text-anchor="middle" font-weight="650">Today</text><text x="561" y="304" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="650">Tomorrow</text></svg>
+<div class="lab-row"><label for="parameter-lab-186-en">Arrival time</label><output for="parameter-lab-186-en" aria-live="polite"></output></div>
+<input id="parameter-lab-186-en" type="range" min="10" max="59" step="1" value="35">
+<div class="lab-row"><span>15:10</span><button type="button">Reset</button><span>15:59</span></div>
+<figcaption>Assume same-day credit requires booking before 16:00. The cut-off is hypothetical. The bank reports about forty minutes versus four.</figcaption><div class="lab-info">5sigmas simulation · Illustrative example</div>
+<script>
+(()=>{
+ const root=document.currentScript.closest('figure'),range=root.querySelector('input'),output=root.querySelector('output'),get=k=>root.querySelector('[data-k="'+k+'"]');
+ const es=false,tr=(a,b)=>es?a:b,money=v=>new Intl.NumberFormat(es?'es-ES':'en-GB',{maximumFractionDigits:2}).format(v);
+ function show(x){
+  range.value=x; x=Number(range.value);
+  for(let [m,k] of [[40,'old'],[4,'new']]){get(k).setAttribute('transform','translate('+(354-(60-x)*6.4)+' 0)');let a=x+m;get(k+'t').textContent=(15+Math.floor(a/60))+':'+String(a%60).padStart(2,'0')+' · '+(a<60?tr('Hoy','Today'):tr('Mañana','Tomorrow'))}output.textContent='15:'+x
+  range.setAttribute('aria-valuetext',output.textContent)
+ }
+ let frame,engaged=false;
+ function reset(){cancelAnimationFrame(frame);engaged=true;show(35)}
+ range.oninput=()=>{engaged=true;cancelAnimationFrame(frame);show(+range.value)};
+ root.querySelector('button').onclick=reset;
+ show(35);
+ const observer=new IntersectionObserver(([entry])=>{
+  if(!entry.isIntersecting||engaged||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  observer.disconnect();const start=performance.now();
+  function tick(now){if(engaged)return;let p=Math.min(1,(now-start)/3300);show(12+(35-12)*(1-Math.pow(1-p,2)));if(p<1)frame=requestAnimationFrame(tick)}
+  frame=requestAnimationFrame(tick)
+ },{threshold:.45});observer.observe(root.querySelector('svg'))
+})()
+</script>
+</figure>

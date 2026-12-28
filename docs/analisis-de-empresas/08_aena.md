@@ -10,25 +10,51 @@ video: 08_aena-video.mp4
 video_poster: 08_aena-video.jpg
 video_title: 'Aena: observar la escala para decidir antes'
 video_summary: "Qué puede aportar la analítica de vídeo a la coordinación de escalas y cómo medir su valor económico para Aena."
-video_duration: PT1M12S
+video_duration: PT132.4S
 video_captions: 08_aena-video-visual-text.vtt
 video_transcript: 08_aena-video-transcript.html
 video_chapters:
-- name: "Aena · Durante la escala"
+- name: "La cámara ve una escala"
   start: 0
-  end: 18
-- name: "Tres aeropuertos"
-  start: 18
-  end: 36
-- name: "El contrato de Indra"
-  start: 36
-  end: 54
-- name: "Qué minutos cuentan"
-  start: 54
-  end: 72
+  end: 11.033333
+- name: "La última tarea manda"
+  start: 11.033333
+  end: 22.066667
+- name: "Tres aeropuertos, una incógnita"
+  start: 22.066667
+  end: 33.1
+- name: "El tamaño del grupo"
+  start: 33.1
+  end: 44.133333
+- name: "El contrato que sí conocemos"
+  start: 44.133333
+  end: 55.166667
+- name: "El programa de la red española"
+  start: 55.166667
+  end: 66.2
+- name: "De la señal a la salida"
+  start: 66.2
+  end: 77.233333
+- name: "¿Cuántas escalas se pueden usar?"
+  start: 77.233333
+  end: 88.266667
+- name: "El valor de medio minuto"
+  start: 88.266667
+  end: 99.3
+- name: "El segundo que cambia el saldo"
+  start: 99.3
+  end: 110.333333
+- name: "Dieciocho consultas en cien escalas"
+  start: 110.333333
+  end: 121.366667
+- name: "¿Despegó antes el avión?"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Aena: observar la escala para decidir antes
+
+{{ include_html("snippets/analisis-de-empresas/aena/laboratorio.html", anim_shell="on") }}
 
 _Corte documental · 21 de diciembre de 2026._
 
@@ -110,6 +136,8 @@ Estos importes describen un negocio que incluye operaciones internacionales y ac
 El tráfico ofrece una actualización posterior. En diciembre Aena informó de 374.834.800 pasajeros del grupo entre enero y noviembre, un 3,8 % más que un año antes, y 3.181.204 movimientos de aeronaves, un 3,5 % más. El crecimiento puede modificar la utilización de las instalaciones y el volumen potencial de escalas. Los movimientos del grupo incluyen operaciones fuera de los tres aeropuertos del proyecto. Tampoco equivalen a escalas observadas. Para evaluar el sistema haría falta el volumen correspondiente a sus puestos y fechas de funcionamiento. [Aena, tráfico de noviembre, p. 1][traffic]
 
 El marco regulatorio introduce otra separación. En septiembre de 2026 el Consejo de Ministros aprobó DORA III para la red española durante 2027–2031. El documento reconoce 9.991,1 millones de euros de inversión asociada a servicios aeroportuarios y fija en el 0,33 % anual el componente X del ingreso máximo anual por pasajero. Se trata de un programa amplio de infraestructura y servicios. El importe no representa una asignación al vídeo. [BOE, acuerdo de aprobación de DORA III][dora]
+
+{{ include_html("snippets/analisis-de-empresas/aena/inversion.html", anim_shell="on") }}
 
 En junio la CNMC había recomendado una variación tarifaria anual del −0,59 %, frente al +3,82 % planteado por Aena. La discrepancia incluía supuestos sobre tráfico, gastos de explotación y coste de capital. Las cifras de junio pertenecen a la discusión previa al acuerdo de septiembre. La diferencia ilustra cuánto puede importar la elección de supuestos al evaluar el negocio regulado. Una reducción de costes en una operación concreta debe analizarse dentro de ese marco y de los acuerdos aplicables antes de traducirse en una previsión de caja para Aena. [CNMC, informe de junio][cnmc] · [DORA III aprobado][dora]
 

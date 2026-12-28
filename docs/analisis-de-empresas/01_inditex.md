@@ -10,19 +10,46 @@ video_date: 2026-12-04
 video_poster: 01_inditex-video.jpg
 video_title: 'Inditex y la IA: coordinar el negocio, transformar la experiencia'
 video_summary: 'Dossier de estrategia de IA de Inditex: decisiones, capacidades, aplicaciones, riesgos y escenarios, con fuentes públicas y análisis propio identificado.'
-video_duration: PT54S
+video_duration: PT131.866667S
 video_captions: 01_inditex-video-visual-text.vtt
 video_transcript: 01_inditex-video-transcript.html
 video_chapters:
-- name: Zara Try-on · Ver la prenda
+- name: "Probarse una prenda desde el móvil"
   start: 0
-  end: 18
-- name: Distribución · Rotar tareas
-  start: 18
-  end: 36
-- name: Qué medir · Compra y ergonomía
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Del avatar a la compra"
+  start: 11.033333
+  end: 22.066667
+- name: "El canal online dentro del grupo"
+  start: 22.066667
+  end: 33.1
+- name: "Las ventas de nueve meses"
+  start: 33.1
+  end: 44.133333
+- name: "La inversión detrás de la red"
+  start: 44.133333
+  end: 55.166667
+- name: "La frontera del margen"
+  start: 55.166667
+  end: 66.2
+- name: "Qué se conserva en Irlanda"
+  start: 66.2
+  end: 77.233333
+- name: "Del almacén al comité"
+  start: 77.233333
+  end: 88.266667
+- name: "Qué se puede demostrar"
+  start: 88.266667
+  end: 99.3
+- name: "¿Una estrategia compartida?"
+  start: 99.3
+  end: 109.8
+- name: "Una prueba en la tienda"
+  start: 109.8
+  end: 120.833333
+- name: "La compra que se conserva"
+  start: 120.833333
+  end: 131.866667
 video_takeaways:
   - "El avatar enseña la prenda. Al probártela compruebas cómo te queda."
   - "En 2021 Inditex describió cómo rotaba tareas con Orquest e IA."
@@ -30,6 +57,8 @@ video_takeaways:
 ---
 
 # Inditex y la IA: coordinar el negocio, transformar la experiencia
+
+{{ include_html("snippets/analisis-de-empresas/inditex/laboratorio.html", anim_shell="on") }}
 
 **Interpretación propia.** La hipótesis de este análisis es que la IA puede reforzar dos capacidades valiosas para Inditex: coordinar decisiones en un sistema comercial integrado y distribuir visualmente su oferta de formas nuevas. La segunda ya tiene manifestaciones públicas concretas. La primera cuenta con indicios de capacidad técnica y propósito, pero todavía necesita pruebas públicas de uso operativo e impacto. La evidencia disponible no permite calcular un retorno independiente de la IA ni describir una empresa de moda autónoma. Una explicación alternativa sigue abierta: que estemos viendo principalmente eficiencia defensiva y adopción interna más amplia de lo que la compañía detalla.
 
@@ -61,6 +90,8 @@ La decisión es dónde ampliar una aplicación y con qué prueba exigirle retorn
 **Hecho documentado.** En FY2025 el capex comunicado fue de 2.712 millones de euros, incluida inversión extraordinaria. La empresa había asignado 900 millones anuales en FY2024 y FY2025 a un programa extraordinario de ampliación logística. Esa asignación está dentro del contexto de inversión informado: no debe añadirse mecánicamente al capex total ni confundirse con gasto en IA. [Inditex, resultados FY2025, tabla de caja y «Outlook»](https://www.inditex.com/itxcomweb/se/en/press/news-detail/b870d5ec-6b7e-491d-b38e-340cd69036df/fy2025-results).
 
 **Objetivo anunciado.** Para FY2026 la empresa estimó alrededor de 2.300 millones de euros de capex ordinario y cerca de 200 millones de inversión extraordinaria en instalaciones corporativas. [Inditex, resultados H1 2026, «Outlook»](https://www.inditex.com/itxcomweb/km/en/press/news-detail/a2c9b82b-1e27-4582-a7c9-746bc88b744e/interim-half-year-2026-results).
+
+{{ include_html("snippets/analisis-de-empresas/inditex/inversion.html", anim_shell="on") }}
 
 **Hecho documentado.** Para H1 comunicó 1.307 millones de capex, mientras que el informe semestral registró 1.541 millones de altas de activos, principalmente en tiendas, logística y activos corporativos. Son medidas distintas: las altas contables no equivalen automáticamente al capex de caja. [Inditex, resultados H1 2026, tabla de caja y «Outlook»](https://www.inditex.com/itxcomweb/km/en/press/news-detail/a2c9b82b-1e27-4582-a7c9-746bc88b744e/interim-half-year-2026-results) · [CNMV, informe financiero H1 2026, nota 5, p. 11](https://www.cnmv.es/webservices/verdocumento/ver?e=x2nr8h8c2xhhP723fHLUSFzWKkWgDybUdOsLCgb8yTD1xVx9TYwe6nqlQTLZolJy).
 

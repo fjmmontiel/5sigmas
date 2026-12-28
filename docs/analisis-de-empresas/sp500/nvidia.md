@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: nvidia-video.jpg
 video_title: NVIDIA y el despliegue de cómputo
 video_summary: Qué cambia al desplegar los sistemas de NVIDIA, cómo se miden y qué falta para demostrar el retorno por carga.
-video_duration: PT51S
+video_duration: PT132.4S
 video_captions: nvidia-video-visual-text.vtt
 video_transcript: nvidia-video-transcript.html
 video_chapters:
-- name: Un sistema se vuelve utilizable
+- name: "¿Qué hace el rack mientras espera?"
   start: 0
-  end: 17
-- name: Comparar generaciones con SWE-2
-  start: 17
-  end: 34
-- name: Importa la tarea aceptada
-  start: 34
-  end: 51
+  end: 11.033333
+- name: "La escala de Data Center"
+  start: 11.033333
+  end: 22.066667
+- name: "El margen y el gasto de investigación"
+  start: 22.066667
+  end: 33.1
+- name: "Capacidad comprometida"
+  start: 33.1
+  end: 44.133333
+- name: "La prueba de Cognition"
+  start: 44.133333
+  end: 55.166667
+- name: "Dos medidas diferentes"
+  start: 55.166667
+  end: 66.2
+- name: "La infraestructura de Roche"
+  start: 66.2
+  end: 77.233333
+- name: "La misma hora de servicio"
+  start: 77.233333
+  end: 88.266667
+- name: "El coste por tarea aceptada"
+  start: 88.266667
+  end: 99.3
+- name: "Más gasto, menor coste unitario"
+  start: 99.3
+  end: 110.333333
+- name: "Del envío a la puesta en marcha"
+  start: 110.333333
+  end: 121.366667
+- name: "La comprobación del cliente"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "Una carga de trabajo combina aceleradores y red."
   - "Cognition comunicó hasta 4,8 veces más flujo agregado de tokens frente a su referencia."
@@ -32,6 +59,8 @@ video_takeaways:
 ---
 
 # NVIDIA · Vender capacidad que el cliente pueda poner a trabajar
+
+{{ include_html("snippets/analisis-de-empresas/sp500/nvidia/laboratorio.html", anim_shell="on") }}
 
 **Corte de investigación:** 21 de diciembre de 2026.
 
@@ -123,6 +152,8 @@ El trimestre terminado el 25 de octubre de 2026, tercero del ejercicio fiscal 20
 El margen bruto refleja ingresos menos coste de ventas. No incluye todos los gastos de operación, como investigación y desarrollo. El trimestre registró 7.454 millones de USD de I+D. Una mayor proporción de sistemas integrados puede cambiar tanto los ingresos por instalación como el coste de los componentes vendidos. La evolución del margen debe leerse junto con la mezcla de productos, las provisiones y los costes de fabricación.
 
 La empresa depende de fabricantes externos y de proveedores de componentes. El informe trimestral describe compromisos de suministro y capacidad de 390.000 millones de USD y 8.000 millones de activos prepagados a determinados proveedores. Los compromisos abarcan períodos futuros y no son gasto reconocido en el trimestre. Tampoco equivalen a ingresos de clientes ya asegurados. Si la demanda o el calendario de instalación cambian, pueden surgir costes por inventario o capacidad contratada. [NVIDIA · 10-Q Q3 FY27](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/nvidia/inversion.html", anim_shell="on") }}
 
 NVIDIA también describe acuerdos con proveedores de nube especializados. Algunos compromisos de compra de servicios entran en vigor cuando el proveedor obtiene financiación y la capacidad se despliega y acepta. Las garantías de infraestructura dependen de condiciones de construcción y de cumplimiento de las partes. La exposición máxima anunciada no es una pérdida realizada. Para evaluar el riesgo hay que distinguir importes contractuales, condiciones pendientes y pagos efectivos. [NVIDIA · commitments](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
 

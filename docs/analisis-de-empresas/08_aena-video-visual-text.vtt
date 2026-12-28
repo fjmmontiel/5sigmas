@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Un avión llega al puesto de estacionamiento.
+00:00:00.000 --> 00:00:11.033
+La cámara ve una escala
+En Barcelona la cámara observa tareas en tierra. La aerolínea o su agente actualiza la hora objetivo. Control aéreo autoriza la puesta en marcha.
 
-00:00:06.250 --> 00:00:12.050
-El vídeo registra hitos de asistencia en tierra.
+00:00:11.033 --> 00:00:22.067
+La última tarea manda
+Dos equipos empiezan juntos. Si B tarda quince minutos, reducir A de quince a diez deja la hora de finalización exactamente igual.
 
-00:00:12.050 --> 00:00:18.000
-¿Cambia una decisión antes de la salida?
+00:00:22.067 --> 00:00:33.100
+Tres aeropuertos, una incógnita
+Los puestos de Madrid, Barcelona y Palma suman cerca de 477. Para medir cobertura falta saber cuántas escalas producen imágenes utilizables.
 
-00:00:18.650 --> 00:00:24.250
-Aena anunció la primera fase en marzo de 2026.
+00:00:33.100 --> 00:00:44.133
+El tamaño del grupo
+En nueve meses pasaron 309,9 millones de pasajeros por la red del grupo. España aportó 257,2 millones. El resultado incluye también negocios internacionales.
 
-00:00:24.250 --> 00:00:30.050
-Indra cita cerca de 477 puestos en los tres aeropuertos.
+00:00:44.133 --> 00:00:55.167
+El contrato que sí conocemos
+Indra obtuvo el segundo lote del sistema de vídeo. El importe adjudicado excluye IVA y cubre un contrato concreto, con plazo actualizado hasta julio de 2027.
 
-00:00:30.050 --> 00:00:36.000
-Falta saber cuántos cubre el sistema.
+00:00:55.167 --> 00:01:06.200
+El programa de la red española
+DORA III reconoce 9.991,1 millones de euros de inversión ligada a servicios aeroportuarios entre 2027 y 2031. El programa abarca mucho más que las cámaras.
 
-00:00:36.650 --> 00:00:42.250
-Indra ganó el segundo lote.
+00:01:06.200 --> 00:01:17.233
+De la señal a la salida
+La hora objetivo de salida del puesto y la hora prevista de autorización son distintas. Registrar el equipaje solo cubre el primer tramo.
 
-00:00:42.250 --> 00:00:48.050
-El importe neto ronda los 3,23 millones de euros.
+00:01:17.233 --> 00:01:28.267
+¿Cuántas escalas se pueden usar?
+En este ejemplo se observan seis de cada diez escalas. Las restantes deben seguir en el denominador para evaluar la cobertura.
 
-00:00:48.050 --> 00:00:54.000
-La cifra no es el coste anual de todo el programa.
+00:01:28.267 --> 00:01:39.300
+El valor de medio minuto
+Con seis mil escalas y cuarenta euros por minuto, ahorrar treinta segundos aportaría 120.000 euros brutos. Quedan treinta mil tras operar y revisar.
 
-00:00:54.650 --> 00:01:00.250
-Comparemos escalas de dificultad similar.
+00:01:39.300 --> 00:01:50.333
+El segundo que cambia el saldo
+El equilibrio operativo aparece en 22,5 segundos por escala. Todavía habría que recuperar la inversión inicial e identificar quién recibe el ahorro.
 
-00:01:00.250 --> 00:01:06.050
-Una tarea puede terminar antes sin adelantar la salida.
+00:01:50.333 --> 00:02:01.367
+Dieciocho consultas en cien escalas
+De las dieciocho consultas revisadas, el equipo podría modificar tres, ocho o trece planes. Cambiar una decisión tampoco garantiza que el vuelo salga antes.
 
-00:01:06.050 --> 00:01:12.000
-Midamos el tiempo ganado en el conjunto de la escala.
+00:02:01.367 --> 00:02:12.400
+¿Despegó antes el avión?
+La prueba exige comparar escalas equivalentes. Hay que seguir cada aviso hasta la intervención, la salida del puesto y el retraso que llega al siguiente vuelo.

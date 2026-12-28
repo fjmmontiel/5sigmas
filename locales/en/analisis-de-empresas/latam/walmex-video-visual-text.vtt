@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-The system shows twelve bottles left. The shop only has six.
+00:00:00.000 --> 00:00:10.833
+Six phantom bottles
+The record shows twelve. Only six are on the shelf. The store places an order when stock falls below eight.
 
-00:00:06.000 --> 00:00:12.000
-If ordering depends on that count, when will fresh stock arrive?
+00:00:10.833 --> 00:00:21.867
+A gap that scales
+Walmex ended 2025 with 4,265 locations in six countries. An inventory error affects both the store and the online order.
 
-00:00:12.000 --> 00:00:18.000
-At the end of 2025 Walmex operated 4,265 retail units in six countries.
+00:00:21.867 --> 00:00:32.900
+Plan versus actual spending
+In 2025 spending fell 2.8 billion pesos short of plan. Walmex cites delays in stores and technology projects.
 
-00:00:18.000 --> 00:00:24.000
-Walmex piloted Smart Receiving at distribution centres.
+00:00:32.900 --> 00:00:43.933
+Where will the money go in 2026?
+The announced programme totals 43 billion pesos. The technology budget covers more than spending on AI.
 
-00:00:24.000 --> 00:00:30.000
-AI flags higher-risk items to guide stock counts.
+00:00:43.933 --> 00:00:54.933
+From truck to stock record
+At delivery, staff check the delivery note. At closing time they must subtract sales before comparing the balance.
 
-00:00:30.000 --> 00:00:36.000
-The idea is to decide what to count by hand and when.
+00:00:54.933 --> 00:01:05.767
+Which box should we open first?
+Smart Receiving prioritises higher-risk items for manual checks. Walmex described a distribution pilot and planned to expand it in 2026.
 
-00:00:36.000 --> 00:00:42.000
-Check only the alerts and we will know how many were right.
+00:01:05.767 --> 00:01:16.800
+Five reference stores
+Walmex links these gains to its full availability process. The published result combines several changes and does not isolate the effect of AI.
 
-00:00:42.000 --> 00:00:48.000
-What about the errors that slipped past the check?
+00:01:16.800 --> 00:01:27.833
+The error outside the alert
+We open one hundred boxes and find twenty discrepancies. To find out how many we missed, we must also check the other nine hundred.
 
-00:00:48.000 --> 00:00:54.000
-Let’s also open a random sample of boxes that triggered no alert.
+00:01:27.833 --> 00:01:38.867
+A sample of ninety boxes
+Each error in this random sample implies an estimated ten in the unflagged group. The estimated detection rate changes accordingly.
+
+00:01:38.867 --> 00:01:49.900
+What does counting recover?
+At one hundred pesos per corrected discrepancy, five hundred additional adjustments per month cover the 50,000 pesos spent on sampling.
+
+00:01:49.900 --> 00:02:00.933
+What the check misses
+Out of twenty actual discrepancies, targeted counting might confirm eighteen, twelve or six. The cost per finding changes in each scenario.
+
+00:02:00.933 --> 00:02:11.967
+Correct the record before acting
+At nine the store checks replenishment. At eleven it may reserve four bottles for another store. A noon correction comes too late for both decisions.

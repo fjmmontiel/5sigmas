@@ -16,6 +16,8 @@ video_takeaways:
 
 # NVIDIA · Selling capacity the customer can put to work
 
+{{ include_html("snippets/analisis-de-empresas/sp500/nvidia/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **Our interpretation.** NVIDIA can sell a larger share of an installation by integrating compute and networking. Customer value depends on cost per accepted job under comparable service conditions.
@@ -106,6 +108,8 @@ The quarter ended October 25, 2026, the third of fiscal 2027, recorded $115,844 
 Gross margin reflects revenue less cost of revenue. It excludes operating expenses such as research and development. Quarterly R&D was $7,454 million. A greater share of integrated systems can change both revenue per installation and the cost of components sold. Margin should be read alongside product mix, provisions and manufacturing costs.
 
 The company depends on external manufacturers and component suppliers. Its quarterly filing describes $390 billion of supply and capacity commitments and $8 billion of prepaid assets with certain suppliers. Commitments cover future periods and are not expenses recognised in the quarter. Nor do they represent secured customer revenue. If demand or installation schedules change, inventory or contracted capacity can create costs. [NVIDIA · 10-Q Q3 FY27](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/nvidia/inversion.html", anim_shell="on") }}
 
 NVIDIA also describes agreements with specialised cloud providers. Some service purchase commitments take effect when a provider secures financing and capacity is deployed and accepted. Infrastructure guarantees depend on construction conditions and the parties’ performance. Maximum exposure is different from a realised loss. Assessing the risk requires separating contractual amounts, outstanding conditions and actual payments. [NVIDIA · commitments](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
 

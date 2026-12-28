@@ -16,22 +16,51 @@ video: sk-hynix-video.mp4
 video_poster: sk-hynix-video.jpg
 video_title: SK hynix · La memoria que espera en la siguiente máquina
 video_summary: Qué procesos mejoró SK hynix para responder a la demanda de memoria HBM y cómo medir la producción que supera las pruebas al final de la línea.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: sk-hynix-video-visual-text.vtt
 video_transcript: sk-hynix-video-transcript.html
 video_chapters:
-- name: Memoria para los sistemas de IA
+- name: "La máquina que pone el límite"
   start: 0
-  end: 18
-- name: La línea de encapsulado
-  start: 18
-  end: 36
-- name: La siguiente máquina
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Un resultado local en HBM"
+  start: 11.033333
+  end: 22.066667
+- name: "Las cuentas del fabricante"
+  start: 22.066667
+  end: 33.1
+- name: "Dos fábricas, dos inversiones"
+  start: 33.1
+  end: 44.133333
+- name: "El calendario de Indiana"
+  start: 44.133333
+  end: 55.166667
+- name: "El proyecto de GPU del grupo"
+  start: 55.166667
+  end: 66.2
+- name: "Veintiséis unidades más cada hora"
+  start: 66.2
+  end: 77.233333
+- name: "¿Porcentaje o puntos porcentuales?"
+  start: 77.233333
+  end: 88.266667
+- name: "La alerta en la novena oblea"
+  start: 88.266667
+  end: 99.3
+- name: "Las piezas que cubren el pedido"
+  start: 99.3
+  end: 110.333333
+- name: "Cuándo compensa reprogramar"
+  start: 110.333333
+  end: 121.366667
+- name: "La salida de la última máquina"
+  start: 121.366667
+  end: 132.4
 ---
 
 # SK hynix · La memoria que espera en la siguiente máquina
+
+{{ include_html("snippets/analisis-de-empresas/apac/sk-hynix/laboratorio.html", anim_shell="on") }}
 
 **Corte de investigación · 22 de diciembre de 2026**
 
@@ -58,6 +87,8 @@ Comparar un trimestre con un año sirve aquí para visualizar la escala. Para ca
 ### Qué compran los 54 billones de wones
 
 El 7 de agosto de 2026 [SK hynix comunicó la aprobación de dos inversiones](https://news.skhynix.com/en/fab-facility-investment-2026/). El consejo asignó 35,2 billones de wones a Y2 en Yongin, dedicada a DRAM, y 19,1 billones a M17 en Cheongju, destinada a NAND. El presupuesto de Yongin incluye hasta el edificio de servicios para el personal. El detalle importa si alguien quiere sumar el gasto mundial en IA a partir de los anuncios de los fabricantes.
+
+{{ include_html("snippets/analisis-de-empresas/apac/sk-hynix/inversion.html", anim_shell="on") }}
 
 Haría dos anotaciones en esa suma. La primera es temporal. El consejo ha autorizado una obra que se irá pagando a medida que avance. La segunda tiene que ver con el destino del dinero. La empresa puede levantar la fábrica porque anticipa más demanda de memoria para IA y contratar a la vez un sistema de predicción de calidad para la línea. El valor de la obra entera dice muy poco sobre lo que ha pagado por el sistema. Las cifras publicadas no permiten aislar esa factura.
 

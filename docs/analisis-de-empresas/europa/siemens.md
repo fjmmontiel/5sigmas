@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: siemens-video.jpg
 video_title: Siemens y la revisión de ingeniería e inspección
 video_summary: Ingeniería · Del borrador a un cambio validado · Inspección · Distinguir un defecto de una variación normal
-video_duration: PT54S
+video_duration: PT131.7S
 video_captions: siemens-video-visual-text.vtt
 video_transcript: siemens-video-transcript.html
 video_chapters:
-- name: Ingeniería · Revisar el borrador
+- name: "El cambio que la máquina rechaza"
   start: 0
-  end: 18
-- name: Inspección · Distinguir variaciones
-  start: 18
-  end: 36
-- name: Qué medir · Cambios y descartes
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Qué parte del negocio crece"
+  start: 11.033333
+  end: 22.066667
+- name: "El software de Digital Industries"
+  start: 22.066667
+  end: 33.1
+- name: "Desde el borrador a la aprobación"
+  start: 33.1
+  end: 44.133333
+- name: "El filtro del simulador"
+  start: 44.133333
+  end: 55.166667
+- name: "Cada corrección añade dos horas"
+  start: 55.166667
+  end: 66.2
+- name: "La cámara de la línea de P&G"
+  start: 66.2
+  end: 77.233333
+- name: "Qué significa reducir descartes"
+  start: 77.233333
+  end: 88.266667
+- name: "El defecto que logra pasar"
+  start: 88.266667
+  end: 99.3
+- name: "La apuesta por Erlangen"
+  start: 99.3
+  end: 110.333333
+- name: "Probar el plan antes del turno"
+  start: 110.333333
+  end: 121.366667
+- name: "La unidad que vale la pena medir"
+  start: 121.366667
+  end: 131.7
 video_takeaways:
   - "Un ingeniero prueba el cambio que propone Copilot."
   - "Siemens atribuye a la inspección visual entre un 10 % y un 20 % menos de descartes según el producto."
@@ -32,6 +59,8 @@ video_takeaways:
 ---
 
 # Siemens · Cuándo la IA industrial se traduce en menos trabajo o desperdicio
+
+{{ include_html("snippets/analisis-de-empresas/europa/siemens/laboratorio.html", anim_shell="on") }}
 
 Un ingeniero recibe una modificación para una máquina que debe entregarse en dos semanas. El cliente ha cambiado una condición del proyecto y hay que revisar el código antes de aceptar la nueva versión. Un asistente prepara un borrador en pocos minutos. La revisión descubre una excepción que obliga a rehacer parte del trabajo. Esta escena es hipotética y resume una pregunta muy concreta para quien compra software industrial. ¿Cuánto tiempo transcurre hasta que una persona responsable puede aprobar el cambio y cuánto cuesta llegar hasta allí?
 
@@ -113,6 +142,8 @@ El plazo de puesta en servicio merece su propia medición. La comparación deber
 ## Erlangen como banco de pruebas
 
 Siemens también utiliza sus propias fábricas para desarrollar y probar tecnología. En octubre de 2026, junto con Nvidia, describió la planta de electrónica de Erlangen, con alrededor de 1.000 empleados. Según el anuncio, más de 100 algoritmos de IA estaban activos en producción, logística, inspección de calidad y mantenimiento. La empresa prevé invertir 500 millones de euros en la transformación del emplazamiento hasta 2030. Esa inversión abarca la transformación del centro y no constituye una cifra de gasto exclusivo en IA. [Siemens y Nvidia, octubre de 2026][nvidia]
+
+{{ include_html("snippets/analisis-de-empresas/europa/siemens/inversion.html", anim_shell="on") }}
 
 Uno de los usos descritos es la planificación de producción. Un agente genera escenarios ante nuevas órdenes y presenta a los planificadores su efecto sobre indicadores definidos. Las propuestas se validan mediante un gemelo digital antes de implantarse. Siemens menciona un ahorro potencial de hasta el 20 % para la planificación basada en agentes. La fuente no demuestra una reducción realizada del 20 % en el coste total de la fábrica.
 

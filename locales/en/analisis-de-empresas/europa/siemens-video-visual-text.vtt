@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Industrial Copilot drafts code in TIA Portal.
+00:00:00.000 --> 00:00:10.833
+The change the machine rejects
+An assistant drafts code. In this example a virtual machine detects a fault, sending the proposal back to the engineer for revision.
 
-00:00:06.250 --> 00:00:12.050
-It also helps engineers find technical documentation.
+00:00:10.833 --> 00:00:21.867
+Where the business is growing
+Digital revenue reached €10.9 billion. Its scope overlaps with industrial software. Adding both figures would count some sales twice.
 
-00:00:12.050 --> 00:00:18.000
-An engineer tests the change before approving it.
+00:00:21.867 --> 00:00:32.533
+Digital Industries software
+Reported growth was 16.8% and comparable growth was 13%. Acquisitions also changed the composition of the business.
 
-00:00:18.650 --> 00:00:24.250
-P&G is expanding machine vision on high-speed lines.
+00:00:32.533 --> 00:00:43.567
+From draft to approval
+The proposal requires validation in a test environment. Measuring time saved means counting all the way to approval, including revisions.
 
-00:00:24.250 --> 00:00:30.050
-The system analyzes images as material passes through.
+00:00:43.567 --> 00:00:54.600
+The simulation gate
+Of a hundred proposed changes, only those that meet test conditions reach engineering review. A high pass rate may hide weak tests.
 
-00:00:30.050 --> 00:00:36.000
-Siemens reports 10–20% less scrap, depending on the product.
+00:00:54.600 --> 00:01:05.633
+Each revision adds two hours
+Each extra revision costs one hundred euros. If twenty changes require extra work, the batch costs two thousand euros more than the standard process.
 
-00:00:36.650 --> 00:00:42.250
-Compare hours per approved change.
+00:01:05.633 --> 00:01:16.633
+The camera on the P&amp;G line
+In a separate application, materials stretch and crease. The vision system has to distinguish acceptable variation from a genuine defect.
 
-00:00:42.250 --> 00:00:48.050
-On the line, track scrap per thousand units.
+00:01:16.633 --> 00:01:27.667
+What fewer rejects means
+The companies reported 10% to 20% fewer rejects depending on the product. A baseline of one hundred illustrates the range.
 
-00:00:48.050 --> 00:00:54.000
-Check whether more defects reach the customer.
+00:01:27.667 --> 00:01:38.700
+The defect that slips through
+A complete check follows accepted items too. If complaints rise, lower rejection rates could simply be shifting costs to the customer.
+
+00:01:38.700 --> 00:01:49.700
+Investment in Erlangen
+Siemens plans to invest €500 million by 2030 to transform the plant. The project spans production, logistics, quality and maintenance.
+
+00:01:49.700 --> 00:02:00.733
+Test the plan before the shift
+Production scenarios in Erlangen are tested in a digital twin. Siemens cites potential planning savings of up to 20%.
+
+00:02:00.733 --> 00:02:11.067
+The unit worth measuring
+Cost per thousand conforming items delivered includes review, waste and downstream failures. That helps test whether another installation is worthwhile.

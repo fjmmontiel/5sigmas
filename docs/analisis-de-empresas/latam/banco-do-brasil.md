@@ -16,22 +16,51 @@ video: banco-do-brasil-video.mp4
 video_poster: banco-do-brasil-video.jpg
 video_title: Banco do Brasil · De 40 a 4 minutos para contratar divisas
 video_summary: Banco do Brasil comunica que ha pasado de 40 a 4 minutos para contratar divisas. Qué hace el agente de IA y qué validan los especialistas.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: banco-do-brasil-video-visual-text.vtt
 video_transcript: banco-do-brasil-video-transcript.html
 video_chapters:
-- name: Treinta y seis minutos
+- name: "Treinta y seis minutos de diferencia"
   start: 0
-  end: 18
-- name: La mesa de documentos
-  start: 18
-  end: 36
-- name: Lo que aún falta medir
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "La escala de la mesa de divisas"
+  start: 11.033333
+  end: 22.066667
+- name: "La inversión tecnológica del banco"
+  start: 22.066667
+  end: 33.1
+- name: "Del documento a la validación"
+  start: 33.1
+  end: 44.133333
+- name: "Diez casos consecutivos"
+  start: 44.133333
+  end: 55.166667
+- name: "Cuatro minutos y una cola"
+  start: 55.166667
+  end: 66.2
+- name: "Una frontera a las cuatro"
+  start: 66.2
+  end: 77.233333
+- name: "La hora de entrada importa"
+  start: 77.233333
+  end: 88.266667
+- name: "¿Cuándo se recupera el gasto?"
+  start: 88.266667
+  end: 99.3
+- name: "La cuenta de una operación"
+  start: 99.3
+  end: 110.333333
+- name: "Un ahorro con otro origen"
+  start: 110.333333
+  end: 121.366667
+- name: "¿Llegó el dinero a tiempo?"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Banco do Brasil · De 40 a 4 minutos para contratar divisas
+
+{{ include_html("snippets/analisis-de-empresas/latam/banco-do-brasil/laboratorio.html", anim_shell="on") }}
 
 **Corte de investigación · 22 de diciembre de 2026**
 
@@ -52,6 +81,8 @@ La suma de las dos primeras partidas alcanza 137.941 millones de reales. Para pa
 ### La infraestructura y la mesa de divisas
 
 Al explicar [la renovación de la red de oficinas](https://imprensa.bb.com.br/bb-moderniza-conectividade-de-suas-agencias-para-impulsionar-estrategia-figital/), el banco cifró en 43.700 millones de reales el esfuerzo tecnológico acumulado desde 2016, incluidos 6.800 millones en 2025. En la misma comunicación estimó que ya ahorraba unos 3,8 millones al mes con la nueva conectividad. El ahorro tiene un proyecto concreto detrás. Atribuirlo a la lectura de facturas alteraría por completo la cuenta de resultados de la mesa.
+
+{{ include_html("snippets/analisis-de-empresas/latam/banco-do-brasil/inversion.html", anim_shell="on") }}
 
 También esperaba que el ahorro mensual de la red llegara a más del doble. Esa parte requiere otra comprobación cuando termine la implantación. Para el agente de cambio buscaría una divulgación igual de precisa, con los pagos adicionales por procesar expedientes, la reducción de horas extraordinarias ya liquidada en nómina y la previsión de ampliar el horario en tres líneas distintas.
 

@@ -12,22 +12,46 @@ video_date: 2026-12-04
 video_poster: asml-video.jpg
 video_title: ASML y la litografía
 video_summary: Cómo se combinan la litografía computacional y YieldStar, qué hace el aprendizaje automático y qué sabemos de la inversión de ASML en Mistral.
-video_duration: PT1M0S
+video_duration: PT131.833333S
 video_captions: asml-video-visual-text.vtt
 video_transcript: asml-video-transcript.html
 video_chapters:
-- name: La oblea no imprime líneas perfectas.
+- name: "Un patrón fuera de lugar"
   start: 0
-  end: 15
-- name: Medir para corregir la máscara.
-  start: 15
-  end: 30
-- name: La luz y el algoritmo hacen trabajos distintos.
-  start: 30
-  end: 45
-- name: La inversión abre otra vía.
-  start: 45
-  end: 60
+  end: 11.033333
+- name: "De la luz al modelo"
+  start: 11.033333
+  end: 21.533333
+- name: "Servicios que crecen y pierden peso"
+  start: 21.533333
+  end: 32.566667
+- name: "La mezcla de equipos cambia"
+  start: 32.566667
+  end: 43.6
+- name: "La previsión para el cierre"
+  start: 43.6
+  end: 54.633333
+- name: "Una participación en Mistral"
+  start: 54.633333
+  end: 65.666667
+- name: "Diagnosticar antes"
+  start: 65.666667
+  end: 76.7
+- name: "De cien ideas a una prueba"
+  start: 76.7
+  end: 87.733333
+- name: "Más aciertos y más falsas alarmas"
+  start: 87.733333
+  end: 98.766667
+- name: "Cuatro revisiones adicionales"
+  start: 98.766667
+  end: 109.8
+- name: "El precio del error evitado"
+  start: 109.8
+  end: 120.833333
+- name: "Volver a medir la siguiente capa"
+  start: 120.833333
+  end: 131.833333
 video_takeaways:
   - "La impresión se desvía del contorno previsto."
   - "ASML ajusta la máscara para compensar esa desviación."
@@ -35,6 +59,8 @@ video_takeaways:
 ---
 
 # Cómo usa ASML el aprendizaje automático para medir obleas
+
+{{ include_html("snippets/analisis-de-empresas/europa/asml/laboratorio.html", anim_shell="on") }}
 
 **Corte de investigación:** 21 de diciembre de 2026.
 
@@ -136,6 +162,8 @@ Para valorar la capacidad liberada hay que mirar la cola de trabajo. Una revisi�
 ## La alianza con Mistral y el trabajo de ingeniería
 
 ASML y Mistral anunciaron en septiembre de 2025 una asociación estratégica. ASML lideró la Serie C con una inversión de 1.300 millones de euros. El anuncio situó la participación aproximadamente en el 11 % sobre una base totalmente diluida. El informe de 2025 registró un 11,1 % al cierre. La alianza contempla explorar aplicaciones de modelos en la cartera de productos, investigación y operaciones internas. [Acuerdo estratégico](https://www.investor.asml.com/news-releases/news-release-details/asml-mistral-ai-enter-strategic-partnership) · [Informe anual IFRS 2025](https://ourbrand.asml.com/m/6ea363f69344ebd4/original/asml-2025-annual-report-based-on-ifrs.pdf)
+
+{{ include_html("snippets/analisis-de-empresas/europa/asml/inversion.html", anim_shell="on") }}
 
 La inversión y los resultados operativos pertenecen a cuentas distintas. El importe invertido no equivale al presupuesto anual de una herramienta ni al ahorro generado. La participación financiera puede tener valor aunque un proyecto interno no llegue a desplegarse. Para justificar un flujo concreto habría que conocer su alcance, el coste de adaptación, las restricciones sobre los datos y el trabajo humano que permanece después de introducir el modelo.
 
