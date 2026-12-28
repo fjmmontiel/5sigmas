@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: wells-fargo-video.jpg
 video_title: Wells Fargo · Cómo aplica la IA
 video_summary: Atender consultas de cuenta en la aplicación · Apoyar la escritura de software
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: wells-fargo-video-visual-text.vtt
 video_transcript: wells-fargo-video-transcript.html
 video_chapters:
-- name: Fargo · Resolver en la aplicación
+- name: "Consultas de cuenta y desarrollo de software"
   start: 0
-  end: 18
-- name: Ingeniería · Apoyar la escritura de software
-  start: 18
-  end: 36
-- name: Qué medir · Consultas y cambios aceptados
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "La actividad anual de Fargo"
+  start: 11.033333
+  end: 22.066667
+- name: "Resolver o derivar una consulta"
+  start: 22.066667
+  end: 33.1
+- name: "Cuántas consultas quedan resueltas"
+  start: 33.1
+  end: 44.133333
+- name: "¿Cuántas consultas vuelven?"
+  start: 44.133333
+  end: 55.166667
+- name: "Trabajo inicial de atención"
+  start: 55.166667
+  end: 66.2
+- name: "Coste de contactos posteriores"
+  start: 66.2
+  end: 77.233333
+- name: "Otro uso entre los ingenieros"
+  start: 77.233333
+  end: 88.266667
+- name: "Un espacio de trabajo para asesores"
+  start: 88.266667
+  end: 99.3
+- name: "La inversión plurianual en tecnología"
+  start: 99.3
+  end: 110.333333
+- name: "Las cuentas de Wells Fargo en 2025"
+  start: 110.333333
+  end: 121.366667
+- name: "Ingresos de Wells Fargo"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "Fargo ayuda a buscar una transacción y puede derivar la consulta."
   - "El banco comunicó un aumento del código escrito donde desplegó la herramienta."

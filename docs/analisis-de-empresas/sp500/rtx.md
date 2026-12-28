@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: rtx-video.jpg
 video_title: RTX · Cómo aplica la IA
 video_summary: Revisar un motor civil con boroscopio · Comprobar kits para el cambio de motor
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: rtx-video-visual-text.vtt
 video_transcript: rtx-video-transcript.html
 video_chapters:
-- name: Revisar imágenes de un motor civil
+- name: "Del boroscopio al kit de cambio de motor"
   start: 0
-  end: 18
-- name: Comprobar un kit de cambio de motor
-  start: 18
-  end: 36
-- name: Por informe y por kit
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Tres medidas del trabajo"
+  start: 11.033333
+  end: 22.066667
+- name: "Qué ve el especialista al revisar el vídeo"
+  start: 22.066667
+  end: 33.1
+- name: "El tiempo que queda fuera del informe"
+  start: 33.1
+  end: 44.133333
+- name: "Umbral por informe"
+  start: 44.133333
+  end: 55.166667
+- name: "El kit que revisa Spot en el taller"
+  start: 55.166667
+  end: 66.2
+- name: "El trabajo manual de comprobación"
+  start: 66.2
+  end: 77.233333
+- name: "El primer minuto de trabajo posible"
+  start: 77.233333
+  end: 88.266667
+- name: "Umbral por kit"
+  start: 88.266667
+  end: 99.3
+- name: "El presupuesto anual para la instalación"
+  start: 99.3
+  end: 110.333333
+- name: "Ventas de Q3 2026"
+  start: 110.333333
+  end: 121.366667
+- name: "El peso de los servicios en RTX"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "Aiir señala imágenes del V2500 para que el inspector decida."
   - "Spot revisa kits de más de 150 elementos."

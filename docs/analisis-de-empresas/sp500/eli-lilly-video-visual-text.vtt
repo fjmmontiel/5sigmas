@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Lilly describe probar cambios con representaciones virtuales de instalaciones.
+00:00:00.000 --> 00:00:10.333
+Tres comprobaciones en operaciones
+Lilly describe cómo utiliza un modelo virtual de la fábrica para ensayar cambios antes de trasladarlos a las instalaciones físicas.
 
-00:00:06.250 --> 00:00:12.050
-También publica que usa inspección visual asistida en líneas de autoinyectores.
+00:00:10.333 --> 00:00:20.500
+Qué pasa por la estación de inspección
+Lilly usa inspección visual asistida en líneas de autoinyectores. El análisis distingue las unidades aceptadas de las que requieren revisión.
 
-00:00:12.050 --> 00:00:18.000
-Mide unidades conformes, rechazos y revisión.
+00:00:20.500 --> 00:00:31.533
+Cuántas fuentes cubren la misma etapa
+Para una misma especificación se puede disponer de una fuente principal y hasta dos alternativas. El ejemplo cuenta las fuentes cualificadas en cada caso.
 
-00:00:18.650 --> 00:00:24.250
-Anthropic reportó acceso para unas 10.000 personas en julio de 2025.
+00:00:31.533 --> 00:00:42.567
+El primer año de una línea
+Una línea de cien unidades al mes tiene capacidad anualizada de 1.200. Si tarda seis meses en arrancar solo entrega seiscientas el primer año.
 
-00:00:24.250 --> 00:00:30.050
-El equipo de Lilly añadió controles y un catálogo interno.
+00:00:42.567 --> 00:00:53.600
+El acceso al catálogo de herramientas
+Anthropic comunicó acceso para unas diez mil personas de Lilly en julio de 2025. El catálogo interno incorpora controles antes de distribuir cada herramienta.
 
-00:00:30.050 --> 00:00:36.000
-Acceso y uso tienen denominadores distintos.
+00:00:53.600 --> 00:01:04.633
+Qué revisar antes de aprobar
+Una propuesta con permisos claros sigue la revisión habitual. Cuando cambia la versión o faltan descripciones de datos, el responsable necesita aclaraciones.
 
-00:00:36.650 --> 00:00:42.250
-El proveedor describe una primera revisión asistida del catálogo.
+00:01:04.633 --> 00:01:15.667
+El esfuerzo inicial de revisión
+Veinte propuestas que requieren cuarenta horas de revisión cada una suman ochocientas horas. Con asistencia el trabajo inicial baja a 480 horas.
 
-00:00:42.250 --> 00:00:48.050
-Queda por medir qué herramientas se aprueban y usan.
+00:01:15.667 --> 00:01:26.700
+Propuestas con retrabajo
+En la vía habitual se revisan de nuevo dos propuestas de veinte. En el escenario asistido se repite el trabajo en cinco, a 1.600 euros por propuesta.
 
-00:00:48.050 --> 00:00:54.000
-Compara errores y retrabajo con el mismo criterio.
+00:01:26.700 --> 00:01:37.733
+El retrabajo cambia el saldo
+Con cinco retrabajos, la ruta asistida cuesta 48.800 euros y ahorra 2.400. Dos retrabajos más convierten ese saldo en una pérdida de ochocientos euros.
+
+00:01:37.733 --> 00:01:48.767
+Ingresos trimestrales de Lilly
+Lilly ingresó 24.397 millones de dólares frente a 17.601 millones un año antes. Atribuyó el crecimiento principalmente a dos productos.
+
+00:01:48.767 --> 00:01:59.800
+Las inversiones anunciadas en dos plantas
+Los anuncios para Lehigh Valley y Houston alcanzan 3.500 y 6.500 millones de dólares. Los importes abarcan las instalaciones industriales completas.
+
+00:01:59.800 --> 00:02:10.800
+El empleo previsto en Houston
+En Houston la empresa prevé más de seiscientos puestos permanentes. Para evaluar el avance del proyecto habrá que distinguir construcción, apertura y producción estable.

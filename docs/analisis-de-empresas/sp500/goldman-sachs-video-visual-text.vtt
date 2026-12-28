@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Ingeniería pasó del autocompletado a usar agentes en parte de la implementación.
+00:00:00.000 --> 00:00:11.033
+Cambios de código e informes de mercado
+Los ingenieros de Goldman Sachs definen el objetivo y las pautas de un cambio de software. Los agentes preparan parte del trabajo y el equipo lo revisa.
 
-00:00:06.250 --> 00:00:12.050
-El ingeniero fija el objetivo y guía el trabajo.
+00:00:11.033 --> 00:00:22.067
+Del asistente general a los agentes
+La firma comunicó acceso general a GS AI Assistant en 2025. En diciembre de 2026 describió cómo el trabajo de programación avanzó más allá del autocompletado.
 
-00:00:12.050 --> 00:00:18.000
-La fuente no da cambios aceptados ni defectos por repositorio.
+00:00:22.067 --> 00:00:33.100
+Qué cambios reciben aprobación
+Entre cien propuestas, ochenta pueden superar las pruebas y solo setenta recibir aprobación. En otro escenario, veinte superan las pruebas y todas quedan bloqueadas.
 
-00:00:18.650 --> 00:00:24.250
-Marquee AI se presentaba como herramienta interna.
+00:00:33.100 --> 00:00:44.133
+El coste de volver al código
+Cien intentos que ahorran nueve minutos cada uno recuperan quince horas. Con diez correcciones de dos horas, el equipo termina dedicando cinco horas más.
 
-00:00:24.250 --> 00:00:30.050
-Reúne investigación y datos para responder una consulta de mercado.
+00:00:44.133 --> 00:00:55.167
+Horas iniciales de trabajo
+En otra simulación, cien cambios que requieren seis horas cada uno ocupan seiscientas horas. La ruta asistida baja a cuatrocientas antes de repetir trabajo.
 
-00:00:30.050 --> 00:00:36.000
-El equipo puede rastrear afirmaciones y cálculos.
+00:00:55.167 --> 00:01:06.200
+Coste del retrabajo
+La referencia cuesta 64.000 dólares y la vía asistida empieza en cincuenta mil. Veintiocho incidencias a quinientos dólares absorben la diferencia.
 
-00:00:36.650 --> 00:00:42.250
-Goldman Sachs declaró 18.679 millones de dólares de ingresos netos en el 3T de 2026.
+00:01:06.200 --> 00:01:17.233
+El desembolso inicial recuperable
+Con veinte incidencias, el saldo de cuatro mil dólares mensuales permitiría recuperar 48.000 dólares de instalación en un año a actividad constante.
 
-00:00:42.250 --> 00:00:48.050
-Compara tiempo y retrabajo por cambio de software aceptado.
+00:01:17.233 --> 00:01:28.267
+De las fuentes al informe interno
+Para sintetizar información de mercado, Marquee AI descompone la pregunta y localiza informes, comentarios y datos. El revisor puede rastrear las fuentes.
 
-00:00:48.050 --> 00:00:54.000
-Por consulta de mercado, mide exactitud con citas y tiempo de revisión.
+00:01:28.267 --> 00:01:39.300
+Verificar una respuesta de mercado
+Si una cifra procede de otra unidad o de un periodo diferente, el revisor vuelve a la fuente y reproduce el cálculo antes de usarla.
+
+00:01:39.300 --> 00:01:50.333
+El ejercicio completo de Goldman Sachs
+Goldman Sachs registró 58.283 millones de dólares de ingresos netos en 2025 frente a 53.512 millones en 2024. El beneficio neto rondó 17.180 millones.
+
+00:01:50.333 --> 00:02:01.367
+Ingresos netos trimestrales
+Los ingresos netos trimestrales crecieron de 15.184 millones de dólares a 18.679 millones. Las dos columnas cubren el tercer trimestre de cada año.
+
+00:02:01.367 --> 00:02:12.400
+Ingresos, beneficio y rentabilidad
+En el tercer trimestre de 2026 el beneficio neto alcanzó 5.294 millones de dólares. La rentabilidad anualizada de los fondos propios ordinarios fue del 18,7 %.

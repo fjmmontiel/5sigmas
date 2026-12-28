@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-J&J analyzes de-identified data.
+00:00:00.000 --> 00:00:10.500
+How a site shortlist takes shape
+J&amp;J analyses de-identified data to identify potential sites. The operations team then checks whether each site has the necessary resources.
 
-00:00:06.250 --> 00:00:12.050
-Machine learning identifies candidate sites.
+00:00:10.500 --> 00:00:21.167
+What is needed to assess a site
+When information is missing operations requests clarification. When capacity is uncertain the site remains under assessment.
 
-00:00:12.050 --> 00:00:18.000
-Clinical operations then assesses their feasibility.
+00:00:21.167 --> 00:00:32.200
+Which sites pass the assessment?
+From a hundred sites a broad filter suggests twenty and a balanced filter selects twelve. In both cases eight pass feasibility review.
 
-00:00:18.650 --> 00:00:24.250
-Agent Alpha brings together planning and distribution information.
+00:00:32.200 --> 00:00:43.233
+Work ending without approval
+Applying the strictest filter drops one viable site in this example. Assessing the change requires reviewing a sample of excluded sites.
 
-00:00:24.250 --> 00:00:30.050
-The case combines process mining with inventory optimization.
+00:00:43.233 --> 00:00:54.267
+Initial review hours
+Assessing thirty sites at twelve hours each requires 360 hours. At eight hours each the team recovers 120 hours before additional reviews.
 
-00:00:30.050 --> 00:00:36.000
-The share of automated decisions remains open.
+00:00:54.267 --> 00:01:05.300
+The quarterly cost baseline
+At eighty euros per hour the usual review costs €28,800. Three additional checks at eight hundred euros each raise total spending to €31,200.
 
-00:00:36.650 --> 00:00:42.250
-For trials, measure time to activate a site.
+00:01:05.300 --> 00:01:16.333
+The cost of additional reviews
+The assisted route adds six thousand euros of operating expenses. Five extra evaluations leave €2,000 of savings while eight produce a €400 loss.
 
-00:00:42.250 --> 00:00:48.050
-For logistics, compare service levels and inventory.
+00:01:16.333 --> 00:01:27.367
+Investment recoverable in a year
+With five extra reviews and activity held constant, four quarters of savings would allow the team to recover eight thousand euros of initial investment.
 
-00:00:48.050 --> 00:00:54.000
-Group figures do not isolate returns from either workflow.
+00:01:27.367 --> 00:01:38.367
+Inventory planning
+In distribution Agent Alpha combines planning and inventory data to identify inefficiencies. The J&amp;J account spans several levels of the network.
+
+00:01:38.367 --> 00:01:49.400
+Following an order through the network
+The published Agent Alpha case describes a workflow. Measuring its results would require following orders, stock availability and complete deliveries.
+
+00:01:49.400 --> 00:02:00.400
+J&amp;J sales
+Johnson &amp; Johnson worldwide sales rose from $23,993 million to $25,399 million over one year, a reported increase of 5.9%.
+
+00:02:00.400 --> 00:02:11.433
+Increase in worldwide sales
+The annual difference in sales totals $1,406 million across J&amp;J. The available breakdown covers multiple business activities.

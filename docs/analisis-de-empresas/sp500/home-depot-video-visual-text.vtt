@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Sidekick detecta faltantes y sugiere tareas de reposición.
+00:00:00.000 --> 00:00:11.033
+Reposición y orientación dentro de la tienda
+Sidekick utiliza visión artificial y datos de tienda para identificar huecos y priorizar tareas de reposición. El empleado localiza el producto y comprueba su disponibilidad.
 
-00:00:06.250 --> 00:00:12.050
-El personal localiza y repone el producto.
+00:00:11.033 --> 00:00:22.067
+El alcance inicial de Sidekick
+En enero de 2023 Home Depot comunicó que más de seiscientas tiendas tenían Sidekick. La cobertura de la aplicación permite dimensionar el despliegue inicial.
 
-00:00:12.050 --> 00:00:18.000
-Home Depot comunicó más de 600 tiendas con Sidekick al lanzarlo.
+00:00:22.067 --> 00:00:33.100
+Existencias libres para el pasillo
+De doce unidades físicas hay que descontar las reservadas. Con siete reservas quedan cinco libres. Faltan tres para llenar los ocho huecos del estante.
 
-00:00:18.650 --> 00:00:24.250
-El comprador selecciona su tienda.
+00:00:33.100 --> 00:00:44.133
+Qué queda después de la reposición
+Si quedan diez unidades libres, ocho se destinan al estante y dos permanecen en reserva operativa. El cálculo depende de conocer los compromisos previos.
 
-00:00:24.250 --> 00:00:30.050
-Magic Apron puede comprobar existencias y ubicar un artículo.
+00:00:44.133 --> 00:00:55.167
+Umbral de reposición
+Mil tareas a treinta dólares por hora requieren ahorrar 2,4 minutos cada una para cubrir 1.200 dólares. Con tres minutos quedan trescientos dólares.
 
-00:00:30.050 --> 00:00:36.000
-Las funciones locales estaban activas en más de 2.000 tiendas de EE. UU. en agosto de 2026.
+00:00:55.167 --> 00:01:06.200
+El presupuesto anual de reposición
+Un saldo de trescientos dólares mensuales permitiría recuperar 3.600 dólares de instalación en un año. Si baja el volumen de tareas, el plazo se alarga.
 
-00:00:36.650 --> 00:00:42.250
-En reposición, mide disponibilidad y tiempo por tarea.
+00:01:06.200 --> 00:01:17.233
+La búsqueda dentro de una tienda
+Magic Apron permite consultar existencias y localizar un artículo en una tienda concreta. La respuesta depende de la ubicación seleccionada por el comprador.
 
-00:00:42.250 --> 00:00:48.050
-En asistencia, mide tiempo y calidad de respuesta por visita.
+00:01:17.233 --> 00:01:28.267
+Tres medidas de cobertura y actividad
+En agosto de 2026 la empresa comunicó funciones locales en más de dos mil tiendas de Estados Unidos. Los millones de preguntas mensuales cubren todo Magic Apron.
 
-00:00:48.050 --> 00:00:54.000
-Las fuentes no aíslan el efecto de estas herramientas en ventas.
+00:01:28.267 --> 00:01:39.300
+Umbral de asistencia
+Para cinco mil sesiones al mes y personal a 24 dólares por hora, recuperar 45 segundos por sesión cubre el coste mensual de 1.500 dólares.
+
+00:01:39.300 --> 00:01:50.333
+Cuánto vale un minuto por sesión
+Un minuto neto recuperado en cada sesión suma cinco mil minutos. Ese tiempo vale dos mil dólares. Descontar la herramienta deja quinientos al mes.
+
+00:01:50.333 --> 00:02:01.367
+Inversión recuperable con la asistencia
+Con ese saldo se pueden financiar tres mil dólares de instalación en seis meses. Un año de actividad estable cubriría seis mil.
+
+00:02:01.367 --> 00:02:12.400
+Ventas netas del grupo
+Las ventas netas de Home Depot fueron de 43.398 millones de dólares en el trimestre cerrado el 1 de noviembre de 2026. La cifra incluye todos los canales.

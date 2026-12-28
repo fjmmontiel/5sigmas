@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-El equipo extrae campos de facturas y documentos de compra.
+00:00:00.000 --> 00:00:10.833
+Cuándo requiere revisión una factura
+Thermo Fisher utilizó UiPath para extraer campos de las facturas. Los equipos de servicios compartidos revisaban los casos que necesitaban más datos.
 
-00:00:06.250 --> 00:00:12.050
-Las excepciones van a revisión.
+00:00:10.833 --> 00:00:21.867
+Facturas del flujo UiPath
+El equipo procesaba unas 824.000 facturas anuales. Su responsable comunicó un 70 % menos de tiempo y cerca del 53 % de facturas sin intervención humana.
 
-00:00:12.050 --> 00:00:18.000
-El responsable comunicó cerca de un 53 % tramitado sin intervención humana.
+00:00:21.867 --> 00:00:32.900
+Tiempo para resolver una factura
+Una factura coincidente requiere cinco minutos de extracción y control. Si hay dudas sobre el importe, la validación eleva el tiempo a dieciocho minutos.
 
-00:00:18.650 --> 00:00:24.250
-El agente interpreta el texto de una solicitud.
+00:00:32.900 --> 00:00:43.933
+¿Cuánto queda por recibir?
+Se facturan diez equipos a mil euros cada uno. Si llegan seis, quedan cuatro mil euros de mercancía por recibir antes de completar el registro.
 
-00:00:24.250 --> 00:00:30.050
-Thermo Fisher y OutSystems describieron su clasificación y derivación.
+00:00:43.933 --> 00:00:54.967
+Los minutos recuperados al mes
+Al pasar de ocho a cinco minutos por factura se recuperan quinientas horas en diez mil facturas. A 32 dólares por hora suman 16.000 dólares.
 
-00:00:30.050 --> 00:00:36.000
-El proveedor comunicó mejoras para los tickets tratados en ese flujo.
+00:00:54.967 --> 00:01:06.000
+El coste de corregir
+Tras pagar nueve mil dólares de sistema quedan siete mil para correcciones. Con ocho mil dólares de corrección el saldo se vuelve negativo.
 
-00:00:36.650 --> 00:00:42.250
-En facturas, mide coste por registro correcto.
+00:01:06.000 --> 00:01:17.033
+El límite de gasto en el sistema
+Si corregir cuesta cuatro mil dólares mensuales, el equipo podría destinar hasta doce mil al sistema. La diferencia respecto al coste actual es de tres mil.
 
-00:00:42.250 --> 00:00:48.050
-En soporte, mide coste por caso resuelto sin reapertura.
+00:01:17.033 --> 00:01:28.067
+Tiempo en soporte
+En dos mil consultas al mes, reducir el trabajo activo de diez a siete minutos por caso libera cien horas. El seguimiento debe incluir reaperturas.
 
-00:00:48.050 --> 00:00:54.000
-Incluye las excepciones y el tiempo de supervisión.
+00:01:28.067 --> 00:01:39.100
+El coste completo del soporte
+A cuarenta dólares por hora el tiempo vale cuatro mil dólares. El sistema cuesta 2.500 y las reaperturas consumen mil. Quedan quinientos.
+
+00:01:39.100 --> 00:01:50.133
+El negocio en el ejercicio 2025
+En 2025 Thermo Fisher declaró 44.556 millones de dólares de ingresos y 7.746 millones de resultado operativo bajo normas estadounidenses.
+
+00:01:50.133 --> 00:02:01.167
+Ingresos trimestrales
+Durante el tercer trimestre de 2026 los ingresos alcanzaron 12.140 millones de dólares, frente a 11.120 millones en el mismo trimestre de 2025.
+
+00:02:01.167 --> 00:02:12.200
+El margen operativo del trimestre
+El margen operativo GAAP avanzó del 17,4 al 18,6 %. El cambio de 1,2 puntos corresponde al conjunto de actividades de la empresa.

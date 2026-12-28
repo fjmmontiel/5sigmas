@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: home-depot-video.jpg
 video_title: The Home Depot · Cómo aplica la IA
 video_summary: Priorizar reposición · Orientar al comprador dentro de la tienda
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: home-depot-video-visual-text.vtt
 video_transcript: home-depot-video-transcript.html
 video_chapters:
-- name: Qué estante reponer primero
+- name: "Reposición y orientación dentro de la tienda"
   start: 0
-  end: 18
-- name: Encontrar un artículo en tienda
-  start: 18
-  end: 36
-- name: La estantería y la visita
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "El alcance inicial de Sidekick"
+  start: 11.033333
+  end: 22.066667
+- name: "Existencias libres para el pasillo"
+  start: 22.066667
+  end: 33.1
+- name: "Qué queda después de la reposición"
+  start: 33.1
+  end: 44.133333
+- name: "Umbral de reposición"
+  start: 44.133333
+  end: 55.166667
+- name: "El presupuesto anual de reposición"
+  start: 55.166667
+  end: 66.2
+- name: "La búsqueda dentro de una tienda"
+  start: 66.2
+  end: 77.233333
+- name: "Tres medidas de cobertura y actividad"
+  start: 77.233333
+  end: 88.266667
+- name: "Umbral de asistencia"
+  start: 88.266667
+  end: 99.3
+- name: "Cuánto vale un minuto por sesión"
+  start: 99.3
+  end: 110.333333
+- name: "Inversión recuperable con la asistencia"
+  start: 110.333333
+  end: 121.366667
+- name: "Ventas netas del grupo"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "Sidekick señala los huecos que debe reponer el personal."
   - "Magic Apron puede indicar dónde encontrar un artículo en la tienda elegida."

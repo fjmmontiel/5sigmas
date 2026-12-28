@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Caterpillar brings operating data into a shared platform.
+00:00:00.000 --> 00:00:09.667
+Operational data behind planning
+Helios brings together Caterpillar product, dealer and customer data. Validation services help determine whether a record can be reused.
 
-00:00:06.250 --> 00:00:12.050
-Models and validation services check those records.
+00:00:09.667 --> 00:00:19.833
+Validate a record
+Before reusing a record the owner checks the source and date. An incomplete identifier leaves the data awaiting verification.
 
-00:00:12.050 --> 00:00:18.000
-The company does not publish the workflow's correction rate.
+00:00:19.833 --> 00:00:30.867
+Identities confirmed per hundred records
+Among a hundred records confirming 92 leaves eight outstanding. If only sixty can be matched to an identity the team has to review forty.
 
-00:00:18.650 --> 00:00:24.250
-Caterpillar is working with NVIDIA on its manufacturing platform.
+00:00:30.867 --> 00:00:41.900
+What happened during the gap?
+The system recorded 120 cycles over six hours of an eight-hour shift. Finding forty more in the gap raises the average from fifteen to twenty per hour.
 
-00:00:24.250 --> 00:00:30.050
-The integration aims to automate steps in forecasting and scheduling.
+00:00:41.900 --> 00:00:52.933
+Initial review hours
+Across ten thousand records spending four tenths of a minute instead of a full minute frees six thousand review minutes. That equals a hundred hours.
 
-00:00:30.050 --> 00:00:36.000
-Plant-level reach remains an open question.
+00:00:52.933 --> 00:01:03.967
+Data correction cost
+The baseline costs $16,000. The assisted route starts at nine thousand before corrections. Six hundred corrections at twelve dollars each produce a $200 loss.
 
-00:00:36.650 --> 00:00:42.250
-For data, compare errors per thousand records.
+00:01:03.967 --> 00:01:15.000
+Investment supported by the savings
+At five hundred corrections a month the balance is a thousand dollars. With constant volume the team could recover twelve thousand dollars during year one.
 
-00:00:42.250 --> 00:00:48.050
-For scheduling, measure forecast error and schedule adherence.
+00:01:15.000 --> 00:01:25.500
+From machine to service desk
+Cat AI Assistant draws on about one and a half million connected assets, manuals, parts catalogues and purchase records.
 
-00:00:48.050 --> 00:00:54.000
-Compare product families and sites under similar loads.
+00:01:25.500 --> 00:01:36.500
+Reach of two fleet tools
+In a separate announcement Caterpillar put the number of assets feeding VisionLink near 1.6 million. The two platforms can cover overlapping populations.
+
+00:01:36.500 --> 00:01:47.000
+Full-year sales and revenues
+Caterpillar ended 2025 with approximately $67.6 billion of sales and revenues compared with $64.8 billion during the prior fiscal year.
+
+00:01:47.000 --> 00:01:57.667
+Caterpillar sales and revenues
+Third-quarter sales and revenues rose from $17,638 million to $20,682 million. Caterpillar reported 17% year-over-year growth.
+
+00:01:57.667 --> 00:02:08.700
+Year-on-year change for the quarter
+The quarterly increase over the prior year totals $3,044 million. Measuring Helios separately would require a cost per validated record.

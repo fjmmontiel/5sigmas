@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Sidekick detects gaps and suggests restocking tasks.
+00:00:00.000 --> 00:00:11.033
+Restocking and helping shoppers in store
+Sidekick uses machine vision and store data to find gaps and prioritise replenishment. A staff member locates the item and checks availability.
 
-00:00:06.250 --> 00:00:12.050
-Staff locate and restock the product.
+00:00:11.033 --> 00:00:22.067
+Initial reach of Sidekick
+In January 2023 Home Depot reported that more than six hundred stores had Sidekick. Application coverage indicates the scale of the initial deployment.
 
-00:00:12.050 --> 00:00:18.000
-Home Depot reported Sidekick in more than 600 stores at launch.
+00:00:22.067 --> 00:00:33.100
+Stock available for the aisle
+Reserved stock comes out of twelve physical units. With seven reserved only five are free, three short of filling the eight shelf spaces.
 
-00:00:18.650 --> 00:00:24.250
-The shopper selects their store.
+00:00:33.100 --> 00:00:44.133
+Stock left after replenishment
+With ten units available eight go to the shelf and two remain as spare capacity. The calculation depends on knowing earlier commitments.
 
-00:00:24.250 --> 00:00:30.050
-Magic Apron can check stock and locate an item.
+00:00:44.133 --> 00:00:55.167
+Replenishment threshold
+Across one thousand tasks at thirty dollars an hour each must save 2.4 minutes to cover $1,200. Saving three minutes leaves three hundred dollars.
 
-00:00:30.050 --> 00:00:36.000
-Local features were live at over 2,000 U.S. stores in August 2026.
+00:00:55.167 --> 00:01:06.200
+Annual replenishment budget
+A monthly balance of three hundred dollars would cover $3,600 of installation costs over a year. A lower task volume extends the payback period.
 
-00:00:36.650 --> 00:00:42.250
-For restocking, measure availability and time per task.
+00:01:06.200 --> 00:01:17.233
+Searching inside a store
+Magic Apron lets customers check inventory and locate an item at a particular store. The answer depends on the location selected by the shopper.
 
-00:00:42.250 --> 00:00:48.050
-For assistance, measure response time and quality per visit.
+00:01:17.233 --> 00:01:28.267
+Three reach and activity measures
+In August 2026 the company reported local features in over two thousand US stores. Millions of monthly questions cover all of Magic Apron.
 
-00:00:48.050 --> 00:00:54.000
-The sources do not isolate the tools' effect on sales.
+00:01:28.267 --> 00:01:39.300
+Assistance threshold
+At five thousand sessions a month and $24 per staff hour, recovering 45 seconds per session covers the monthly cost of $1,500.
+
+00:01:39.300 --> 00:01:50.333
+Value of a minute per session
+One net minute recovered per session adds up to five thousand minutes. This time is worth two thousand dollars. Deducting the tool leaves five hundred per month.
+
+00:01:50.333 --> 00:02:01.367
+Setup budget for in-store assistance
+At that rate six months would fund three thousand dollars in installation expenses. One year of steady activity would cover six thousand dollars.
+
+00:02:01.367 --> 00:02:12.400
+Group net sales
+Home Depot net sales reached $43,398 million in the quarter ending November 1, 2026. The figure covers all sales channels.

@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Analysts use Charlotte AI to prioritize alerts.
+00:00:00.000 --> 00:00:09.833
+What reaches the analyst
+Charlotte AI helps prioritise alerts in Falcon Complete. Analysts review the decisions and focus their attention on exceptional cases.
 
-00:00:06.250 --> 00:00:12.050
-The team reviews its outputs in daily work.
+00:00:09.833 --> 00:00:20.867
+Three different measures
+CrowdStrike reports over 98% agreement with experts and estimates more than forty hours per week using five minutes per alert.
 
-00:00:12.050 --> 00:00:18.000
-In one evaluation, CrowdStrike reported over 98% agreement with its experts.
+00:00:20.867 --> 00:00:31.900
+Approvals per hundred detections
+Among a hundred prioritised detections the scope of approval changes how many proceed to investigation. Confirming an incident takes a further step.
 
-00:00:18.650 --> 00:00:24.250
-The team uses Falcon ASPM to monitor its own applications.
+00:00:31.900 --> 00:00:42.933
+Shared error
+Across a thousand decisions twenty disagreements reveal ten errors. Reviewing agreements can uncover twenty more missed in the first count.
 
-00:00:24.250 --> 00:00:30.050
-That monitoring includes the Charlotte AI service.
+00:00:42.933 --> 00:00:53.967
+Capacity recovered per month
+Cutting review from six to four minutes across five thousand cases releases ten thousand minutes. At $45 per hour that is worth $7,500.
 
-00:00:30.050 --> 00:00:36.000
-The team decides which changes need checking.
+00:00:53.967 --> 00:01:05.000
+The cost of review
+After $4,500 of operating costs, three thousand remains available for extra review. Spending four thousand produces a thousand dollar loss.
 
-00:00:36.650 --> 00:00:42.250
-CrowdStrike reported $1.583 billion in Q3 FY2027 revenue.
+00:01:05.000 --> 00:01:16.033
+How much extra review fits?
+With that budget the team can spend sixty cents per case on additional review. At forty-five dollars per hour that allows 48 seconds per case.
 
-00:00:42.250 --> 00:00:48.050
-In managed service, compare cost per validated case and prioritization errors.
+00:01:16.033 --> 00:01:26.867
+Reviewing the company’s own application
+The product security team uses Falcon ASPM on its own Charlotte AI application to observe changes and dependencies across the service.
 
-00:00:48.050 --> 00:00:54.000
-In product security, track internal changes reviewed on time.
+00:01:26.867 --> 00:01:37.900
+Changes reviewed on time
+If timely reviews rise from eighty to ninety across a hundred eligible changes, ten delays remain. The value depends on the cost of each delay.
+
+00:01:37.900 --> 00:01:48.933
+Quarterly revenue
+Subscriptions contributed about $1,503 million in the quarter and professional services about $80 million. Each category has its own schedule.
+
+00:01:48.933 --> 00:01:59.967
+Quarterly share of subscriptions
+Subscriptions accounted for nearly 95% of quarterly revenue. The figure includes all subscription contracts in this business category.
+
+00:01:59.967 --> 00:02:11.000
+Time basis of the contracts
+At the end of October annual recurring revenue reached approximately $6,261 million. The measure captures the annualised value of subscription contracts.

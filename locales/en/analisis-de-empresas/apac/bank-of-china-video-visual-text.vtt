@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-A developer accepts an AI suggestion. What happens in review?
+00:00:00.000 --> 00:00:11.033
+The life of a code suggestion
+Bank of China introduced a coding assistant. A suggestion can reach the repository, go through review and change again after delivery.
 
-00:00:06.000 --> 00:00:12.000
-Bank of China serves individuals and businesses.
+00:00:11.033 --> 00:00:22.067
+Three measures of the assistant
+The bank reported nearly ten thousand users and over 6,900 monthly active users. It placed code adoption above thirty percent.
 
-00:00:12.000 --> 00:00:18.000
-Operating income reached 659.87 billion yuan in 2025.
+00:00:22.067 --> 00:00:32.900
+Approximate monthly activity
+Using ten thousand as a rounded reference, 6,900 active users represent about 69%. One person can accept multiple suggestions.
 
-00:00:18.000 --> 00:00:24.000
-The bank built over 400 AI assistants for different tasks.
+00:00:32.900 --> 00:00:43.933
+What counts as adopted code
+Three brief suggestions contain ten lines in total and a long one contains ninety. Choosing the three short ones means accepting 75% of suggestions.
 
-00:00:24.000 --> 00:00:30.000
-Its development assistant had over 6,900 monthly active users.
+00:00:43.933 --> 00:00:54.967
+Time saved across the team
+Writing takes twenty minutes less and review takes fifteen extra. Five minutes of corrections are enough to consume the entire difference.
 
-00:00:30.000 --> 00:00:36.000
-The bank reported a code adoption rate above 30%.
+00:00:54.967 --> 00:01:06.000
+What changed in thirty days
+Both teams modify ten deliveries within a month. Separating new requirements from corrections reveals three defects in one team and eight in the other.
 
-00:00:36.000 --> 00:00:42.000
-Suppose writing a change takes twenty minutes less.
+00:01:06.000 --> 00:01:17.033
+The cost of reopening a change
+Across sixty changes, writing saves twenty hours and review consumes fifteen. Ten corrections of half an hour use up the remaining five.
 
-00:00:42.000 --> 00:00:48.000
-If review takes fifteen more minutes, the team saves just five.
+00:01:17.033 --> 00:01:28.067
+From activity to balance
+Quarterly capacity costing 48,000 yuan pays for itself at 120 avoided urgent reviews with a surcharge of four hundred yuan each.
 
-00:00:48.000 --> 00:00:54.000
-How much code still works without fixes a month later?
+00:01:28.067 --> 00:01:39.100
+Investment covered by the reserve
+Avoiding 150 surcharges per quarter leaves twelve thousand yuan. That balance could recover 48,000 yuan of initial investment in four quarters.
+
+00:01:39.100 --> 00:01:50.133
+Two drivers of operating income
+In 2025 net interest income fell by 8,229 million yuan. Other sources of income increased by 35,324 million over the same period.
+
+00:01:50.133 --> 00:02:01.167
+Commercial banking share
+Commercial banking contributed 593,031 million yuan of operating income. Its share puts the scale of the main business in context.
+
+00:02:01.167 --> 00:02:12.200
+Scope of the technology budget
+The bank recorded 25,001 million yuan in financial technology investment and 19,987 employees in technology and digital operations.

@@ -16,19 +16,46 @@ video: mizuho-video.mp4
 video_poster: mizuho-video.jpg
 video_title: Mizuho · De un acta más rápida al presupuesto de IA del banco
 video_summary: Mizuho prevé invertir entre 50.000 y 100.000 millones de yenes en IA en tres años. ¿Cómo comprobar el tiempo que libera un acta automática?
-video_duration: PT54S
+video_duration: PT131.333333S
 video_captions: mizuho-video-visual-text.vtt
 video_transcript: mizuho-video-transcript.html
 video_chapters:
-- name: El presupuesto del banco
+- name: "La reunión se convierte en acta"
   start: 0
-  end: 18
-- name: Un acta de reunión
-  start: 18
-  end: 36
-- name: Después del borrador
-  start: 36
-  end: 54
+  end: 10.333333
+- name: "El primer borrador"
+  start: 10.333333
+  end: 21.366667
+- name: "Del borrador al expediente"
+  start: 21.366667
+  end: 32.033333
+- name: "El martes sigue siendo martes"
+  start: 32.033333
+  end: 43.066667
+- name: "Acciones confirmadas por los asistentes"
+  start: 43.066667
+  end: 54.1
+- name: "¿Está incluida la revisión?"
+  start: 54.1
+  end: 65.133333
+- name: "El mismo tiempo, otra agenda"
+  start: 65.133333
+  end: 76.166667
+- name: "Qué debe producir una hora recuperada"
+  start: 76.166667
+  end: 87.2
+- name: "El equipo central de transformación"
+  start: 87.2
+  end: 98.233333
+- name: "Un intervalo para tres años de IA"
+  start: 98.233333
+  end: 109.266667
+- name: "Una forma de repartir el plan de IA"
+  start: 109.266667
+  end: 120.3
+- name: "Resultados del ejercicio cerrado en marzo"
+  start: 120.3
+  end: 131.333333
 ---
 
 # Mizuho · De un acta más rápida al presupuesto de IA del banco

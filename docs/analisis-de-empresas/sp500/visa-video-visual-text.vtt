@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Visa aporta una señal de riesgo con VAA.
+00:00:00.000 --> 00:00:11.033
+Quién autoriza la compra y quién ejecuta el pago
+Visa Advanced Authorization calcula una señal de riesgo sobre la compra. El banco emisor recibe esa información y decide si autoriza o rechaza el pago.
 
-00:00:06.250 --> 00:00:12.050
-La entidad emisora toma la decisión de autorización.
+00:00:11.033 --> 00:00:22.067
+El alcance de la estimación de Visa
+Visa estima que la herramienta ayudó a prevenir unos 27.000 millones de dólares de fraude en 2022. Una operación puede estar sujeta a varios controles.
 
-00:00:12.050 --> 00:00:18.000
-La contribución aislada del modelo sigue abierta.
+00:00:22.067 --> 00:00:33.100
+Rechazos con confirmación posterior
+De diez pagos rechazados se confirman siete como fraude. Los tres restantes necesitan seguimiento antes de atribuirles un coste por rechazo incorrecto.
 
-00:00:18.650 --> 00:00:24.250
-El comprador aprueba la factura elegible.
+00:00:33.100 --> 00:00:44.133
+Umbral de riesgo
+Evitar ochenta pérdidas de sesenta dólares genera 4.800 dólares brutos. Tras pagar dos mil de servicio quedan 2.800 para absorber 112 rechazos incorrectos.
 
-00:00:24.250 --> 00:00:30.050
-El agente de BILL la paga en el portal de Billtrust.
+00:00:44.133 --> 00:00:55.167
+Tres evidencias distintas
+En un estudio de compra, Visa probó 22 modelos de doce laboratorios en quince situaciones. El 42,8 % de las ejecuciones de selección falló en ese entorno.
 
-00:00:30.050 --> 00:00:36.000
-Visa aporta controles y el proveedor conserva sus reglas.
+00:00:55.167 --> 00:01:06.200
+Quién decide y quién ejecuta el pago
+En el piloto con BILL y Billtrust, el comprador aprueba la factura. Después el agente ejecuta el pago en portales de proveedores participantes.
 
-00:00:36.650 --> 00:00:42.250
-Visa procesó 281.000 millones de transacciones en el ejercicio 2026.
+00:01:06.200 --> 00:01:17.233
+El resultado que comunicó el piloto
+Los socios comunicaron pagos completados de extremo a extremo. Para evaluar el uso recurrente habría que contar facturas elegibles y pagos terminados cada mes.
 
-00:00:42.250 --> 00:00:48.050
-El piloto acreditó pagos de extremo a extremo.
+00:01:17.233 --> 00:01:28.267
+Umbral de factura
+Con cinco mil facturas al mes a treinta dólares por hora hay que liberar 3,2 minutos por factura para pagar ocho mil dólares de operación.
 
-00:00:48.050 --> 00:00:54.000
-Quedan por medir trabajo ahorrado y plazos de cobro.
+00:01:28.267 --> 00:01:39.300
+La inversión que cubre el proceso
+Recuperar cuatro minutos por factura deja dos mil dólares al mes tras la operación. En medio año se podrían cubrir doce mil dólares de implantación.
+
+00:01:39.300 --> 00:01:50.333
+El tamaño de la red antes del piloto
+Visa procesó 281.000 millones de transacciones en el ejercicio fiscal cerrado en septiembre. El anuncio del piloto empresarial llegó el mes siguiente.
+
+00:01:50.333 --> 00:02:01.167
+Ingresos netos de Visa
+Visa registró 45.903 millones de dólares de ingresos netos en el ejercicio 2026 frente a 40.000 millones en el ejercicio anterior.
+
+00:02:01.167 --> 00:02:12.200
+El aumento de los ingresos netos
+La diferencia anual fue de 5.903 millones de dólares. Entre los factores que Visa destacó figuran el volumen transfronterizo y el número de transacciones.

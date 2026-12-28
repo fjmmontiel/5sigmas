@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: berkshire-hathaway-video.jpg
 video_title: Berkshire Hathaway · La IA se mide en las filiales
 video_summary: Gestionar preguntas de póliza y pasar a una persona · Analizar inspecciones ferroviarias con datos de sensores
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: berkshire-hathaway-video-visual-text.vtt
 video_transcript: berkshire-hathaway-video-transcript.html
 video_chapters:
-- name: De una pregunta a un agente
+- name: "Consultas de seguros e inspecciones ferroviarias"
   start: 0
-  end: 18
-- name: Una rueda bajo observación
-  start: 18
-  end: 36
-- name: Dos filiales, dos métricas
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Los minutos según el tipo de consulta"
+  start: 11.033333
+  end: 22.066667
+- name: "El peso de las pólizas anteriores"
+  start: 22.066667
+  end: 33.1
+- name: "El tiempo liberado en consultas"
+  start: 33.1
+  end: 44.133333
+- name: "Coste de atención"
+  start: 44.133333
+  end: 55.166667
+- name: "La inspección de ruedas en movimiento"
+  start: 55.166667
+  end: 66
+- name: "Alcance de las fuentes"
+  start: 66
+  end: 77.033333
+- name: "Revisión ferroviaria hipotética"
+  start: 77.033333
+  end: 88.066667
+- name: "El saldo de la revisión ferroviaria"
+  start: 88.066667
+  end: 99.1
+- name: "Cuánto podría invertir el equipo"
+  start: 99.1
+  end: 110.133333
+- name: "Resultados de dos filiales"
+  start: 110.133333
+  end: 121.166667
+- name: "La evolución del resultado de BNSF"
+  start: 121.166667
+  end: 132.2
 video_takeaways:
   - "En GEICO, el asegurado puede pasar del asistente a una persona."
   - "BNSF combina sensores térmicos y visión para observar ruedas en marcha."

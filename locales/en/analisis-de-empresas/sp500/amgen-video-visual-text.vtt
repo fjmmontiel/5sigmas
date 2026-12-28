@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-The CTO used Copilot to summarize presentations.
+00:00:00.000 --> 00:00:10.667
+Meeting preparation and packaging in Breda
+At Amgen Copilot helps prepare meetings using documents. To check the output the team needs to establish which version supports each figure.
 
-00:00:06.250 --> 00:00:12.050
-The reader still reviews the source material.
+00:00:10.667 --> 00:00:21.333
+Scope of the statements
+In May 2024 Microsoft documented expansion from three hundred early participants to twenty thousand employees with access to Copilot worldwide.
 
-00:00:12.050 --> 00:00:18.000
-Microsoft reported 20,000 employees with access in 2024.
+00:00:21.333 --> 00:00:32.367
+Access and weekly use
+Among twenty thousand enabled staff two scenarios suggest eight thousand and four thousand weekly users. Activity is an assumption in this example.
 
-00:00:18.650 --> 00:00:24.250
-Amgen documented smart cameras at its Breda site.
+00:00:32.367 --> 00:00:43.400
+What share makes use of access?
+Eight thousand weekly users represent forty percent of global access. If use falls to four thousand only one in five people participates.
 
-00:00:24.250 --> 00:00:30.050
-A manager described automating months of manual work in weeks.
+00:00:43.400 --> 00:00:54.433
+Which version does the assistant cite?
+Across fifty searches the assistant retrieves 48 relevant tables. If eight are outdated forty current tables remain, eighty percent of the total.
 
-00:00:30.050 --> 00:00:36.000
-The site gave no error rates or line count.
+00:00:54.433 --> 00:01:05.467
+Preparation time
+Preparing five thousand documents in nine minutes instead of twelve releases fifteen thousand minutes a month. That adds up to 250 hours of work.
 
-00:00:36.650 --> 00:00:42.250
-Amgen reported $36.751 billion in 2025 revenue.
+00:01:05.467 --> 00:01:16.500
+Budget for reviewing documents
+At $40 per hour the recovered capacity is worth $10,000. With licences and support costing six thousand, four thousand remains for corrections and setup.
 
-00:00:42.250 --> 00:00:48.050
-Compare net time and corrections per document.
+00:01:16.500 --> 00:01:27.533
+Review cost
+Two thousand dollars of corrections leave another two thousand a month. Four thousand reaches break-even and five hundred more creates a loss.
 
-00:00:48.050 --> 00:00:54.000
-At Breda, compare setup time and errors per batch of a similar format.
+00:01:27.533 --> 00:01:38.567
+How much the team could recover
+If the team retains two thousand dollars per month after review, six months would cover twelve thousand dollars of initial spending. A year would cover twice that.
+
+00:01:38.567 --> 00:01:48.567
+The Breda packaging case
+At Breda a camera and a team-trained algorithm assist packaging for different markets. The local lead described a shift from months to weeks.
+
+00:01:48.567 --> 00:01:58.733
+Amgen revenue
+Amgen reported quarterly revenue of $10,365 million compared with $9,557 million in the corresponding quarter of 2025.
+
+00:01:58.733 --> 00:02:09.767
+Annual change in revenue
+The annual difference was $808 million. Consolidated figures cover the entire business and the company does not break out the effect of these two tools.

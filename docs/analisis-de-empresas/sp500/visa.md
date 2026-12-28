@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: visa-video.jpg
 video_title: Visa y las decisiones dentro de un pago
 video_summary: Evaluar riesgo antes de autorizar · Ejecutar pagos de facturas B2B ya aprobados
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: visa-video-visual-text.vtt
 video_transcript: visa-video-transcript.html
 video_chapters:
-- name: Una señal en la autorización
+- name: "Quién autoriza la compra y quién ejecuta el pago"
   start: 0
-  end: 18
-- name: Pagar una factura ya aprobada
-  start: 18
-  end: 36
-- name: Qué queda por medir
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "El alcance de la estimación de Visa"
+  start: 11.033333
+  end: 22.066667
+- name: "Rechazos con confirmación posterior"
+  start: 22.066667
+  end: 33.1
+- name: "Umbral de riesgo"
+  start: 33.1
+  end: 44.133333
+- name: "Tres evidencias distintas"
+  start: 44.133333
+  end: 55.166667
+- name: "Quién decide y quién ejecuta el pago"
+  start: 55.166667
+  end: 66.2
+- name: "El resultado que comunicó el piloto"
+  start: 66.2
+  end: 77.233333
+- name: "Umbral de factura"
+  start: 77.233333
+  end: 88.266667
+- name: "La inversión que cubre el proceso"
+  start: 88.266667
+  end: 99.3
+- name: "El tamaño de la red antes del piloto"
+  start: 99.3
+  end: 110.333333
+- name: "Ingresos netos de Visa"
+  start: 110.333333
+  end: 121.166667
+- name: "El aumento de los ingresos netos"
+  start: 121.166667
+  end: 132.2
 video_takeaways:
   - "Visa aporta la señal de riesgo y el emisor decide si autoriza."
   - "El comprador aprueba la factura antes del pago por el agente."

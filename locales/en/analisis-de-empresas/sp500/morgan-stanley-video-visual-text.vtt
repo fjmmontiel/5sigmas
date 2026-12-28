@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-With consent, Debrief takes notes and suggests actions.
+00:00:00.000 --> 00:00:10.500
+From meeting to note and email
+With consent Debrief prepares a meeting note in Salesforce and a follow-up draft. The adviser reviews the content before sending the email.
 
-00:00:06.250 --> 00:00:12.050
-It saves a note and drafts a follow-up.
+00:00:10.500 --> 00:00:21.533
+Which documents does consent cover?
+Across a hundred meetings the scope of consent changes what may be retained. The third scenario produces a hundred notes and seventy drafts.
 
-00:00:12.050 --> 00:00:18.000
-The advisor can edit the draft before sending it.
+00:00:21.533 --> 00:00:32.533
+Reviewing the follow-up
+Before completing follow-up the adviser checks each commitment against its owner and due date. A missing detail requires another look at the notes.
 
-00:00:18.650 --> 00:00:24.250
-AskResearchGPT extends the internal search tool.
+00:00:32.533 --> 00:00:43.567
+Two copies of the same agreement
+Seven of eight initial errors are fixed in the email. If only four corrections reach the calendar there are still four incorrect reminders.
 
-00:00:24.250 --> 00:00:30.050
-It brings together findings from multiple reports and links to sources.
+00:00:43.567 --> 00:00:54.600
+Initial work time
+Two hundred monthly meetings require one hundred hours of note preparation. At fifteen minutes of initial review per meeting the work falls to fifty hours.
 
-00:00:30.050 --> 00:00:36.000
-The employee can check the draft before using it.
+00:00:54.600 --> 00:01:05.633
+Follow-up corrections
+Baseline cost is $9,600. The assisted route costs $8,100 before corrections. With twelve corrections the remaining margin is sixty dollars.
 
-00:00:36.650 --> 00:00:42.250
-One advisor estimated saving about 30 minutes per meeting.
+00:01:05.633 --> 00:01:16.667
+Budget with eight corrections
+At $120 per correction eight corrections leave $540 per month. At that activity level a year could cover $6,480 of setup costs.
 
-00:00:42.250 --> 00:00:48.050
-Check omissions and corrections across comparable meetings.
+00:01:16.667 --> 00:01:26.833
+Assistant adoption by teams
+In June 2024 Morgan Stanley reported that 98% of adviser teams had adopted Assistant, which launched the preceding September.
 
-00:00:48.050 --> 00:00:54.000
-For research, measure time and accuracy with citations.
+00:01:26.833 --> 00:01:37.667
+Scale of internal research
+AskResearchGPT assembles information and links sources for verification. Morgan Stanley reported producing over seventy thousand research reports a year.
+
+00:01:37.667 --> 00:01:48.167
+Firmwide net revenues
+Morgan Stanley annual net revenue increased from $61,761 million in 2024 to $70,645 million in 2025 across the firm.
+
+00:01:48.167 --> 00:01:59.200
+Two major banking businesses
+In 2025 Wealth Management contributed $31,754 million while Institutional Securities recorded $33,080 million. Both figures cover the full year.
+
+00:01:59.200 --> 00:02:10.233
+The quarter at Wealth Management
+In the third quarter of 2026 net revenue reached $20.3 billion. Wealth Management reported a pretax margin of 30.4% for the period.

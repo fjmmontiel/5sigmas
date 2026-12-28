@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-The bakery manager starts with sales history.
+00:00:00.000 --> 00:00:11.000
+How much bread to bake each morning
+The bakery estimates how many items to bake each day. In a trial described by SAP the automated forecast was compared with an experienced manager’s forecast.
 
-00:00:06.250 --> 00:00:12.050
-An SAP proof of concept automated daily forecasts.
+00:00:11.000 --> 00:00:22.033
+What we know about search
+SAP reported a five percent advantage without defining the metric. The publication leaves the number of items saved from waste unknown.
 
-00:00:12.050 --> 00:00:18.000
-The published result leaves the metric and store count unspecified.
+00:00:22.033 --> 00:00:33.067
+Two ways to end up with four loaves
+Each shift sells 84 loaves. Baking a hundred and donating twelve leaves four to discard. Baking 88 also leaves four with less production.
 
-00:00:18.650 --> 00:00:24.250
-The partner documents a change to Costco's search tool.
+00:00:33.067 --> 00:00:44.100
+Waste avoided across ten stores
+Ten stores avoid twenty discarded items each day. Over thirty days they save six thousand items. At a dollar each that releases six thousand dollars.
 
-00:00:24.250 --> 00:00:30.050
-The Vertex AI integration ranks results.
+00:00:44.100 --> 00:00:55.133
+The bakery margin
+After paying $4,500 for service and review, losing five dollars of margin per store each day consumes the entire monthly saving.
 
-00:00:30.050 --> 00:00:36.000
-Coverage and the effect on conversion remain open.
+00:00:55.133 --> 00:01:06.167
+The cost of missed sales
+If the lost margin reaches fifty dollars per store per day, the monthly cost rises to fifteen thousand and the balance falls to negative $13,500.
 
-00:00:36.650 --> 00:00:42.250
-In the bakery, compare labor and waste.
+00:01:06.167 --> 00:01:16.667
+Ranking catalogue search results
+Improving documented a Google Vertex AI Search for Retail integration to rank catalogue items. The model supports personalised search results.
 
-00:00:42.250 --> 00:00:48.050
-In search, measure relevance and cost per query.
+00:01:16.667 --> 00:01:27.700
+What a tenth of a point contributes
+Across a hundred thousand sessions a gain of one tenth of a percentage point in delivered orders gives a hundred extra orders. Each contributes six dollars.
 
-00:00:48.050 --> 00:00:54.000
-Costco's reported results cover the whole business.
+00:01:27.700 --> 00:01:38.733
+The value of a search
+After paying five hundred dollars for search one hundred dollars remains per month. Ten returns costing ten dollars each use up the balance.
+
+00:01:38.733 --> 00:01:49.767
+Recoverable search investment
+With five returns search leaves fifty dollars per month to finance setup. A full year of steady activity would cover six hundred dollars.
+
+00:01:49.767 --> 00:02:00.800
+Sales and membership fees
+Costco closed its 52-week fiscal year with net sales of $297,247 million and membership fees of $5,907 million.
+
+00:02:00.800 --> 00:02:11.833
+Annual share of membership fees
+Membership fees accounted for close to two percent of Costco revenue. In September the company reported operating 939 warehouses.

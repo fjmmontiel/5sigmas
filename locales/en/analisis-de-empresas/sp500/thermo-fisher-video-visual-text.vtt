@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-The team extracts fields from invoices and purchasing documents.
+00:00:00.000 --> 00:00:10.167
+When an invoice needs review
+Thermo Fisher used UiPath to extract fields from invoices. Shared services teams reviewed cases that needed further information.
 
-00:00:06.250 --> 00:00:12.050
-Exceptions go to review.
+00:00:10.167 --> 00:00:21.200
+Invoices in the UiPath workflow
+The team processed roughly 824,000 invoices per year. Its lead reported 70% less processing time and about 53% of invoices handled without human input.
 
-00:00:12.050 --> 00:00:18.000
-The operations lead reported about 53% processed without human intervention.
+00:00:21.200 --> 00:00:32.233
+Time to resolve an invoice
+A matching invoice requires five minutes for extraction and checking. When the amount is uncertain validation raises total time to eighteen minutes.
 
-00:00:18.650 --> 00:00:24.250
-An agent interprets the text of a request.
+00:00:32.233 --> 00:00:43.267
+How much is still due for delivery?
+Ten units are invoiced at a thousand euros each. If six arrive, goods worth four thousand euros are outstanding before the record is complete.
 
-00:00:24.250 --> 00:00:30.050
-Thermo Fisher and OutSystems described request classification and routing.
+00:00:43.267 --> 00:00:54.300
+Minutes recovered each month
+Cutting invoice processing from eight to five minutes releases five hundred hours across ten thousand invoices. At $32 per hour they are worth $16,000.
 
-00:00:30.050 --> 00:00:36.000
-The vendor reported improvements for tickets handled in that workflow.
+00:00:54.300 --> 00:01:05.333
+The cost of corrections
+After nine thousand dollars in system costs seven thousand is available for corrections. At eight thousand dollars of corrections the balance turns negative.
 
-00:00:36.650 --> 00:00:42.250
-For invoices, measure cost per accurate record.
+00:01:05.333 --> 00:01:16.367
+Spending limit for the system
+If corrections cost four thousand dollars each month the team could spend up to twelve thousand on the system. That leaves three thousand above current cost.
 
-00:00:42.250 --> 00:00:48.050
-For support, measure cost per resolved case without reopening.
+00:01:16.367 --> 00:01:27.400
+Support time
+Across two thousand monthly enquiries cutting active work from ten to seven minutes per case releases a hundred hours. Follow-up must include reopenings.
 
-00:00:48.050 --> 00:00:54.000
-Include exceptions and supervision time.
+00:01:27.400 --> 00:01:38.433
+The full cost of support
+At forty dollars an hour the time is worth four thousand dollars. The system costs $2,500 and reopened cases use another thousand, leaving five hundred.
+
+00:01:38.433 --> 00:01:49.467
+The business in fiscal 2025
+In 2025 Thermo Fisher reported $44,556 million of revenue and $7,746 million of operating income under US accounting standards.
+
+00:01:49.467 --> 00:02:00.500
+Quarterly revenue
+Revenue reached $12,140 million during the third quarter of 2026 compared with $11,120 million in the corresponding quarter a year earlier.
+
+00:02:00.500 --> 00:02:11.533
+Operating margin for the quarter
+GAAP operating margin increased from 17.4 to 18.6%. The change of 1.2 percentage points covers all of the company’s activities.

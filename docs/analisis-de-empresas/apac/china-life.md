@@ -16,19 +16,46 @@ video: china-life-video.mp4
 video_poster: china-life-video.jpg
 video_title: China Life · ¿Se puede corregir la fecha con la voz?
 video_summary: China Life permite iniciar un parte por voz. Qué distingue esa función de los asistentes de IA y de la atención telefónica en 53 dialectos.
-video_duration: PT54S
+video_duration: PT132.2S
 video_captions: china-life-video-visual-text.vtt
 video_transcript: china-life-video-transcript.html
 video_chapters:
-- name: Sin tocar el teclado
+- name: "El día que figura en el parte"
   start: 0
-  end: 18
-- name: La ayuda dentro y fuera de la aplicación
-  start: 18
-  end: 36
-- name: La fecha equivocada
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Dónde encontrar cada función"
+  start: 11.033333
+  end: 21.866667
+- name: "Quién usa cada canal"
+  start: 21.866667
+  end: 32.9
+- name: "Lo que ocurre tras el error"
+  start: 32.9
+  end: 43.933333
+- name: "El mismo parte, tres fechas a la vista"
+  start: 43.933333
+  end: 54.966667
+- name: "Cómo se propaga la corrección"
+  start: 54.966667
+  end: 66
+- name: "Qué parte del coste se recupera"
+  start: 66
+  end: 77.033333
+- name: "Saldo de la lectura selectiva"
+  start: 77.033333
+  end: 88.066667
+- name: "Presupuesto inicial recuperable"
+  start: 88.066667
+  end: 99.1
+- name: "El crecimiento según la partida"
+  start: 99.1
+  end: 110.133333
+- name: "Escala de la tramitación"
+  start: 110.133333
+  end: 121.166667
+- name: "Pagos por siniestros del semestre"
+  start: 121.166667
+  end: 132.2
 ---
 
 # China Life · ¿Se puede corregir la fecha con la voz?

@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: ge-aerospace-video.jpg
 video_title: GE Aerospace · Cómo aplica la IA
 video_summary: Revisar imágenes de álabes con el motor instalado · Anticipar piezas para visitas al taller
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: ge-aerospace-video-visual-text.vtt
 video_transcript: ge-aerospace-video-transcript.html
 video_chapters:
-- name: Una inspección en un motor civil
+- name: "La inspección de un álabe del GEnx"
   start: 0
-  end: 18
-- name: Piezas antes de la visita al taller
-  start: 18
-  end: 36
-- name: Tiempo de técnico y de taller
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "La duración de la tarea de inspección"
+  start: 11.033333
+  end: 22.066667
+- name: "De imágenes a piezas"
+  start: 22.066667
+  end: 33.1
+- name: "El tiempo de inspección dentro de la parada"
+  start: 33.1
+  end: 44.133333
+- name: "Umbral de tiempo de inspección"
+  start: 44.133333
+  end: 55.166667
+- name: "Qué piezas pedir antes de la visita"
+  start: 55.166667
+  end: 66.2
+- name: "Tres medidas del servicio civil"
+  start: 66.2
+  end: 77.233333
+- name: "Valor del plazo de taller"
+  start: 77.233333
+  end: 88.266667
+- name: "Cuánto podría invertir el taller"
+  start: 88.266667
+  end: 99.3
+- name: "Dos bases para los ingresos de GE"
+  start: 99.3
+  end: 110.333333
+- name: "Ingresos comerciales de Q3 2026"
+  start: 110.333333
+  end: 121.366667
+- name: "El peso del servicio en motores comerciales"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "Un técnico examina imágenes de los álabes del GEnx."
   - "Los planificadores anticipan los pedidos de piezas para motores LEAP."

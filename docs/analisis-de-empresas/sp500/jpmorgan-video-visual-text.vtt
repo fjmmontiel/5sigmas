@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-La carta de CIB del informe anual 2025 describe la revisión de transacciones.
+00:00:00.000 --> 00:00:11.033
+Revisión de pagos y asistencia en el trabajo
+La banca comercial y de inversión de JPMorgan comunicó que revisaba más del doble de transacciones. El número de comprobaciones manuales se redujo a la mitad.
 
-00:00:06.250 --> 00:00:12.050
-CIB comunicó más del doble de volumen revisado.
+00:00:11.033 --> 00:00:22.067
+Tres medidas del caso CIB
+Cada indicador se compara con su propia referencia. Revisar más operaciones con menos comprobaciones deja pendiente medir el tiempo total de los operadores.
 
-00:00:12.050 --> 00:00:18.000
-Las comprobaciones manuales bajaron a la mitad. La carta no da periodo ni recuentos de partida.
+00:00:22.067 --> 00:00:33.100
+Cuándo disminuye la cola de revisión
+Con 120 entradas y cien revisiones, la cola crece en veinte expedientes. Para reducirla con doscientas entradas hay que superar esa cifra de cierres.
 
-00:00:18.650 --> 00:00:24.250
-LLM Suite empezó apoyando ideas y borradores.
+00:00:33.100 --> 00:00:44.133
+Umbral de revisión
+Sobre diez mil operaciones a 45 dólares por hora hay que liberar 1,6 minutos por operación para cubrir doce mil dólares de costes mensuales.
 
-00:00:24.250 --> 00:00:30.050
-La carta de Operaciones comunicó el despliegue de Employee Assistant.
+00:00:44.133 --> 00:00:55.167
+El uso interno de LLM Suite
+En 2025, más de 65.000 empleados de CIB utilizaban activamente LLM Suite. Este recuento cubre personas que usaban el producto interno.
 
-00:00:30.050 --> 00:00:36.000
-La carta indica que el personal puede pedir ayuda y actuar. No detalla requisitos de aprobación.
+00:00:55.167 --> 00:01:06.200
+De la pregunta a una gestión interna
+Employee Assistant se desplegó como vía de entrada para pedir ayuda y realizar gestiones. Cada solicitud puede acabar en respuesta, acción o derivación.
 
-00:00:36.650 --> 00:00:42.250
-El banco anunció un presupuesto tecnológico total para 2026 de unos 19.800 millones de dólares.
+00:01:06.200 --> 00:01:17.233
+Volver a abrir el expediente
+Cien resúmenes liberan cien minutos. Si una segunda revisión tarda veinte, cinco reaperturas adicionales consumen todo el tiempo recuperado.
 
-00:00:42.250 --> 00:00:48.050
-En revisión, mide tiempo por caso y correcciones.
+00:01:17.233 --> 00:01:28.267
+Umbral del asistente
+En cinco mil solicitudes a cuarenta dólares por hora, la asistencia tiene que ahorrar 2,4 minutos por petición para cubrir ocho mil dólares.
 
-00:00:48.050 --> 00:00:54.000
-En el asistente, mide solicitudes resueltas y derivadas.
+00:01:28.267 --> 00:01:39.300
+Inversión recuperable con tres minutos
+Ahorrar tres minutos por solicitud deja dos mil dólares mensuales tras la operación. Si se mantiene, permite financiar hasta 24.000 dólares el primer año.
+
+00:01:39.300 --> 00:01:50.333
+El presupuesto tecnológico del grupo
+JPMorgan anunció unos 19.800 millones de dólares para tecnología en 2026, cerca de un diez por ciento más. El importe incluye infraestructura y otros programas.
+
+00:01:50.333 --> 00:02:01.367
+JPMorgan Chase · Q3
+Los ingresos netos reportados pasaron de 46.427 a 50.172 millones de dólares. Los gastos distintos de intereses subieron a 27.295 millones.
+
+00:02:01.367 --> 00:02:12.400
+El resultado consolidado de JPMorgan
+El beneficio neto de todo el grupo alcanzó 15.305 millones de dólares. Para valorar el impacto del asistente hacen falta datos del proceso interno.

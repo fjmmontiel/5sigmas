@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-El responsable parte del historial de ventas.
+00:00:00.000 --> 00:00:10.500
+Cuánto pan hornear cada mañana
+La panadería estima cuántas unidades hornear cada día. En una prueba descrita por SAP, la previsión automática se comparó con la de un responsable experimentado.
 
-00:00:06.250 --> 00:00:12.050
-Una prueba de SAP automatizó previsiones diarias.
+00:00:10.500 --> 00:00:21.533
+Qué se sabe de la búsqueda
+SAP comunicó una ventaja del cinco por ciento sin definir la métrica. La publicación no permite convertir el porcentaje en unidades de desperdicio evitado.
 
-00:00:12.050 --> 00:00:18.000
-El resultado publicado no identifica la métrica ni cuántas tiendas participaron.
+00:00:21.533 --> 00:00:32.567
+Dos formas de acabar con cuatro panes
+Se venden 84 panes en los tres turnos. Hornear cien y donar doce deja cuatro para desechar. Hornear 88 también deja cuatro, con menor producción.
 
-00:00:18.650 --> 00:00:24.250
-El socio documenta un cambio en el buscador de Costco.
+00:00:32.567 --> 00:00:43.600
+El desperdicio evitado en diez tiendas
+Diez tiendas evitan veinte descartes diarios cada una. En treinta días suman seis mil unidades. A un dólar por unidad se liberan seis mil dólares.
 
-00:00:24.250 --> 00:00:30.050
-La integración con Vertex AI ordena los resultados.
+00:00:43.600 --> 00:00:54.633
+El margen de la panadería
+Después de pagar 4.500 dólares por el servicio y la revisión, perder cinco dólares de margen por tienda y día absorbe todo el ahorro del mes.
 
-00:00:30.050 --> 00:00:36.000
-La cobertura y el efecto en conversión siguen abiertos.
+00:00:54.633 --> 00:01:05.667
+El coste de dejar ventas sin atender
+Si el margen perdido llega a cincuenta dólares diarios por tienda, el coste mensual alcanza quince mil dólares y el saldo queda en 13.500 dólares negativos.
 
-00:00:36.650 --> 00:00:42.250
-En panadería, compara esfuerzo y desperdicio.
+00:01:05.667 --> 00:01:16.700
+El orden de la búsqueda en el catálogo
+Improving documentó una integración de Google Vertex AI Search for Retail para ordenar el catálogo. El modelo permite personalizar los resultados de la consulta.
 
-00:00:42.250 --> 00:00:48.050
-En búsqueda, mide relevancia y coste por consulta.
+00:01:16.700 --> 00:01:27.733
+Qué aporta una décima de punto
+En cien mil sesiones, un aumento de una décima de punto en pedidos entregados equivale a cien pedidos adicionales. Cada uno aporta seis dólares.
 
-00:00:48.050 --> 00:00:54.000
-Los resultados de Costco abarcan todo el negocio.
+00:01:27.733 --> 00:01:38.767
+Qué aporta una búsqueda
+Tras pagar quinientos dólares por la búsqueda quedan cien dólares al mes. Diez devoluciones a diez dólares cada una consumen el saldo completo.
+
+00:01:38.767 --> 00:01:49.800
+Inversión recuperable con la búsqueda
+Con cinco devoluciones, la búsqueda deja cincuenta dólares al mes para financiar la implantación. Un año de actividad constante cubriría seiscientos dólares.
+
+00:01:49.800 --> 00:02:00.833
+Ventas y cuotas de socios
+Costco cerró el ejercicio de 52 semanas con ventas netas de 297.247 millones de dólares y cuotas de socios de 5.907 millones.
+
+00:02:00.833 --> 00:02:11.867
+El peso anual de las cuotas de socios
+Las cuotas aportaron cerca del dos por ciento de los ingresos de Costco. En septiembre la compañía comunicó que contaba con 939 almacenes.

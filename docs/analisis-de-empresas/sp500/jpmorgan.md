@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: jpmorgan-video.jpg
 video_title: JPMorgan y la revisión de operaciones
 video_summary: Revisar transacciones con menos comprobaciones manuales · Pedir ayuda y actuar desde un entorno de trabajo interno
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: jpmorgan-video-visual-text.vtt
 video_transcript: jpmorgan-video-transcript.html
 video_chapters:
-- name: Revisar transacciones
+- name: "Revisión de pagos y asistencia en el trabajo"
   start: 0
-  end: 18
-- name: Una entrada para pedir ayuda
-  start: 18
-  end: 36
-- name: Qué mide cada flujo
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Tres medidas del caso CIB"
+  start: 11.033333
+  end: 22.066667
+- name: "Cuándo disminuye la cola de revisión"
+  start: 22.066667
+  end: 33.1
+- name: "Umbral de revisión"
+  start: 33.1
+  end: 44.133333
+- name: "El uso interno de LLM Suite"
+  start: 44.133333
+  end: 55.166667
+- name: "De la pregunta a una gestión interna"
+  start: 55.166667
+  end: 66.2
+- name: "Volver a abrir el expediente"
+  start: 66.2
+  end: 77.233333
+- name: "Umbral del asistente"
+  start: 77.233333
+  end: 88.266667
+- name: "Inversión recuperable con tres minutos"
+  start: 88.266667
+  end: 99.3
+- name: "El presupuesto tecnológico del grupo"
+  start: 99.3
+  end: 110.333333
+- name: "JPMorgan Chase · Q3"
+  start: 110.333333
+  end: 121.366667
+- name: "El resultado consolidado de JPMorgan"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "CIB comunicó más del doble de volumen revisado."
   - "Las comprobaciones manuales se redujeron a la mitad según el banco."

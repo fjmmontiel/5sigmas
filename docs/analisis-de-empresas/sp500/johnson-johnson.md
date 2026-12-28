@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: johnson-johnson-video.jpg
 video_title: Johnson & Johnson · Cómo aplica la IA
 video_summary: Priorizar centros para ensayos · Preparar decisiones de inventario y distribución
-video_duration: PT54S
+video_duration: PT132.333333S
 video_captions: johnson-johnson-video-visual-text.vtt
 video_transcript: johnson-johnson-video-transcript.html
 video_chapters:
-- name: Identificar centros para evaluación
+- name: "Cómo se forma una lista de centros"
   start: 0
-  end: 18
-- name: Preparar una decisión de inventario
-  start: 18
-  end: 36
-- name: Tiempo de activación y nivel de servicio
-  start: 36
-  end: 54
+  end: 11
+- name: "Qué falta para evaluar un centro"
+  start: 11
+  end: 22
+- name: "Qué centros pasan la evaluación"
+  start: 22
+  end: 33.033333
+- name: "El trabajo que termina sin aprobación"
+  start: 33.033333
+  end: 44.066667
+- name: "Horas iniciales de revisión"
+  start: 44.066667
+  end: 55.1
+- name: "El coste de referencia del trimestre"
+  start: 55.1
+  end: 66.133333
+- name: "El coste de las revisiones adicionales"
+  start: 66.133333
+  end: 77.166667
+- name: "El presupuesto recuperable en un año"
+  start: 77.166667
+  end: 88.2
+- name: "La planificación de inventario"
+  start: 88.2
+  end: 99.233333
+- name: "Cómo seguir un pedido en la red"
+  start: 99.233333
+  end: 110.266667
+- name: "Ventas de J&J"
+  start: 110.266667
+  end: 121.3
+- name: "El aumento de las ventas mundiales"
+  start: 121.3
+  end: 132.333333
 video_takeaways:
   - "El equipo clínico valora la viabilidad de los centros candidatos."
   - "Agent Alpha reúne datos de planificación y distribución."

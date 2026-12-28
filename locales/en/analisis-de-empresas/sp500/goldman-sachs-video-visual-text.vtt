@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Engineering moved from autocomplete to using agents for parts of implementation.
+00:00:00.000 --> 00:00:10.333
+Code changes and market briefs
+Goldman Sachs engineers define objectives and instructions for a software change. Agents prepare part of the work and the team reviews it.
 
-00:00:06.250 --> 00:00:12.050
-The engineer sets the goal and guides the work.
+00:00:10.333 --> 00:00:21.367
+From a general assistant to agents
+The firm reported company-wide access to GS AI Assistant in 2025. In December 2026 it described how engineering work moved beyond code completion.
 
-00:00:12.050 --> 00:00:18.000
-The source gives no accepted-change or defect counts by repository.
+00:00:21.367 --> 00:00:32.400
+Which changes receive approval?
+Of a hundred proposals eighty may pass tests and only seventy receive approval. In another scenario twenty pass tests and all remain blocked.
 
-00:00:18.650 --> 00:00:24.250
-Marquee AI was described as an internal tool.
+00:00:32.400 --> 00:00:43.433
+The cost of revisiting code
+A hundred attempts saving nine minutes each free fifteen hours. With ten corrections of two hours the team ends up spending five extra hours.
 
-00:00:24.250 --> 00:00:30.050
-It brings together research and data to answer a market query.
+00:00:43.433 --> 00:00:54.467
+Initial work hours
+In another simulation a hundred changes taking six hours each require six hundred hours. The assisted route drops to four hundred before rework.
 
-00:00:30.050 --> 00:00:36.000
-The team can trace claims and calculations.
+00:00:54.467 --> 00:01:05.500
+Cost of rework
+The baseline costs $64,000 and the assisted route starts at fifty thousand. Twenty-eight issues at five hundred dollars each absorb the difference.
 
-00:00:36.650 --> 00:00:42.250
-Goldman Sachs reported $18.679 billion in Q3 2026 net revenues.
+00:01:05.500 --> 00:01:16.533
+Recoverable initial spending
+With twenty issues the monthly balance of four thousand dollars would cover $48,000 of installation costs over a year if activity holds steady.
 
-00:00:42.250 --> 00:00:48.050
-Compare time and rework per accepted software change.
+00:01:16.533 --> 00:01:27.567
+From sources to an internal report
+To summarise market information Marquee AI breaks the question down and retrieves research, commentary and data. A reviewer can trace the sources.
 
-00:00:48.050 --> 00:00:54.000
-For market queries, track accuracy with citations and review time.
+00:01:27.567 --> 00:01:38.600
+Verify a market answer
+If a figure uses a different unit or period the reviewer goes back to the source and repeats the calculation before using the result.
+
+00:01:38.600 --> 00:01:49.633
+Full-year Goldman Sachs results
+Goldman Sachs reported $58,283 million in 2025 net revenues compared with $53,512 million in 2024. Net earnings reached about $17,180 million.
+
+00:01:49.633 --> 00:02:00.667
+Quarterly net revenues
+Quarterly net revenue grew from $15,184 million to $18,679 million. Both columns cover the third quarter of the respective year.
+
+00:02:00.667 --> 00:02:11.700
+Revenue, earnings and return on equity
+In the third quarter of 2026 net earnings reached $5,294 million. Annualised return on common equity came to 18.7%.

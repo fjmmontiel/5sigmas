@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Lilly describes testing changes using virtual models of sites.
+00:00:00.000 --> 00:00:10.333
+Three operating checks
+Lilly describes how a virtual model of a factory lets teams examine proposed changes before moving them to the physical facility.
 
-00:00:06.250 --> 00:00:12.050
-It also reports assisted visual inspection on autoinjector lines.
+00:00:10.333 --> 00:00:20.167
+What reaches the inspection station
+The company also reports assisted visual inspection on autoinjector lines. The analysis separates accepted units from items that require review.
 
-00:00:12.050 --> 00:00:18.000
-Measure conforming units, rejected items and review.
+00:00:20.167 --> 00:00:31.200
+How many sources cover the same stage?
+A single specification can have a primary source and up to two alternatives. This example counts the qualified sources in each case.
 
-00:00:18.650 --> 00:00:24.250
-Anthropic reported access for about 10,000 people in July 2025.
+00:00:31.200 --> 00:00:42.233
+A line’s first year
+A line rated at a hundred units per month has annualised capacity of 1,200. With six months of startup it delivers six hundred in year one.
 
-00:00:24.250 --> 00:00:30.050
-Lilly’s team added controls and an internal catalog.
+00:00:42.233 --> 00:00:53.267
+Access to the catalogue of tools
+Anthropic reported access for about ten thousand people at Lilly in July 2025. An internal catalogue adds checks before each tool reaches staff.
 
-00:00:30.050 --> 00:00:36.000
-Access and use have different denominators.
+00:00:53.267 --> 00:01:04.267
+What to review before approval
+A proposal with clear permissions follows ordinary review. When the version changes or descriptions of data are missing the owner needs clarification.
 
-00:00:36.650 --> 00:00:42.250
-The provider describes an assisted first review for the catalog.
+00:01:04.267 --> 00:01:15.300
+Initial review effort
+Twenty proposals requiring forty hours of review each add up to eight hundred hours. With assistance initial review drops to 480 hours.
 
-00:00:42.250 --> 00:00:48.050
-Which tools get approved and used remains to be measured.
+00:01:15.300 --> 00:01:26.333
+Submissions requiring rework
+The team reworks two out of twenty proposals in the usual process. With assistance five require more work at €1,600 per proposal.
 
-00:00:48.050 --> 00:00:54.000
-Compare errors and rework under the same standard.
+00:01:26.333 --> 00:01:37.367
+Rework changes the balance
+With five proposals reworked the assisted route costs €48,800 and saves €2,400. Two more turn the gain into an eight hundred euro loss.
+
+00:01:37.367 --> 00:01:48.400
+Lilly quarterly revenue
+Lilly recorded $24,397 million in quarterly revenue compared with $17,601 million one year earlier. The company attributed most growth to two products.
+
+00:01:48.400 --> 00:01:59.433
+Investments announced for two plants
+Announcements for Lehigh Valley and Houston total $3.5 billion and $6.5 billion respectively. The amounts cover the complete industrial facilities.
+
+00:01:59.433 --> 00:02:09.433
+Expected employment in Houston
+In Houston the company expects over six hundred permanent jobs. Tracking progress means distinguishing construction, opening and steady production.

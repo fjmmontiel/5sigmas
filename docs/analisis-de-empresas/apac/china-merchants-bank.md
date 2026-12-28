@@ -16,19 +16,46 @@ video: china-merchants-bank-video.mp4
 video_poster: china-merchants-bank-video.jpg
 video_title: China Merchants Bank · El trabajo que queda después del 99,4 %
 video_summary: China Merchants Bank comunicó un 99,4 % de éxito al primer intento. Las excepciones explican cuánto trabajo sigue en manos de un especialista.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: china-merchants-bank-video-visual-text.vtt
 video_transcript: china-merchants-bank-video-transcript.html
 video_chapters:
-- name: La primera petición
+- name: "Del porcentaje a los casos"
   start: 0
-  end: 18
-- name: El porcentaje del banco
-  start: 18
-  end: 36
-- name: Cuánto pesa una excepción
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "El resultado que publicó el banco"
+  start: 11.033333
+  end: 22.066667
+- name: "¿Clientes de qué canal?"
+  start: 22.066667
+  end: 33.1
+- name: "La unidad detrás del número"
+  start: 33.1
+  end: 44.133333
+- name: "Los clientes de operaciones complejas"
+  start: 44.133333
+  end: 55.166667
+- name: "Sesenta casos por resolver"
+  start: 55.166667
+  end: 66.2
+- name: "Sesenta excepciones al cierre del día"
+  start: 66.2
+  end: 77.233333
+- name: "De la actividad al saldo"
+  start: 77.233333
+  end: 88.266667
+- name: "El segundo día cambia el saldo"
+  start: 88.266667
+  end: 99.3
+- name: "Inversión con treinta casos resueltos"
+  start: 99.3
+  end: 110.333333
+- name: "Dos movimientos opuestos"
+  start: 110.333333
+  end: 121.366667
+- name: "Inversión tecnológica de la entidad"
+  start: 121.366667
+  end: 132.4
 ---
 
 # China Merchants Bank · El trabajo que queda después del 99,4 %

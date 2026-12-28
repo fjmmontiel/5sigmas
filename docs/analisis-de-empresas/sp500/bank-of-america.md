@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: bank-of-america-video.jpg
 video_title: Bank of America · Cómo aplica la IA
 video_summary: Asistir durante una llamada de servicio · Preparar respuestas sobre tesorería corporativa
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: bank-of-america-video-visual-text.vtt
 video_transcript: bank-of-america-video-transcript.html
 video_chapters:
-- name: Una pista durante la llamada
+- name: "Lo que el agente ve durante la llamada"
   start: 0
-  end: 18
-- name: Preparar una respuesta de tesorería
-  start: 18
-  end: 36
-- name: Qué cuesta resolver cada caso
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Tres medidas de alcance y resultado"
+  start: 11.033333
+  end: 22.066667
+- name: "Cuánto contexto confirma el agente"
+  start: 22.066667
+  end: 33.1
+- name: "Los hitos acumulados de Erica"
+  start: 33.1
+  end: 44.133333
+- name: "Cuántas veces vuelve una consulta"
+  start: 44.133333
+  end: 55.166667
+- name: "Umbral de llamadas"
+  start: 55.166667
+  end: 66.2
+- name: "El presupuesto recuperable en seis meses"
+  start: 66.2
+  end: 77.233333
+- name: "Preparar una respuesta de tesorería"
+  start: 77.233333
+  end: 88.266667
+- name: "El calendario de AskGPS"
+  start: 88.266667
+  end: 99.3
+- name: "Umbral de tesorería"
+  start: 99.3
+  end: 110.333333
+- name: "Bank of America · tercer trimestre"
+  start: 110.333333
+  end: 121.366667
+- name: "Dónde se concentra la inversión tecnológica"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "EricaAssist resume el motivo de la llamada para el agente."
   - "AskGPS reúne información interna para los especialistas de tesorería."

@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: mastercard-video.jpg
 video_title: Mastercard · Cómo aplica la IA
 video_summary: Resolver dudas en la implantación de productos · Identificar oportunidades internas
-video_duration: PT54S
+video_duration: PT130.633333S
 video_captions: mastercard-video-visual-text.vtt
 video_transcript: mastercard-video-transcript.html
 video_chapters:
-- name: Resolver una duda de implantación
+- name: "Implantación de productos y movilidad interna"
   start: 0
-  end: 18
-- name: Encontrar un proyecto interno
-  start: 18
-  end: 36
-- name: El coste de dos decisiones
-  start: 36
-  end: 54
+  end: 10.666667
+- name: "Los proyectos cerrados durante el año"
+  start: 10.666667
+  end: 21.7
+- name: "Respuestas con documentación vigente"
+  start: 21.7
+  end: 32.733333
+- name: "Qué llega antes al cliente"
+  start: 32.733333
+  end: 43.766667
+- name: "Umbral de implantación"
+  start: 43.766667
+  end: 54.8
+- name: "Qué inversión admite la implantación"
+  start: 54.8
+  end: 65.833333
+- name: "Las oportunidades internas en Unlocked"
+  start: 65.833333
+  end: 75.5
+- name: "Tres medidas de actividad"
+  start: 75.5
+  end: 86.533333
+- name: "Los cambios entre quienes participaron"
+  start: 86.533333
+  end: 97.533333
+- name: "Umbral de movilidad"
+  start: 97.533333
+  end: 108.566667
+- name: "Mastercard · tercer trimestre"
+  start: 108.566667
+  end: 119.6
+- name: "El incremento anual de ingresos y gastos"
+  start: 119.6
+  end: 130.633333
 video_takeaways:
   - "El asistente de integración resume documentación verificada."
   - "Unlocked propone proyectos y mentorías según las habilidades que interesa desarrollar."

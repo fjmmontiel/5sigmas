@@ -16,19 +16,46 @@ video: china-construction-bank-video.mp4
 video_poster: china-construction-bank-video.jpg
 video_title: China Construction Bank · Revisión del crédito empresarial
 video_summary: La IA de China Construction Bank redacta cinco apartados de una evaluación en un minuto. ¿Cuánto antes sabe la empresa si recibirá el crédito?
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: china-construction-bank-video-visual-text.vtt
 video_transcript: china-construction-bank-video-transcript.html
 video_chapters:
-- name: Un informe en un minuto
+- name: "Los dos relojes del banco"
   start: 0
-  end: 18
-- name: El primer borrador
-  start: 18
-  end: 36
-- name: El plazo que importa
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Del informe a la aprobación del crédito"
+  start: 11.033333
+  end: 22.066667
+- name: "Después del primer borrador"
+  start: 22.066667
+  end: 33.1
+- name: "El almacén que aparece en dos expedientes"
+  start: 33.1
+  end: 44.133333
+- name: "La garantía que queda disponible"
+  start: 44.133333
+  end: 55.166667
+- name: "¿Cuánto antes recibe la respuesta el cliente?"
+  start: 55.166667
+  end: 66.2
+- name: "El punto de equilibrio"
+  start: 66.2
+  end: 77.233333
+- name: "Capacidad acumulada de inversión"
+  start: 77.233333
+  end: 88.266667
+- name: "De dónde procede cada yuan"
+  start: 88.266667
+  end: 99.3
+- name: "Tres partidas explican la variación"
+  start: 99.3
+  end: 110.333333
+- name: "Tres años de ingresos operativos"
+  start: 110.333333
+  end: 121.366667
+- name: "Presupuesto de tecnología financiera"
+  start: 121.366667
+  end: 132.4
 ---
 
 # China Construction Bank · Un minuto para el borrador, ¿cuánto para el crédito?

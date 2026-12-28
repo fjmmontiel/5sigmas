@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-EricaAssist summarizes the reason for the call.
+00:00:00.000 --> 00:00:11.000
+What the agent sees during the call
+During the call EricaAssist summarises the reason, finds instructions and suggests next steps. The representative checks the information before responding.
 
-00:00:06.250 --> 00:00:12.050
-It retrieves guidance for the agent to make the decision.
+00:00:11.000 --> 00:00:22.033
+Three reach and outcome measures
+Bank of America reported that over 18,000 representatives used EricaAssist and average interaction time fell by nearly one minute.
 
-00:00:12.050 --> 00:00:18.000
-The bank reported almost a minute less per interaction on average.
+00:00:22.033 --> 00:00:33.067
+How much context does the agent verify?
+When eight pieces of context appear and six are checked, two remain pending. With four shown and three checked there is still one to confirm.
 
-00:00:18.650 --> 00:00:24.250
-A specialist receives a treasury question.
+00:00:33.067 --> 00:00:44.100
+Cumulative milestones for Erica
+The customer application Erica passed one billion and later three billion cumulative interactions. One enquiry can involve several contacts.
 
-00:00:24.250 --> 00:00:30.050
-AskGPS brings together information from internal documents.
+00:00:44.100 --> 00:00:55.133
+How often an enquiry returns
+A hundred separate matters generate two hundred interactions at two contacts each. When four are required the interaction volume doubles.
 
-00:00:30.050 --> 00:00:36.000
-The bank said the base assistant supported about 3,000 employees.
+00:00:55.133 --> 00:01:06.167
+Call threshold
+Across a hundred thousand calls at $36 per hour each second saved is worth a thousand dollars. Covering the tool requires 24 seconds per call.
 
-00:00:36.650 --> 00:00:42.250
-For calls, measure cost per resolution and repeat contacts.
+00:01:06.167 --> 00:01:17.200
+Setup costs covered in six months
+At thirty net seconds saved per call the system releases six thousand dollars a month after costs. Six months would fund $36,000 in setup spending.
 
-00:00:42.250 --> 00:00:48.050
-For treasury, measure specialist time and corrections.
+00:01:17.200 --> 00:01:28.233
+Preparing a treasury response
+In treasury AskGPS helps staff gather information for responses. The bank said in September that the underlying tool supported about three thousand people.
 
-00:00:48.050 --> 00:00:54.000
-Group expenses cover a broader scope.
+00:01:28.233 --> 00:01:39.267
+The AskGPS timeline
+AskGPS launched in September 2025. One year later the bank announced a phased rollout of capabilities for its Intelligence Hub.
+
+00:01:39.267 --> 00:01:50.300
+Treasury threshold
+For two thousand monthly enquiries at $45 per hour the team needs to save six minutes per question to cover nine thousand dollars.
+
+00:01:50.300 --> 00:02:01.333
+Bank of America · third quarter
+The bank reported $29,958 million of revenue net of interest expense and $19,722 million in noninterest expenses during the quarter.
+
+00:02:01.333 --> 00:02:12.367
+Technology spending and new projects
+The bank described annual technology spending of fourteen billion dollars. Over four billion funded new initiatives including artificial intelligence.

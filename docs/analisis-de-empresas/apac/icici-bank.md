@@ -16,19 +16,46 @@ video: icici-bank-video.mp4
 video_poster: icici-bank-video.jpg
 video_title: ICICI Bank · Dos cifras cambian el destino de una recarga
 video_summary: ICICI Bank permite pedir recargas a iPal. ¿Cómo distinguir un chat que termina de un pago que llega una sola vez al móvil correcto?
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: icici-bank-video-visual-text.vtt
 video_transcript: icici-bank-video-transcript.html
 video_chapters:
-- name: Dos dígitos
+- name: "La instrucción que cuenta"
   start: 0
-  end: 18
-- name: Una función de iPal
-  start: 18
-  end: 36
-- name: La prueba del recibo
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Qué instrucciones admite iPal"
+  start: 11.033333
+  end: 22.066667
+- name: "Solicitudes en el idioma disponible"
+  start: 22.066667
+  end: 33.1
+- name: "Qué ocurre al cerrar el chat"
+  start: 33.1
+  end: 44.133333
+- name: "La comprobación final"
+  start: 44.133333
+  end: 55.166667
+- name: "Probabilidad de no observar errores"
+  start: 55.166667
+  end: 66.2
+- name: "Qué parte del coste se recupera"
+  start: 66.2
+  end: 77.233333
+- name: "Inversión cubierta por la confirmación"
+  start: 77.233333
+  end: 88.266667
+- name: "Las dos fuentes de ingresos"
+  start: 88.266667
+  end: 99.3
+- name: "Gasto por cada cien rupias"
+  start: 99.3
+  end: 110.333333
+- name: "Evolución del gasto operativo"
+  start: 110.333333
+  end: 121.333333
+- name: "Altas de software adquirido"
+  start: 121.333333
+  end: 132.366667
 ---
 
 # ICICI Bank · Dos cifras cambian el destino de una recarga

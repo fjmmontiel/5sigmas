@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: coca-cola-video.jpg
 video_title: The Coca-Cola Company · Cómo aplica la IA
 video_summary: Sugerir qué productos pedir para un comercio · Preparar evidencia para el diseño de bebidas
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: coca-cola-video-visual-text.vtt
 video_transcript: coca-cola-video-transcript.html
 video_chapters:
-- name: Una sugerencia de pedido al comercio
+- name: "Pedidos del comercio y diseño de bebidas"
   start: 0
-  end: 18
-- name: Qué observar en una prueba de producto
-  start: 18
-  end: 36
-- name: La prueba y las cuentas
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "El alcance de las sugerencias en tienda"
+  start: 11.033333
+  end: 22.066667
+- name: "Tres pruebas en Coca-Cola"
+  start: 22.066667
+  end: 33.1
+- name: "La estimación para clientes directos"
+  start: 33.1
+  end: 44.133333
+- name: "Cómo cambia el pedido de la tienda"
+  start: 44.133333
+  end: 55.166667
+- name: "Diez cajas más en el pedido"
+  start: 55.166667
+  end: 66.2
+- name: "Lo que queda tras el reparto"
+  start: 66.2
+  end: 77.233333
+- name: "El umbral por tienda"
+  start: 77.233333
+  end: 88.266667
+- name: "El material del estudio de bebidas"
+  start: 88.266667
+  end: 99.3
+- name: "Cuántas horas admite la revisión"
+  start: 99.3
+  end: 110.333333
+- name: "De las ventas al resultado operativo"
+  start: 110.333333
+  end: 121.366667
+- name: "La inversión comprometida con Microsoft"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "El algoritmo combina ventas, clima y ubicación para recomendar un producto."
   - "La prueba llegó a unos mil puntos de venta."

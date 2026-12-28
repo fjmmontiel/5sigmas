@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-AskHR answers common questions and helps process requests.
+00:00:00.000 --> 00:00:11.000
+Staff queries and journal entry approval
+An employee asks about a policy or requests a transaction. AskHR combines self-service for routine tasks with advisers who handle complex cases.
 
-00:00:06.250 --> 00:00:12.050
-Complex cases go to specialists.
+00:00:11.000 --> 00:00:22.033
+What each figure measures
+IBM reports containment of 94% for routine questions and more than eighty automated tasks. A conversation may include several interactions.
 
-00:00:12.050 --> 00:00:18.000
-IBM reported 94% containment for common questions.
+00:00:22.033 --> 00:00:32.367
+Interactions with human resources
+IBM reported more than 11.5 million interactions in 2024 and over sixteen million in 2025. One request can generate several interactions.
 
-00:00:18.650 --> 00:00:24.250
-Jobotx checks data against the general ledger.
+00:00:32.367 --> 00:00:43.400
+How operating costs changed
+Over four years IBM reduced human resources operating costs by 40%. The company lists the assistant among the factors contributing to that change.
 
-00:00:24.250 --> 00:00:30.050
-The responsible person approves the entry before submission.
+00:00:43.400 --> 00:00:54.433
+Checks before closing a request
+Reading a policy takes two automated checks. A bank account change increases the number of checks to five, including two performed by people.
 
-00:00:30.050 --> 00:00:36.000
-IBM projected about $600,000 in annual savings for the workflow.
+00:00:54.433 --> 00:01:05.467
+Five days to clear the queue
+On Monday fifty letters are waiting and sixty more arrive each day. With seventy signatures a day the backlog clears by Friday evening.
 
-00:00:36.650 --> 00:00:42.250
-IBM reported $17.1 billion in Q3 2026 revenue.
+00:01:05.467 --> 00:01:16.500
+HR time recovered
+When ten thousand requests fall from four minutes to two the team regains twenty thousand minutes each month before any additional checks.
 
-00:00:42.250 --> 00:00:48.050
-For AskHR, compare cost per closed case and reopenings.
+00:01:16.500 --> 00:01:27.167
+From the ledger to approval
+In Finance Jobotx checks data against the general ledger and prepares the journal entry. The owner approves it before submission is scheduled.
 
-00:00:48.050 --> 00:00:54.000
-In Finance, track time per approved entry and subsequent adjustments.
+00:01:27.167 --> 00:01:38.200
+Projected savings from Jobotx
+IBM estimated a potential cycle reduction close to 90% and projected annual savings of about six hundred thousand dollars based on the first months.
+
+00:01:38.200 --> 00:01:49.233
+The Finance calculation
+Across a thousand entries per month each half-hour adjustment costs twenty-four dollars. Fifty corrections consume the $1,200 available.
+
+00:01:49.233 --> 00:02:00.267
+Setup cost recoverable in a year
+With twenty corrections there is $720 left each month. At constant volume the team could recover up to $8,640 in setup costs over a year.
+
+00:02:00.267 --> 00:02:11.300
+Revenue by segment
+IBM recorded around $17.1 billion in quarterly revenue. Software was the largest segment. Figures by business reflect rounding and eliminations.

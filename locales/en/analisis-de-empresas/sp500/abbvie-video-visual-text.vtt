@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-AbbVie analyzes maintenance records.
+00:00:00.000 --> 00:00:11.033
+Maintenance alerts and assembly checks
+AbbVie describes an assistant projecting a guide at the workstation. The vision model compares the task with reference images and flags differences.
 
-00:00:06.250 --> 00:00:12.050
-AI alerts teams when a machine may need attention.
+00:00:11.033 --> 00:00:22.067
+How to review a visual signal
+The reference must match the variant under review. When an image is ambiguous the operator requests another check before closing the step.
 
-00:00:12.050 --> 00:00:18.000
-Avoided downtime remains to be measured.
+00:00:22.067 --> 00:00:33.100
+How long the mismatch lasts
+The station handles twenty units per hour and staff can check forty per shift. With a three-hour delay twenty units remain pending.
 
-00:00:18.650 --> 00:00:24.250
-The operator follows a visual guide.
+00:00:33.100 --> 00:00:44.133
+From logs to a maintenance alert
+In maintenance equipment logs help anticipate service needs. AbbVie also brings together downtime and rejection records for dozens of machines.
 
-00:00:24.250 --> 00:00:30.050
-The system compares progress with a reference.
+00:00:44.133 --> 00:00:55.167
+Which signals each team confirms
+Maintenance and assembly each receive a hundred cases. The central example has thirty-five confirmed alerts in the first group and twenty-five in the second.
 
-00:00:30.050 --> 00:00:36.000
-If it detects a discrepancy, it alerts the operator during the task.
+00:00:55.167 --> 00:01:06.200
+Misses and false rejects
+Across a thousand units missed defects fall from twenty-five to fifteen. Incorrect rejections rise from fifty to ninety and carry a separate cost.
 
-00:00:36.650 --> 00:00:42.250
-For maintenance, compare downtime across similar equipment.
+00:01:06.200 --> 00:01:17.200
+Three components of cost
+Ninety incorrect rejections cost €1,800 at twenty euros each. Fifteen missed defects cost another €4,500 and operations add €6,500.
 
-00:00:42.250 --> 00:00:48.050
-For assembly, count missed errors per 1,000 units.
+00:01:17.200 --> 00:01:28.233
+How missed defects affect cost
+With a baseline cost of €12,500 and three hundred euros per missed defect, the proposal uses its entire margin at fourteen misses.
 
-00:00:48.050 --> 00:00:54.000
-Include false alerts, review workload and system upkeep.
+00:01:28.233 --> 00:01:39.233
+How much inspection can cost
+With fifteen misses and ninety false rejections, the budget for running the new check falls to €6,200 per thousand units.
+
+00:01:39.233 --> 00:01:49.900
+AbbVie revenue
+AbbVie recorded worldwide net revenue of $17,404 million, up 10.3% from the $15,776 million reported in the previous third quarter.
+
+00:01:49.900 --> 00:02:00.933
+Immunology share of revenue
+The immunology portfolio contributed $9,165 million in the quarter. The figure accounts for more than half of AbbVie net revenue.
+
+00:02:00.933 --> 00:02:11.767
+How revenue is distributed
+Other areas together contributed $8,239 million by subtraction. Assessing each industrial check requires data from the manufacturing site.

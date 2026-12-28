@@ -16,19 +16,46 @@ video: bank-of-communications-video.mp4
 video_poster: bank-of-communications-video.jpg
 video_title: Bank of Communications · El disco que cambió de nombre
 video_summary: Cómo usa Bank of Communications la IA en operaciones de almacenamiento y por qué una segunda pregunta puede cambiar el diagnóstico.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: bank-of-communications-video-visual-text.vtt
 video_transcript: bank-of-communications-video-transcript.html
 video_chapters:
-- name: Un aviso entre miles
+- name: "Misma posición, otra unidad"
   start: 0
-  end: 18
-- name: Dos caminos para investigar
-  start: 18
-  end: 36
-- name: La pregunta siguiente
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "La consulta que hace el operador"
+  start: 11.033333
+  end: 22.066667
+- name: "Qué recuerda el asistente"
+  start: 22.066667
+  end: 33.1
+- name: "Dos resultados compatibles"
+  start: 33.1
+  end: 44.133333
+- name: "¿Qué señal llega primero?"
+  start: 44.133333
+  end: 55.166667
+- name: "Dos equipos esperan una sola confirmación"
+  start: 55.166667
+  end: 66.2
+- name: "Qué tarea retrasa el servicio"
+  start: 66.2
+  end: 77.233333
+- name: "Media hora tras cada pista falsa"
+  start: 77.233333
+  end: 88.266667
+- name: "Horas disponibles para implantar el sistema"
+  start: 88.266667
+  end: 99.3
+- name: "El balance y el resultado anual"
+  start: 99.3
+  end: 110.333333
+- name: "Dos primeros semestres"
+  start: 110.333333
+  end: 121.366667
+- name: "Tecnología financiera en el grupo"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Bank of Communications · El disco que cambió de nombre

@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: caterpillar-video.jpg
 video_title: Caterpillar · Cómo aplica la IA
 video_summary: Validar datos operativos para reutilizarlos · Preparar previsiones y programación de planta
-video_duration: PT54S
+video_duration: PT131.466667S
 video_captions: caterpillar-video-visual-text.vtt
 video_transcript: caterpillar-video-transcript.html
 video_chapters:
-- name: Comprobar datos antes de reutilizarlos
+- name: "Datos operativos que alimentan la planificación"
   start: 0
-  end: 18
-- name: De la previsión al programa de planta
-  start: 18
-  end: 36
-- name: Validar el dato y comprobar el plan
-  start: 36
-  end: 54
+  end: 10.666667
+- name: "Validar un registro"
+  start: 10.666667
+  end: 21.333333
+- name: "Identidades confirmadas por cien registros"
+  start: 21.333333
+  end: 32.366667
+- name: "¿Qué ocurrió durante el hueco?"
+  start: 32.366667
+  end: 43.4
+- name: "Horas de revisión inicial"
+  start: 43.4
+  end: 54.433333
+- name: "Coste de correcciones de datos"
+  start: 54.433333
+  end: 65.466667
+- name: "Qué inversión admite el ahorro"
+  start: 65.466667
+  end: 76.5
+- name: "De la máquina al servicio de asistencia"
+  start: 76.5
+  end: 87.533333
+- name: "El alcance de dos herramientas de flota"
+  start: 87.533333
+  end: 98.566667
+- name: "Los ingresos del ejercicio completo"
+  start: 98.566667
+  end: 109.4
+- name: "Ventas e ingresos de Caterpillar"
+  start: 109.4
+  end: 120.433333
+- name: "La variación anual del trimestre"
+  start: 120.433333
+  end: 131.466667
 video_takeaways:
   - "Una plataforma reúne y comprueba los datos operativos."
   - "Caterpillar y NVIDIA trabajan en la previsión y programación de la producción."

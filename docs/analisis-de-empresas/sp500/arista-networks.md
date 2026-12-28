@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: arista-networks-video.jpg
 video_title: Arista Networks · Verificar una versión y entender una anomalía
 video_summary: Ingeniería · Revisar antes de publicar · Operación de red · De un síntoma a una decisión
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: arista-networks-video-visual-text.vtt
 video_transcript: arista-networks-video-transcript.html
 video_chapters:
-- name: Ingeniería · Revisar antes de publicar
+- name: "Qué se revisa antes de publicar y al operar la red"
   start: 0
-  end: 18
-- name: CloudVision · Organizar anomalías
-  start: 18
-  end: 36
-- name: Qué medir · Versiones e incidencias
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Tiempo para resolver un hallazgo"
+  start: 11.033333
+  end: 22.066667
+- name: "El trabajo liberado en diez versiones"
+  start: 22.066667
+  end: 33.1
+- name: "Coste de las correcciones"
+  start: 33.1
+  end: 44.133333
+- name: "Qué evidencia existe"
+  start: 44.133333
+  end: 55.166667
+- name: "La secuencia que recibe el operador"
+  start: 55.166667
+  end: 66.2
+- name: "¿Cuándo vuelve a funcionar la tienda?"
+  start: 66.2
+  end: 77.233333
+- name: "Los minutos de atención recuperados"
+  start: 77.233333
+  end: 88.266667
+- name: "Reaperturas y saldo"
+  start: 88.266667
+  end: 99.3
+- name: "La inversión que cubre el ahorro"
+  start: 99.3
+  end: 110.333333
+- name: "Ingresos de Arista"
+  start: 110.333333
+  end: 121.366667
+- name: "El peso de los servicios en Arista"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "Los ingenieros eligen qué hallazgos investigar antes de publicar."
   - "FEED agrupa anomalías para que el operador las valore."

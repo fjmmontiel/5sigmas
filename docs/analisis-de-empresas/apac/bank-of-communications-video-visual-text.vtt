@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-Un servicio del banco empieza a responder con retraso.
+00:00:00.000 --> 00:00:11.033
+Misma posición, otra unidad
+A las dos se sustituye el disco central. Una alerta de la una y cincuenta corresponde a B1. Otra de las dos y diez corresponde a B2.
 
-00:00:06.000 --> 00:00:12.000
-El equipo necesita saber si la demora viene del almacenamiento.
+00:00:11.033 --> 00:00:22.067
+La consulta que hace el operador
+DataMaster combina reglas y modelos de lenguaje para consultar sistemas de almacenamiento y buscar información en la documentación técnica del banco.
 
-00:00:12.000 --> 00:00:18.000
-Un aviso puede coincidir con la demora sin explicarla.
+00:00:22.067 --> 00:00:33.100
+Qué recuerda el asistente
+Huawei comunica más del 90 % en preguntas de un turno y más del 85 % en integración de contexto. Los arcos indican los límites publicados.
 
-00:00:18.000 --> 00:00:24.000
-Bank of Communications y Huawei combinan reglas y modelos de IA.
+00:00:33.100 --> 00:00:44.133
+Dos resultados compatibles
+Un 91 % en una pregunta puede coexistir con un 90 % o un 93 % en contexto. Ambos pares superan los dos límites comunicados.
 
-00:00:24.000 --> 00:00:30.000
-Las reglas reconocen problemas conocidos.
+00:00:44.133 --> 00:00:55.167
+¿Qué señal llega primero?
+En la primera traza crece la cola antes de ralentizarse la aplicación. En la segunda cambia el orden y el operador investiga otra hipótesis.
 
-00:00:30.000 --> 00:00:36.000
-Para otras preguntas, el modelo puede consultar documentación.
+00:00:55.167 --> 00:01:06.200
+Dos equipos esperan una sola confirmación
+Diagnosticar pasa de quince a seis minutos. Si la preparación dura veinte y validar exige cuatro más, ambos equipos terminan en el minuto 24.
 
-00:00:36.000 --> 00:00:42.000
-Imagina que preguntamos por un disco concreto.
+00:01:06.200 --> 00:01:17.233
+Qué tarea retrasa el servicio
+Un repuesto listo en doce minutos limita el adelanto a tres. Una pista falsa que añade media hora retrasa la reparación hasta el minuto 36.
 
-00:00:42.000 --> 00:00:48.000
-Al preguntar por su estado de ayer, debe conservar la referencia.
+00:01:17.233 --> 00:01:28.267
+Media hora tras cada pista falsa
+En veinte casos, cada pista falsa cuesta treinta minutos de investigación. Con seis, el equipo agota las tres horas de ventaja inicial.
 
-00:00:48.000 --> 00:00:54.000
-¿La respuesta se refiere al mismo disco y al período correcto?
+00:01:28.267 --> 00:01:39.300
+Horas disponibles para implantar el sistema
+Con dos pistas falsas cada veinte casos quedan dos horas netas. Doce meses con ese volumen permitirían dedicar hasta 24 horas a la instalación.
+
+00:01:39.300 --> 00:01:50.333
+El balance y el resultado anual
+El banco cerró 2025 con más de 15,5 billones de yuanes en activos y 95.622 millones de beneficio atribuible a los accionistas de la matriz.
+
+00:01:50.333 --> 00:02:01.367
+Dos primeros semestres
+En el primer semestre de 2026 el ingreso operativo neto aumentó un 6,77 % y el beneficio atribuible creció un 4,04 % interanual.
+
+00:02:01.367 --> 00:02:12.400
+Tecnología financiera en el grupo
+El grupo invirtió 12.342 millones de yuanes en tecnología financiera en 2025. En esa especialidad trabajaban 9.782 personas, un 9,99 % del equipo.

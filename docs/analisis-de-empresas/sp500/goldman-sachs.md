@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: goldman-sachs-video.jpg
 video_title: Goldman Sachs · Cómo aplica la IA
 video_summary: Implementar cambios de software · Preparar una síntesis interna de mercado
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: goldman-sachs-video-visual-text.vtt
 video_transcript: goldman-sachs-video-transcript.html
 video_chapters:
-- name: Ingeniería · Implementar un cambio
+- name: "Cambios de código e informes de mercado"
   start: 0
-  end: 18
-- name: Marquee AI · Preparar una síntesis
-  start: 18
-  end: 36
-- name: Qué medir · Cambios y análisis revisados
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Del asistente general a los agentes"
+  start: 11.033333
+  end: 22.066667
+- name: "Qué cambios reciben aprobación"
+  start: 22.066667
+  end: 33.1
+- name: "El coste de volver al código"
+  start: 33.1
+  end: 44.133333
+- name: "Horas iniciales de trabajo"
+  start: 44.133333
+  end: 55.166667
+- name: "Coste del retrabajo"
+  start: 55.166667
+  end: 66.2
+- name: "El desembolso inicial recuperable"
+  start: 66.2
+  end: 77.233333
+- name: "De las fuentes al informe interno"
+  start: 77.233333
+  end: 88.266667
+- name: "Verificar una respuesta de mercado"
+  start: 88.266667
+  end: 99.3
+- name: "El ejercicio completo de Goldman Sachs"
+  start: 99.3
+  end: 110.333333
+- name: "Ingresos netos trimestrales"
+  start: 110.333333
+  end: 121.366667
+- name: "Ingresos, beneficio y rentabilidad"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "El ingeniero fija el objetivo y guía al agente."
   - "Marquee AI reúne información para responder a una consulta de mercado."

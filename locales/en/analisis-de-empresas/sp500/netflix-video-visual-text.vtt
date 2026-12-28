@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-The viewer chooses and refines a theme with AI Discover.
+00:00:00.000 --> 00:00:10.833
+From a theme to a row of titles
+With AI Discover viewers select a theme on the television and refine it. Netflix combines generative models with its recommendation systems.
 
-00:00:06.250 --> 00:00:12.050
-Netflix combines generative AI with its recommender.
+00:00:10.833 --> 00:00:21.867
+Who could use it
+The initial test was limited to a small group in the United States. Participants needed a compatible television and used English.
 
-00:00:12.050 --> 00:00:18.000
-The rollout began with a small U.S. group, in English, on supported TVs.
+00:00:21.867 --> 00:00:32.900
+Where do the extra starts come from?
+The row gains eighty starts per thousand visits. Once starts lost elsewhere on screen are deducted, seventy, ten or none may remain.
 
-00:00:18.650 --> 00:00:24.250
-MediaFM combines synchronized video, audio and text.
+00:00:32.900 --> 00:00:43.933
+Retention threshold
+Across a hundred thousand accounts, retaining 75 more at forty dollars each pays for three thousand dollars. That is 0.075 percentage points.
 
-00:00:24.250 --> 00:00:30.050
-Netflix evaluates it on retrieval of clips rated by annotators.
+00:00:43.933 --> 00:00:54.967
+Setup covered by retention
+If a hundred additional accounts were retained every month at the same cost, the balance could cover twelve thousand dollars of setup in a year.
 
-00:00:30.050 --> 00:00:36.000
-The reported result comes from that test.
+00:00:54.967 --> 00:01:05.633
+Finding a clip
+To find a promotional clip, MediaFM aligns picture, sound and text over the same interval. An editorial team can review the selection.
 
-00:00:36.650 --> 00:00:42.250
-For discovery, measure time to play and satisfaction.
+00:01:05.633 --> 00:01:16.667
+Reach and technical test
+Netflix used between six and ten positive clips per title during evaluation. Each positive example was matched to three negative examples.
 
-00:00:42.250 --> 00:00:48.050
-For clips, measure cost and review time per approved clip.
+00:01:16.667 --> 00:01:27.167
+A sample with eight positives
+Eight positives would be matched with twenty-four negatives. All thirty-two clips could test which results appear at the top.
 
-00:00:48.050 --> 00:00:54.000
-Each workflow needs its own comparison.
+00:01:27.167 --> 00:01:38.200
+Editorial threshold
+For two hundred clips a month at sixty dollars an hour, twelve net minutes per clip cover the operating cost of $2,400.
+
+00:01:38.200 --> 00:01:49.233
+Recovered editing capacity
+Fifteen minutes per clip release fifty hours per month. After paying for the service, six hundred dollars of capacity remain each month.
+
+00:01:49.233 --> 00:02:00.067
+Netflix revenue
+Netflix reported $12,874 million of revenue in the third quarter of 2026, up $1,364 million from the same period of 2025.
+
+00:02:00.067 --> 00:02:10.400
+The quarter before AI Discover
+Group operating margin was 34.6%. The quarter ended in September and the public announcement of AI Discover came in November.

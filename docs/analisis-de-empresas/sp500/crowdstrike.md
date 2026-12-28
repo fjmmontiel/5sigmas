@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: crowdstrike-video.jpg
 video_title: CrowdStrike · Priorizar avisos y revisar cambios internos
 video_summary: Revisar los casos que requieren atención · Revisar cambios en aplicaciones propias
-video_duration: PT54S
+video_duration: PT131.7S
 video_captions: crowdstrike-video-visual-text.vtt
 video_transcript: crowdstrike-video-transcript.html
 video_chapters:
-- name: Falcon Complete · Priorizar avisos
+- name: "Qué llega al analista"
   start: 0
-  end: 18
-- name: Seguridad de producto · Revisar cambios
-  start: 18
-  end: 36
-- name: Qué medir · Casos y cambios
-  start: 36
-  end: 54
+  end: 10.333333
+- name: "Tres medidas diferentes"
+  start: 10.333333
+  end: 21.366667
+- name: "Autorizaciones por cien detecciones"
+  start: 21.366667
+  end: 32.4
+- name: "El error compartido"
+  start: 32.4
+  end: 43.433333
+- name: "La capacidad recuperada en un mes"
+  start: 43.433333
+  end: 54.466667
+- name: "El coste de revisar"
+  start: 54.466667
+  end: 65.5
+- name: "Cuánto cabe en la segunda revisión"
+  start: 65.5
+  end: 76.533333
+- name: "El control de la propia aplicación"
+  start: 76.533333
+  end: 87.566667
+- name: "Cambios revisados a tiempo"
+  start: 87.566667
+  end: 98.6
+- name: "Ingresos del trimestre"
+  start: 98.6
+  end: 109.633333
+- name: "El peso trimestral de las suscripciones"
+  start: 109.633333
+  end: 120.666667
+- name: "La base temporal de los contratos"
+  start: 120.666667
+  end: 131.7
 video_takeaways:
   - "Charlotte AI propone qué avisos revisar primero."
   - "Los analistas contrastan la prioridad con su propio criterio."

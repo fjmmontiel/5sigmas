@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: philip-morris-video.jpg
 video_title: Philip Morris International · Cómo aplica la IA
 video_summary: Coordinar máquinas en una línea de producción · Formar a empleados en el uso de IA
-video_duration: PT54S
+video_duration: PT132.366667S
 video_captions: philip-morris-video-visual-text.vtt
 video_transcript: philip-morris-video-transcript.html
 video_chapters:
-- name: Coordinar una línea de producción
+- name: "Tres máquinas comparten una línea"
   start: 0
-  end: 18
-- name: Formar a empleados en IA
-  start: 18
-  end: 36
-- name: Disponibilidad y aprendizaje aplicado
-  start: 36
-  end: 54
+  end: 11
+- name: "Del arranque a la primera unidad conforme"
+  start: 11
+  end: 22.033333
+- name: "El tiempo hasta la primera pieza válida"
+  start: 22.033333
+  end: 33.066667
+- name: "Umbral de línea"
+  start: 33.066667
+  end: 44.1
+- name: "El valor de ochenta minutos útiles"
+  start: 44.1
+  end: 55.133333
+- name: "Recuperación acumulada en la línea"
+  start: 55.133333
+  end: 66.166667
+- name: "Tres medidas de actividad"
+  start: 66.166667
+  end: 77.2
+- name: "La selección de pilotos"
+  start: 77.2
+  end: 88.233333
+- name: "Pilotos por cien ideas · redondeo"
+  start: 88.233333
+  end: 99.266667
+- name: "Umbral de formación"
+  start: 99.266667
+  end: 110.3
+- name: "PMI · tercer trimestre"
+  start: 110.3
+  end: 121.333333
+- name: "Resultado sobre ingresos netos"
+  start: 121.333333
+  end: 132.366667
 video_takeaways:
   - "Aleph ajusta la velocidad de línea según las señales de los equipos."
   - "AI Ready mide su alcance inicial por las personas que participan."
