@@ -33,6 +33,8 @@ video_takeaways:
 
 # Air Liquide · Decidir qué planta produce y cuándo sale el camión
 
+{{ include_html("snippets/analisis-de-empresas/europa/air-liquide/laboratorio.html", anim_shell="on") }}
+
 Un planificador recibe dos avisos al empezar el turno. Un cliente industrial ha adelantado su pedido y otro depósito de gas líquido se consume más deprisa de lo previsto. Hay capacidad disponible en varios puntos de la red, pero el precio de la electricidad cambia y el transporte tiene compromisos ya adquiridos. La escena es hipotética. La decisión que plantea es cotidiana para un proveedor de gases industriales. ¿Qué combinación de producción y entregas satisface la demanda al menor coste completo sin comprometer el suministro?
 
 Air Liquide lleva años utilizando datos para responder a preguntas de ese tipo. En 2018 presentó un gemelo digital de su red de Jurong Island, en Singapur, que ayudaba a elegir la combinación de equipos y cargas. En Canadá describió después un programa que conecta depósitos y camiones para apoyar la planificación de entregas. La empresa sitúa la inteligencia artificial en ambas áreas de su estrategia industrial. Las fuentes permiten identificar decisiones y alcance. La cuantía del beneficio atribuible a los modelos sigue abierta. [Jornada de inversores de 2018][jurong] · [Caso canadiense][ibo] · [Explicación de IA de 2026][ai]
@@ -44,6 +46,8 @@ Una planta puede consumir menos electricidad por tonelada y quedar más lejos de
 ## Un negocio que tiene que entregar
 
 Air Liquide registró 26.940 millones de euros de ingresos en 2025 y 5.582 millones de resultado operativo recurrente. En 2024 había facturado 27.058 millones y obtenido 5.391 millones de resultado operativo recurrente. El margen pasó del 19,9 al 20,7 %. En términos publicados, los ingresos descendieron un 0,4 % y el resultado operativo recurrente aumentó un 3,5 %. La compañía presenta también variaciones comparables que ajustan divisa, energía y cambios significativos de perímetro. [Documento universal 2025][urd] · [Resultados de 2025][fy]
+
+{{ include_html("snippets/analisis-de-empresas/europa/air-liquide/capital-publicado.html", anim_shell="on") }}
 
 La diferencia importa en una empresa que compra energía para producir y abastece mercados con condiciones contractuales distintas. Una caída de ingresos publicados puede coincidir con una mejora de rentabilidad. El movimiento de una partida energética puede trasladarse parcialmente a los precios de venta. Para entender el rendimiento hay que observar volumen, precio, coste y condiciones del contrato. Una mejora de margen del grupo contiene efectos que una herramienta de planificación no controla.
 

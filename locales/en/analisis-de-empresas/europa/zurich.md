@@ -16,6 +16,8 @@ video_takeaways:
 
 # Zurich · How a 78% time saving can vanish while waiting for an email
 
+{{ include_html("snippets/analisis-de-empresas/europa/zurich/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 At nine on Monday morning a broker requests a quote for a fleet. The attached schedule lists forty vehicles. The claims history covers thirty-eight. An underwriter spots the discrepancy in eleven minutes and sends the file back. On Wednesday the explanation arrives. Two vans joined the fleet after the report closed.
@@ -39,6 +41,8 @@ P&C business operating profit grew by $925 million. Zurich attributes an additio
 {{ include_html("snippets/analisis-de-empresas/europa/zurich/negocio.html", anim_shell="on") }}
 
 The next comparison helps separate growth from efficiency. In the first nine months of 2026 Zurich recorded $42.138 billion of P&C gross written premiums and $38.630 billion of insurance revenue in that division. In the first nine months of 2025 the figures were $38.916 billion and $35.801 billion respectively. Both changes round to 8% in dollar terms. On Zurich’s like-for-like basis the increases were 7% and 6%. [Zurich, 12 November 2026 update, premium and revenue tables](https://www.zurich.com/-/media-assets/project/zurich/dotcom/media/news-releases/2026/docs/2026-1112-01.pdf#page=2).
+
+{{ include_html("snippets/analisis-de-empresas/europa/zurich/capital-publicado.html", anim_shell="on") }}
 
 Written premiums capture business booked. Insurance revenue follows the service the insurer provides during the coverage period. If a quote accelerated by the workbench becomes an annual policy at the end of September, some of the protection will be provided in the following financial year. Comparing applications processed in September with that same month’s revenue would bring forward the effect of some contracts and include the contribution of older policies.
 

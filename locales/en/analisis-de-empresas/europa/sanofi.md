@@ -16,6 +16,8 @@ video_takeaways:
 
 # Sanofi · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/europa/sanofi/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **Editorial interpretation.** Sanofi presents two productivity opportunities with different economic units. In manufacturing, better yield can reduce the cost of obtaining a conforming volume of product. In the office, an assistant can reduce the time an employee spends finding information and preparing work. The first opportunity is assessed through costs and comparable batch results. The second requires following a task until someone validates a usable result. Both consume resources to maintain data, tools and controls.
@@ -29,6 +31,8 @@ A batch provides a physical yield measure. Valuing a Concierge answer requires f
 ## The economics of manufacturing and selling medicines
 
 Sanofi recorded €43.626 billion in net sales in 2025 against €41.081 billion in 2024. The increase was 6.2% as reported and 9.9% at constant exchange rates. Consolidated cost of sales was €13.049 billion against €13.205 billion. These figures cover different products, markets and activities. Changes in cost of sales can reflect commercial mix, volumes and other factors. The accounts do not attribute the difference to SimpLY. [Sanofi, consolidated 2025 results](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf#page=77)
+
+{{ include_html("snippets/analisis-de-empresas/europa/sanofi/capital-publicado.html", anim_shell="on") }}
 
 The report distinguishes specialty care, general medicines and vaccines from functions including manufacturing and supply, research and development, and digital. Better yield first affects operating cost. Assessing its financial impact requires knowing which costs actually change when delivering the same conforming volume and whether released capacity can be used. More production without sufficient demand can increase inventory. A reduction in avoidable variable costs can still have value when sales remain constant. [Sanofi, organization](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf#page=28)
 

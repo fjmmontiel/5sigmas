@@ -33,6 +33,8 @@ video_chapters:
 
 # Zurich · El 78 % de tiempo que puede perderse esperando un correo
 
+{{ include_html("snippets/analisis-de-empresas/europa/zurich/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 A las nueve del lunes, una correduría pide precio para asegurar una flota. Adjunta los datos de cuarenta vehículos. El resumen de siniestros cubre treinta y ocho. El suscriptor encuentra la diferencia en once minutos y devuelve el expediente. El miércoles recibe la explicación. Dos furgonetas se incorporaron después del cierre del informe.
@@ -56,6 +58,8 @@ El beneficio operativo de P&C creció en 925 millones. Zurich atribuye 555 millo
 {{ include_html("snippets/analisis-de-empresas/europa/zurich/negocio.html", anim_shell="on") }}
 
 La siguiente comparación ayuda a separar crecimiento y eficiencia. En los nueve primeros meses de 2026 Zurich registró 42.138 millones de dólares en primas brutas emitidas de P&C y 38.630 millones en ingresos de seguros de esa división. Las cifras de los primeros nueve meses de 2025 fueron 38.916 y 35.801 millones respectivamente. En ambos casos la variación en dólares redondea al 8 %. Sobre la base comparable que utiliza Zurich, las tasas fueron del 7 % y del 6 %. [Zurich, actualización del 12 de noviembre de 2026, tablas de primas e ingresos](https://www.zurich.com/-/media-assets/project/zurich/dotcom/media/news-releases/2026/docs/2026-1112-01.pdf#page=2).
+
+{{ include_html("snippets/analisis-de-empresas/europa/zurich/capital-publicado.html", anim_shell="on") }}
 
 Las primas emitidas recogen negocio contratado. El ingreso de seguros sigue el servicio que la aseguradora presta durante la cobertura. Si una oferta acelerada por la herramienta se convierte en una póliza anual al final de septiembre, una parte de la protección seguirá prestándose en el ejercicio siguiente. Comparar el número de solicitudes procesadas en septiembre con los ingresos de ese mismo mes adelantaría el efecto de algunos contratos y añadiría el de pólizas anteriores.
 

@@ -33,6 +33,8 @@ video_chapters:
 
 # GSK · La persona que falta al otro lado de la comparación
 
+{{ include_html("snippets/analisis-de-empresas/europa/gsk/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Dos personas cumplen 70 años en el mismo mes. La primera acude con regularidad a su centro de salud, se vacuna y tiene años de consultas documentadas. De la segunda apenas hay dos visitas en el registro. Si tres años después solo una tiene un diagnóstico de demencia en su historial, hay dos preguntas distintas. ¿Quién desarrolló la enfermedad? ¿Quién tuvo más oportunidades de recibir y dejar registrado un diagnóstico?
@@ -46,6 +48,8 @@ El ejemplo de los dos cumpleaños es ficticio. Ilustra por qué un dato corrient
 ## Un producto con peso dentro de un negocio mayor
 
 GSK desarrolla y comercializa medicamentos y vacunas. En 2025 facturó 32.667 millones de libras, un 4 % más al cambio del ejercicio y un 7 % más a tipos constantes. Los medicamentos de especialidad aportaron unos 13.500 millones, los medicamentos generales 10.000 millones y las vacunas 9.200 millones. Las tres cifras por actividad están redondeadas. [GSK, resultados de 2025](https://www.gsk.com/en-gb/media/press-releases/gsk-delivers-strong-2025-performance-and-re-affirms-long-term-outlooks/).
+
+{{ include_html("snippets/analisis-de-empresas/europa/gsk/capital-publicado.html", anim_shell="on") }}
 
 Dentro de las vacunas, Shingrix, su producto frente al herpes zóster, generó unos 3.600 millones de libras. Equivale aproximadamente al 39 % de las ventas de vacunas y al 11 % del grupo. La misma marca representa casi cuatro libras de cada diez dentro de su división y alrededor de una de cada nueve en el conjunto de GSK. La distancia entre ambos porcentajes explica por qué conviene identificar el negocio al que se refiere cualquier expectativa comercial. [Desglose de ventas de GSK](https://www.gsk.com/en-gb/media/press-releases/gsk-delivers-strong-2025-performance-and-re-affirms-long-term-outlooks/).
 

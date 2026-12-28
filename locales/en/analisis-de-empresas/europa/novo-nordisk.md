@@ -16,6 +16,8 @@ video_takeaways:
 
 # Novo Nordisk · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/europa/novo-nordisk/laboratorio.html", anim_shell="on") }}
+
 A portfolio manager receives two documents before a meeting. The first answers a research question that, a few years earlier, would have meant coordinating several people's schedules. The second shows the result of a visual check on a box. Both contain a figure. In both cases someone must decide whether it can be trusted. This hypothetical scene captures a specific business decision. How much work remains between receiving an answer and being able to use it?
 
 Novo Nordisk offers two points of reference. Microsoft describes an assistant for exploring questions using historical data, while AWS documents an image-based counting project. The first tool is described as deployed internally and being expanded. The second was a prototype moving towards a production solution. Both stories matter to a company that must decide where to allocate scarce resources and how to maintain quality as it grows. The public documentation explains the mechanism. The decisive questions about cost and results remain open. [Microsoft and Novo Nordisk][ms] · [AWS and Novo Nordisk][aws]
@@ -27,6 +29,8 @@ A research question can have several useful answers. A discrepancy in a factory 
 ## A drugmaker that also has to manufacture at scale
 
 In 2025 Novo Nordisk reported sales of DKK 309.064 billion, operating profit of DKK 127.658 billion and research and development costs of DKK 52.039 billion. Sales of obesity care products reached DKK 82.347 billion. Capital expenditure on property, plant and equipment amounted to DKK 60.1 billion, compared with about DKK 47.2 billion in 2024. The company links this investment to greater capacity and flexibility in its supply chain. [2025 results][fy]
+
+{{ include_html("snippets/analisis-de-empresas/europa/novo-nordisk/capital-publicado.html", anim_shell="on") }}
 
 <figure>
   <img src="/assets/images/novo-nordisk/bagsvaerd.jpg" width="1280" height="828" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Novo Nordisk headquarters in Bagsværd">

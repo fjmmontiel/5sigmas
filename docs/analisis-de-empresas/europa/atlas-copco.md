@@ -33,6 +33,8 @@ video_chapters:
 
 # Atlas Copco · ¿Cuánto cuesta el aire al final de la línea?
 
+{{ include_html("snippets/analisis-de-empresas/europa/atlas-copco/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 A las seis de la mañana arranca el primer turno. En un extremo de la fábrica se encienden varias herramientas neumáticas a la vez. En el otro, una sala de compresores tiene que responder al aumento de demanda. Si la segunda máquina arranca demasiado pronto, puede pasar minutos consumiendo electricidad sin aportar apenas aire. Si arranca tarde, el operario más alejado puede quedarse sin la presión que necesita justo al empezar a trabajar.
@@ -46,6 +48,8 @@ Atlas Copco vende equipos para producir y gestionar aire comprimido. También ve
 ## Qué parte del grupo está en la sala de compresores
 
 El grupo sueco opera en cuatro áreas de negocio, dedicadas a compresión, vacío, tecnología industrial y equipos de energía. En 2025 facturó 168.343 millones de coronas suecas frente a 176.771 millones el año anterior. El comunicado de cierre redondea el importe anual a 168.000 millones. Las cifras destacadas de 42.782 millones de ingresos y 8.470 millones de resultado operativo que aparecen al principio de esa nota corresponden al cuarto trimestre. [Comunicado de cierre](https://www.atlascopcogroup.com/en/media/press-releases/2026/20260127-q4) y [cuentas por actividad](https://www.atlascopcogroup.com/content/dam/atlas-copco/group/documents/investors/financial-publications/english/20260320-annual-report-2025-incl-sustainability-report-and-corporate-governance-report-copy-of-the-official-ESEF-format.pdf#page=16).
+
+{{ include_html("snippets/analisis-de-empresas/europa/atlas-copco/capital-publicado.html", anim_shell="on") }}
 
 La caída de ingresos del grupo fue del 5 % en cifras publicadas y del 1 % en términos orgánicos. La compañía atribuye seis puntos negativos al efecto divisa y dos positivos a las adquisiciones. El resultado operativo bajó de 38.166 a 34.114 millones de coronas, con un margen que pasó del 21,6 % al 20,3 %. [Memoria de 2025, evolución de ingresos y resultado](https://www.atlascopcogroup.com/content/dam/atlas-copco/group/documents/investors/financial-publications/english/20260320-annual-report-2025-incl-sustainability-report-and-corporate-governance-report-copy-of-the-official-ESEF-format.pdf#page=15).
 

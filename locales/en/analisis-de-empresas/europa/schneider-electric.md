@@ -16,6 +16,8 @@ video_takeaways:
 
 # Schneider Electric · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/europa/schneider-electric/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 3, 2026.
 
 **Editorial interpretation.** Schneider Electric sells equipment that stays in service for years. It can extend that relationship by helping customers decide when to dispatch a technician or prepare a production change with fewer engineering hours. In the first case, the cost of keeping a site available matters. In the second, the measure is time until a verified change is ready for production.
@@ -124,6 +126,8 @@ This example adds a stage before operation. The twin allows teams to test how a 
 **Documented fact.** On October 5, 2026 Schneider and PTC announced an acquisition agreement subject to closing conditions. The cash offer was $205 per share, with about $22.6 billion in equity value and $23.7 billion in enterprise value. The companies expected to close in Q3 2027, subject to approvals and PTC shareholder consent. Schneider estimated €250 million of cost synergies by year three and around €800 million of revenue synergies. These are transaction forecasts dependent on integration and cross-selling. [S11](https://www.ptc.com/en/news/2026/schneider-electric-to-acquire-ptc)
 
 Financing makes the cost of executing this strategy material. Schneider reported a €6 billion capital increase and a €6 billion bond issue in October. In November it announced pricing of $10 billion in bonds with an average coupon of around 5.7%. Currencies and dates prevent adding those figures as euros of operating investment. Debt and new shares affect shareholder returns. The purchase price, integration costs and cost of capital must be compared with incremental cash flows, rather than the savings of one customer. [S12](https://www.se.com/ww/en/about-us/investor-relations/information-october2026/) · [S13](https://www.se.com/ww/en/assets/pdf/20261118-Successful-issue-of-a-USD-10-billion-bond#page=1)
+
+{{ include_html("snippets/analisis-de-empresas/europa/schneider-electric/capital-publicado.html", anim_shell="on") }}
 
 PTC’s strategic logic is to connect product design, engineering data and industrial operations. Integration may allow context to be reused across tools and expand software sales. It may also complicate interoperability when customers run multi-vendor environments. The test will be cross-adoption and renewals with migration costs understood. Forecast synergies cannot establish customer outcomes or the acquisition return on their own. Until closing, integration and effects on results remain prospective. [S11](https://www.ptc.com/en/news/2026/schneider-electric-to-acquire-ptc)
 

@@ -33,6 +33,8 @@ video_takeaways:
 
 # Novartis · Anticipar qué puede retrasar un ensayo
 
+{{ include_html("snippets/analisis-de-empresas/europa/novartis/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 3 de diciembre de 2026.
 
 **Interpretación propia.** La oportunidad que Novartis describe en ensayos clínicos aparece dos veces. Antes de abrir el estudio, un equipo puede comparar las consecuencias operativas de varias decisiones de diseño. Durante el ensayo, puede recibir una señal temprana sobre un retraso y decidir si interviene. La métrica depende de qué decisión cambia y quién la revisa. [S01](https://www.novartis.com/stories/smarter-decisions-scale-how-novartis-using-ai-advance-rd)
@@ -99,6 +101,8 @@ La conciliación de Q3 2026 explica la distancia entre resultado operativo IFRS 
 {{ include_html("snippets/analisis-de-empresas/europa/novartis/cuentas.html", anim_shell="on") }}
 
 El informe recoge 5.150 millones de gasto de I+D en Q3 2026 frente a 2.944 millones un año antes. Es una partida contable que incluye efectos como deterioros de intangibles. No equivale al presupuesto de ensayos ni al gasto en IA. Un aumento puede coexistir con mejoras en determinados procesos si otras inversiones o ajustes crecen más. El importe tampoco permite dividir por número de estudios para obtener un coste unitario comparable. Para eso hacen falta costes imputados a la misma etapa, periodo y alcance de trabajo. [S04](https://www.novartis.com/sites/novartis_com/files/q3-2026-interim-financial-report-en.pdf#page=3)
+
+{{ include_html("snippets/analisis-de-empresas/europa/novartis/capital-publicado.html", anim_shell="on") }}
 
 ## El coste de un mes de retraso
 

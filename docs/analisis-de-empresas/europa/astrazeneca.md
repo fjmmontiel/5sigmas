@@ -33,6 +33,8 @@ video_takeaways:
 
 # AstraZeneca · Qué parte de un ensayo puede abaratar Evinova
 
+{{ include_html("snippets/analisis-de-empresas/europa/astrazeneca/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 **Interpretación propia.** Antes de comprometer presupuesto a un ensayo, una farmacéutica debe estimar el trabajo que asumirá durante su ejecución. Una herramienta puede ayudar a comparar costes y hacer visible el trabajo de los centros. El valor depende de que las estimaciones mejoren una decisión y de que el coste de revisar e implantar el diseño deje un saldo favorable. AstraZeneca creó Evinova para ofrecer a otros promotores parte de su tecnología digital. Un acuerdo con Bristol Myers Squibb concreta la propuesta de diseño asistido. Un caso anterior, DAPA-MI, muestra cómo combinar registros y herramientas digitales puede cambiar la operación de un estudio. La comparación entre ambos hechos exige separar el diseño del software, la ejecución del ensayo y la captura comercial. [Evinova, acuerdo con Bristol Myers Squibb](https://evinova.com/press-releases/evinova-bristol-myers-squibb-partnership) · [DAPA-MI, diseño](https://discovery.ucl.ac.uk/id/eprint/10182383/1/1-s2.0-S0002870323002077-main.pdf)
@@ -42,6 +44,8 @@ La evidencia pública permite identificar productos, acuerdos y un caso con cost
 ## La economía de decidir antes
 
 En 2025 AstraZeneca declaró 58.739 millones de dólares de ingresos. Las ventas de productos fueron 55.573 millones. El gasto en I+D reportado ascendió a 14.232 millones, el 24,2 % de los ingresos según nuestro cálculo. La medida *core* de I+D fue de 13.822 millones. La diferencia entre ambas medidas responde a ajustes definidos en la memoria. Los importes abarcan la actividad de investigación y desarrollo del grupo. Su magnitud explica por qué las decisiones sobre capacidad de desarrollo merecen atención, pero las cuentas no ofrecen una cuenta de resultados separada de Evinova. [AstraZeneca, memoria 2025](https://www.astrazeneca.com/content/dam/az/Investor_Relations/annual-report-2025/pdf/AstraZeneca_AR_2025.pdf)
+
+{{ include_html("snippets/analisis-de-empresas/europa/astrazeneca/capital-publicado.html", anim_shell="on") }}
 
 <figure>
   <img src="/assets/images/astrazeneca/cambridge.jpg" width="1280" height="853" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Sede de AstraZeneca en Cambridge">

@@ -16,6 +16,8 @@ video_takeaways:
 
 # Novartis · Anticipating what can delay a trial
 
+{{ include_html("snippets/analisis-de-empresas/europa/novartis/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 3, 2026.
 
 **Our interpretation.** The opportunity Novartis describes in clinical trials appears twice. Before a study starts, a team can compare how design choices affect operations. During execution, it can receive an early warning and decide whether to intervene. The measure depends on which decision changes and who reviews it. [S01](https://www.novartis.com/stories/smarter-decisions-scale-how-novartis-using-ai-advance-rd)
@@ -82,6 +84,8 @@ The Q3 2026 reconciliation explains the gap between IFRS and core operating inco
 {{ include_html("snippets/analisis-de-empresas/europa/novartis/cuentas.html", anim_shell="on") }}
 
 The report records $5.150 billion of R&D expense in Q3 2026 against $2.944 billion a year earlier. This accounting line includes effects such as intangible impairments. It is not the trial budget or AI expenditure. An increase can coexist with improvements in particular processes if other investments or adjustments grow more. Dividing the amount by the number of studies would not yield a comparable unit cost. That requires costs assigned to the same stage, period and work scope. [S04](https://www.novartis.com/sites/novartis_com/files/q3-2026-interim-financial-report-en.pdf#page=3)
+
+{{ include_html("snippets/analisis-de-empresas/europa/novartis/capital-publicado.html", anim_shell="on") }}
 
 ## The cost of a month of delay
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # Air Liquide · Deciding which plant produces and when the truck leaves
 
+{{ include_html("snippets/analisis-de-empresas/europa/air-liquide/laboratorio.html", anim_shell="on") }}
+
 A planner receives two notices at the start of a shift. An industrial customer has brought an order forward and another liquid gas tank is being emptied faster than expected. Capacity is available at several points in the network, but the price of electricity is changing and transport already has commitments. This is a hypothetical scene. The decision it poses is a daily one for an industrial gas supplier. What combination of production and deliveries meets demand at the lowest full cost while preserving continuity of supply?
 
 Air Liquide has used data to answer questions of this kind for years. In 2018 it presented a digital twin of its network on Jurong Island in Singapore that helped select a combination of equipment and loads. In Canada it subsequently described a programme connecting tanks and trucks to support delivery planning. The company places artificial intelligence in both areas of its industrial strategy. The sources identify decisions and scope. The size of the benefit attributable to the models remains open. [2018 investor day][jurong] · [Canadian case][ibo] · [2026 explanation of AI][ai]
@@ -27,6 +29,8 @@ One plant can use less electricity per tonne yet be further from the customer. D
 ## A business that has to deliver
 
 Air Liquide recorded €26.94 billion in revenue in 2025 and €5.582 billion in recurring operating income. In 2024 it had generated €27.058 billion in revenue and €5.391 billion in recurring operating income. The margin rose from 19.9% to 20.7%. On a reported basis, revenue fell 0.4% and recurring operating income rose 3.5%. The company also presents comparable changes adjusting for currency, energy and significant changes in scope. [2025 universal registration document][urd] · [2025 results][fy]
+
+{{ include_html("snippets/analisis-de-empresas/europa/air-liquide/capital-publicado.html", anim_shell="on") }}
 
 The distinction matters for a business that buys energy for production and supplies markets with different contractual terms. A fall in reported revenue can coincide with improved profitability. Changes in an energy cost may be passed through in part to selling prices. Understanding performance requires looking at volume, price, cost and contract terms. An improvement in group margin contains effects that a planning tool cannot control.
 

@@ -33,6 +33,8 @@ video_takeaways:
 
 # Linde · Un coste energético depende del momento
 
+{{ include_html("snippets/analisis-de-empresas/sp500/linde/laboratorio.html", anim_shell="on") }}
+
 ## Un coste energético depende del momento
 
 Un responsable compara dos planes de producción para un periodo. Ambos deben satisfacer la demanda y las restricciones operativas acordadas. La diferencia económica depende del precio efectivo de la energía y del coste de cambiar el plan. Esta escena hipotética permite preguntar cuánto valor aporta una previsión antes de atribuirle un ahorro. La decisión incluye continuidad del suministro y revisión de excepciones.
@@ -187,6 +189,8 @@ Linde vincula su caso de IA con una limitación física del proceso. Las válvul
 La alternativa a la detección continua es una inspección periódica o intervención después de una alarma. El valor depende de que la advertencia llegue antes de afectar pureza, presión o disponibilidad, y de que el técnico pueda confirmar una causa accionable. Una válvula señalada como defectuosa puede requerir calibración de instrumento o reflejar un cambio de condiciones, no desgaste. Por eso el mecanismo de clasificación importa tanto como la detección.
 
 El capital de Linde ilustra otro aspecto del modelo. [La inversión en Phoenix](https://www.linde.com/news-and-media/2026/linde-to-invest-%241-billion-to-support-major-u%2C-d-%2Cs%2C-d-%2C-semiconductor-facility-expansion) compromete $1.000 millones para dos unidades nuevas que complementarán tres existentes y suministrarán gases ultrapuros a fábricas de semiconductores. [El informe anual de 2025](https://assets.linde.com/-/media/global/corporate/corporate/documents/investors/full-year-financial-reports/2025-annual-report-to-shareholders.pdf#page=20) reporta ventas de $33.986 millones, beneficio operativo de $8.923 millones y gasto de capital de $5.261 millones. Son magnitudes agregadas del grupo, no una partida atribuible a mantenimiento predictivo. [El proyecto de Rourkela](https://www.linde.com/news-and-media/2024/linde-expands-agreement-with-steel-authority-of-india-limited) añadió una unidad de separación de 1.000 toneladas por día junto a dos unidades ya a plena capacidad. [El proyecto Blue Point](https://www.linde.com/news-and-media/2025/linde-signs-long-term-agreement-to-supply-industrial-gases-to-world-scale-low-carbon-ammonia-facility-in-louisiana) plantea más de $400 millones y puesta en marcha en 2029. [El plan climático de Linde](https://assets.linde.com/-/media/global/corporate/corporate/documents/sustainable-development/linde-climate-transition-plan.pdf#page=17) define metas de reducción de intensidad para 2028 y emisiones absolutas para 2035. Estas cifras reflejan inversiones, objetivos y servicio continuo, no ingresos atribuibles a ValveWatch.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/linde/capital-publicado.html", anim_shell="on") }}
 
 La prueba económica debe comparar disponibilidad, consumo por tonelada de producto, alarmas confirmadas, horas de intervención y coste de mantenimiento por sitio. Si la detección reduce inestabilidad sin elevar inspecciones falsas, puede proteger el rendimiento de plantas intensivas en capital. La fuente pública acredita uso y mecanismo, no el ahorro incremental por IA ni el contrafactual frente al mantenimiento convencional.
 

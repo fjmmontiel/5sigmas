@@ -16,6 +16,8 @@ video_takeaways:
 
 # GSK · Who belongs on the other side of the comparison?
 
+{{ include_html("snippets/analisis-de-empresas/europa/gsk/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Two people turn 70 in the same month. One sees a doctor regularly, gets vaccinated and has years of documented visits. The other has just two appointments on file. Three years later only one record contains a dementia diagnosis. That leaves two distinct questions. Who developed the condition? Who had more opportunities to receive a diagnosis and have it recorded?
@@ -29,6 +31,8 @@ The two birthdays are fictional. They illustrate why a mundane detail such as th
 ## A significant product within a larger business
 
 GSK develops and sells medicines and vaccines. In 2025 turnover reached £32.667 billion, up 4% at actual exchange rates and 7% at constant rates. Specialty medicines contributed about £13.5 billion, general medicines £10 billion and vaccines £9.2 billion. The figures for the three product areas are rounded. [GSK’s 2025 results](https://www.gsk.com/en-gb/media/press-releases/gsk-delivers-strong-2025-performance-and-re-affirms-long-term-outlooks/).
+
+{{ include_html("snippets/analisis-de-empresas/europa/gsk/capital-publicado.html", anim_shell="on") }}
 
 Within vaccines, Shingrix, its product against shingles, generated about £3.6 billion. That works out at roughly 39% of vaccine sales and 11% of the group total. The same brand accounts for almost four pounds in every ten within its division and about one in nine across GSK. The distance between those two percentages is a good reason to ask which business a commercial expectation refers to. [GSK’s sales breakdown](https://www.gsk.com/en-gb/media/press-releases/gsk-delivers-strong-2025-performance-and-re-affirms-long-term-outlooks/).
 

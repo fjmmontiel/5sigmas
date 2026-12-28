@@ -33,6 +33,8 @@ video_takeaways:
 
 # HSBC · Qué alertas debe revisar un analista
 
+{{ include_html("snippets/analisis-de-empresas/europa/hsbc/laboratorio.html", anim_shell="on") }}
+
 Al comenzar la jornada, una analista encuentra una lista de expedientes pendientes. Algunos exigirán contrastar información y otros podrán cerrarse tras una revisión breve. Su responsable quiere saber si el equipo está dedicando suficiente tiempo a los casos importantes. La escena es hipotética. La pregunta tiene consecuencias reales para un banco internacional. ¿Cuánto cuesta llegar a una decisión bien fundada y qué ocurre con los casos que nunca entran en la lista?
 
 HSBC ha descrito cambios en la vigilancia de transacciones y, más recientemente, un programa de IA que abarca también el trabajo de los gestores de relación. En 2023 un directivo del banco comunicó una reducción del volumen de alertas y un aumento de la actividad sospechosa identificada. En 2026 el grupo anunció una alianza más amplia con Google Cloud. Los dos momentos permiten examinar cómo se mide la productividad cuando una herramienta interviene en la selección de trabajo que después revisan personas. [HSBC en Google Cloud, 2023][aml] · [HSBC y Google Cloud, 2026][deal]
@@ -81,6 +83,8 @@ En su página de tecnología, HSBC describe funciones que incluyen conocimiento 
 ## Preparar una cita sin delegar la decisión bancaria
 
 El anuncio conjunto del 17 de junio de 2026 amplía el foco a gestión patrimonial, delitos financieros y apoyo al personal de primera línea. HSBC declaró que un asistente ya utilizado había reducido de horas a minutos la preparación de reuniones y tareas administrativas para miles de usuarios. El programa esperaba habilitar más de 200 nuevos casos de uso en dos años. En el cuerpo del anuncio, la entidad estimaba que cada iniciativa de mayor valor podía aportar más de 100 millones de dólares en ingresos o eficiencia. [Anuncio de junio][deal]
+
+{{ include_html("snippets/analisis-de-empresas/europa/hsbc/capital-publicado.html", anim_shell="on") }}
 
 Las tres cifras responden a preguntas diferentes. Los miles de usuarios describen alcance declarado del asistente. Los más de 200 casos representan una expectativa del programa. Los 100 millones son una estimación de valor futuro para iniciativas prioritarias. Ninguna de ellas proporciona el ahorro realizado por el sistema de vigilancia descrito en 2023. El anuncio menciona además más de 600 aplicaciones existentes en Google Cloud, una categoría distinta de los casos de uso de IA.
 

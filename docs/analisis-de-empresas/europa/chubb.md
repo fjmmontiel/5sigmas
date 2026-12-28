@@ -33,6 +33,8 @@ video_chapters:
 
 # Chubb · La exclusión que el suscriptor dejó pasar
 
+{{ include_html("snippets/analisis-de-empresas/europa/chubb/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Dos almacenes guardan la misma mercancía. Uno tiene cámaras frigoríficas y el otro depende de un proveedor externo para mantener el producto en frío. El corredor pide cubrir el deterioro del inventario durante un corte de luz. Al preparar la renovación, el sistema recupera una cláusula que exige daños físicos en la maquinaria del asegurado. Si la avería ocurre en la subestación que abastece al barrio, ¿qué ha comprado el segundo cliente?
@@ -69,6 +71,8 @@ En 2025, por cada cien dólares de primas netas devengadas en P&C, Chubb imputó
 El gran movimiento entre 2024 y 2025 ocurrió en siniestros. Su peso cayó 1,3 puntos. La administración mejoró una décima, mientras que la adquisición de pólizas consumió medio punto adicional. Chubb atribuye parte de ese encarecimiento a la composición del negocio. Una aseguradora puede emitir más pólizas a través de canales caros al mismo tiempo que mejora la eficiencia de cada equipo. El cambio agregado deja ambas posibilidades abiertas.
 
 Hay una segunda forma de leer el año. Chubb registró 2.921 millones de dólares de pérdidas netas por catástrofes. Entre ellas destaca el impacto de los incendios de California, que la compañía cifra en 1.470 millones. A la vez, revisó favorablemente en 1.133 millones el coste de siniestros de años anteriores. En el negocio activo, las revisiones favorables sumaron 1.439 millones. Una revisión adversa de 306 millones en la cartera que ya estaba en liquidación recortó esa mejora. [Chubb, catástrofes y revisión de reservas, páginas 50 y 51](https://www.chubb.com/content/dam/annual-corporate-governance/2026/a-chubb-limited/chubb-limited-annual-report-2025.pdf#page=98).
+
+{{ include_html("snippets/analisis-de-empresas/europa/chubb/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/europa/chubb/reservas.html", anim_shell="on") }}
 
