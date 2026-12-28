@@ -157,7 +157,7 @@
 }
 
 .s5-resume__actions [data-s5-resume-dismiss] {
-  width: 34px;
+  width: var(--s5-target);
   padding: 0;
   font-size: .75rem;
 }
@@ -712,7 +712,8 @@
 
   .s5-resume__actions {
     display: grid;
-    grid-template-columns: 1fr 1fr 34px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) var(--s5-target);
+    align-items: stretch;
   }
 
   .s5-watch {
