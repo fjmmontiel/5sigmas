@@ -29,6 +29,7 @@ hide:
 
     <h2>Formatos</h2>
     <p>Los vídeos introducen una idea. Las animaciones permiten explorarla. Las series construyen el modelo mental completo. Las notas técnicas trasladan ese conocimiento a decisiones de arquitectura y operación.</p>
+    <a class="s5-text-link" href="../5sigmas-youtube/">Cómo gestionamos el canal de YouTube →</a>
 
     <h2>Contacto</h2>
     <p>Para discutir una idea, aplicar un patrón a un sistema real o proponer una charla:</p>

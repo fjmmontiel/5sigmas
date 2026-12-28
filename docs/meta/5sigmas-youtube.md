@@ -1,5 +1,5 @@
 ---
-title: 5Sigmas YouTube
+title: Cómo gestiona 5sigmas su canal de YouTube
 description: Cómo gestiona 5sigmas sus vídeos en español e inglés y mide las visitas que llegan a los artículos desde YouTube.
 hide: [navigation, toc, footer]
 ---
