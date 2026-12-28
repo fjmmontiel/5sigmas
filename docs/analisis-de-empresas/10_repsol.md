@@ -30,6 +30,8 @@ video_chapters:
 
 # Repsol y la IA: de prever la demanda a decidir un pedido
 
+{{ include_html("snippets/analisis-de-empresas/repsol/laboratorio.html", anim_shell="on") }}
+
 **10 · IBEX 35 e inteligencia artificial · Corte de evidencia: 21 de diciembre de 2026**
 
 Una estación prepara el pedido de alimentos frescos para los próximos días. El gerente recibe una propuesta de cantidades. Sabe que un cambio de tiempo puede alterar el tráfico y que una entrega tardía dejaría parte del producto sin vender antes de caducar. Puede aceptar la propuesta o cambiar las cantidades. La decisión tiene dos costes posibles. Pedir demasiado aumenta las bajas; pedir poco puede dejar el estante vacío cuando llega el cliente.
@@ -164,6 +166,8 @@ Incluiría coste de cómputo, integración, mantenimiento y supervisión. Si una
 ## ¿Qué parte del retorno se puede atribuir a un pedido?
 
 La cifra más tentadora para justificar el pedido sugerido procede de otra época y de un perímetro mucho mayor. En junio de 2021, al anunciar [la comercialización de su plataforma ARiA](https://www.repsol.com/content/dam/repsol-corporate/en_gb/sala-de-prensa/documentos-sala-de-prensa/2021/pr29062021-repsol-to-commercialize-aria.pdf#page=2), Repsol atribuyó a su programa digital retornos de hasta 300 millones de euros hasta 2020. De ese total vinculó 150 millones a datos, analítica e inteligencia artificial. Es una parte del total, y sumarla otra vez llevaría la cuenta a 450 millones.
+
+{{ include_html("snippets/analisis-de-empresas/repsol/capital-publicado.html", anim_shell="on") }}
 
 Incluso los 150 millones agrupan usos con economías distintas. En una estación, el gerente puede observar el pedido, la entrega, lo que sobra al cerrar y el margen perdido cuando falta producto. En una planta, un [gemelo digital del equipo](https://www.repsol.com/es/energia-avanzar/innovacion/gemelos-digitales-aplicacion-industria/index.cshtml) permite ensayar qué ocurriría si cambia la configuración. Si el operador aprovecha una parada prevista para sustituir una pieza, atribuir al modelo todas las horas de esa parada inflaría el ahorro. La comparación útil es con el trabajo que el equipo ya tenía programado.
 

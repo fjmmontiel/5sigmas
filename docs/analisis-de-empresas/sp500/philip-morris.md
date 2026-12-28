@@ -33,6 +33,8 @@ video_takeaways:
 
 # Philip Morris International · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/philip-morris/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 ## Una línea y un itinerario
@@ -163,6 +165,8 @@ El número de ideas puede crecer aunque los proyectos financiados permanezcan es
 ## De los casos a las cuentas
 
 PMI declaró ingresos netos de 11.438 millones de USD y resultado de explotación de 4.866 millones en el tercer trimestre de 2026. Son cifras consolidadas de negocios y geografías distintos. El informe no asigna esos resultados al controlador ni a AI Ready. La escala financiera proporciona contexto para evaluar materialidad, con los costes específicos aún sin publicar. [PMI · Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1413329/000162828026066976/pm-20260930.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/philip-morris/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/philip-morris/escala.html", anim_shell="on") }}
 

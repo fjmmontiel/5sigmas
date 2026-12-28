@@ -33,6 +33,8 @@ video_takeaways:
 
 # Meta · Qué mide un anuncio y una consulta resuelta
 
+{{ include_html("snippets/analisis-de-empresas/sp500/meta/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 **Interpretación propia.** Meta puede mejorar la selección de publicidad y la atención comercial. Cada recorrido requiere su propia prueba de coste, calidad y resultado.
@@ -141,6 +143,8 @@ El promedio de personas activas diarias de la familia fue de 3.640 millones en s
 El resultado operativo fue de 12.988 millones de USD frente a 20.535 millones un año antes. Los gastos incluyeron un cargo de 9.890 millones relacionado con un acuerdo de litigios sobre menores y redes sociales. Meta explicó que, sin ese cargo, el resultado operativo habría sido de 22.878 millones. El ajuste permite ver el peso del cargo, pero no sustituye al resultado publicado. [Meta · Q3 results](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx)
 
 El capex trimestral, incluido el principal de arrendamientos financieros, fue de unos 34.910 millones de USD. La empresa situó su previsión anual entre 135.000 y 145.000 millones. La inversión sirve a distintos productos y equipos. Las cuentas públicas no separan el coste de una consulta de Business Agent ni el coste por conversión de Andromeda. [Meta · capex and outlook](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/meta/capital-publicado.html", anim_shell="on") }}
 
 El resultado operativo y la inversión siguen calendarios distintos. Un centro de datos puede consumir caja durante la construcción y aportar capacidad meses después. La depreciación distribuye el coste del activo durante su vida estimada. Para valorar el retorno de capacidad adicional hay que conocer cuándo entra en servicio, qué utilización alcanza y qué trabajo produce.
 

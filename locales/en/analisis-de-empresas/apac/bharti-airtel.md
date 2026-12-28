@@ -16,6 +16,8 @@ video_takeaways:
 
 # Bharti Airtel · A pause before the bank code arrives
 
+{{ include_html("snippets/analisis-de-empresas/apac/bharti-airtel/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A phone is busy with an incoming call. At that very moment a bank sends a code to confirm a transaction. The call alone might seem routine. So might the message. Bharti Airtel is interested in the instant when the two overlap.
@@ -41,6 +43,8 @@ In the [quarter to September 2026](https://assets.airtel.in/static-assets/cms/in
 I would start the retention calculation with each person’s existing tariff. If a family keeps an additional line for six months, using the 271 average suggests 1,626 rupees in revenue. Family discounts and service costs can leave much less margin. The next question is whether the family planned to leave before learning about the protection.
 
 The same release puts quarterly group capital expenditure at 12,467 crore rupees, including 9,908 crore in India. A crore is ten million rupees. Airtel separately identifies 2,826 crore invested in land to expand data centres in the country. The land has a defined purpose, though future capacity could end up serving many products.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bharti-airtel/capital-publicado.html", anim_shell="on") }}
 
 To cost Fraud Alert I would ask the product team for computing usage attributable to the feature, translation upkeep, quality checks and support requests it generates. Dividing the entire Indian network budget by warning count would charge the tool for carrying calls and data that Airtel would have to handle anyway.
 

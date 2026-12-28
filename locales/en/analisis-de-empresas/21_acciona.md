@@ -14,6 +14,8 @@ video_takeaways:
 
 # ACCIONA · What can a desalination plant do with two hours’ warning?
 
+{{ include_html("snippets/analisis-de-empresas/acciona/laboratorio.html", anim_shell="on") }}
+
 _Documentary cut-off · 21 December 2026._
 
 ## A decision during the shift
@@ -37,6 +39,8 @@ At September 2026 Infrastructure’s design and construction and operation and m
 The concessions portfolio rose 45.8% from December 2025. Additions include the water and sanitation contracts in Pernambuco and Paraíba in Brazil. The company puts their initial contributions to the portfolio at around €36,000 million and €3,800 million. The growth reflects new long-term contracts. Comparing it directly with warning hours at one plant would conflate the commercial size of the portfolio with the productivity of a particular tool. [9M26 business trends report, p. 6][trends]
 
 Net group investment over the nine months was around €1,000 million, including approximately €400 million in Infrastructure and €460 million in Energy. The report also gives €101 million for Nordex and around €40 million for other activities. These are rounded investment figures for different businesses. Establishing the pilot’s cost would require a specific account of integration, data, support and shift time. Infrastructure investment covers much more than digitalisation at one desalination plant. [9M26 business trends report, p. 8][trends]
+
+{{ include_html("snippets/analisis-de-empresas/acciona/capital-publicado.html", anim_shell="on") }}
 
 ## What the two hours are measured against
 

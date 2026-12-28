@@ -33,6 +33,8 @@ video_chapters:
 
 # China Construction Bank · Un minuto para el borrador, ¿cuánto para el crédito?
 
+{{ include_html("snippets/analisis-de-empresas/apac/china-construction-bank/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Imagina que una fábrica necesita financiar una compra de materiales antes del viernes. El martes entrega la documentación. Un modelo de IA redacta una primera valoración en un minuto. El viernes, el pedido sigue pendiente porque nadie ha confirmado si el banco acepta la garantía. ¿En qué momento se ahorró tiempo para la fábrica?
@@ -58,6 +60,8 @@ Al ordenar los ingresos por su origen se aprecia otra dinámica. Los intereses n
 ### La inversión que sostiene el borrador
 
 La [memoria de 2024](https://www.hkexnews.hk/listedco/listconews/sehk/2025/0425/2025042501078_c.pdf#page=89) sitúa la inversión del grupo en tecnología financiera en 24.433 millones de yuanes. El [informe de 2025 para los accionistas de Hong Kong](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0327/2026032701093_c.pdf#page=87) la eleva a 26.722 millones. Son 2.289 millones más, aproximadamente un 9,4 %. En relación con los ingresos que utiliza cada memoria de acciones H, la proporción pasó del 3,35 % al 3,61 %.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-construction-bank/capital-publicado.html", anim_shell="on") }}
 
 La [edición dirigida al mercado continental](https://wealth.ccb.com/chn/attachDir/2026/04/2026041417035625398.pdf#page=87) ofrece una comprobación útil. El importe de inversión de 2025 es el mismo y la proporción figura como un 3,51 %. El presupuesto apenas se entiende si se copia el porcentaje de una edición y se multiplica por los ingresos de otra. Para seguir el dinero usaría los 26.722 millones publicados en ambas y conservaría cada porcentaje con su respectiva cuenta de resultados.
 

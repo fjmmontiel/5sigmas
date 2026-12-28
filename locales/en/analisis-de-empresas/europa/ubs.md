@@ -16,6 +16,8 @@ video_takeaways:
 
 # UBS · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/europa/ubs/laboratorio.html", anim_shell="on") }}
+
 An adviser preparing for a meeting needs to confirm which internal information is still current. In another team, an analyst receives a transaction alert and must establish whether the case can be closed. Both are working against the clock. Neither can consider the task complete simply because a tool has produced an answer. This hypothetical scene captures two decisions that matter to a large bank. What does it cost to reach a verified outcome, and how much of that cost can be reduced?
 
 UBS describes an assistant called Red for finding internal information and a solution called CORISC XAI for reviewing transaction alerts. The tools address different kinds of work. In the first, a useful answer can save searching and preparation time. In the second, handling certain alerts can release time for cases requiring attention. Public evidence tells us about the reported reach. Measuring the benefit requires following the work through to completion. [UBS, innovation and AI][ai]
@@ -38,6 +40,8 @@ Scale gives context to the interest in advisers' time. A query that saves a few 
 The annual report also shows operating expenses of $40.197 billion and profit before tax of $8.853 billion. The total includes different businesses and integration costs. A reduction in group expenses may come from organisational decisions unrelated to Red or CORISC. The accounts establish the economic scale of UBS. Each tool's contribution needs a measure of its own.
 
 The distinction became particularly visible in October 2026. UBS reported revenue of $13.350 billion and profit before tax of $3.587 billion for the third quarter. On an underlying basis, profit before tax was $4.077 billion. The company also reported cumulative gross cost reductions of $13.2 billion in the context of integration. That figure covers a broader programme and does not measure the return from the two AI cases. [Third-quarter results][q3]
+
+{{ include_html("snippets/analisis-de-empresas/europa/ubs/capital-publicado.html", anim_shell="on") }}
 
 ## Red · From searching documents to verifying a response
 

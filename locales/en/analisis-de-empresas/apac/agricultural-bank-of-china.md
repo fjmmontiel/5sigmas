@@ -16,6 +16,8 @@ video_takeaways:
 
 # Agricultural Bank of China · A lost card and a misdirected call
 
+{{ include_html("snippets/analisis-de-empresas/apac/agricultural-bank-of-china/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 “I’m calling about my card.” One person wants to renew it before a trip. Another just left a wallet in a taxi. They have said exactly the same thing, but every minute the second caller spends in the renewals queue delays a potentially urgent request. What should the bank ask before transferring the call?
@@ -39,6 +41,8 @@ Net interest margin fell from 1.42% to 1.28%. The cost-to-income ratio rose from
 ### What a call shares with the rest of the bank
 
 The bank put information technology investment at [24.97 billion yuan in 2024](https://www.abchina.com.cn/cn/AboutABC/investor_relations/report/am/202503/P020250328665385605035.pdf#page=61) and [25.65 billion in 2025](https://www.abchina.com/zt/aboutabc/investor_relations/report/am/202603/P020260330775691624018.pdf#page=61). The increase was 677 million yuan, about 2.7%. These totals span systems the institution needs every day and new applications competing for capacity and funding. Telephone service draws on systems also used by branches.
+
+{{ include_html("snippets/analisis-de-empresas/apac/agricultural-bank-of-china/capital-publicado.html", anim_shell="on") }}
 
 For voice support I would separate three costs. The first is interpreting a phrase and choosing a destination. The second is keeping information current for both the assistant and the adviser taking the call. The third is having a specialist available when urgent help is needed. If demand grows, those costs may move in different directions.
 

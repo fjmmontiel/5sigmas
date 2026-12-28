@@ -33,6 +33,8 @@ video_takeaways:
 
 # ExxonMobil · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/exxonmobil/laboratorio.html", anim_shell="on") }}
+
 ## Dos decisiones sobre tiempo y energía
 
 Un responsable compara el calendario de un pozo con la previsión aprobada. En otra oficina, un equipo de refino quiere entender por qué el consumo energético de un periodo difiere de lo esperado. Son escenas hipotéticas. Ambas requieren comparar condiciones semejantes antes de atribuir una diferencia a una herramienta. Las decisiones pertenecen a operaciones distintas y tienen costes y riesgos propios.
@@ -141,6 +143,8 @@ El responsable del presupuesto puede además preguntar cuánto tiempo necesita l
 ## Escala y cuentas del grupo
 
 ExxonMobil comunicó 15.413 millones de dólares de beneficio US GAAP en el tercer trimestre de 2026. El comunicado distingue el beneficio ajustado, de 17.505 millones. Los resultados reflejan precios, márgenes y otras condiciones del negocio. Ninguna de esas cifras ofrece una cuenta separada para el sistema de Guyana o para Sofia.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/exxonmobil/capital-publicado.html", anim_shell="on") }}
 
 En octubre de 2026 la empresa señaló como objetivo automatizar más de la mitad de sus equipos de perforación no convencional en el Pérmico a cierre de 2028. Espera mantener una dotación similar y dedicar capacidad a otras tareas. El objetivo se refiere al Pérmico y no mide el uso del sistema de Guyana. [Resultados 3T 2026](https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results)
 

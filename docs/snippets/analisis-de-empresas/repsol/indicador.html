@@ -1,44 +1,51 @@
-<div class="repsol-indicador" data-demo="repsol-indicador" data-anim-fullscreen="on" data-anim-contrast="force">
+<figure id="p8-10-6-es" class="p8-plot" data-anim-fullscreen="on" data-anim-contrast="force" data-nosnippet>
 <style>
-@scope (.repsol-indicador) {
- :scope { --paper:#fffbf6; --ink:#17263d; --navy:#974318; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
- h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
- p { margin:.6rem 0; line-height:1.42; }
-
- fieldset { display:flex; flex-wrap:wrap; border:none; gap:8px; padding:0; margin:1rem 0; min-width:0; }
- legend { font-weight:700; margin-bottom:.55rem; }
- label { position:relative; cursor:pointer; display:flex; }
- input { position:absolute; opacity:0; width:1px; height:1px; }
- label span { border:1px solid var(--muted); border-radius:6px; padding:.45rem .7rem; font-size:.8rem; font-weight:650; }
- input:checked + span { background:color-mix(in srgb,var(--navy) 12%,var(--paper)); border-color:var(--navy); box-shadow:inset 0 -4px var(--navy); }
- input:focus-visible + span { outline:2px solid var(--navy); outline-offset:2px; }
- .case { display:none; flex-basis:100%; min-width:0; }
- fieldset:has([value="0"]:checked) .case0,fieldset:has([value="1"]:checked) .case1,fieldset:has([value="2"]:checked) .case2 { display:block; }
- .scale { display:flex; justify-content:space-between; font-size:.75rem; }
- .bar { position:relative; display:flex; height:1.5rem; background:var(--track); }
- .bar i { display:block; background:var(--navy); width:var(--w); transform-origin:left; }
- .bar .trip { background:repeating-linear-gradient(130deg,var(--teal) 0 6px,var(--paper) 6px 8px); }
- .bar .redo { background:var(--rust); }
- .case strong { display:block; font-size:1.3rem; line-height:1.2; margin:.7rem 0; }
- @media(prefers-reduced-motion:no-preference) { .bar { animation:repsol-indicador-reveal .38s ease-out both; } }
-
-}
-[data-md-color-scheme="slate"] .repsol-indicador { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
-@keyframes repsol-indicador-reveal { from { clip-path:inset(0 100% 0 0); } to { clip-path:inset(0); } }
-
- @scope (.repsol-indicador) {
- .unit { margin:.6rem 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
- .bar { margin:.2rem 0 .4rem; border-radius:4px; overflow:hidden; }
- }
-
- @scope (.repsol-indicador) {
- .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
- }
+#p8-10-6-es{background:#f3f7f6;color:#102c44!important;display:block;margin:0 auto;width:100%;padding:clamp(12px,3vw,30px);box-sizing:border-box;text-align:left;font:normal 16px/1.42 Arial,sans-serif;--anim-content-fg:#102c44;--anim-content-link:#2745a2}
+#p8-10-6-es h3{margin:0 0 12px;color:#102c44!important;font:700 clamp(21px,3.8vw,33px)/1.12 Arial,sans-serif;letter-spacing:-.035em}
+#p8-10-6-es svg{max-width:100%;background:#f3f7f6;overflow:visible}
+#p8-10-6-es .p8-tools{display:flex;align-items:center;gap:12px;margin:12px 0}
+#p8-10-6-es button{font:600 14px/1.3 Arial,sans-serif;color:white!important;background:#203d7b;min-width:94px;padding:10px 12px;border-radius:20px;cursor:pointer}
+#p8-10-6-es input{flex:1;min-width:0;width:100%;accent-color:#007c70;cursor:ew-resize}
+#p8-10-6-es figcaption{font:normal clamp(15px,2.2vw,19px)/1.4 Arial,sans-serif;color:#102c44!important;text-align:left;max-width:none;padding:0;margin:0}
+#p8-10-6-es small{display:block;font:normal 13px/1.4 Arial,sans-serif;color:#40576a!important;margin-top:10px}
+#p8-10-6-es details{border:0;border-top:1px solid #b4c5cd;background:none;color:#20384b!important;box-shadow:none;padding:0;margin:15px 0 0;font:normal 14px/1.55 Arial,sans-serif}
+#p8-10-6-es summary{padding:10px 0;margin:0;background:transparent;color:#20384b!important;font-weight:600;cursor:pointer}
+#p8-10-6-es summary:before,#p8-10-6-es summary:after{display:none}
+#p8-10-6-es :focus-visible{outline:3px solid #b55113;outline-offset:3px}
+#p8-10-6-es details p{font:normal 14px/1.5 Arial,sans-serif;margin:8px 0 12px;color:#102c44!important}
+#p8-10-6-es details a{color:#20449f!important;overflow-wrap:anywhere}
+#p8-10-6-es details[open] summary{font-weight:bold}
+#p8-10-6-es .p8-tools[hidden]{display:none}
+#p8-10-6-es button{border:0}
 </style>
-<h3>Qué miden los 557 millones</h3>
-<p>Repsol · Retribución variable de 2025. Rúbrica Programa digital.</p>
-<div class="ledger"><div>Objetivo<strong>500 M€</strong>Peso del 6 % en la tabla.</div><div>Valor alcanzado<strong>557 M€</strong>No identifica el retorno del pedido sugerido.</div></div>
-</div>
+<h3>El indicador del programa digital</h3>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="El indicador del programa digital" viewBox="0 0 680 338" style="font-family:Arial,sans-serif;display:block;width:100%;height:auto"><title>El indicador del programa digital</title><text x="30" y="31" font-size="22" fill="#546C7B" text-anchor="start" font-weight="650">Programa digital · M€</text><g transform="translate(180 253) scale(1)" ><g data-m="rise,0.25,2.2,0" opacity="1"><rect x="-67" y="-130.16157989228006" width="134" height="130.16157989228006" rx="5" fill="#304CB5" stroke="none" stroke-width="1"/></g></g><g data-m="in,1.0,1.85,0" opacity="1"><text x="180" y="104.83842010771994" font-size="28" fill="#304CB5" text-anchor="middle" font-weight="650">500</text></g><text x="180" y="300" font-size="23" fill="#102C44" text-anchor="middle" font-weight="650">Objetivo</text><g transform="translate(500 253) scale(1)" ><g data-m="rise,0.85,2.8000000000000003,0" opacity="1"><rect x="-67" y="-145.0" width="134" height="145.0" rx="5" fill="#007C70" stroke="none" stroke-width="1"/></g></g><g data-m="in,1.6,2.45,0" opacity="1"><text x="500" y="90.0" font-size="28" fill="#007C70" text-anchor="middle" font-weight="650">557</text></g><text x="500" y="300" font-size="23" fill="#102C44" text-anchor="middle" font-weight="650">Alcanzado</text><path d="M40 255L640 255" fill="none" stroke="#102C44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+<div class="p8-tools" hidden><button type="button">Reproducir</button><input type="range" min="0" max="6000" value="6000" step="50" aria-label="Tiempo de la animación"></div>
+<figcaption>La rúbrica pesaba un 6 % en la retribución variable de 2025. El valor alcanzado agrupa iniciativas y deja sin aislar el pedido sugerido.<small>Repsol · 2025</small></figcaption>
+<details><summary>Datos y supuestos</summary>Qué miden los 557 millones Repsol · Retribución variable de 2025. Rúbrica Programa digital. Objetivo 500 M€ Peso del 6 % en la tabla. Valor alcanzado 557 M€ No identifica el retorno del pedido sugerido. </details>
+<script>
+(()=>{
+function animateDrawing(root,offset=0){
+ return [...root.querySelectorAll('[data-m]')].map(e=>{
+ let [kind,a,b,n]=e.dataset.m.split(',');a=+a;b=+b;
+ let frames={in:{opacity:[0,1]},out:{opacity:[1,0]},x:{transform:['translateX('+n+'px)','translateX(0px)']},y:{transform:['translateY('+n+'px)','translateY(0px)']},bar:{transform:['scaleX(0)','scaleX(1)']},rise:{transform:['scaleY(0)','scaleY(1)']},trace:{strokeDashoffset:[1.001,0]},pop:{transform:['scale(.02)','scale(1)'],opacity:[0,1]},spin:{transform:['rotate('+n+'deg)','rotate(0deg)']}}[kind];
+ if(kind==='trace')e=e.firstElementChild;
+ if(kind==='pop'||kind==='spin'){e.style.transformBox='fill-box';e.style.transformOrigin='center'}
+ let a1=e.animate(frames,{duration:1000*(b-a),delay:offset+1000*a,easing:kind==='x'||kind==='trace'?'linear':'cubic-bezier(.36,.03,.3,1)',fill:'both'});a1.pause();a1.currentTime=0;return a1
+ })
+}
+
+const root=document.currentScript.closest('figure'),tools=root.querySelector('.p8-tools'),button=tools.querySelector('button'),seek=tools.querySelector('input');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,anim=animateDrawing(root);
+let frame=0,t=0,last=0,used=false;
+function draw(ms){t=Math.min(ms,6000);anim.forEach(a=>a.currentTime=t);seek.value=t;seek.setAttribute('aria-valuetext',(t/1000).toFixed(1)+' s')}
+function stop(){cancelAnimationFrame(frame);frame=0;button.textContent=t>=6000?'Repetir':'Reproducir'}
+function tick(now){draw(now-last);if(t>=6000)stop();else frame=requestAnimationFrame(tick)}
+function play(){if(t>=6000)draw(0);last=performance.now()-t;frame=requestAnimationFrame(tick);button.textContent='Pausa'}
+button.onclick=()=>{used=true;frame?stop():play()};
+seek.oninput=()=>{used=true;draw(+seek.value);stop()};
+tools.hidden=false;draw(6000);stop();
+new IntersectionObserver(([e])=>{if(e.isIntersecting&&!used&&!reduced){used=true;play()}else if(!e.isIntersecting&&frame){draw(6000);stop()}},{threshold:.25}).observe(root.querySelector('svg'));
+})()
+</script>
+</figure>

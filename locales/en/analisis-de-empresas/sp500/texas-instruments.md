@@ -16,6 +16,8 @@ video_takeaways:
 
 # Texas Instruments · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/texas-instruments/laboratorio.html", anim_shell="on") }}
+
 ## Two decisions about industrial data
 
 A quality manager receives a report on devices that passed tests and were later returned. Another team is preparing a manufacturing transfer and needs to estimate the yield of the first wafers. These scenes are hypothetical. Both decisions involve available data and different economic consequences. Unnecessary rejection raises production cost. An inaccurate forecast can disrupt the qualification schedule.
@@ -184,6 +186,8 @@ TI’s work on semiconductor-test underkill matters as the company brings new 30
 TI’s capital-management presentation shows capacity work across several sites, including RFAB2 in Richardson, LFAB in Lehi and SM1 in Sherman. It also discusses estimated 2026 capital spending of $2 billion to $3 billion and production phases ramping with demand. That mix means a quality-analysis test must be compared with capacity investment while keeping yield improvement separate from equipment additions. [The capital presentation](https://investor.ti.com/static-files/4e8d323e-83e6-4b70-88fd-b3e2b65969bd#page=6) lists fabs, phases and reported units for context.
 
 Sherman represents a scale investment. TI describes plans for up to four connected fabs, 1.3 million square feet of cleanroom space and a potential $40 billion investment. The company also reports that SM1 is in production. For a failure-analysis team, the counterfactual is inspecting samples at the end of the process or finding patterns before hundreds of lots move forward. The page measures infrastructure and planned capacity, not AI-attributed savings. [The Sherman fact sheet](https://www.ti.com/en-us/about-ti/worldwide-manufacturing/sherman) gives the physical and financial figures.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/texas-instruments/capital-publicado.html", anim_shell="on") }}
 
 TI’s network includes 15 global sites, and the company says it aims to manufacture more than 95 percent of its production internally by 2030. That supply strategy increases the value of learning from failures in its own processes, but it also requires a method to reproduce across plants and product families. A historical result in one family does not prove the same capture rate in another technology. [The worldwide manufacturing overview](https://www.ti.com/en-us/about-ti/worldwide-manufacturing) puts the case in the current footprint.
 

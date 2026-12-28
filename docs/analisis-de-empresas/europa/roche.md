@@ -33,6 +33,8 @@ video_takeaways:
 
 # Roche · De digitalizar la lámina a cambiar la lectura
 
+{{ include_html("snippets/analisis-de-empresas/europa/roche/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 **Interpretación propia.** Una lámina digital puede llegar a un especialista situado en otro centro. Esa posibilidad cambia la organización del trabajo aunque el especialista siga haciendo toda la lectura. Una función de análisis asistido puede modificar después el tiempo necesario para revisar la imagen. Son dos inversiones con referencias económicas diferentes. Para valorar la segunda hay que partir de un laboratorio que ya dispone de imágenes digitales y medir el coste hasta el informe validado, incluidos los casos que requieren revisión adicional. La autorización de un sistema de imagen aporta evidencia sobre la modalidad de lectura. El efecto económico de un algoritmo necesita su propia comparación. [FDA, Roche Digital Pathology Dx](https://www.accessdata.fda.gov/cdrh_docs/reviews/K232879.pdf)
@@ -99,6 +101,8 @@ Los 7.562 pares son lecturas adjudicadas incluidas en el análisis. No equivalen
 ## PathAI · Una apuesta por el conjunto del flujo
 
 Roche y PathAI empezaron a colaborar en 2021 y ampliaron la relación en 2024 al desarrollo de algoritmos para diagnósticos complementarios. El 7 de mayo de 2026 Roche anunció un acuerdo definitivo para adquirir PathAI. Los términos contemplaban 750 millones de dólares iniciales y hasta 300 millones adicionales sujetos a hitos. El informe semestral clasificaba la operación como combinación futura y esperaba el cierre en el tercer trimestre, sujeto a condiciones. En noviembre Roche describió una oferta conjunta alrededor del gestor de imágenes AISight, con contratación, implantación y soporte integrados. [Roche, acuerdo](https://www.roche.com/media/releases/med-cor-2026-05-07) · [Informe semestral](https://assets.roche.com/f/176343/x/8a0b362d66/hy26e.pdf#page=62) · [Roche Diagnostics, oferta conjunta](https://diagnostics.roche.com/global/en/diagnostics-insights/pathai-roche-digital-pathology.html)
+
+{{ include_html("snippets/analisis-de-empresas/europa/roche/capital-publicado.html", anim_shell="on") }}
 
 El precio anunciado cubre la empresa y sus capacidades. El importe contingente es un máximo condicionado y puede diferir del pago final. La documentación citada ofrece una referencia de capital comprometido bajo los términos anunciados. No asigna un precio a cada modelo ni permite calcular el retorno por laboratorio. La oferta conjunta permite entender la propuesta comercial, mientras que los ingresos y costes atribuibles a cada componente requerirían información adicional.
 

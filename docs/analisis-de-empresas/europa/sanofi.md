@@ -33,6 +33,8 @@ video_takeaways:
 
 # Sanofi · Mejorar el rendimiento de fabricación y recuperar tiempo de oficina
 
+{{ include_html("snippets/analisis-de-empresas/europa/sanofi/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 **Interpretación propia.** Sanofi presenta dos oportunidades de productividad con unidades económicas distintas. En fabricación, una mejora del rendimiento puede reducir el coste de obtener un volumen de producto conforme. En oficina, un asistente puede reducir el tiempo que un empleado dedica a localizar información y preparar trabajo. La primera oportunidad se evalúa con costes y resultados de lotes comparables. La segunda requiere seguir una tarea hasta que alguien valida un resultado utilizable. Las dos consumen recursos para mantener datos, herramientas y controles.
@@ -46,6 +48,8 @@ Un lote permite medir rendimiento físico. Para valorar una respuesta de Concier
 ## La economía de fabricar y vender medicamentos
 
 Sanofi registró 43.626 millones de euros de ventas netas en 2025 frente a 41.081 millones en 2024. El aumento fue del 6,2 % en moneda reportada y del 9,9 % a tipos de cambio constantes. El coste de ventas consolidado fue de 13.049 millones de euros frente a 13.205 millones. Esas cifras incluyen productos, mercados y actividades diferentes. La variación de coste de ventas puede reflejar mezcla comercial, volúmenes y otros factores. Las cuentas no atribuyen la diferencia a SimpLY. [Sanofi, resultados consolidados 2025](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf#page=77)
+
+{{ include_html("snippets/analisis-de-empresas/europa/sanofi/capital-publicado.html", anim_shell="on") }}
 
 El informe distingue las unidades de especialidades, medicamentos generales y vacunas de funciones como fabricación y suministro, investigación y desarrollo y digital. Una mejora de rendimiento afecta primero al coste de operación. Para valorar su impacto financiero hay que conocer qué costes cambian realmente al producir el mismo volumen conforme y si la capacidad liberada puede utilizarse. Un incremento de producción sin demanda suficiente puede aumentar inventario. Una reducción de costes variables evitables puede tener valor aun cuando las ventas permanezcan constantes. [Sanofi, organización](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf#page=28)
 

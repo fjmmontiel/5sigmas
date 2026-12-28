@@ -33,6 +33,8 @@ video_chapters:
 
 # Samsung Electronics · El tren que sale de la mejor antena
 
+{{ include_html("snippets/analisis-de-empresas/apac/samsung-electronics/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Cuando el tren sale de la estación, una pasajera empieza a descargar un archivo. En el andén el teléfono recibe datos a toda velocidad. Un minuto después, mientras cambia de zona de cobertura, el indicador de progreso apenas se mueve. Si solo pudiéramos mejorar uno de los dos tramos, ¿en cuál acabaría antes la descarga?
@@ -58,6 +60,8 @@ En el tercer trimestre de 2026, Mobile eXperience y Networks sumaron ingresos de
 ### La cifra que sí conoce el comprador
 
 Hay una segunda cuenta de resultados que merece atención, la del cliente japonés. Para el ejercicio cerrado en marzo de 2026, [KDDI declaró inversiones de capital por 683.749 millones de yenes](https://www.kddi.com/content/dam/kddi-com/extlib/files/english/corporate/ir/ir-library/security/pdf/yuho_2026_4q_e_UQl2L4.pdf#page=67). Incluyen software, estaciones de radio, equipos de conmutación y trabajos en la red fija que soporta el tráfico móvil. Cuando comparte instalaciones, KDDI excluye de esa cuenta los importes pagados por otros operadores.
+
+{{ include_html("snippets/analisis-de-empresas/apac/samsung-electronics/capital-publicado.html", anim_shell="on") }}
 
 [La dirección explicó un cambio de composición](https://www.kddi.com/english/corporate/ir/finance/report) que se pierde en la cifra total. La inversión creció unos 4.800 millones de yenes mientras se reducía la dedicada a móviles, sobre todo a 5G. Crecieron las partidas para nuevas áreas de negocio, entre ellas la IA. Un vendedor de equipos de radio y uno de servicios de cálculo podrían salir de la misma presentación con expectativas distintas y tener ambos buenas razones.
 

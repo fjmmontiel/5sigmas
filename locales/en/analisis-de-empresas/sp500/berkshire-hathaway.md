@@ -16,6 +16,8 @@ video_takeaways:
 
 # Berkshire Hathaway · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/berkshire-hathaway/laboratorio.html", anim_shell="on") }}
+
 ## Two decisions in different subsidiaries
 
 Someone asks what cover appears on their policy. At another company, a rail team receives a signal requiring assessment. These are hypothetical scenes. The first may end with information for the policyholder or a transfer to an agent. The second requires confirmation of what the observation means before the case closes. The two jobs belong to different Berkshire Hathaway businesses.
@@ -134,6 +136,8 @@ The economic example holds review scope constant. If assistance changes which re
 {{ include_html("snippets/analisis-de-empresas/sp500/berkshire-hathaway/escala.html", anim_shell="on") }}
 
 BNSF recorded net earnings of &#36;1,729 million, against &#36;1,449 million in the comparable quarter. The figure has a different tax treatment from GEICO’s underwriting earnings. Adding them without adjustment would not give a uniform measure. Neither result identifies the return on the tools described.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/berkshire-hathaway/capital-publicado.html", anim_shell="on") }}
 
 Berkshire’s financial figures reflect businesses with different drivers. At GEICO, claim frequency and severity and premiums influence underwriting. At BNSF, freight volumes and operating costs affect rail results. A small administrative improvement may matter to a team and remain invisible in aggregate accounts. To link it to subsidiary results, Finance would need to identify the affected cost centre and explain other changes during the period. A year-on-year comparison alone leaves attribution open.
 

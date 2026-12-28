@@ -33,6 +33,8 @@ video_takeaways:
 
 # Unilever · Qué ahorra un gemelo digital en un anuncio y en una fábrica
 
+{{ include_html("snippets/analisis-de-empresas/europa/unilever/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 **Interpretación propia.** Unilever usa gemelos digitales para dos trabajos con economías distintas. Un modelo 3D del envase permite reutilizar la imagen de un producto en varias piezas de campaña. Un modelo de una línea de producción permite anticipar dónde se acumulará material o se perderá capacidad. El beneficio comercial depende de las piezas que llegan a publicarse. El industrial depende de las unidades conformes que salen de la línea. La empresa comunica mejoras en ambos casos. Para convertirlas en una decisión de inversión hay que conocer el coste completo y la alternativa con la que se comparan. [Unilever, producción de contenido](https://www.unilever.com/news/press-and-media/press-releases/2025/unilever-reinvents-product-shoots-with-digital-twins-and-ai/) · [Unilever, fabricación](https://www.unilever.com/news/news-search/2026/unilever-x-accenture-partnership-scales-digital-twins-across-global-manufacturing/).
@@ -50,6 +52,8 @@ El perímetro de operaciones continuadas de 2025 incluía Belleza y Bienestar, C
 {{ include_html("snippets/analisis-de-empresas/europa/unilever/escala.html", anim_shell="on") }}
 
 Hay una segunda vista relevante para el futuro. El 11 de diciembre Unilever publicó históricos de Home & Personal Care más Other para ilustrar el perímetro previsto tras la operación. En 2025 esa vista presenta 39.614 millones de facturación, 6.564 millones de resultado operativo y 7.532 millones de resultado operativo subyacente. Los márgenes son 16,6 % y 19,0 %, respectivamente. Other conserva determinadas actividades de Alimentación y otros negocios. Los datos son indicativos, no auditados ni estatutarios, y no representan una empresa ya separada de forma autónoma. [Históricos HPC + Other, pp. 1, 7 y 10](https://www.unilever.com/files/unilever-historical-financials-hpc-and-other.pdf).
+
+{{ include_html("snippets/analisis-de-empresas/europa/unilever/capital-publicado.html", anim_shell="on") }}
 
 La diferencia de perímetro importa para cualquier gráfico. Los 50.503 millones del vídeo corresponden a las cuentas de operaciones continuadas de 2025. Los 39.614 millones de la información suplementaria responden a otro conjunto de actividades. Restar ambas cifras y llamar al resultado ventas de toda Alimentación perdería la distinción entre actividades transferidas y retenidas. El documento indica que las cuentas de 2026 seguirán incluyendo Alimentación y espera su clasificación como operación discontinuada en el primer semestre de 2027, cuando se cumplan los criterios aplicables.
 

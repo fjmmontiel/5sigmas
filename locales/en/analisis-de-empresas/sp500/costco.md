@@ -16,6 +16,8 @@ video_takeaways:
 
 # Costco · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/costco/laboratorio.html", anim_shell="on") }}
+
 ## Two decisions about demand
 
 A bakery manager needs to estimate how many units will be needed tomorrow. In another channel, a member searches the digital catalogue for a product. These are hypothetical scenes. The first decision commits capacity and may generate waste. The second determines which options the shopper finds and how much work is needed to complete the basket.
@@ -136,6 +138,8 @@ The &#36;100 difference leaves little room for volume changes. If eligible sessi
 ## Costco’s accounts
 
 For the 52 weeks ended 30 August 2026, Costco recorded &#36;297,247 million of net sales and &#36;5,907 million in membership fees. Total revenue was &#36;303,154 million. In its September release, it reported 939 warehouses. Group scale does not identify the reach of the bakery trial.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/costco/capital-publicado.html", anim_shell="on") }}
 
 Membership fees reflect the membership model and cannot estimate search impact. The results release also does not separate savings from the two projects. A budget analysis can use store and channel accounts to link attributable costs to specific outcomes. Digital growth includes many other commercial factors. [FY2026 results](https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2026-Operating-Results/)
 

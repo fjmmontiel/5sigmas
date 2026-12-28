@@ -16,6 +16,8 @@ video_takeaways:
 
 # The Coca-Cola Company · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/coca-cola/laboratorio.html", anim_shell="on") }}
+
 ## An order for a shop
 
 A retailer receives a suggestion for filling a cooler. At another table, a research team reviews the evidence available to choose between two product ideas. These scenes are hypothetical. In the first, value depends on what eventually sells in the shop. In the second, it depends on whether the information improves a decision.
@@ -152,6 +154,8 @@ The &#36;600 remaining in the scenario represents capacity valued at an hourly r
 In the quarter ended 2 October 2026, the company recorded &#36;13,380 million in net operating revenues and a 33.4% operating margin. Results include volume, price, mix and other factors. The release does not attribute a portion of margin to Suggested Order or consumer analysis.
 
 In 2024 Coca-Cola and Microsoft announced a five-year partnership with a &#36;1.1 billion commitment to cloud and generative AI capabilities. The commitment covers a broad platform. A specific case’s incremental cost requires identifying its own services, integration and support. [Q3 2026 results](https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0001628280-26-067403/a2026q3earningsreleaseex-9.htm) · [Microsoft agreement](https://www.coca-colacompany.com/media-center/the-coca-cola-company-and-microsoft-announce-five-year-strategic-partnership-to-accelerate-cloud-and-generative-ai-initiatives)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/coca-cola/capital-publicado.html", anim_shell="on") }}
 
 The technology commitment announced in 2024 runs over five years. The figure includes cloud and generative AI capabilities. It identifies neither annual payments nor the cost of Suggested Order. Dividing the commitment by years produces an arithmetic average that may differ from the payment timetable. A case decision requires incremental costs and shared dependencies.
 

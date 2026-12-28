@@ -16,6 +16,8 @@ video_takeaways:
 
 # Sony · Six cameras in a glass house
 
+{{ include_html("snippets/analisis-de-empresas/apac/sony-group/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 At a shopping centre near Lisbon, visitors could look through glass walls into the daily lives of a house’s occupants. Passers-by chose where to look. For viewers watching on television, someone had to choose the shot and hold it as the participants moved.
@@ -41,6 +43,8 @@ In the same table, external sales in the sensor segment grew from ¥1.71 trillio
 The [May results supplement](https://www.sony.com/en/SonyInfo/IR/library/presen/er/pdf/25q4_supplement.pdf#page=7) also breaks down R&D spending. In Entertainment, Technology & Services it declined from ¥138.86 billion to ¥138.04 billion. In sensors it increased from ¥228.37 billion to ¥238.53 billion. Automatic tracking can draw on advances from different teams. The reported amounts cover the divisions in full and leave open how much went to subject recognition on the AM7.
 
 Sony as a whole spent ¥762.03 billion on R&D in the completed year. In May it projected ¥700 billion for the next year. The [November update](https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q2_supplement.pdf#page=6) carries a forecast of ¥710 billion and records ¥177.2 billion and ¥170.3 billion for the first two quarters. The ¥10 billion revision changes the full-year expectation. It still leaves the AI budget for these cameras undisclosed.
+
+{{ include_html("snippets/analisis-de-empresas/apac/sony-group/capital-publicado.html", anim_shell="on") }}
 
 ## Keeping someone in the shot
 

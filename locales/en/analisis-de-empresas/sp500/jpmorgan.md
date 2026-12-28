@@ -16,6 +16,8 @@ video_takeaways:
 
 # JPMorgan Chase · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/jpmorgan/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 ## Reviewing transactions
@@ -56,6 +58,8 @@ In 2024 LLM Suite was offered to more than 200,000 employees in a controlled env
 The 2025 Operations letter announces Employee Assistant as a personalised resource for help and actions. Moving from drafting text to executing an action changes authorisation requirements. An informational answer can be checked before acting. A record change needs appropriate identity, permission and approval evidence. The publication does not detail controls for every assistant action. [JPMorgan Chase · Operations 2025](https://www.jpmorganchase.com/ir/annual-report/2025/ar-ceo-letter-jennifer-piepszak)
 
 The announced 2026 technology budget was about &#36;19.8 billion. It covers infrastructure and technology activities broader than AI. Management placed it about 10% above the prior year in its update. The sources do not allocate it to LLM Suite, Employee Assistant or transaction review. The budget provides scale context and cannot establish a unit cost for the cases. [JPMorgan Chase · Company update](https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2026-company-updates/company-update-firm-overview-transcript.pdf#page=5)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/jpmorgan/capital-publicado.html", anim_shell="on") }}
 
 A common architecture can reduce duplication when a team adds a case. Fixed integration cost can be spread across processes. Reuse requires stable interfaces and an owner to maintain them. If teams need very different sources and permissions, local work may dominate cost. Platform assessment should separate shared capabilities from case-specific onboarding.
 

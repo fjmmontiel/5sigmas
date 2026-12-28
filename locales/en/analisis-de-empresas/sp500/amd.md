@@ -17,6 +17,8 @@ video_takeaways:
 
 # AMD · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/amd/laboratorio.html", anim_shell="on") }}
+
 ## Two budgets in one company
 
 A salesperson receives a question about an order date. At the same time, an engineering team requests more memory for its workloads. The first needs an answer supported by availability data. The second needs capacity that maintains application performance. This hypothetical scene brings together two decisions AMD describes in its own operations.
@@ -137,6 +139,8 @@ In the quarter ended 26 September 2026 AMD recorded net revenue of $13,377 milli
 Data Center includes several product families. Its revenue reflects external customer demand across activities broader than the two internal initiatives. Time recovered in orders and memory purchases avoided belong to different budgets. No public reconciliation allows those savings to be added to revenue or their contribution to group margin to be calculated.
 
 The MEXT study projects savings above $60 million with 2,000 servers by the end of 2027. The projection depends on deployment volume and the DRAM cost used as a reference. Purchasing conditions may vary. Deployment and prices need verification before the projected amount can be treated as realised savings.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/amd/capital-publicado.html", anim_shell="on") }}
 
 The projection of 2,000 servers is far larger than the initial deployment. Mechanically multiplying savings per host assumes that DRAM prices, additional capacity and workload mix stay constant. Those conditions may change. A useful forecast would separate candidate servers, approved installations and equipment already in service.
 

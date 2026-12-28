@@ -16,6 +16,8 @@ video_takeaways:
 
 # British American Tobacco · Testing software changes and monitoring factory equipment
 
+{{ include_html("snippets/analisis-de-empresas/europa/british-american-tobacco/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff · 21 December 2026**
 
 A systems manager must decide whether a release of a management application can go live on Friday. A list contains hundreds of test steps written by people. An assistant has prepared the first scripts. If the team spends fewer hours writing them, it may have more time to review exceptions before the change. If the scripts reproduce an ambiguous instruction, the schedule may look better while the chance of an error reaching the next team increases.
@@ -38,6 +40,8 @@ BAT manufactures and distributes tobacco and nicotine products. In 2025 it recor
 The first-half 2026 results offer another warning. Revenue was £12,235 million, up 1.4% at current exchange rates. Reported operating profit was £4,266 million, down 15.8%. Adjusted operating profit reached £5,426 million and rose 2.5% at constant exchange rates. The report cites the previous year's credit relating to Canada among the factors affecting the reported profit comparison. Adjusted and reported figures have different definitions. Anyone examining a software investment needs to retain that distinction before looking for a link to a particular project. [BAT, half-year report, 30 July 2026, summary and IFRS/Non-GAAP table](https://www.bat.com/media/press-releases/_2026/july/half-year-report-for-the-six-months-to-30-june-2026)
 
 The group's transformation creates another attribution problem. Fit2Win, launched in 2025, covers changes to processes, organisational structure and the manufacturing footprint, as well as agreements with service providers. BAT expects around £600 million in annualised savings by the end of 2028. In its 2025 results it estimated one-off costs of around £600 million, including approximately £100 million of non-cash items. The expected annualised saving describes the saving achievable at the end of the programme. The one-off costs describe expenditure and accounting items associated with the transformation. Neither figure identifies the AI budget or the return on the two cases examined here. [BAT, FY25 results, p. 15](https://www.bat.com/content/dam/batcom/global/main-nav/investors-and-reporting/results-centre/pdf/FY_2025_Announcement.pdf#page=15) · [Fit2Win, 29 June 2026](https://www.bat.com/media/press-releases/_2026/june/creating-a-stronger-bat-through-fit2win-transformation-programme)
+
+{{ include_html("snippets/analisis-de-empresas/europa/british-american-tobacco/capital-publicado.html", anim_shell="on") }}
 
 The June update describes roles moving to partners and changes to operations. BAT expected these changes to reduce roles outside the US by around 5,500 by year-end and reported that around 3,500 roles had transferred to strategic partners. A reduction in group headcount can coexist with a service cost that continues under an external contract. To interpret a productivity improvement, one would need to follow both sides of that transfer. Public accounts establish the broad scope and leave the allocation to each tool open.
 

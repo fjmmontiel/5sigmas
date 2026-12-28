@@ -16,6 +16,8 @@ video_takeaways:
 
 # BHP · A hundred kilograms of copper that can vanish in an hour
 
+{{ include_html("snippets/analisis-de-empresas/apac/bhp/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A mill takes in a thousand tonnes of rock an hour. Each tonne contains ten kilograms of copper. At 85% recovery the plant captures 8,500 kilograms an hour. Raising recovery to 86% would add a hundred kilograms. There is a hidden condition in that last sentence. The mill must keep up the pace.
@@ -70,6 +72,8 @@ If a system starts contributing a million a month in April and the year ends in 
 ### The budget for replacing Los Colorados
 
 The [appendix to the June results](https://www.bhp.com/-/media/documents/media/reports-and-presentations/2026/260818_bhpresultsfortheyearended30june2026_exchangerelease.pdf#page=21) shows US&#36;2.121 billion of capital expenditure at Escondida. [A year earlier](https://www.bhp.com/-/media/documents/media/reports-and-presentations/2026/260818_bhpresultsfortheyearended30june2026_exchangerelease.pdf#page=22) the amount was US&#36;2.39 billion. Group capital and exploration expenditure reached US&#36;10.257 billion in the latest year. The two series cover different activities and neither separates the cost of predictions, plant analysers and connecting the two to the control room.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bhp/capital-publicado.html", anim_shell="on") }}
 
 In March 2026 [BHP submitted a new concentrator for environmental assessment](https://www.bhp.com/news/articles/03/escondida--bhp-submits-environmental-permit-to-build-a-new-concentrator-plant) with expected investment of US&#36;4.4 billion to US&#36;5.9 billion. Its planned output capacity of 220,000 to 260,000 tonnes of copper a year would replace Los Colorados, which is nearing the end of its useful life. The project would maintain total ore processing capacity at Escondida of 460,000 tonnes a day.
 

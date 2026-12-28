@@ -33,6 +33,8 @@ video_chapters:
 
 # Sony · Seis cámaras en una casa de cristal
 
+{{ include_html("snippets/analisis-de-empresas/apac/sony-group/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 En un centro comercial de la zona de Lisboa se podía observar a través de unas paredes de cristal la vida cotidiana de los ocupantes de una casa. Quienes pasaban por delante elegían dónde mirar. Para quienes seguían el programa de televisión, alguien tenía que elegir el plano y mantenerlo aunque los participantes se movieran.
@@ -58,6 +60,8 @@ En la misma tabla, las ventas externas del segmento de sensores crecieron de 1,7
 El [suplemento de resultados de mayo](https://www.sony.com/en/SonyInfo/IR/library/presen/er/pdf/25q4_supplement.pdf#page=7) desglosa también el gasto en I+D. En entretenimiento, tecnología y servicios descendió de 138.864 a 138.037 millones de yenes. En sensores aumentó de 228.368 a 238.529 millones. El seguimiento automático puede aprovechar avances de distintos equipos. Los importes publicados abarcan las dos divisiones por entero y dejan sin identificar cuánto se destinó al reconocimiento de personas de la AM7.
 
 En el conjunto de Sony el gasto de investigación y desarrollo ascendió a 762.027 millones de yenes en el ejercicio cerrado. En mayo la empresa proyectó 700.000 millones para el año siguiente. La [actualización de noviembre](https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q2_supplement.pdf#page=6) recoge una previsión de 710.000 millones y registra 177.200 y 170.300 millones en los dos primeros trimestres. La revisión de diez mil millones modifica la expectativa anual. Tampoco ofrece un presupuesto específico de IA para estas cámaras.
+
+{{ include_html("snippets/analisis-de-empresas/apac/sony-group/capital-publicado.html", anim_shell="on") }}
 
 ## Cómo se mantiene a alguien dentro del plano
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # Alibaba · The other end of the cable
 
+{{ include_html("snippets/analisis-de-empresas/apac/alibaba/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 You need a cable to charge your phone in the car. You enter the phone model, pick the cable with the best reviews and take delivery the next day. One end fits perfectly. The other is too small for the socket on your dashboard.
@@ -78,6 +80,8 @@ Cloud Intelligence Group reported RMB 158.132 billion of revenue, up 34%. Exclud
 ### From investment announcements to reported spending
 
 On February 24, 2025 Alibaba [announced a minimum of 380 billion yuan over three years](https://home.alibabagroup.com/en-US/document-1830678592242057216) for cloud and AI infrastructure. At [Apsara 2025](https://www.alibabagroup.com/en-US/document-1911884625546838016) it said it intended to go beyond that amount. The second statement changes the intended scale of the original program. Counting the 380 billion twice would create a commitment the company never described in those terms.
+
+{{ include_html("snippets/analisis-de-empresas/apac/alibaba/capital-publicado.html", anim_shell="on") }}
 
 The [quarter ended September 2026](https://data.alibabagroup.com/ecms-files/1532295521/22e35d48-9b82-49fa-8c85-3c2bf7b3914c/Alibaba%20Group%20Announces%20September%20Quarter%202026%20Results%20and%20Interim%20Results%20for%20the%20Six%20Months%20Ended%20September%2030%2C%202026.pdf#page=6) gives an actual spending figure. Capital expenditure reached 50.48 billion yuan, up from 31.50 billion in the same quarter a year earlier. Alibaba links the increase to expansion of AI infrastructure. It cites more expensive components, expected processor demand from agents and procurement cycles among the drivers.
 

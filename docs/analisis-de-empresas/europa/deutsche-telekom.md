@@ -33,6 +33,8 @@ video_takeaways:
 
 # Deutsche Telekom · Resolver la consulta y responder a la congestión
 
+{{ include_html("snippets/analisis-de-empresas/europa/deutsche-telekom/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 **Interpretación propia.** Deutsche Telekom puede reducir el coste de resolver una consulta y el tiempo que tarda en responder a una tensión en la red móvil. Frag Magenta interviene cuando el cliente pide ayuda. RAN Guardian interviene en la gestión de la infraestructura. Una llamada atendida y una alerta procesada son actividades observables. Para valorar el resultado hay que seguir la consulta hasta su resolución y el incidente hasta recuperar el servicio para el usuario. [Telekom, jornada de IA de 2026](https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/10/deutsche-telekom-boosts-growth-efficiency-and-quality-through-t).
@@ -42,6 +44,8 @@ video_takeaways:
 ## Una operadora con ingresos de servicio e inversión continua
 
 **Hecho documentado.** En 2025 Deutsche Telekom publicó 119.100 millones de euros de ingresos netos y 99.400 millones de ingresos por servicios. El EBITDA ajustado después de arrendamientos fue de 44.200 millones, una medida alternativa definida por la empresa. La inversión de caja antes de espectro fue de 16.900 millones, principalmente para construir y operar redes. Los ingresos del grupo incluyen negocios y geografías distintos. Estas cifras no cuantifican por separado el rendimiento de Frag Magenta o RAN Guardian. [Indicadores de 2025](https://report.telekom.com/annual-report-2025/to-our-shareholders/deutsche-telekom-at-a-glance.html) · [Inversiones](https://report.telekom.com/annual-report-2025/management-report/group-strategy/investments.html).
+
+{{ include_html("snippets/analisis-de-empresas/europa/deutsche-telekom/capital-publicado.html", anim_shell="on") }}
 
 Desde enero de 2026 Telekom cambió la definición de ingresos por servicios. Ciertos ingresos mayoristas de tránsito de voz dejaron de incluirse por su carácter imprevisible o no recurrente y pasaron a otros ingresos. La empresa reexpresó los comparativos de Alemania y Europa. El informe de nueve meses muestra para FY25 98.854 millones de ingresos por servicios con la nueva definición. Los 99.400 millones del vídeo corresponden a la presentación original de 2025. El cambio de clasificación impide tratar la diferencia entre ambas cifras como una caída comercial. [Informe intermedio 9M26, nota a indicadores](https://report.telekom.com/interim-report-q3-2026/to-our-shareholders/deutsche-telekom-at-a-glance.html) · [Políticas y estructura](https://report.telekom.com/interim-report-q3-2026/notes/significant-events-and-transactions/accounting-policies.html).
 

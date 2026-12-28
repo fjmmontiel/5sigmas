@@ -16,6 +16,8 @@ video_takeaways:
 
 # Chubb · The exclusion the underwriter let through
 
+{{ include_html("snippets/analisis-de-empresas/europa/chubb/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Two warehouses hold the same stock. One owns its refrigeration equipment. The other pays a contractor to keep the goods cold. The broker wants both clients protected against spoilage during a power cut. At renewal, an underwriting assistant retrieves a clause that requires physical damage to the policyholder’s own machinery. If a fault at the local substation knocks out power to the entire neighbourhood, what exactly has the second customer bought?
@@ -52,6 +54,8 @@ For every hundred dollars of net premiums earned in P&C in 2025, Chubb attribute
 Losses accounted for the largest movement between 2024 and 2025. Their share fell by 1.3 percentage points. Administration took a tenth of a point less and acquisition took half a point more. Chubb links the increase in acquisition costs to the mix of business. An insurer can write a larger share of its policies through expensive channels while individual teams become more efficient. The aggregate figure leaves both possibilities open.
 
 There is a second way to read the year. Net catastrophe losses reached $2.921 billion. Chubb put losses from the California wildfires alone at $1.47 billion. Meanwhile, favourable revisions to estimated losses from earlier periods reached $1.133 billion. That figure combines $1.439 billion of favourable development in active companies with $306 million of adverse development in the corporate run-off portfolio. [Chubb, catastrophes and prior period development, pages 50–51](https://www.chubb.com/content/dam/annual-corporate-governance/2026/a-chubb-limited/chubb-limited-annual-report-2025.pdf#page=98).
+
+{{ include_html("snippets/analisis-de-empresas/europa/chubb/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/europa/chubb/reservas.html", anim_shell="on") }}
 

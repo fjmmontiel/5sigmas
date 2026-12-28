@@ -16,6 +16,8 @@ video_takeaways:
 
 # AXA · The email that takes longer to check than to write
 
+{{ include_html("snippets/analisis-de-empresas/europa/axa/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A customer writes to ask whether his travel insurance covers his daughter. The thread contains a family quote, a payment confirmation and a subsequent change to the policy. Within seconds, an assistant has drafted a reply saying yes. The person about to send it still has to find the version in force, check the names on it and establish when cover began.
@@ -37,6 +39,8 @@ In 2025 the group recorded €115.524 billion in gross written premiums and othe
 Property and casualty contributed €58.038 billion in 2025, up from €56.514 billion in 2024. Life and health rose from €51.983 billion to €56.512 billion. That €4.529 billion increase is equivalent to roughly 87% of net growth for the group. The proportion looks high because other activities contracted. Asset management fell from €1.701 billion to €875 million in a year in which AXA sold AXA Investment Managers on 1 July. The principal lines shown in the table leave a small balance relative to the group total. [AXA on the business mix and the sale of AXA IM](https://www-axa-com.cdn.prismic.io/www-axa-com/aZ_Ib8FoBIGEg123_AXA_PR_20260226.pdf#page=2).
 
 For the nine months to September 2026, the company reported gross written premiums and other revenues of €93 billion. Property and casualty contributed €48.1 billion and life and health €44.8 billion in rounded terms. Comparable growth was 3% and 7% respectively. [Nine-month 2026 activity indicators](https://www.axa.com/press/press-releases/9m26-activity-indicators). The Copilot announcement came partway through the third quarter. These amounts give a sense of the scale of the operations serving policyholders. Measuring the effect of the tool would require knowing when each team gained access.
+
+{{ include_html("snippets/analisis-de-empresas/europa/axa/capital-publicado.html", anim_shell="on") }}
 
 ## Why net income rose faster
 

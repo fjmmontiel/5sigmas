@@ -33,6 +33,8 @@ video_chapters:
 
 # State Bank of India · El pago que sigue pendiente
 
+{{ include_html("snippets/analisis-de-empresas/apac/state-bank-of-india/laboratorio.html", anim_shell="on") }}
+
 «He dado la orden y mi proveedor sigue sin cobrar». El mensaje podría llegar a las once de la noche desde una empresa con dos personas autorizadas a firmar. Una respuesta rápida ayuda si explica el siguiente paso. Puede causar un segundo problema si lleva a alguien a repetir una orden que ya estaba en curso.
 
 En la [reunión con analistas del 7 de agosto de 2026, transcrita en QuarterMark](https://quartermark.in/companies/SBIN/earnings-calls/Q1-FY27/transcript?doc=transcript), State Bank of India presentó YONO Ji como un asistente de IA disponible a todas horas en YONO Business. En la misma intervención habló de integrar servicios de financiación del comercio y de aplicar IA a su tramitación. Son iniciativas relacionadas dentro de la banca de empresas. El anuncio no establece que el asistente pueda firmar pagos por un apoderado.
@@ -56,6 +58,8 @@ Dos empresas con tres usuarios en total ilustran el problema. Una puede tener un
 En el [apartado de YONO Business](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=101), SBI explica que la renovación del ejercicio permitió trasladar más de 350 recorridos desde el sistema anterior a una plataforma de microservicios. En [el capítulo de analítica](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=109) aparece también AskSBI para empleados. Una consulta nocturna puede apoyarse en funciones que el banco ya había desarrollado para el portal y en conocimiento que antes buscaba un gestor.
 
 El [anexo 10 de las cuentas individuales](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=207) registra altas en otros activos fijos, incluidos mobiliario e instalaciones, de unos 6.714,49 crore de rupias en el ejercicio, frente a 4.786,56 crore en el anterior. Esta categoría amplia excluye la línea de inmuebles que se presenta aparte. Su incremento de 1.927,93 crore deja indeterminada la cantidad dedicada a IA y a YONO Ji en particular.
+
+{{ include_html("snippets/analisis-de-empresas/apac/state-bank-of-india/capital-publicado.html", anim_shell="on") }}
 
 La [política de depreciación](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=220) asigna tres años al software y al coste de su desarrollo. Para valorar una futura extensión del asistente separaría los activos que ya prestan servicio a todo el portal, el coste de consultar la situación de una orden y la cobertura humana que necesita una incidencia. Solo la parte que cambia al añadir la conversación entra en la decisión de ampliar.
 

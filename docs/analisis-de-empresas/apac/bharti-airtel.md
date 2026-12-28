@@ -33,6 +33,8 @@ video_chapters:
 
 # Bharti Airtel · Una pausa antes de recibir el código del banco
 
+{{ include_html("snippets/analisis-de-empresas/apac/bharti-airtel/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 El teléfono está ocupado con una llamada entrante. En ese mismo momento, el banco envía un código para confirmar una operación. La llamada por sí sola puede parecer rutinaria. El mensaje también. A Bharti Airtel le interesa el momento en que coinciden.
@@ -58,6 +60,8 @@ En el [trimestre terminado en septiembre de 2026](https://assets.airtel.in/stati
 Por eso empezaría la cuenta de permanencia por la tarifa que ya tenía cada persona. Si una familia conserva una línea adicional durante seis meses, aplicar el promedio de 271 daría 1.626 rupias de ingresos orientativos. El descuento familiar y los costes de servirla pueden dejar un margen mucho menor. La siguiente pregunta es si esa familia pensaba irse antes de conocer la protección.
 
 El mismo informe cifra la inversión de capital trimestral del grupo en 12.467 crore de rupias, incluidos 9.908 crore en la India. Cada crore equivale a diez millones de rupias. Airtel identifica además una inversión de 2.826 crore en terreno para ampliar centros de datos en el país. Los terrenos tienen un destino concreto, aunque la capacidad futura pueda acabar atendiendo a muchos productos distintos.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bharti-airtel/capital-publicado.html", anim_shell="on") }}
 
 Para calcular cuánto cuesta Fraud Alert pediría al equipo de producto el consumo de cómputo atribuible a la función, el mantenimiento de las traducciones, las revisiones de calidad y las consultas que genera. Dividir todo el presupuesto indio de red por el número de avisos cargaría a esta herramienta parte del coste de transportar llamadas y datos que Airtel tendría que soportar en cualquier caso.
 

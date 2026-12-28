@@ -34,6 +34,8 @@ video_takeaways:
 
 # Indra. Cómo pasa un vehículo de la carretera a la factura
 
+{{ include_html("snippets/analisis-de-empresas/indra/laboratorio.html", anim_shell="on") }}
+
 **20 · IBEX 35 e inteligencia artificial · Corte de evidencia: 21 de diciembre de 2026**
 
 Un conductor entra en un carril de peaje sin barrera de la I-485, en Carolina del Norte. Ve el precio anunciado y decide continuar. Su coche atraviesa la zona de detección. Días después consulta el cargo y descubre que se le ha aplicado la tarifa de un vehículo extendido. Si considera que hay un error, puede impugnar la transacción ante NC Quick Pass. Para resolverla hay que relacionar el paso, la clase de vehículo, la tarifa aplicable y el cargo emitido.
@@ -124,6 +126,8 @@ La apertura de un corredor tampoco equivale a la firma de un contrato. Entre amb
 Indra declaró 264 M€ de ingresos de Movilidad en los primeros nueve meses de 2026, frente a 258 M€ en el mismo periodo de 2025. El margen EBIT pasó de 3,7 % a 2,2 %. El EBIT publicado fue de 9 M€ y 6 M€, respectivamente. Las cifras de importe están redondeadas. El margen refleja el resultado del segmento, que incluye negocios y proyectos distintos del peaje de Carolina del Norte. [I8]
 
 En el mismo periodo la contratación neta pasó de 292 M€ a 942 M€. La cartera al cierre pasó de 976 M€ a 1.699 M€. Indra identifica 605 M€ de Transport for London, TfL, dentro de la contratación. La contratación recoge nuevos compromisos del periodo. La cartera representa trabajo contratado pendiente. Los ingresos corresponden al trabajo reconocido en el periodo según las condiciones contables aplicables. Una firma plurianual puede aumentar contratación y cartera antes de producir ingresos a lo largo de la ejecución. [I8]
+
+{{ include_html("snippets/analisis-de-empresas/indra/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/indra/negocio.html", anim_shell="on") }}
 

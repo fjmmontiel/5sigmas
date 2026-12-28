@@ -10,6 +10,8 @@ video_date: 2026-12-21
 
 # Telefónica: faster network design leaves the activation date open
 
+{{ include_html("snippets/analisis-de-empresas/telefonica/laboratorio.html", anim_shell="on") }}
+
 **15 · IBEX 35 and artificial intelligence · Evidence cutoff: 21 December 2026**
 
 A Vivo team is preparing to connect a new mobile node in Brazil. It can take fiber along a short route that shares part of its path with another connection or examine a longer route that reduces the risk of a common cut. Before deciding, it needs to know what infrastructure exists, how much spare capacity remains and what construction each option requires. The technical project must reach the budget approver and the team that will check the route in the field.
@@ -121,6 +123,8 @@ The unit of this service is a customer-support query. The accuracy percentage ne
 In the third quarter of 2026 Telefónica reported revenue of €8,433m. Residential contributed €4,985m, business €1,996m and wholesale €1,453m. The rounded segment figures sum to €8,434m. B2B represented approximately 24% of quarterly revenue. In the first nine months, group revenue was €24,825m and B2B was €5,950m. [T9]
 
 The results presentation puts CapEx over revenue at 12.0% in 9M26, virtually stable against the same period in 2025. This is a group investment ratio. It includes decisions across numerous businesses and geographies. Its denominator is revenue, so the percentage can change while the cost of a network project remains constant. It gives neither the amount invested in Fractal nor the savings achieved by Vivo. [T9]
+
+{{ include_html("snippets/analisis-de-empresas/telefonica/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/telefonica/planes.html", anim_shell="on") }}
 

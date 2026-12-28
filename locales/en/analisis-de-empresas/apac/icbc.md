@@ -16,6 +16,8 @@ video_takeaways:
 
 # ICBC · What it means to do a year’s work for 55,000 people
 
+{{ include_html("snippets/analisis-de-empresas/apac/icbc/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A bank employee receives a company’s paperwork. She used to spend several minutes finding the applicable rule and several more checking for missing documents. Now an assistant finds the rule and flags two possible omissions. The employee confirms one, dismisses the other and calls the customer. How much work did AI do and how much time did the branch gain?
@@ -49,6 +51,8 @@ The decline of 5,401 people cannot be attributed to assistants either. Two offic
 ### Nearly flat investment with more applications
 
 [ICBC reported](https://v.icbc.com.cn/userfiles/resources/icbcltd/download/2025/Announcement20250425_1.pdf#page=51) investing 28.52 billion yuan in financial technology in 2024, with about 36,000 people working in that area. The [2025 investment figure](https://v.icbc.com.cn/userfiles/resources/icbcltd/download/2026/2025AnnualReport.pdf#page=54) was 28.59 billion. That is an increase of 70 million, about 0.25%. Relative to operating revenue, investment edged down from approximately 3.63% to 3.57%.
+
+{{ include_html("snippets/analisis-de-empresas/apac/icbc/capital-publicado.html", anim_shell="on") }}
 
 The category covers much more than language models. It supports the digital operations of a bank processing payments and maintaining applications for households, companies and its own teams. Dividing 28.59 billion by 55,000 would give roughly 520,000 yuan per equivalent worker. That would charge the assistant for systems the bank would still need if staff went back to looking up rules by hand tomorrow.
 

@@ -14,6 +14,8 @@ video_takeaways:
 
 # ROVI: from digitising contracts to authorising AI use
 
+{{ include_html("snippets/analisis-de-empresas/rovi/laboratorio.html", anim_shell="on") }}
+
 _Documentary cut-off · 21 December 2026._
 
 ## A decision before signing
@@ -104,6 +106,8 @@ In the first nine months of 2026, ROVI reported operating revenue of €610.2 mi
 </figure>
 
 Reported EBITDA was €226.6 million, against €149.5 million a year earlier. The 2026 figure includes €62.4 million of negative goodwill on a business combination, a non-recurring accounting gain associated with an acquisition. Excluding that effect, ROVI reported EBITDA of €164.3 million, up 10%, with a margin of 26.9%. The difference between subtracting the rounded figures and the published amount results from rounding. The information allows an important accounting effect to be separated before interpreting operating performance. It identifies no economic effect from AI. [ROVI, 9M26 financial release, pp. 1–3 and income statement][R7]
+
+{{ include_html("snippets/analisis-de-empresas/rovi/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/rovi/cuentas.html", anim_shell="on") }}
 

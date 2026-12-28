@@ -31,6 +31,8 @@ video_takeaways:
 
 # Cómo usa Santander la IA en banca
 
+{{ include_html("snippets/analisis-de-empresas/santander/laboratorio.html", anim_shell="on") }}
+
 **03 · IBEX 35 e inteligencia artificial · Corte de evidencia: 21 de diciembre de 2026**
 
 Una persona descubre un pago con tarjeta que no reconoce. Presenta una reclamación y espera que el banco compruebe lo ocurrido. Para resolverla hay que reunir datos del movimiento, determinar qué revisión corresponde y comunicar el resultado. Una decisión rápida puede reducir la espera. Si exige reabrir el expediente o deja pasar fraude, el coste aparece después de la primera respuesta.
@@ -115,6 +117,8 @@ La ratio compara costes ordinarios con ingresos ordinarios. Una reducción puede
 Los −0,2 puntos de la barra de IA son una atribución de la dirección al cambio de ratio. No representan un ahorro del 0,2 % ni permiten convertir directamente la barra en 194 M€. La simplificación de procesos, la tecnología común y el crecimiento de negocios pueden solaparse con las iniciativas de IA. Sin el método de separación publicado, la contribución causal no puede verificarse de forma independiente.
 
 El informe financiero de 2025 indica que se asignaron 1.713 M€ a transformación digital durante el ejercicio. La categoría incluye un perímetro más amplio que IA. La nota no concilia esa asignación con gastos de modelos, integración, supervisión o desembolsos por caso. Dividir los 194 M€ entre esa cifra no daría un retorno válido. [S5]
+
+{{ include_html("snippets/analisis-de-empresas/santander/capital-publicado.html", anim_shell="on") }}
 
 ## El coste de servir una decisión
 

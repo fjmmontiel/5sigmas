@@ -33,6 +33,8 @@ video_chapters:
 
 # Tokio Marine · Dos expedientes con la misma fotografía
 
+{{ include_html("snippets/analisis-de-empresas/apac/tokio-marine/laboratorio.html", anim_shell="on") }}
+
 Después de un incendio en un edificio, dos vecinos envían a su aseguradora la misma fotografía del tejado. Uno de ellos recibió la imagen del administrador de la comunidad. La coincidencia es exacta y la explicación puede ser legítima. ¿Qué debería hacer el tramitador con ese aviso?
 
 Es un ejemplo para examinar dos capacidades que [Shift Technology atribuye a su trabajo con Tokio Marine & Nichido en Japón](https://www.shift-technology.com/resources/news/tokio-marine-expands-use-of-shift-ai-to-detect-ai-manipulated-images-in-insurance-claims). Desde septiembre de 2026, según el proveedor, la aseguradora analiza indicios de generación o manipulación de imágenes con IA y compara fotografías con información de siniestros anteriores. En el seguro de incendios, una fotografía auténtica puede estar vinculada al expediente equivocado y una imagen repetida puede documentar un daño común.
@@ -103,6 +105,8 @@ Una prima emitida en marzo puede cubrir daños del ejercicio siguiente y un pago
 ### Compras, desarrollo y objetivos del grupo
 
 La [nota 15 sobre activos intangibles](https://www.tokiomarinehd.com/en/ir/download/Integrated_Report_2026_e_separate_volume_Print.pdf#page=75) registra en la columna de software 26.120 millones de yenes de adquisiciones y 82.048 millones de desarrollos internos en el ejercicio terminado en marzo de 2026. Un año antes eran 26.613 y 72.780 millones. Hay además una línea distinta para el software que entra en el grupo al adquirir negocios, con 3.214 millones en el último ejercicio.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tokio-marine/capital-publicado.html", anim_shell="on") }}
 
 Las dos primeras líneas sumaron 108.168 millones, frente a 99.393 millones un año antes. El crecimiento procede del desarrollo interno, que aumentó en 9.268 millones mientras las adquisiciones bajaron en 493 millones. Son altas contables de software de todo el grupo. El gasto en licencias que se reconoce durante el periodo puede quedar fuera de esas altas y el documento no identifica una parte atribuible al detector.
 

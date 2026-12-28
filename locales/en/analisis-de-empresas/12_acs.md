@@ -10,6 +10,8 @@ video_date: 2026-12-21
 
 # ACS: building for AI and using it on the jobsite
 
+{{ include_html("snippets/analisis-de-empresas/acs/laboratorio.html", anim_shell="on") }}
+
 **Evidence cut-off · 11 December 2026 · Louisiana update, 21 December 2026**
 
 ## The Texas agreement opens up two businesses
@@ -27,6 +29,8 @@ To value ACS’s position in Coravel, I would separate the right to expand from 
 ## What ACS has sold and what it expects to sell
 
 **Documented fact.** In the first nine months of 2026, ACS reported €41,262 million in sales and €56,228 million in new orders across the group. At 30 September, data centre backlog stood at around €26 billion, up 94% year on year, within the group’s total €110,994 million backlog. New orders record work added during the period. Backlog is work remaining at a point in time and sales are revenue recognised during the period. Management put new data centre awards for the period at about €27 billion. ACS also recorded €644 million in financial investments in data centre projects during those nine months. [A1] · [A2]
+
+{{ include_html("snippets/analisis-de-empresas/acs/capital-publicado.html", anim_shell="on") }}
 
 **Company statement.** In its November 2026 presentation, ACS reported data centre sales of €4 billion in 2024 and €9 billion in 2025. At the end of September 2026, it separated €26 billion of backlog from a further €36 billion of projects it considers likely. The chart’s combined figure includes prospective work outside the backlog. Hyperscalers were direct customers for 67% of the backlog. [A10]
 

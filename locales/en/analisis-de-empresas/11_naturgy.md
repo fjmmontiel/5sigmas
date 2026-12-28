@@ -10,6 +10,8 @@ video_date: 2026-12-21
 
 # Naturgy and the AI that guides inspections
 
+{{ include_html("snippets/analisis-de-empresas/naturgy/laboratorio.html", anim_shell="on") }}
+
 _Documentary cut-off · 21 December 2026._
 
 ## The visit worth making
@@ -120,6 +122,8 @@ In the first nine months of 2026 Naturgy reported EBITDA of €4,380 million and
 Electricity Spain recorded EBITDA of €733 million in the period against €565 million a year earlier. Naturgy attributes the change to a larger remunerated asset base, the new 2026–2031 regulatory framework and non-recurring retrospective adjustments of €126 million. The financial remuneration rate rose by 100 basis points to 6.58%. Growth in the result thus has explicit financial and regulatory explanations. The accounts do not isolate savings from assisted inspections. [Naturgy, 9M26 report, p. 11][cnmv]
 
 The growth investment table assigns €85 million to Electricity Spain against €92 million in the comparable period. This figure excludes other investment categories. In April 2026 UFD announced at least €1,218 million through 2029 to reinforce and digitalise the Spanish network. The plan covers various activities and depends on the regulatory framework. Combining it with nine-month capex would compare a multi-year commitment with expenditure of a different scope. [9M26 report, investments][cnmv] · [Naturgy, UFD 2026–2029 plan][plan]
+
+{{ include_html("snippets/analisis-de-empresas/naturgy/capital-publicado.html", anim_shell="on") }}
 
 The 2025–2027 plan had envisaged €6,400 million of group investment, of which €3,300 million was for distribution networks. It is an earlier forecast with a different scope from the Spanish UFD plan. No publication breaks down licences, capture, human review and model maintenance. Valuing each project requires its own account, distinguishing initial investment from recurring expenditure. [Naturgy, 2024 report, investment plan, p. 131][plan24]
 

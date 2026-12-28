@@ -33,6 +33,8 @@ video_chapters:
 
 # HDFC Bank · Diez ventas y ocho abonos al cerrar la tienda
 
+{{ include_html("snippets/analisis-de-empresas/apac/hdfc-bank/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una tienda registra diez ventas de 500 rupias. Al cerrar, su dueña quiere saber cuánto dinero ha llegado ya a la cuenta. Si solo se han liquidado ocho operaciones, la respuesta es 4.000 rupias antes de comisiones. Un asistente que encuentre las diez ventas y devuelva 5.000 habrá hecho bien la suma y contestado a otra pregunta.
@@ -58,6 +60,8 @@ Para la tienda el beneficio inmediato es saber si puede pagar al distribuidor. P
 Para comprobar la segunda pediría observar los saldos que permanecen después de pagar a proveedores. Una tienda puede pasar todas sus ventas por HDFC y retirar el dinero cada noche. Otra vende menos y conserva una parte para pagar el alquiler a final de mes. Conocer las ventas del terminal permite aproximar el tráfico del comercio. La financiación que obtiene el banco depende de cuánto permanece y en qué condiciones.
 
 La [información por segmentos del banco individual](https://www.hdfc.bank.in/telugu/content/dam/hdfcbankpws/in/en/pdf/annual-reports/2025-26/reports/HDFC_Bank_IR26.pdf#page=445) recoge inversiones de capital por 4.972,06 crore de rupias en el ejercicio cerrado en marzo de 2026. La [tabla del ejercicio anterior](https://www.hdfc.bank.in/telugu/content/dam/hdfcbankpws/in/en/pdf/annual-reports/2025-26/reports/HDFC_Bank_IR26.pdf#page=446) recoge 5.704,01 crore. Son 731,95 crore menos, cerca del 12,8 %. La cifra abarca activos de toda la entidad y el lanzamiento público de Vyapar AI llegó meses después del cierre.
+
+{{ include_html("snippets/analisis-de-empresas/apac/hdfc-bank/capital-publicado.html", anim_shell="on") }}
 
 Incluso en el propio mostrador hay dos calendarios de coste. En sus [políticas contables](https://www.hdfc.bank.in/telugu/content/dam/hdfcbankpws/in/en/pdf/annual-reports/2025-26/reports/HDFC_Bank_IR26.pdf#page=371), HDFC asigna cuatro años a los terminales de venta, incluidos los dispositivos que anuncian los cobros en voz alta. El software y el desarrollo de sistemas se amortizan en un periodo de hasta cinco años. A esos activos puede sumarse una factura recurrente por atender conversaciones. Las cuentas citadas dejan sin desglosar el coste específico del asistente.
 

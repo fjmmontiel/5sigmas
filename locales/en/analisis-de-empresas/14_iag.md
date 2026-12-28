@@ -10,6 +10,8 @@ video_date: 2026-12-21
 
 # IAG: who decides where the aircraft parks when a connection is at risk?
 
+{{ include_html("snippets/analisis-de-empresas/iag/laboratorio.html", anim_shell="on") }}
+
 _Evidence cut-off: 21 December 2026._
 
 ## The decision comes before the aircraft
@@ -52,6 +54,8 @@ A connecting passenger may have to change terminals and clear security. Their ba
 British Airways and Iberia formed the group through their merger in January 2011. IAG acquired Vueling in 2013 and Aer Lingus in 2015. The group also includes LEVEL, IAG Loyalty and IAG Cargo. IAG reported €33,213 million in revenue and €5,024 million in operating profit before exceptional items in 2025. A connecting network sells a whole itinerary, while aircraft, crews, stands and slots face local constraints. IATA formalises the standard minimum interval for transferring a passenger and their baggage from one flight to another. That threshold constrains which connections can be scheduled. The ground decision deals with conditions on the day. [IAG, financial statement background][I2] · [IAG, current group][I3] · [IAG, 2025 annual report, financial highlights][I4] · [IATA, minimum connecting time][I5]
 
 The digital foundations came before the predictive layer. British Airways credited modernisation in check-in, flight planning and load-control systems with part of its 2025 improvement. The May release places the tools within £100 million of investment in operational resilience, alongside changes in Heathrow working practices and 600 additional operational roles. With fewer system failures and more capacity to act, the same alert can have a different effect. [IAG, 2025 annual report, British Airways][I6] · [British Airways, May 2025][I1]
+
+{{ include_html("snippets/analisis-de-empresas/iag/capital-publicado.html", anim_shell="on") }}
 
 ## Where does the AI enter the decision?
 

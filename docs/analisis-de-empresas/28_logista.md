@@ -34,6 +34,8 @@ video_takeaways:
 
 # Logista: del código de barras a la ruta de reparto
 
+{{ include_html("snippets/analisis-de-empresas/logista/laboratorio.html", anim_shell="on") }}
+
 *Corte de evidencia · 21 de diciembre de 2026*
 
 Un repartidor tiene dos comercios en su lista. El comercio A cierra a las 10. El B abre a las 11. Ambos esperan un paquete y están cerca uno del otro. Si el vehículo llega a A antes del cierre, puede que tenga que esperar para encontrar abierto B. Si empieza por B, corre el riesgo de encontrar cerrado A. La distancia entre las dos puertas es pequeña. El tiempo que separa sus horarios puede decidir cómo encaja el reparto con el resto de la jornada.
@@ -132,6 +134,8 @@ En el caso de A y B, llamar antes a B puede ahorrar una segunda visita si existe
 ## Del coste de ruta a las cuentas de Logista
 
 En el ejercicio comprendido entre octubre de 2025 y septiembre de 2026, Logista declaró ingresos de 13.837 millones de euros y ventas económicas de 1.840 millones. La compañía define las ventas económicas como ingresos ordinarios menos aprovisionamientos. El beneficio de explotación ajustado fue de 391 millones, un 3,3 % más, mientras que el beneficio de explotación fue de 317 millones, un 0,4 % menos. La conciliación incluye costes de reestructuración y amortización de activos derivados de adquisiciones. [Logista, resultados FY26, pp. 3 y 6][L7]
+
+{{ include_html("snippets/analisis-de-empresas/logista/capital-publicado.html", anim_shell="on") }}
 
 Las ventas económicas del transporte en Iberia alcanzaron 762 millones de euros, un 4,2 % más que en el ejercicio anterior. El segmento incluye actividades distintas de la mensajería urgente. Logista comunicó un crecimiento de un dígito alto para las ventas económicas del negocio courier y lo atribuyó principalmente al aumento de expediciones en España. Un mayor volumen puede repartir costes fijos entre más envíos y al mismo tiempo exigir capacidad adicional en ciertas zonas. Las cuentas publicadas no separan el efecto del planificador. [Logista, resultados FY26, pp. 5–8][L7]
 

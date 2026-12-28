@@ -33,6 +33,8 @@ video_takeaways:
 
 # Berkshire Hathaway · La IA se mide en las filiales
 
+{{ include_html("snippets/analisis-de-empresas/sp500/berkshire-hathaway/laboratorio.html", anim_shell="on") }}
+
 ## Dos decisiones en filiales distintas
 
 Una persona pregunta qué cobertura figura en su póliza. En otra empresa, un equipo ferroviario recibe una señal que requiere valoración. Son escenas hipotéticas. La primera puede terminar con información para el asegurado o con un traspaso a un agente. La segunda requiere confirmar qué significa la observación antes de cerrar el expediente. Los dos trabajos pertenecen a negocios distintos de Berkshire Hathaway.
@@ -151,6 +153,8 @@ El ejemplo económico mantiene constante el alcance de revisión. Si la asistenc
 {{ include_html("snippets/analisis-de-empresas/sp500/berkshire-hathaway/escala.html", anim_shell="on") }}
 
 BNSF registró 1.729 millones de dólares de beneficio neto, frente a 1.449 millones en el trimestre comparable. La cifra tiene tratamiento fiscal distinto del beneficio técnico de GEICO. Sumarlas sin ajuste no ofrecería una medida homogénea. Ninguno de los dos resultados identifica el retorno de las herramientas descritas.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/berkshire-hathaway/capital-publicado.html", anim_shell="on") }}
 
 Las cifras financieras de Berkshire reflejan negocios con motores diferentes. En GEICO, la frecuencia y gravedad de siniestros y las primas influyen en la suscripción. En BNSF, los volúmenes de transporte y los costes de operación afectan al resultado ferroviario. Una mejora administrativa pequeña puede ser relevante para un equipo y permanecer invisible en las cuentas agregadas. Para vincularla al resultado de la filial, Finanzas tendría que identificar el centro de coste afectado y explicar otros cambios del periodo. La comparación interanual por sí sola deja abierta la atribución.
 

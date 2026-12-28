@@ -17,6 +17,8 @@ video_takeaways:
 
 # Microsoft · From Copilot seats to accepted work
 
+{{ include_html("snippets/analisis-de-empresas/sp500/microsoft/laboratorio.html", anim_shell="on") }}
+
 ## A licence reaches the desk
 
 An operations manager is preparing a response to a customer asking about the renewal terms of a contract. She has a signed document, two appendices and an email changing the expected date. An assistant on her computer can summarise the material. She needs to know which deadline she can communicate and which document supports the answer. This hypothetical scene starts with a licence and ends when someone accepts a checked response.
@@ -95,6 +97,8 @@ Microsoft reported revenue of &#36;92.3 billion in the first quarter of FY2027, 
 Microsoft Cloud growth combines services that an organisation may buy for different reasons. Infrastructure spending can support existing applications, migrations and AI workloads. Management said per-seat sales models coexist with consumption-based offerings. A licence can generate revenue over a contracted period even when the user does not open the application. A consumption service can generate spending when it runs a task that is ultimately rejected.
 
 Commercial remaining performance obligations stood at &#36;677 billion, up 73%. Their weighted average duration was 2.3 years and Microsoft expected to recognise roughly 30% over the next twelve months. The company linked some of the movement to a large Azure commitment. The amount covers commercial contracts and offers a view of future recognition. It cannot establish how much relates to Copilot or how many tasks will be accepted.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/microsoft/capital-publicado.html", anim_shell="on") }}
 
 The results filing says segments were presented under an updated structure for FY2027. Comparing series requires the comparable figures published by the company and a check of the activities included in each category. A commercial category can help track broad demand. Valuing a particular feature requires attributable revenue and costs, which may be spread across segments and shared activities.
 

@@ -33,6 +33,8 @@ video_takeaways:
 
 # Texas Instruments · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/texas-instruments/laboratorio.html", anim_shell="on") }}
+
 ## Dos decisiones ante datos industriales
 
 Un responsable de calidad recibe un informe de dispositivos que pasaron las pruebas y después fueron devueltos. Otro equipo prepara una transferencia de fabricación y necesita estimar el rendimiento de las primeras obleas. Las escenas son hipotéticas. En ambas decisiones hay datos disponibles y consecuencias económicas distintas. Un descarte innecesario encarece la producción. Una previsión equivocada puede alterar el calendario de calificación.
@@ -201,6 +203,8 @@ El trabajo de TI sobre falsos negativos en pruebas de semiconductores cobra rele
 La presentación de gestión de capital muestra que TI opera en varios frentes de capacidad: RFAB2 en Richardson, LFAB en Lehi y SM1 en Sherman. También menciona inversión de capital estimada entre 2.000 y 3.000 millones de dólares para 2026 y fases de fabricación que se rampan según demanda. Esa mezcla hace que comparar una prueba de calidad con una ampliación de capacidad exija separar mejora de rendimiento de inversión en equipo. [La presentación de capital](https://investor.ti.com/static-files/4e8d323e-83e6-4b70-88fd-b3e2b65969bd#page=6) enumera plantas, fases y unidades.
 
 Sherman representa una apuesta de escala: TI describe hasta cuatro fábricas conectadas, 1,3 millones de pies cuadrados de sala limpia y 40.000 millones de dólares de inversión potencial. La empresa informa además que SM1 ya está en producción. Para un equipo de análisis de fallos, el contrafactual es revisar muestras al final del proceso o encontrar patrones antes de que cientos de lotes avancen. La página mide infraestructura y capacidad futura, no un ahorro atribuido a IA. [La ficha de Sherman](https://www.ti.com/en-us/about-ti/worldwide-manufacturing/sherman) da los datos físicos y financieros.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/texas-instruments/capital-publicado.html", anim_shell="on") }}
 
 La red de TI comprende 15 sitios globales y la compañía dice que busca producir internamente más del 95 por ciento de su producción para 2030. Esa estrategia de control de suministro aumenta el valor de aprender de los fallos dentro de los procesos propios, pero también obliga a que un método sea reproducible entre plantas y familias de producto. Un resultado histórico en una familia no prueba la misma tasa de captura en otra tecnología. [La vista de manufactura mundial](https://www.ti.com/en-us/about-ti/worldwide-manufacturing) permite situar el caso dentro del footprint actual.
 

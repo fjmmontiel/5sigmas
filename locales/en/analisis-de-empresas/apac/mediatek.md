@@ -16,6 +16,8 @@ video_takeaways:
 
 # MediaTek · The chip still waiting for review
 
+{{ include_html("snippets/analisis-de-empresas/apac/mediatek/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 It is six in the evening. A designer launches a simulation before heading home. Yesterday it finished at midnight. Today it finishes at seven. If nobody reviews the output until nine the following morning, how much earlier does the next decision happen?
@@ -39,6 +41,8 @@ The [accounts through September 2026](https://www.mediatek.com/hubfs/MediaTek-As
 A department capable of finishing more designs may end up spending more. Imagine a phone manufacturer asking for a variant with a different interface and offering a single date for samples. With no room to repeat the checks the supplier would have declined. With faster simulation it takes the order and hires two specialists for the extra design. The accounts show two additions to payroll. The business case depends on the contribution from units of the variant actually sold and the likelihood that the manufacturer returns for the next generation.
 
 The [cash flow statement](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Financial%20Reports/2026/Q3%20Consolidated%20Report.pdf#page=8) supplies two different amounts. Over the nine months through September 2026, MediaTek paid NT&#36;21.846 billion for property, plant and equipment and NT&#36;12.189 billion for intangible assets. A year earlier the figures were NT&#36;10.417 billion and NT&#36;9.431 billion respectively. That is a substantial increase in asset purchases, but both lines cover the entire group. A simulator licence may be sold by time, capacity or as part of a broader deal. To identify the project outlay I would seek the Cadence contract and the allocation of computing capacity.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mediatek/capital-publicado.html", anim_shell="on") }}
 
 I would also ask how much of the investment teams can share. A server may run simulations overnight and prepare data for another project by day. Charging the purchase entirely to the first circuit to use it inflates that circuit’s cost. A team reserving the server for three months to guarantee a deadline, meanwhile, consumes more than its actual compute hours. The reservation keeps others from using it.
 

@@ -33,6 +33,8 @@ video_chapters:
 
 # Tokyo Electron · Cuándo detener una cámara para limpiarla
 
+{{ include_html("snippets/analisis-de-empresas/apac/tokyo-electron/laboratorio.html", anim_shell="on") }}
+
 Una hora adicional de producción puede destruir valor si las obleas que salen de la cámara no superan la inspección. Para decidir cuándo limpiar, el encargado de una línea de semiconductores necesita estimar dos pérdidas. Una parada programada consume tiempo de máquina. Retrasarla expone a los lotes siguientes a un posible deterioro del proceso.
 
 [Tokyo Electron describe en Epsira](https://www.tel.com/news/topics/2026/20260716_001.html) tres usos relacionados. Analiza con IA cuánto puede alargarse el tiempo medio entre limpiezas húmedas, desarrolla mantenimiento robótico y aplica IA al diagnóstico de averías. Los tres pueden mejorar la disponibilidad por vías distintas. Una máquina que se para menos veces podría tardar más en recuperarse cada vez que se detiene.
@@ -46,6 +48,8 @@ Tokyo Electron vende equipos para fabricar semiconductores. Sus [cuentas consoli
 {{ include_html("snippets/analisis-de-empresas/apac/tokyo-electron/escala.html", anim_shell="on") }}
 
 La [presentación del 30 de abril, página 19](https://www.tel.com/ir/library/report/pjuomj00000000tf-att/fy26q4presentations-e.pdf#page=19), sitúa la inversión de capital del ejercicio en 216.000 millones de yenes. Para el ejercicio que termina en marzo de 2027, la empresa estimaba entonces 190.000 millones de inversión de capital y 330.000 millones de gasto en I+D. En esa misma lámina aparecen edificios de desarrollo, producción y logística. El presupuesto abarca tecnologías y activos muy distintos.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tokyo-electron/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/apac/tokyo-electron/plan.html", anim_shell="on") }}
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # Merck & Co. · A change needs regulatory assessment
 
+{{ include_html("snippets/analisis-de-empresas/sp500/merck/laboratorio.html", anim_shell="on") }}
+
 ## A change needs regulatory assessment
 
 An owner receives an internal change proposal. Before deciding how to handle it, she needs to identify affected markets and notification obligations requiring review. Information is distributed across documents and systems. She can search manually or consult a tool suggesting references. She retains the decision and needs to justify it. This scene is hypothetical. It separates time to find information from time to complete an approved assessment, with consequences for schedules and costs.
@@ -156,6 +158,8 @@ The pilot owner can define a correction before starting. A formatting change and
 ## Merck links AI to change control
 
 In April 2026, Merck announced a multiyear collaboration with Google Cloud that could be worth up to $1 billion. Its stated scope spans research, manufacturing, commercial work and corporate functions. That scale explains the decision to invest in a shared platform, but it does not show that an agent can approve a manufacturing change. [The Google Cloud partnership](https://www.merck.com/news/merck-and-google-cloud-partner-to-accelerate-agentic-ai-enterprise-transformation/) extends digitization across 75,000 employees. The specific case remains narrower: assemble evidence and prepare a change assessment so the accountable person can decide.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/merck/capital-publicado.html", anim_shell="on") }}
 
 Merck says more than 80 percent of its workforce uses its proprietary AI platform. It also reports that supply-risk assessments after disruptions can be produced in under 30 minutes and that computer vision helps inspect vaccine vials and syringes. [Merck’s account of AI applications](https://www.merck.com/stories/5-ways-were-transforming-artificial-intelligence-into-impact/) describes a portfolio with distinct jobs. High adoption does not validate every regulatory output. A useful operating measure would be time to an approved assessment, alongside omissions, corrections and outdated references by change type.
 

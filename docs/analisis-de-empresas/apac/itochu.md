@@ -33,6 +33,8 @@ video_chapters:
 
 # ITOCHU · El último saco decide la fecha de entrega
 
+{{ include_html("snippets/analisis-de-empresas/apac/itochu/laboratorio.html", anim_shell="on") }}
+
 Una fábrica necesita cien sacos de un plástico determinado. Un proveedor puede entregar ochenta mañana y veinte dentro de diez días. Otro ofrece los cien dentro de cuatro. ¿Cuál es el más rápido? Depende de si el comprador puede arrancar con una entrega parcial o tiene que esperar al último saco.
 
 {{ include_html("snippets/analisis-de-empresas/apac/itochu/pedido.html", anim_shell="on") }}
@@ -135,6 +137,8 @@ En otra aplicación, [ITOCHU describe la búsqueda de empresas para invertir](ht
 En enero de 2020 ITOCHU [anunció una inversión en Couger](https://www.itochu.co.jp/en/news/press/2020/200120.html), una empresa que desarrollaba IA y trabajaba, entre otras cosas, en el reconocimiento de gestos y expresiones. El planteamiento incluía facilitar acceso a clientes de la red comercial del grupo. Una participación de esa clase puede producir valor por la revalorización de la empresa y por el negocio que se origine en los canales de distribución.
 
 El [anuncio del sexto fondo de ITOCHU Technology Ventures](https://www.itochu.co.jp/en/news/press/2025/250331.html) en marzo de 2025 identifica otra inversión ya realizada en Sakana AI. En el mismo documento aparecen 16.100 millones de yenes de tamaño del fondo y 2.500 millones que ITOCHU se proponía aportar. Estos últimos representan alrededor del 15,5 % del capital comprometido. El importe de la participación en Sakana AI queda sin especificar.
+
+{{ include_html("snippets/analisis-de-empresas/apac/itochu/capital-publicado.html", anim_shell="on") }}
 
 Para valorar el buscador de materiales abriría una cuenta distinta. Incluiría las conexiones con los almacenes, la lectura inicial de las fichas, las licencias y las horas que dedica calidad a resolver equivalencias dudosas. En los documentos citados falta el coste específico de esa aplicación. Los desembolsos de capital riesgo y las inversiones en instalaciones del segmento de energía y química dejarían esa pregunta sin respuesta.
 

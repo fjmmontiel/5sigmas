@@ -16,6 +16,8 @@ video_takeaways:
 
 # RTX · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/rtx/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 ## A report and a verified kit
@@ -128,6 +130,8 @@ If verification drops from forty to ten minutes after shift start and the statio
 ## From cases to RTX’s accounts
 
 RTX reported &#36;24,965 million in Q3 2026 sales versus &#36;22,478 million a year earlier. Services contributed &#36;6,707 million and products &#36;18,258 million. These consolidated categories cover activities beyond the maintenance examined. The figures do not break out Aiir or Spot revenue. Sales mix and contract timing affect comparisons. [RTX · Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/101829/000010182926000031/rtx-20260930.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/rtx/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/rtx/escala.html", anim_shell="on") }}
 

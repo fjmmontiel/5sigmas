@@ -33,6 +33,8 @@ video_chapters:
 
 # ICICI Bank · Dos cifras cambian el destino de una recarga
 
+{{ include_html("snippets/analisis-de-empresas/apac/icici-bank/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Pides una recarga para un móvil que termina en 47. Antes de confirmar te corriges en voz alta. El número acaba en 74. ¿Qué tendría que enseñarte el banco para que te atrevieras a pulsar el botón?
@@ -72,6 +74,8 @@ El [banco señala en su guía de recargas](https://www.icici.bank.in/personal-ba
 ### Cuánto software incorpora el grupo
 
 El [20-F de ICICI Bank](https://www.sec.gov/Archives/edgar/data/1103838/000095010326010820/dp249803_20f.htm) ofrece una medida de la inversión realizada en un ámbito más amplio. En la tabla de software adquirido que forma parte del inmovilizado del grupo, las altas pasan de 9.709 millones de rupias en el ejercicio terminado en marzo de 2025 a 12.574,2 millones en marzo de 2026. La diferencia asciende a 2.865,2 millones, alrededor de un 29,5 %.
+
+{{ include_html("snippets/analisis-de-empresas/apac/icici-bank/capital-publicado.html", anim_shell="on") }}
 
 El mismo cuadro permite seguir el activo. A los 58.126,6 millones brutos iniciales se suman las altas y se restan 729,4 millones de bajas hasta obtener 69.971,4 millones. Después de la depreciación acumulada quedan 19.697,6 millones netos. El saldo reúne compras de varios ejercicios. Compararlo con los gastos operativos individuales del banco como si ambos correspondieran al mismo año y perímetro distorsionaría el análisis.
 

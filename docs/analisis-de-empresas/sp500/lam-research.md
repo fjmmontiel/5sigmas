@@ -33,6 +33,8 @@ video_takeaways:
 
 # Lam Research · Diagnóstico de flota y mantenimiento de precisión
 
+{{ include_html("snippets/analisis-de-empresas/sp500/lam-research/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 ## Una parada y una decisión de mantenimiento
@@ -175,6 +177,8 @@ La empresa sitúa el paso siguiente en una [fábrica guiada por sensores y autom
 El caso de [VECTOR TEOS 3D para empaquetado avanzado](https://newsroom.lamresearch.com/content/dam/newsroom/press_release_pdfs/2025-09-09-Lam-Research-Introduces-VECTOR-R-TEOS-3D-to-Address-Critical-Advanced-Packaging-Challenges-in-Chipmaking.pdf#page=1) muestra por qué la repetibilidad importa cuando el apilado de chiplets eleva el riesgo de deformación y vacíos. Lam liga la monitorización inteligente a deposición uniforme, pero el resultado sigue dependiendo de materiales, geometría de oblea y receta del cliente.
 
 La compañía anunció [más de 3.000 millones de dólares para ampliar laboratorios](https://newsroom.lamresearch.com/content/dam/newsroom/press_release_pdfs/2026-08-13-Lam-Research-Announces-Plans-to-Invest-More-than-3B-to-Expand-Global-Lab-Network-Increase-Innovation-Velocity-in-the-AI-Era.pdf#page=1) y espera aumentar la capacidad experimental en más de 50%. Es una decisión de capacidad para acortar pruebas y colaborar junto a clientes, no evidencia de ahorro fabril ya realizado. Su [definición de Equipment Intelligence](https://newsroom.lamresearch.com/what-is-equipment-intelligence-semi-101?blog=true) ayuda a separar sensores, analítica y automatización de la decisión de ingeniería. El nuevo [centro de excelencia de empaquetado en Salzburgo](https://newsroom.lamresearch.com/Lam-Research-Establishes-Panel-Level-Packaging-CoE) añade una vía de validación con clientes. Sin una receta repetible y métricas de disponibilidad, variación y rendimiento de oblea, más telemetría por sí sola no prueba más producción.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/lam-research/capital-publicado.html", anim_shell="on") }}
 
 ## Gobierno y condiciones para ampliar
 

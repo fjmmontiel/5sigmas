@@ -14,6 +14,8 @@ video_takeaways:
 
 # Bankinter and the AI that prioritises business banking tasks
 
+{{ include_html("snippets/analisis-de-empresas/bankinter/laboratorio.html", anim_shell="on") }}
+
 A treasury officer opens the bank's website before a payment batch goes out. There is a pending signature, a returned direct debit and a security alert. All three can arrive on the same day and require different people to act. Bankinter says its artificial intelligence agents collect events from each company's activity, rank them and suggest actions. The company decides which transactions to carry out. The outcome worth measuring begins when someone receives that list and ends when the task is resolved or passed to the person authorised to resolve it. [B3]
 
 This scene is an example constructed to examine the announced service. It describes no identified company or observed transaction. It helps separate three questions about digital banking. Can the customer find the issue? Can they resolve it with their existing permissions? Has the bank reduced the cost of serving them without shifting more work to the customer? The public evidence is clearer about the availability of the feature than about its economic results.
@@ -58,6 +60,8 @@ The frequently asked questions report more than 10,000 daily requests and expres
 {{ include_html("snippets/analisis-de-empresas/bankinter/avisos.html", anim_shell="on") }}
 
 The planned expansion to the main consolidated-position page could reach up to 60 million AI-based communications a year, according to the bank. Both the unit and the point of exposure change. A communication shown on the home page can reach someone who never opens the detail. Dividing 60 million by four million would give no valid measure of usage growth, because the figures describe different activities and one is a future objective. [B3]
+
+{{ include_html("snippets/analisis-de-empresas/bankinter/capital-publicado.html", anim_shell="on") }}
 
 For the rollout, a useful sequence would follow each company and event type. First, count eligible companies that received the summary. Then count those that opened an issue and those that reached a valid decision. Finally, count tasks resolved within the operational deadline. Each step needs an explicit denominator. If the same incident appears on several days, the record must allow it to be counted once when measuring resolution.
 

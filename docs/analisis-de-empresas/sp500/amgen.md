@@ -33,6 +33,8 @@ video_takeaways:
 
 # Amgen · Preparación de reuniones y control de envasado
 
+{{ include_html("snippets/analisis-de-empresas/sp500/amgen/laboratorio.html", anim_shell="on") }}
+
 ## Preparar una reunión
 
 Una responsable tiene una presentación extensa antes de una reunión. Quiere recordar las decisiones pendientes y comprobar las cifras en el documento original. En Breda, otro equipo estudia el coste de incorporar un cambio a sus controles de envasado. Son escenas hipotéticas. En ambas, la decisión empresarial depende del tiempo que queda después de contar la revisión y las excepciones.
@@ -97,6 +99,8 @@ Una comparación retrospectiva puede identificar qué información estaba dispon
 ## Una cuenta para la preparación
 
 Supongamos 5.000 documentos al mes. La preparación habitual consume doce minutos por documento y la asistida nueve, incluida la comprobación inicial. La diferencia es de 15.000 minutos, 250 horas. A 40 dólares por hora, el valor bruto asciende a 10.000 dólares. Si las licencias y el soporte imputables cuestan 6.000 y las correcciones adicionales 2.000, quedan 2.000. Son cifras hipotéticas.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/amgen/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/amgen/coste.html", anim_shell="on") }}
 

@@ -33,6 +33,8 @@ video_takeaways:
 
 # Visa · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/visa/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 ## Una autorización y una factura
@@ -137,6 +139,8 @@ Una demostración aporta evidencia sobre la posibilidad técnica dentro de sus c
 ## De la actividad a los ingresos
 
 El 10-K de Visa registra 45.903 millones de USD de ingresos netos en FY2026. El informe atribuye la evolución principalmente al volumen transfronterizo, las transacciones procesadas y el volumen nominal de pagos, con compensación parcial de incentivos a clientes. Estos motores afectan al conjunto de la red. El documento no asigna ingresos a los dos casos examinados. [Visa · 10-K FY2026](https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/visa/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/visa/escala.html", anim_shell="on") }}
 

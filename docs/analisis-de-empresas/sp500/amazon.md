@@ -33,6 +33,8 @@ video_takeaways:
 
 # Amazon · Resolver una compra y ejecutar una carga
 
+{{ include_html("snippets/analisis-de-empresas/sp500/amazon/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 **Interpretación propia.** Amazon combina una decisión de compra en su tienda con una decisión de capacidad en AWS. Las dos requieren medir resultados útiles después de costes y errores.
@@ -137,6 +139,8 @@ El margen operativo de AWS calculado con esas cifras pasa de aproximadamente 34,
 En 2025 Amazon registró ventas de 716.924 millones de USD y AWS de 128.725 millones. El resultado operativo de AWS fue de 45.606 millones. El ejercicio completo da una base distinta de los datos trimestrales. Conviene comparar trimestres equivalentes para describir la evolución reciente y usar el año completo para entender la escala del negocio. [Amazon · 2025 10-K](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm)
 
 La inversión de caja en capital fue de 75.900 millones en Q3 2026, frente a 34.200 millones en Q3 2025. En nueve meses alcanzó 172.200 millones frente a 89.900 millones. Amazon describe inversiones en infraestructura tecnológica, mayoritariamente para apoyar el crecimiento de AWS, y en capacidad logística. Son cifras del grupo. No se pueden atribuir íntegramente a IA o a Trainium. [Amazon · Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/amazon/capital-publicado.html", anim_shell="on") }}
 
 En los doce meses hasta septiembre de 2026 el flujo operativo fue de 168.300 millones de USD. Tras restar 210.657 millones de compras de inmovilizado netas de ventas e incentivos, el flujo libre fue negativo en 42.357 millones. Un año antes fue positivo en 14.788 millones. Amazon define esta medida no GAAP y advierte que no representa todo el efectivo disponible para gastos discrecionales. [Amazon · cash flow reconciliation](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm)
 

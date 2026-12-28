@@ -33,6 +33,8 @@ video_chapters:
 
 # CXMT · ¿Cuánta batería cuesta resumir una reunión en el móvil?
 
+{{ include_html("snippets/analisis-de-empresas/apac/cxmt/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Acabas de salir de una reunión y le pides al móvil que resuma una hora de conversación sin enviar la transcripción a la nube. El teléfono tiene que leer el texto, generar una respuesta y mantener disponibles los datos que necesita el modelo. ¿Cuánto cambiaría el gasto de batería si solo sustituyeras la memoria?
@@ -76,6 +78,8 @@ El comunicado sobre G5 incluye una nota que cambia la lectura de la inversión. 
 Supongamos que en un área de referencia cabían cien chips y se vendían noventa. Si ahora caben ciento cincuenta y al principio solo pasan seis de cada diez, se siguen vendiendo noventa. Con ocho de cada diez ya salen ciento veinte. En el segundo caso, el coste por chip válido baja una cuarta parte si cuesta lo mismo procesar esa área y todos los chips se venden en la misma categoría. Con una subida del coste de proceso del 25 %, el ahorro por unidad se limita al 6,25 %. Son hipótesis para examinar el dato de densidad.
 
 La compra de equipos que permite fabricar esos chips figura dentro de un esfuerzo industrial más amplio. Los 36.998 millones de yuanes desembolsados en activos duraderos se refieren a nueve meses de actividad del grupo. Para calcular la inversión en fabricar memoria destinada a modelos de IA necesitaríamos repartir herramientas compartidas entre familias y conocer el destino de las ventas. Para calcular lo invertido en usar IA dentro de la propia fábrica necesitaríamos otra relación de proyectos, licencias y horas de ingeniería. El estado de caja no proporciona esos desgloses.
+
+{{ include_html("snippets/analisis-de-empresas/apac/cxmt/capital-publicado.html", anim_shell="on") }}
 
 ## Tres cifras para la misma pieza de memoria
 

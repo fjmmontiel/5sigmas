@@ -16,6 +16,8 @@ video_takeaways:
 
 # Mizuho · From faster minutes to a bank’s AI budget
 
+{{ include_html("snippets/analisis-de-empresas/apac/mizuho/laboratorio.html", anim_shell="on") }}
+
 Imagine a company meeting where a credit line increase comes up for discussion. The minutes say the increase was approved. One verb turns a conversation into an apparent commitment. The time it takes someone to catch and correct that verb belongs in the cost of producing the minutes.
 
 Mizuho lists **Menki-kun** among its internal tools for producing meeting records and minutes. In its [digital strategy report](https://library.mizuhogroup.com/asset/7610ffdf-9f7c-4eef-b7a7-ee6d53478648/fg-investors-financial-information-annual_data2603_all.pdf#page=53) the Japanese group reports a reduction of at least 70% in time spent preparing minutes and more than four hours freed per employee per month through use of its tools. The credit example is ours. It raises a question about when the bank stopped the clock.
@@ -25,6 +27,8 @@ Mizuho lists **Menki-kun** among its internal tools for producing meeting record
 ## What Mizuho plans to spend
 
 The [investment and human capital section](https://library.mizuhogroup.com/asset/7610ffdf-9f7c-4eef-b7a7-ee6d53478648/fg-investors-financial-information-annual_data2603_all.pdf#page=54) gives a range of **50 billion to 100 billion yen in planned AI investment** over three years starting in fiscal 2026. This is a cumulative plan. The upper end is twice the lower end and the disclosure provides no annual allocation. The programme covers development infrastructure and process changes across businesses.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mizuho/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/apac/mizuho/plan.html", anim_shell="on") }}
 

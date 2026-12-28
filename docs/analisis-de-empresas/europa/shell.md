@@ -33,6 +33,8 @@ video_takeaways:
 
 # Shell · Qué decisión puede adelantar una alerta
 
+{{ include_html("snippets/analisis-de-empresas/europa/shell/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 **Interpretación propia.** Un especialista recibe una alerta sobre un equipo que sigue funcionando. Debe decidir si conviene inspeccionarlo antes de la siguiente intervención programada. La señal puede ganar tiempo para preparar el trabajo, pero también consumir horas si el equipo está sano. El valor depende de lo que habría ocurrido sin la alerta, del coste de intervenir y de si la producción perdida se recupera después. La comparación útil empieza en esa decisión concreta.
@@ -44,6 +46,8 @@ Shell describe una experiencia inicial con quince válvulas en Pernis. C3 AI y S
 ## La economía de un activo disponible
 
 Shell declaró un flujo de caja de explotación de 42.863 millones de dólares en 2025. En 2024 fueron 54.687 millones. Su medida de inversión de capital en efectivo fue de 20.915 millones en 2025, frente a 21.085 millones el año anterior. La empresa presentó estos importes redondeados como 42.900 millones de flujo de explotación y 20.900 millones de inversión de capital en efectivo. Integrated Gas y Upstream representaron conjuntamente 14.000 millones de esta última cifra. El flujo de explotación y la inversión responden a definiciones distintas. La inversión incluye proyectos de diversa naturaleza y no mide el coste del mantenimiento predictivo. [Shell, informe anual 2025](https://www.sec.gov/Archives/edgar/data/1306965/000162828026017027/shellannualreportandacco.htm) · [Estados financieros, flujo de caja](https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm).
+
+{{ include_html("snippets/analisis-de-empresas/europa/shell/capital-publicado.html", anim_shell="on") }}
 
 <figure>
   <img src="/assets/images/shell/pernis.jpg" width="1440" height="954" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Depósitos de la refinería Shell de Pernis">

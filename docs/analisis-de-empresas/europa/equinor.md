@@ -33,6 +33,8 @@ video_chapters:
 
 # Equinor · ¿De quién son los 130 millones de dólares?
 
+{{ include_html("snippets/analisis-de-empresas/europa/equinor/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una máquina empieza a vibrar de forma anómala en una plataforma marina. El equipo recibe un aviso con dos días de antelación y consigue sustituir una pieza durante una parada ya prevista. Al cerrar el parte hay una factura por el repuesto, horas de trabajo y un registro de la intervención. La avería que quizá se evitó carece de factura. ¿Qué importe debería figurar como ahorro?
@@ -147,6 +149,8 @@ Hay una prueba documental especialmente útil. Pediría la primera oferta del ar
 ## Una alternativa en el fondo del mar
 
 La tercera fase de Johan Sverdrup permite seguir el dinero con más detalle. El 1 de julio de 2025 los socios anunciaron una inversión de 13.000 millones de coronas noruegas. El diseño contemplaba dos estructuras submarinas nuevas conectadas a infraestructura existente y ocho pozos, siete de producción y uno de inyección de agua. La previsión inicial situaba el arranque en el cuarto trimestre de 2027 y el aumento del volumen recuperable entre 40 y 50 millones de barriles equivalentes. [Equinor, decisión de inversión y desglose de la fase 3](https://www.equinor.com/news/20250701-developing-johan-sverdrup).
+
+{{ include_html("snippets/analisis-de-empresas/europa/equinor/capital-publicado.html", anim_shell="on") }}
 
 Meses después, al explicar el uso de IA en planificación, Equinor indicó que el sistema genera miles de alternativas para que los especialistas examinen las más prometedoras. Atribuyó a una solución que el equipo no había considerado un ahorro de 12 millones de dólares para los socios de esta fase. El comunicado no detalla qué parte concreta del diseño cambió. Sería aventurado asignar el ahorro al trazado de una tubería o a eliminar un pozo. [Equinor, caso de Johan Sverdrup](https://www.equinor.com/news/20260107-artificial-intelligence-saved-equinor-usd-130-million).
 

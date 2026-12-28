@@ -33,6 +33,8 @@ video_takeaways:
 
 # Schneider Electric · Cuándo intervenir en un centro de datos y cómo cambiar una línea de producción
 
+{{ include_html("snippets/analisis-de-empresas/europa/schneider-electric/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 3 de diciembre de 2026.
 
 **Interpretación propia.** Schneider Electric vende equipos que permanecen años en servicio. Puede ampliar esa relación si ayuda al cliente a decidir cuándo enviar un técnico o a preparar un cambio de producción con menos horas de ingeniería. En el primer caso, importa el coste de mantener disponible la instalación. En el segundo, importa el tiempo hasta que un cambio verificado queda listo para producción.
@@ -141,6 +143,8 @@ Esta historia añade una etapa anterior a la operación. El gemelo permite ensay
 **Hecho documentado.** El 5 de octubre de 2026 Schneider y PTC anunciaron un acuerdo de adquisición sujeto a condiciones de cierre. La oferta en efectivo era de 205 dólares por acción, con unos 22.600 millones de dólares de valor del capital y 23.700 millones de valor de empresa. Las compañías esperaban cerrar en el tercer trimestre de 2027, sujeto a autorizaciones y aprobación de accionistas de PTC. Schneider estimó 250 millones de euros de sinergias de costes para el tercer año y unos 800 millones de sinergias de ingresos. Son previsiones de la transacción, dependientes de integración y ventas cruzadas. [S11](https://www.ptc.com/en/news/2026/schneider-electric-to-acquire-ptc)
 
 La financiación hace material el coste de ejecutar esa estrategia. Schneider comunicó en octubre una ampliación de capital de 6.000 millones de euros y una emisión de bonos de 6.000 millones de euros. En noviembre anunció el precio de una emisión de 10.000 millones de dólares con cupón medio cercano al 5,7 %. Las monedas y fechas impiden sumar esas cifras como si fueran euros de inversión operativa. La deuda y las nuevas acciones afectan al retorno para el accionista. El precio de compra, los costes de integración y el coste de capital deben compararse con flujos de caja incrementales, no con el ahorro de un cliente individual. [S12](https://www.se.com/ww/en/about-us/investor-relations/information-october2026/) · [S13](https://www.se.com/ww/en/assets/pdf/20261118-Successful-issue-of-a-USD-10-billion-bond#page=1)
+
+{{ include_html("snippets/analisis-de-empresas/europa/schneider-electric/capital-publicado.html", anim_shell="on") }}
 
 La lógica estratégica de PTC apunta a conectar diseño de producto, datos de ingeniería y operaciones industriales. La integración puede permitir reutilizar contexto entre herramientas y ampliar la venta de software. También puede complicar la interoperabilidad si los clientes operan entornos de varios proveedores. La prueba será observar adopción cruzada y renovaciones con costes de migración conocidos. La cifra de sinergias prevista no sustituye a la evidencia de clientes ni determina por sí sola el rendimiento de la compra. Hasta el cierre, la integración y los efectos sobre resultados siguen siendo prospectivos. [S11](https://www.ptc.com/en/news/2026/schneider-electric-to-acquire-ptc)
 

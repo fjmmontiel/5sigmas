@@ -16,6 +16,8 @@ video_takeaways:
 
 # Foxconn Industrial Internet · Defect or reflection?
 
+{{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/laboratorio.html", anim_shell="on") }}
+
 A photograph of a circuit board shows a bright spot on a solder joint. Move the light and the spot moves too. The board is unchanged. If every rejected board in a training set was photographed under one lamp and the good boards under another, a detector could learn which lamp was used.
 
 {{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/luz.html", anim_shell="on") }}
@@ -62,6 +64,8 @@ I would move the board a few millimetres and take a third photograph. If the lin
 [FII reported](https://panel.fii-foxconn.com/static/upload/2026/06/30/202606302260.pdf#page=6) 2025 revenue of 902.887 billion yuan and total assets of 456.224 billion. The first figure covers sales over a year and the second measures resources at a point in time. Neither gives the contribution of an inspection camera or the investment in AION. The boundary of the listed FII business matters when reading figures from other Foxconn companies.
 
 [Page 72 of the report](https://panel.fii-foxconn.com/static/upload/2026/06/30/202606302260.pdf#page=72) gives R&D investment of 11.151 billion yuan for the year and a cumulative 21.78 billion under the programme beginning in 2024. The commitment exceeds 50 billion over five years. FII discusses these figures in the context of clean technology and sustainable products. Booking the amounts as dedicated AI spending or adding the annual figure to the cumulative amount would overstate the case.
+
+{{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/presupuesto.html", anim_shell="on") }}
 

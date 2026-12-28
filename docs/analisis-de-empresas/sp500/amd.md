@@ -34,6 +34,8 @@ video_takeaways:
 
 # AMD · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/amd/laboratorio.html", anim_shell="on") }}
+
 ## Dos presupuestos en la misma empresa
 
 Una persona de ventas recibe una pregunta sobre la fecha de un pedido. Al mismo tiempo, un equipo de ingeniería solicita más memoria para ejecutar sus cargas. La primera necesita una respuesta respaldada por datos de disponibilidad. El segundo necesita capacidad que mantenga el rendimiento de sus aplicaciones. La escena es hipotética y reúne dos decisiones que AMD describe en sus operaciones internas.
@@ -152,6 +154,8 @@ En el trimestre cerrado el 26 de septiembre de 2026 AMD registró 13.377 millone
 Data Center incluye varias familias de productos. Sus ingresos muestran demanda de clientes externos y reúnen actividades más amplias que las dos iniciativas internas. El tiempo recuperado en pedidos y la compra de memoria evitada corresponden a presupuestos diferentes. No hay una conciliación pública que permita sumar esos ahorros a los ingresos o calcular su contribución al margen del grupo.
 
 El estudio MEXT proyecta superar 60 millones de dólares de ahorro con 2.000 servidores a finales de 2027. La proyección depende del volumen desplegado y del coste de DRAM utilizado como referencia. Las condiciones de compra pueden variar. El importe proyectado requiere verificar despliegues y precios antes de tratarlo como ahorro realizado.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/amd/capital-publicado.html", anim_shell="on") }}
 
 El caso MEXT compara una ampliación concreta con capacidad DRAM equivalente. Para llevar esa comparación a otro centro, hay que comprobar configuración, precios y necesidades de rendimiento. La cifra del 82 % no describe el ahorro sobre todo el presupuesto de TI. Tampoco establece que todas las aplicaciones puedan trasladar memoria al almacenamiento con la misma eficacia.
 

@@ -33,6 +33,8 @@ video_takeaways:
 
 # Costco · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/costco/laboratorio.html", anim_shell="on") }}
+
 ## Dos decisiones sobre la demanda
 
 Una responsable de panadería debe estimar cuántas unidades harán falta mañana. En otro canal, un socio busca un producto en el catálogo digital. Las escenas son hipotéticas. La primera decisión compromete capacidad y puede generar desperdicio. La segunda determina qué opciones encuentra el comprador y cuánto trabajo necesita para completar su cesta.
@@ -153,6 +155,8 @@ La diferencia de cien dólares deja poco margen ante cambios de volumen. Si las 
 ## Las cuentas de Costco
 
 En el ejercicio de 52 semanas cerrado el 30 de agosto de 2026, Costco registró 297.247 millones de dólares de ventas netas y 5.907 millones de cuotas de socios. Los ingresos totales sumaron 303.154 millones. En el comunicado de septiembre informó de 939 almacenes. La escala del grupo no identifica el alcance de la prueba de panadería.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/costco/capital-publicado.html", anim_shell="on") }}
 
 Las cuotas reflejan el modelo de membresía y no permiten estimar un efecto de la búsqueda. La información de resultados tampoco separa el ahorro de los dos proyectos. Un análisis presupuestario puede usar cuentas de tienda y de canal para conectar costes atribuibles con resultados específicos. El crecimiento digital incluye muchos otros factores comerciales. [Resultados FY2026](https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2026-Operating-Results/)
 

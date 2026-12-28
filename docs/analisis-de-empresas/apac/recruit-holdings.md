@@ -33,6 +33,8 @@ video_chapters:
 
 # Recruit Holdings · Los dos relojes de la IA de Indeed
 
+{{ include_html("snippets/analisis-de-empresas/apac/recruit-holdings/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Un equipo de selección puede ahorrar una mañana entera de trabajo y seguir tardando un mes en cubrir una vacante. Basta con que la persona que aprueba la oferta solo se reúna con el equipo una vez al mes. También puede ocurrir lo contrario. Una entrevista adelantada al viernes en lugar del lunes recorta tres días de calendario sin ahorrar un minuto de entrevista.
@@ -68,6 +70,8 @@ En el [resumen del segundo trimestre fiscal](https://recruit-holdings.com/en/ir/
 ### La inversión que sí se puede seguir
 
 En los [flujos de caja del semestre](https://file.recruit-holdings.com/files/en/Recruit_202703Q2_earnings_en.pdf#page=13), el grupo pagó 25.299 millones de yenes por activos intangibles y 3.377 millones por inmovilizado material. Un año antes había destinado 26.848 y 7.034 millones a esas partidas. En conjunto pasan de 33.882 a 28.676 millones. La disminución de 5.206 millones convive con una expansión del uso comercial de la IA.
+
+{{ include_html("snippets/analisis-de-empresas/apac/recruit-holdings/capital-publicado.html", anim_shell="on") }}
 
 En las dos partidas se mezclan actividades del grupo y faltan costes que pueden aparecer directamente en la operación. Para valorar el asistente pediría al equipo de Indeed las horas que dedica a mantener los perfiles profesionales, cuánto le cuesta revisar una instrucción dudosa y la factura por consultar los modelos. Una búsqueda que devuelve pocas candidaturas puede requerir examinar muchos perfiles antes de decidir a quién escribir.
 

@@ -33,6 +33,8 @@ video_takeaways:
 
 # UBS · Encontrar información interna y revisar alertas de pagos
 
+{{ include_html("snippets/analisis-de-empresas/europa/ubs/laboratorio.html", anim_shell="on") }}
+
 Un asesor prepara una reunión y necesita confirmar qué información interna sigue vigente. En otro equipo, una analista recibe una alerta de transacciones y debe saber si el expediente puede cerrarse. Ambos trabajan contra el reloj. Ninguno puede dar por terminada su tarea solo porque una herramienta haya producido una respuesta. La escena es hipotética y resume dos decisiones que importan a un banco de gran tamaño. ¿Cuánto cuesta llegar a un resultado verificado y qué parte de ese coste puede reducirse?
 
 UBS describe un asistente llamado Red para encontrar información interna y una solución denominada CORISC XAI para revisar alertas de transacciones. Las herramientas intervienen en trabajos diferentes. En el primero, una respuesta útil puede ahorrar búsquedas y preparación. En el segundo, tramitar determinados avisos puede liberar tiempo para casos que requieren atención. La evidencia pública permite conocer el alcance declarado. Medir el beneficio exige seguir el trabajo hasta su conclusión. [UBS, innovación e IA][ai]
@@ -55,6 +57,8 @@ La escala da contexto al interés por el tiempo de los asesores. Una consulta qu
 El informe anual también muestra gastos operativos de 40.197 millones de dólares y resultado antes de impuestos de 8.853 millones. El conjunto incorpora negocios y costes de integración. Una reducción de gastos del grupo puede proceder de decisiones organizativas que no guardan relación con Red o CORISC. Las cuentas ofrecen el tamaño económico de UBS. La contribución de cada herramienta requiere una medición propia.
 
 La distinción se hizo especialmente visible en octubre de 2026. UBS informó de 13.350 millones de dólares de ingresos declarados en el tercer trimestre y 3.587 millones de beneficio antes de impuestos. En términos subyacentes, el beneficio antes de impuestos fue de 4.077 millones. La empresa comunicó también reducciones brutas de costes acumuladas de 13.200 millones en el contexto de la integración. Esa cifra abarca un programa más amplio y no mide el retorno de los dos casos de IA. [Resultados del tercer trimestre][q3]
+
+{{ include_html("snippets/analisis-de-empresas/europa/ubs/capital-publicado.html", anim_shell="on") }}
 
 ## Red · Pasar de buscar documentos a verificar una respuesta
 

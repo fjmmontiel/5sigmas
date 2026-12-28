@@ -16,6 +16,8 @@ video_takeaways:
 
 # Palantir · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/palantir/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 ## A route proposal and a meal label
@@ -110,6 +112,8 @@ Palantir recognises revenue from software contracts and associated services. In 
 {{ include_html("snippets/analisis-de-empresas/sp500/palantir/escala.html", anim_shell="on") }}
 
 For the nine months ended September, total revenue was &#36;5,881 million and commercial revenue &#36;2,887 million. US commercial revenue was about &#36;2,300 million versus about &#36;1,000 million in the comparable period. The company reports 144% growth for this last category using unrounded figures. Comparing a quarter with nine months requires aligning periods before interpreting a change. [Palantir · Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/palantir/capital-publicado.html", anim_shell="on") }}
 
 Customer benefit can create willingness to pay, but its distribution depends on contracts, implementation and competition. General Mills might retain most operating savings and pay a fee covering software. Palantir incurs infrastructure, personnel and delivery costs according to its contract. The 10-Q does not disclose revenue or margin for General Mills or Aramark. Subtracting reported savings from Palantir revenue would mix accounts belonging to different entities.
 

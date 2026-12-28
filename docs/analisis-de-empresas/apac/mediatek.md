@@ -33,6 +33,8 @@ video_chapters:
 
 # MediaTek · El chip que todavía espera una revisión
 
+{{ include_html("snippets/analisis-de-empresas/apac/mediatek/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Son las seis de la tarde. Un diseñador deja una simulación en marcha antes de irse a casa. Ayer terminó a medianoche. Hoy acaba a las siete. Si nadie revisa el resultado hasta las nueve de la mañana, ¿cuántas horas se ha adelantado la siguiente decisión?
@@ -56,6 +58,8 @@ Las [cuentas que llegan hasta septiembre de 2026](https://www.mediatek.com/hubfs
 Un departamento capaz de terminar más diseños puede acabar gastando más. Imaginemos que un fabricante de teléfonos pide una variante con otra interfaz y deja libre una sola fecha para recibir las muestras. Sin hueco para repetir las comprobaciones, el proveedor habría declinado el encargo. Con el simulador acelerado decide aceptarlo y contrata a dos especialistas para el diseño adicional. En la contabilidad aparecen dos nóminas nuevas. La justificación del proyecto estaría en el margen de las unidades que llegue a vender esa variante y en la probabilidad de que el fabricante repita en la generación siguiente.
 
 La [cuenta de flujos de efectivo](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Financial%20Reports/2026/Q3%20Consolidated%20Report.pdf#page=8) aporta dos cantidades distintas. En los nueve meses hasta septiembre de 2026 se pagaron 21.846 millones de dólares taiwaneses por inmovilizado material y 12.189 millones por activos intangibles. Un año antes eran 10.417 y 9.431 millones, respectivamente. Es un aumento importante en la compra de activos, pero las dos líneas incluyen inversiones de todo el grupo. La licencia de un simulador puede contratarse por tiempo, por capacidad o como parte de un acuerdo más amplio. Para identificar el desembolso del proyecto buscaría el contrato con Cadence y el documento de asignación de capacidad de cómputo.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mediatek/capital-publicado.html", anim_shell="on") }}
 
 También preguntaría qué parte de la inversión se puede compartir entre equipos. Si el mismo servidor hace simulaciones por la noche y prepara datos para otro proyecto durante el día, cargar toda la compra al primer circuito que lo usó encarece artificialmente ese circuito. Si el equipo reserva el servidor durante tres meses para garantizar una fecha, cobrarle solo las horas efectivas de cálculo infravalora el coste de impedir a otros utilizarlo.
 

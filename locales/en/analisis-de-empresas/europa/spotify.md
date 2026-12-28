@@ -16,6 +16,8 @@ video_takeaways:
 
 # Spotify · The hour DJ took from your favourite playlist
 
+{{ include_html("snippets/analisis-de-empresas/europa/spotify/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Imagine you spend four hours a week on Spotify. On Monday you let its DJ pick the music for your commute. By Friday you have listened to an hour of DJ and three hours of your playlists. The new feature has won a quarter of your listening time. Spotify still has the same four hours.
@@ -31,6 +33,8 @@ On 10 November 2026 Spotify began rolling out an option that makes the early res
 Spotify sells access to music, podcasts and other content. A paying listener buys a subscription. On the ad-supported service, Spotify sells advertisers a way to reach an audience. An extra hour of listening has different economic implications in each business. In the announcements examined here, DJ is a Premium feature.
 
 In 2025 Spotify generated €17.186 billion of revenue. Premium contributed €15.350 billion, about €89 in every hundred. The ad-supported business brought in €1.836 billion. There is a small surprise in the annual growth figures. Premium revenue rose by €1.531 billion while ad-supported revenue fell by €18 million. The group grew by €1.513 billion. Premium alone accounted for more than the entire net increase. [Spotify, annual report filed with the SEC, revenue by segment](https://www.sec.gov/Archives/edgar/data/1639920/000162828026006874/ck0001639920-20251231.htm).
+
+{{ include_html("snippets/analisis-de-empresas/europa/spotify/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/europa/spotify/negocio.html", anim_shell="on") }}
 

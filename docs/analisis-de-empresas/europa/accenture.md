@@ -33,6 +33,8 @@ video_chapters:
 
 # Accenture · La oferta que se escribe el martes y se firma el viernes
 
+{{ include_html("snippets/analisis-de-empresas/europa/accenture/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una licitación pide garantizar que todos los centros que atenderán al cliente cuentan con una certificación concreta. El martes por la mañana el equipo de ventas recibe un borrador impecable. Asegura que la tienen. El certificado que acompaña a la oferta cubre dos centros de los tres propuestos. La siguiente reunión de aprobación es el viernes.
@@ -46,6 +48,8 @@ Accenture ofrece un caso real para investigar ese problema. Tras agrupar 32 cent
 Accenture ayuda a otras organizaciones a diseñar cambios en su negocio y su tecnología. También asume la operación continuada de servicios. Una empresa puede encargarle el diseño de un nuevo sistema de facturación y, por separado, la gestión del sistema durante varios años. El primer contrato exige definir qué se va a entregar. El segundo obliga a concretar además el horario de soporte, el volumen esperado de incidencias y el coste de incumplir cada nivel de servicio.
 
 En el ejercicio cerrado el 31 de agosto de 2026, Accenture facturó 74.183 millones de dólares, redondeados a 74.200 millones en su presentación de resultados. La consultoría aportó 36.880 millones y los servicios gestionados, 37.300 millones, según el desglose redondeado por actividad. La empresa calcula que trabaja con más de 9.000 clientes y que a 30 de noviembre tenía unas 815.000 personas en plantilla. [Resultados anuales, página 4](https://newsroom.accenture.com/content/4q-full-fy26-earnings/accenture-reports-fourth-quarter-and-full-year-fiscal-2026-results.pdf#page=4), [cuenta de resultados, página 10](https://newsroom.accenture.com/content/4q-full-fy26-earnings/accenture-reports-fourth-quarter-and-full-year-fiscal-2026-results.pdf#page=10) y [ficha del primer trimestre fiscal de 2027](https://newsroom.accenture.com/content/1qfy27-earnings/1qfy27-fact-sheet.pdf#page=1).
+
+{{ include_html("snippets/analisis-de-empresas/europa/accenture/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/europa/accenture/contratos.html", anim_shell="on") }}
 

@@ -33,6 +33,8 @@ video_chapters:
 
 # Reliance Industries · Lo que Jio descubrirá en el mes diecinueve
 
+{{ include_html("snippets/analisis-de-empresas/apac/reliance-industries/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 La prueba más interesante de una promoción de dieciocho meses empieza el día en que termina. Quien ha utilizado un asistente de IA durante todo ese tiempo tiene que decidir si le merece la pena pagar por él. Para la operadora que se lo ofreció hay otra pregunta. ¿Ha cambiado también la decisión de renovar la tarifa móvil?
@@ -52,6 +54,8 @@ Al descontar 100.244 *crore* de impuesto sobre bienes y servicios recuperado, qu
 ### La inversión que queda detrás de la oferta
 
 En el [trimestre terminado en septiembre de 2026](https://www.ril.com/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf#page=3), Reliance registró 38.153 crore de rupias de inversión de capital, unos 381.530 millones de rupias. El grupo señala entre los principales destinos la transformación de petróleo en productos químicos, los proyectos de nuevas energías y la infraestructura y distribución de los negocios de consumo. Son desembolsos de una empresa que puede ampliar a la vez una refinería y la cobertura de internet.
+
+{{ include_html("snippets/analisis-de-empresas/apac/reliance-industries/capital-publicado.html", anim_shell="on") }}
 
 La [tabla de capital de Reliance](https://www.ril.com/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf#page=1) excluye el espectro y da 144.271 crore de rupias para el ejercicio cerrado en marzo. En cambio, el [estado anual de flujos de caja](https://www.ril.com/ar2025-26/pdf/07_RIL_IAR_2025-26_Consolidated_22-05-26.pdf#page=19) agrupa equipos, espectro y otros intangibles en una salida de 122.916 crore, frente a los 139.967 del año anterior. Para responder cuánto se pagó seguiría la segunda serie y comprobaría los plazos de pago. Para seguir el esfuerzo inversor que comunica la dirección mantendría la primera.
 

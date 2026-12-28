@@ -16,6 +16,8 @@ video_takeaways:
 
 # Sinopec · What an hour of drilling is worth at Fuling
 
+{{ include_html("snippets/analisis-de-empresas/apac/sinopec/laboratorio.html", anim_shell="on") }}
+
 An alarm at the Jiaoye 16-5HF well left a technician with a practical question. Had anyone seen something similar nearby? He entered the conditions into a search tool that returned three precedents. The team also drew on ground conditions at neighbouring wells. According to [Sinopec’s account from Jianghan](https://jhof.sinopec.com/jhof/news/mtjj/2026/6/I1519033101714456577.shtml), deploying the response took 54 minutes, about an hour less than usual.
 
 {{ include_html("snippets/analisis-de-empresas/apac/sinopec/reloj.html", anim_shell="on") }}
@@ -45,6 +47,8 @@ If the division meets its second-half budget, full-year spending would reach RMB
 In 2025, about 48 of every hundred yuan of capital expenditure went to exploration and production. In the first half of 2026 the figure was 58. On the face of it the division appears to have gained ten points in investment decisions. Paying for a refinery or chemical facility in the second half of the year could also produce that effect in June.
 
 Adding actual expenditure to Sinopec’s expected range for the second half gives a full-year total of 131.6 billion to 148.6 billion yuan. Running the same calculation for exploration and production gives the division an estimated share of 48.7% to 54.9%. The lower percentage corresponds to the top end of the overall budget. Both estimates use exactly the same figure for the upstream business.
+
+{{ include_html("snippets/analisis-de-empresas/apac/sinopec/capital-publicado.html", anim_shell="on") }}
 
 To tell whether the integrated centre is gaining ground within that business, I would track remote support contract renewals for rigs that have used the service for a full campaign. I would ask what budget holders buy a second time, how much they pay per day of coverage and what happens to on-site shifts. Those figures could change my assessment of the project even if the allocation of capital across divisions stayed exactly the same.
 

@@ -33,6 +33,8 @@ video_takeaways:
 
 # Procter & Gamble · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/procter-gamble/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 ## Una línea y una campaña
@@ -171,6 +173,8 @@ Para explicar el efecto financiero, el equipo puede seguir gasto externo por cam
 ## Dos pruebas económicas
 
 Supongamos 20 actualizaciones de modelo al mes. Cada una libera 5 horas netas a 60 USD por hora. La capacidad vale 6.000 USD. Con 4.800 USD de coste incremental, el saldo es 1.200 USD. A 3 horas por actualización, vale 3.600 USD y el saldo es −1.200 USD. El equilibrio es 4 horas.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/procter-gamble/capital-publicado.html", anim_shell="on") }}
 
 Para marca, supongamos 100 prototipos aprobados al mes. A 90 minutos netos recuperados y 40 USD por hora, la capacidad vale 6.000 USD. Con 5.000 USD de coste incremental, el saldo es 1.000 USD. A 60 minutos, vale 4.000 USD y el saldo es −1.000 USD. El equilibrio es 75 minutos.
 

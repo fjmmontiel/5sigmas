@@ -16,6 +16,8 @@ video_takeaways:
 
 # Hermès · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/europa/hermes/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **Editorial interpretation.** An internal control officer receives a transaction flagged for review. The officer must check whether it departs from a procedure, document the explanation and decide whether follow-up is necessary. An alert can save time in finding a relevant incident. It can also add work when it flags a legitimate exception. Value depends on what is found earlier, the cost of review and the outcome of subsequent decisions.
@@ -27,6 +29,8 @@ Hermès has described AI initiatives supporting risk management and audit prepar
 ## The business behind those workflows
 
 Hermès recorded €16,002 million in revenue in 2025 and €6,569 million in recurring operating income, equivalent to 41.0 percent of sales. Revenue grew 5.5 percent at current exchange rates and 8.9 percent at constant rates. The company organizes its strategy around creation, craft skills and an exclusive, balanced distribution network. Stores complement the digital channel. Production capacity and product availability constrain replenishment decisions. [Hermès, key figures](https://finance.hermes.com/en/key-figures/) · [Strategy](https://finance.hermes.com/en/strategy/) · [2025 universal registration document](https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-04/1777391712/260320_hermes_urd2025_en.pdf).
+
+{{ include_html("snippets/analisis-de-empresas/europa/hermes/capital-publicado.html", anim_shell="on") }}
 
 <figure>
   <img src="/assets/images/hermes/faubourg.jpg" width="1280" height="1792" style="width:100%;max-width:29rem;display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="Hermès boutique on rue du Faubourg-Saint-Honoré, Paris">

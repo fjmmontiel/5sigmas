@@ -33,6 +33,8 @@ video_takeaways:
 
 # GE Aerospace · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/ge-aerospace/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 ## Dos decisiones durante una visita civil
@@ -139,6 +141,8 @@ La oferta [TrueChoice Material](https://www.geaerospace.com/commercial/services/
 ## Del servicio a las cuentas de GE
 
 En Q3 2026 GE Aerospace comunicó 14.100 millones de USD de ingresos GAAP, un 16 % más interanual. Los ingresos ajustados fueron 13.300 millones, con otra base de presentación. El segmento Commercial Engines & Services registró 10.342 millones en el trimestre, incluidos 7.735 millones de servicios y 2.607 millones de equipos. Las cifras de segmento y grupo utilizan perímetros distintos y no deben sumarse. [GE Aerospace · Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/ge-20260930.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/ge-aerospace/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/ge-aerospace/escala.html", anim_shell="on") }}
 

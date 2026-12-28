@@ -16,6 +16,8 @@ video_takeaways:
 
 # SMBC · The footnote that can change a bank’s answer
 
+{{ include_html("snippets/analisis-de-empresas/apac/smbc-group/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A table says ten days. A line at the bottom excludes requests received after a certain time. An AI assistant returns the deadline and omits the exception. The branch employee has two ways to check. Open a link to a two-hundred-page manual or look at an image of the table beside the answer.
@@ -37,6 +39,8 @@ The group’s [financial review](https://www.smfg.co.jp/english/investor/library
 Sumitomo Mitsui Financial Group’s [medium-term plan](https://www.smfg.co.jp/english/company/strategy/) envisages one trillion yen in information technology investment over three years. Infrastructure renewal and cloud migration share the programme with building teams to design and develop systems. Some of that work benefits any operation using the infrastructure, even when nobody consults a manual.
 
 In the [technology transformation chapter](https://www.smfg.co.jp/english/investor/library/annual/fy2025e_f01_pdf/fy2025e_f01_00.pdf#page=54), the group gives a figure closer to the question. It plans to invest 100 billion yen in AI over the plan and says about seventy projects had been approved by fiscal 2025. Initiatives include support for business customers’ financial analysis and transaction banking applications. Circular search competes with projects that may generate business directly.
+
+{{ include_html("snippets/analisis-de-empresas/apac/smbc-group/capital-publicado.html", anim_shell="on") }}
 
 The AI plan is one tenth the size of the technology plan. Adding or allocating the two budgets would require identifying shared items. Dividing the AI plan among seventy projects would also be premature. The count includes earlier approvals and the budget covers work still to be done. A common platform may serve several projects at once.
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # Bank of America · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/bank-of-america/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 ## A call and a query
@@ -144,6 +146,8 @@ The bank reported &#36;29,958 million of revenue net of interest expense in Q3 2
 Group activity combines financial income, fees and other components. Expense includes personnel, technology and items with different dynamics. Shorter calls can coexist with higher total expense. Assessing contribution requires reconciling eligible volume, net time and incremental cost with the affected cost centres.
 
 The bank has described &#36;14 billion in annual technology spending, with more than &#36;4 billion for new initiatives including AI. This is a broad technology figure. Assigning it all to EricaAssist or AskGPS would overstate their cost. Evaluation needs to separate shared cost, incremental development and maintenance.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/bank-of-america/capital-publicado.html", anim_shell="on") }}
 
 Released capacity can reduce overtime, absorb demand or improve service. Each use has a different value. If staffing remains fixed and hours are not reassigned, immediate accounting savings may be limited. Finance can verify avoided expense or margin from additional activity. The same hours should not be counted in both categories.
 

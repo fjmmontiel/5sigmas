@@ -16,6 +16,8 @@ video_takeaways:
 
 # Philip Morris International · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/philip-morris/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 ## A line and a learning pathway
@@ -146,6 +148,8 @@ The number of ideas can rise while the number of funded projects remains stable.
 ## From cases to the accounts
 
 PMI reported &#36;11,438 million of net revenues and &#36;4,866 million of operating income in Q3 2026. These are consolidated figures across businesses and geographies. The filing does not assign them to the controller or AI Ready. Financial scale provides materiality context, while specific costs remain undisclosed. [PMI · Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1413329/000162828026066976/pm-20260930.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/philip-morris/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/philip-morris/escala.html", anim_shell="on") }}
 

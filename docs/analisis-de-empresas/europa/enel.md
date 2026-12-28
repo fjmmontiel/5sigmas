@@ -33,6 +33,8 @@ video_chapters:
 
 # Enel · Cuánto vale recuperar una hora de viento
 
+{{ include_html("snippets/analisis-de-empresas/europa/enel/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Dos aerogeneradores de la misma potencia llevan una hora parados. En el primer parque apenas sopla el viento. En el segundo, las máquinas vecinas producen cerca de su potencia nominal. El registro de incidencias asigna sesenta minutos de indisponibilidad a cada uno. El contador de energía que habrían podido entregar cuenta una historia distinta.
@@ -62,6 +64,8 @@ Enel Green Power presentó 11.649 millones de euros de ingresos de segmento en 2
 {{ include_html("snippets/analisis-de-empresas/europa/enel/segmentos.html", anim_shell="on") }}
 
 Al sumar todas las divisiones aparecen 99.771 millones. Eliminar 19.425 millones de operaciones internas devuelve la cifra consolidada de 80.346 millones. El mismo principio se aplica al evaluar una mejora operativa. Si una unidad vende un megavatio hora adicional a otra, el ingreso de la primera puede figurar como coste de la segunda. Para el grupo, la pregunta es qué compra externa evitó o qué venta adicional a un tercero pudo realizar.
+
+{{ include_html("snippets/analisis-de-empresas/europa/enel/capital-publicado.html", anim_shell="on") }}
 
 Un ejemplo permite verlo. Supongamos que la comercializadora se ha comprometido a entregar energía y que, si el parque sigue parado, deberá obtenerla fuera del grupo. El valor de recuperar la máquina depende de las condiciones de esa compra alternativa, de los compromisos de venta existentes y de los costes de intervención. Aplicar directamente la tarifa que paga un hogar incluiría conceptos que el parque no habría cobrado por producir una unidad más.
 

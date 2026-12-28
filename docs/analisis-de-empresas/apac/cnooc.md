@@ -33,6 +33,8 @@ video_chapters:
 
 # CNOOC · ¿De dónde viene la mancha que ve el satélite?
 
+{{ include_html("snippets/analisis-de-empresas/apac/cnooc/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una imagen de satélite muestra una mancha en el mar. Detectarla es solo la primera pregunta. ¿Es petróleo? Si lo es, ¿qué instalación hay que revisar? La respuesta puede estar lejos del punto donde se tomó la imagen.
@@ -56,6 +58,8 @@ Los ingresos por gas natural aumentaron 8.063 millones de yuanes. El descenso en
 ### La misma empresa publica dos cifras de inversión
 
 En [la presentación de resultados de 2025](https://www.cnoocltd.com/english/investorrelations/resultspresentations/material/2025AnnualResultsEN.pdf#page=23), CNOOC suma 120.500 millones de yuanes de inversión en petróleo y gas. En [el comentario sobre los flujos de caja](https://www.cnoocltd.com/english/investorrelations/reports/annualreport/material/e00883-2025AnnualResults-en.pdf#page=73) aparecen 111.555 millones de yuanes de pagos por inversiones de capital. La distancia entre ambas cifras, casi nueve mil millones, invita a buscar una partida olvidada. Hay una comprobación anterior que cambia la pregunta. Una tabla clasifica inversión por actividad y la otra registra dinero que ha salido de caja.
+
+{{ include_html("snippets/analisis-de-empresas/apac/cnooc/capital-publicado.html", anim_shell="on") }}
 
 Imaginemos que un equipo de observación se entrega en diciembre y el proveedor cobra en febrero. El equipo puede entrar en el registro de activos de un ejercicio y en la relación de pagos del siguiente. Para conciliar las cifras reales pediría las altas pendientes de pago al principio y al final del año y la lista de actividades incluidas en cada cuadro. Atribuir la diferencia entera a facturas pendientes sería adivinar esa conciliación.
 

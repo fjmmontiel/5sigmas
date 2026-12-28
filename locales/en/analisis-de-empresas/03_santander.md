@@ -14,6 +14,8 @@ video_takeaways:
 
 # How Santander uses AI in banking
 
+{{ include_html("snippets/analisis-de-empresas/santander/laboratorio.html", anim_shell="on") }}
+
 **03 · IBEX 35 and artificial intelligence · Evidence cutoff: 21 December 2026**
 
 A customer discovers a card payment she does not recognize. She files a claim and waits for the bank to investigate. Resolving it requires gathering transaction data, determining what review applies and communicating the outcome. A quick decision can reduce waiting. If the case has to be reopened or fraud goes undetected, the cost appears after the first response.
@@ -98,6 +100,8 @@ The ratio compares ordinary costs with ordinary revenue. A reduction can come fr
 The −0.2 points in the AI bar are management's attribution to the ratio change. They do not represent a 0.2% saving or convert directly into €194m. Process simplification, common technology and business growth can overlap with AI initiatives. Without a published method for separating them, the causal contribution cannot be independently verified.
 
 The 2025 financial report says €1,713m was allocated to digital transformation during the year. The category covers more than AI. The note does not reconcile the allocation with model, integration, oversight or cash costs by case. Dividing €194m by that figure would not produce a valid return. [S5]
+
+{{ include_html("snippets/analisis-de-empresas/santander/capital-publicado.html", anim_shell="on") }}
 
 ## The cost of serving a decision
 

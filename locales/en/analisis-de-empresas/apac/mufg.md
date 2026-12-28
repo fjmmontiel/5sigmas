@@ -16,6 +16,8 @@ video_takeaways:
 
 # MUFG · The staple that has to go before AI can get to work
 
+{{ include_html("snippets/analisis-de-empresas/apac/mufg/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 To look up a customer’s seal, a Japanese bank installed robots that could pull out staples. It makes sense once you open the boxes. MUFG held over 300 million pages of forms linking personal seals, or *hanko*, to bank accounts. The banks that came together to form the group each had their own ideas about how to lay out the form. [MUFG Innovation Partners, March 2024](https://www.ip.mufg.jp/en/insights/20240226/).
@@ -35,6 +37,8 @@ Think of a loan. The bank charges the borrower interest and pays to fund the loa
 ### Three investments behind a single form
 
 In its [June 2026 shareholder meeting materials](https://www.mufg.jp/dam/ir/stock/meeting/pdf/convocation2606_en.pdf#page=52), MUFG puts group capital investment for the year at 504,891 million yen. MUFG Bank accounts for 330,915 million, about 65.5%. The table includes tangible and intangible fixed assets, including software. Even the bank figure brings together projects with very different useful lives and customers.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mufg/capital-publicado.html", anim_shell="on") }}
 
 The [consolidated balance sheet](https://www.mufg.jp/dam/ir/fs/2025/pdf/summary2603_en.pdf#page=6) puts software at 793,542 million yen at the end of March 2026, against 669,248 million at the previous close. The 124,294 million difference is the change in carrying value between two dates. Establishing additions for the year would also require accounting for amortisation, disposals and changes in consolidation scope.
 

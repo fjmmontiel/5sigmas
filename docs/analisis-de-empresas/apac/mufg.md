@@ -33,6 +33,8 @@ video_chapters:
 
 # MUFG · La grapa que hay que quitar antes de usar la IA
 
+{{ include_html("snippets/analisis-de-empresas/apac/mufg/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Para buscar el sello de un cliente, un banco japonés empezó por instalar robots capaces de quitar grapas. Tiene sentido cuando uno abre las cajas. En el almacén de MUFG había más de 300 millones de páginas de fichas que vinculaban un sello personal, el *hanko*, con una cuenta. Y cada banco que se había integrado en el grupo había tenido su propia manera de diseñar el formulario. [MUFG Innovation Partners, marzo de 2024](https://www.ip.mufg.jp/en/insights/20240226/).
@@ -52,6 +54,8 @@ Para interpretar esos importes pensemos en un préstamo. El banco cobra interese
 ### Tres inversiones detrás de una ficha
 
 En la [documentación para la junta de junio de 2026](https://www.mufg.jp/dam/ir/stock/meeting/pdf/convocation2606_en.pdf#page=52), MUFG cifra en 504.891 millones de yenes las inversiones de capital del grupo en el ejercicio. A MUFG Bank le corresponden 330.915 millones, cerca del 65,5 %. El cuadro engloba inmovilizado material e intangible, incluido software. Incluso la cifra del banco reúne proyectos con vidas útiles y clientes muy diferentes.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mufg/capital-publicado.html", anim_shell="on") }}
 
 Por otra parte, el [balance consolidado](https://www.mufg.jp/dam/ir/fs/2025/pdf/summary2603_en.pdf#page=6) sitúa el software en 793.542 millones de yenes al cierre de marzo de 2026, frente a los 669.248 millones del cierre anterior. Los 124.294 millones de diferencia representan el cambio en el valor contable entre dos fechas. Para saber cuánto se incorporó durante el año haría falta tener en cuenta también las amortizaciones, las bajas y los cambios de perímetro.
 

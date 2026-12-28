@@ -33,6 +33,8 @@ video_takeaways:
 
 # Walmart · Del carrito a la estantería
 
+{{ include_html("snippets/analisis-de-empresas/sp500/walmart/laboratorio.html", anim_shell="on") }}
+
 ## Del carrito a la estantería
 
 Una clienta fotografía una lista de la compra y revisa los productos que aparecen en su teléfono. Esa noche, en una tienda hipotética, una responsable debe decidir cómo repartir las tareas de reposición entre personas que llegan a distintas horas. Las escenas son ilustrativas. En las dos decisiones intervienen datos sobre productos disponibles, aunque el éxito se observa en lugares diferentes.
@@ -143,6 +145,8 @@ Una tarea terminada antes puede reducir una falta en estantería durante un peri
 ## El tamaño de las cuentas
 
 Walmart registró 188.835 millones de dólares de ingresos en el trimestre terminado el 31 de octubre de 2026. El crecimiento global del comercio electrónico fue del 17 %. El gasto de capital de los primeros nueve meses alcanzó 22.621 millones. Estas cifras incluyen actividades mucho más amplias que Sparky y la planificación de tareas.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/walmart/capital-publicado.html", anim_shell="on") }}
 
 El gasto de capital incluye remodelaciones, aperturas, cadena de suministro y tecnología. Una parte del beneficio comercial puede proceder del surtido del mercado digital, los precios o una entrega más rápida. Los ingresos consolidados ofrecen contexto de escala. Para atribuir una parte a la IA hacen falta resultados de grupos comparables y costes incrementales de la aplicación. [Resultados Q3 FY27](https://corporate.walmart.com/content/corporate/en_us/news/2026/11/walmart-releases-q3-fy27-earnings.html) · [10-Q](https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm)
 

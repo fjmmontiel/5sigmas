@@ -33,6 +33,8 @@ video_takeaways:
 
 # IBM · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/ibm/laboratorio.html", anim_shell="on") }}
+
 ## Dos solicitudes antes del cierre
 
 Una empleada necesita una carta que acredite su relación laboral. En otra oficina, una analista de Finanzas tiene pendiente un asiento cuyos datos proceden de varios sistemas. Las dos escenas son hipotéticas. La primera persona quiere saber cuándo recibirá el documento. La segunda necesita que el asiento quede preparado para la aprobación correspondiente. En ambos casos, el tiempo se consume entre sistemas, comprobaciones y responsables que tienen obligaciones distintas.
@@ -143,6 +145,8 @@ Si hay veinte ajustes adicionales de treinta minutos cada uno, consumen diez hor
 El denominador debería incluir los asientos que entraron en el proceso y los que acabaron aprobados. Si los casos complejos se apartan antes de medir, la media de preparación mejora sin que disminuya el trabajo total. Conviene registrar las devoluciones del responsable y los ajustes posteriores por tipo de cierre. También importa distinguir un ajuste por información nueva de un error en la preparación inicial. Cada uno tiene una implicación diferente para evaluar la herramienta.
 
 Los 600.000 dólares de IBM ofrecen una hipótesis de valor a escala del flujo descrito. Para contrastarla hace falta identificar el periodo de referencia, el volumen esperado y los costes que la estimación incorpora. Una proyección anual basada en los primeros meses puede ser sensible a cierres estacionales y a la incorporación de nuevos sistemas. El responsable debería reconciliar periódicamente la previsión con el gasto real y explicar las diferencias de volumen, precio y alcance.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/ibm/capital-publicado.html", anim_shell="on") }}
 
 El umbral de cincuenta ajustes del ejemplo supone que cada uno consume media hora. Si la mitad de los ajustes necesita una revisión extensa, el número por sí solo deja de ser suficiente. Registrar minutos y responsables permite estimar el coste con mayor precisión. También importa el momento del ajuste. Un cambio antes de aprobar puede ser parte de la revisión inicial, mientras que uno posterior puede obligar a repetir comprobaciones. La clasificación evita imputar dos veces el mismo trabajo.
 

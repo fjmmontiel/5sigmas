@@ -16,6 +16,8 @@ video_takeaways:
 
 # Atlas Copco · What does air cost at the end of the line?
 
+{{ include_html("snippets/analisis-de-empresas/europa/atlas-copco/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 The first shift starts at six in the morning. At one end of the factory several pneumatic tools switch on at once. At the other, a compressor room has to respond to the surge in demand. If the second machine starts too early, it can spend minutes drawing electricity while delivering very little air. If it starts late, the operator furthest away may lose the pressure needed just as work begins.
@@ -29,6 +31,8 @@ Atlas Copco sells equipment that produces and manages compressed air. It also se
 ## How much of the group is in the compressor room?
 
 The Swedish group operates in four business areas covering compression, vacuum, industrial technology and power equipment. In 2025 it generated SEK 168.343 billion in revenues, down from SEK 176.771 billion a year earlier. The year-end announcement rounds annual revenue to SEK 168 billion. The headline figures of SEK 42.782 billion in revenues and SEK 8.470 billion in operating profit at the top of that release cover the fourth quarter. [Year-end announcement](https://www.atlascopcogroup.com/en/media/press-releases/2026/20260127-q4) and [accounts by business area](https://www.atlascopcogroup.com/content/dam/atlas-copco/group/documents/investors/financial-publications/english/20260320-annual-report-2025-incl-sustainability-report-and-corporate-governance-report-copy-of-the-official-ESEF-format.pdf#page=16).
+
+{{ include_html("snippets/analisis-de-empresas/europa/atlas-copco/capital-publicado.html", anim_shell="on") }}
 
 Group revenue fell 5% as reported and 1% organically. The company attributes six negative percentage points to currency movements and two positive points to acquisitions. Operating profit fell from SEK 38.166 billion to SEK 34.114 billion, with the margin moving from 21.6% to 20.3%. [2025 annual report on revenue and earnings](https://www.atlascopcogroup.com/content/dam/atlas-copco/group/documents/investors/financial-publications/english/20260320-annual-report-2025-incl-sustainability-report-and-corporate-governance-report-copy-of-the-official-ESEF-format.pdf#page=15).
 

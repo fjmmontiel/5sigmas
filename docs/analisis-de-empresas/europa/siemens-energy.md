@@ -33,6 +33,8 @@ video_chapters:
 
 # Omterra y Siemens Energy · ¿A qué barrio llega primero la cuadrilla?
 
+{{ include_html("snippets/analisis-de-empresas/europa/siemens-energy/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una tormenta deja sin luz a dos barrios. En el primero esperan 600 clientes y la reparación duraría media hora. En el segundo esperan 1.500 y harían falta dos horas. Hay una sola cuadrilla disponible. Si los desplazamientos son iguales, las averías son independientes y ambas intervenciones son seguras, ¿dónde conviene empezar?
@@ -64,6 +66,8 @@ Los pedidos de la división de redes ascendieron a 23.979 millones de euros en e
 {{ include_html("snippets/analisis-de-empresas/europa/siemens-energy/cartera.html", anim_shell="on") }}
 
 En todo el grupo, los pedidos del año sumaron 68.102 millones y la cartera alcanzó 164.000 millones. La dirección calcula que la ejecución de esa cartera aportará unos 44.000 millones de ingresos en el ejercicio 2027. Esa previsión equivale aproximadamente a un 27 % de la cartera de cierre. El resto tiene otros plazos de ejecución. Usar los 164.000 millones como previsión de ventas del próximo año adelantaría años de trabajo a un solo ejercicio. [Perspectivas del grupo para 2027](https://assets.omterra.com/dam/291c5ae6-7070-4bb0-ae3b-b51c008ba5dc/2026-12-10_Siemens-Energy-Annual-Report-2026_EN-pdf_Original%20file.pdf#page=34).
+
+{{ include_html("snippets/analisis-de-empresas/europa/siemens-energy/capital-publicado.html", anim_shell="on") }}
 
 La rentabilidad también exige distinguir dos medidas. Grid Technologies obtuvo 2.632 millones de euros de resultado según la definición de la división. Antes de partidas especiales fueron 2.660 millones, equivalentes al 18,9 % de los ingresos, frente al 15,8 % en 2025. En su explicación del resultado, la empresa señala el mayor volumen, los márgenes de los pedidos que se estaban entregando y las mejoras operativas. [Resultados por segmento](https://assets.omterra.com/dam/291c5ae6-7070-4bb0-ae3b-b51c008ba5dc/2026-12-10_Siemens-Energy-Annual-Report-2026_EN-pdf_Original%20file.pdf#page=23) y [explicación del cambio](https://assets.omterra.com/dam/291c5ae6-7070-4bb0-ae3b-b51c008ba5dc/2026-12-10_Siemens-Energy-Annual-Report-2026_EN-pdf_Original%20file.pdf#page=24).
 

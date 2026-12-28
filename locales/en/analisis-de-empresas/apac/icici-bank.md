@@ -16,6 +16,8 @@ video_takeaways:
 
 # ICICI Bank · Two digits change who gets a top-up
 
+{{ include_html("snippets/analisis-de-empresas/apac/icici-bank/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 You ask for a top-up for a phone number ending in 47. Before confirming, you correct yourself out loud. The number ends in 74. What would the bank have to show you before you felt ready to press the button?
@@ -55,6 +57,8 @@ The [bank’s top-up guide](https://www.icici.bank.in/personal-banking/payments/
 ### How much software the group adds
 
 [ICICI Bank’s 20-F](https://www.sec.gov/Archives/edgar/data/1103838/000095010326010820/dp249803_20f.htm) measures investment actually made across a wider area. The table for acquired software included in group fixed assets shows additions rising from 9,709 million rupees in the year ended March 2025 to 12,574.2 million in March 2026. The difference is 2,865.2 million, about 29.5%.
+
+{{ include_html("snippets/analisis-de-empresas/apac/icici-bank/capital-publicado.html", anim_shell="on") }}
 
 The same table lets us follow the asset. Opening gross value of 58,126.6 million plus additions and less 729.4 million of deductions gives 69,971.4 million. After accumulated depreciation, 19,697.6 million remains net. The balance brings together purchases across years. Treating it as covering the same period and perimeter as standalone bank operating expenses would distort the analysis.
 

@@ -33,6 +33,8 @@ video_takeaways:
 
 # Mastercard · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/mastercard/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 ## Una pregunta y una oportunidad
@@ -157,6 +159,8 @@ Si el número de empleados cambia, el porcentaje de registrados puede variar sin
 ## De los procesos a las cuentas
 
 El comunicado de resultados del tercer trimestre de 2026 informa de 9.800 millones de USD de ingresos netos y 3.900 millones de gastos operativos. En el trimestre comparable de 2025 fueron 8.600 y 3.500 millones respectivamente, redondeados a décimas de millardo. Las cifras pertenecen al grupo y abarcan muchas actividades ajenas a las dos herramientas. [Mastercard · Q3 2026](https://www.sec.gov/Archives/edgar/data/1141391/000114139126000122/ma09302026-exx991xearnings.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/mastercard/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/mastercard/escala.html", anim_shell="on") }}
 

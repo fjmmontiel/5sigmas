@@ -16,6 +16,8 @@ video_takeaways:
 
 # Jio Platforms · The cell that fills up after the match
 
+{{ include_html("snippets/analisis-de-empresas/apac/jio-platforms/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A match ends and thousands of people leave at once. Some request a ride and others send a video. The cell at the exit receives more requests than it can serve. Two streets away there is spare capacity. A dashboard showing the average load across the area might still be green.
@@ -41,6 +43,8 @@ For the engineer covering the stadium, an annual total is still too broad. Two n
 ### The cost travelling with each gigabyte
 
 [Jio Platforms’ consolidated income statement](https://www.ril.com/ar2025-26/pdf/07_RIL_IAR_2025-26_Consolidated_22-05-26.pdf#page=105) gives a first clue to the economics of that growth. For the year to March 2026 network operating expenses were 34,492 crore rupees, against 33,355 crore a year earlier. One crore equals ten million rupees. This expense line rose 3.4% in a year when data volume grew by almost a third.
+
+{{ include_html("snippets/analisis-de-empresas/apac/jio-platforms/capital-publicado.html", anim_shell="on") }}
 
 Dividing that line by each year’s data traffic gives about 1.81 rupees per gigabyte in the first year and 1.43 in the second. The roughly 21% decline shows the effect of spreading costs over more traffic. This is a ratio of company totals. It includes costs for a network also carrying voice and leaves out items that matter when pricing data.
 

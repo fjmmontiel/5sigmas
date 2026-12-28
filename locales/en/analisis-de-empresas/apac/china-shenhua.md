@@ -16,6 +16,8 @@ video_takeaways:
 
 # China Shenhua · The right reading on the wrong shift
 
+{{ include_html("snippets/analisis-de-empresas/apac/china-shenhua/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Imagine a gas reading being filed at the end of a mine shift. The number matches the board. The time and location belong to a different round. A check that compared only the digits would pass the record.
@@ -47,6 +49,8 @@ Anyone investing in that chain would have to choose between saving an hour of pa
 In [China Shenhua’s capital spending table](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003712.pdf#page=72), the group reports actual spending of RMB44.686 billion in 2025, excluding mining rights. Of that amount, RMB14.169 billion went into coal, RMB19.308 billion into power generation and RMB7.833 billion into transport. The report describes construction at mines and power stations, locomotives and port extensions. A camera at a mine can sit in the same budget as miles of infrastructure.
 
 The [approved 2026 plan](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003712.pdf#page=73) totalled RMB38.023 billion on the same basis. The planned RMB11.859 billion for coal comprised RMB3.858 billion for new construction, renovation and expansion, RMB2.842 billion for equipment purchases and RMB5.159 billion for other spending. Intelligent mines appear among the projects. Treating the equipment line as AI investment would credit an algorithm with every yuan spent on conventional machinery.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-shenhua/capital-publicado.html", anim_shell="on") }}
 
 To reconstruct the cost of recognition I would start with the camera inventory predating the project. Where a suitable image already existed, incremental costs include connecting to the archive and checking every format. Where images were never saved, the mine also has to buy storage and decide how long to retain them. Two mines buying the same software can end up with very different budgets.
 

@@ -33,6 +33,8 @@ video_takeaways:
 
 # Goldman Sachs · Un cambio de software necesita aceptación
 
+{{ include_html("snippets/analisis-de-empresas/sp500/goldman-sachs/laboratorio.html", anim_shell="on") }}
+
 ## Un cambio de software necesita aceptación
 
 Un ingeniero recibe una solicitud para modificar una aplicación interna. Define el resultado esperado, revisa una propuesta de implementación y comprueba que las pruebas cubren el cambio. Puede delegar parte de la escritura a un agente. La decisión de aceptar el cambio sigue necesitando evidencia. Esta escena hipotética permite contar el trabajo completo, incluidas las correcciones que aparecen después de la primera propuesta.
@@ -99,6 +101,8 @@ En mercados, el alcance puede variar con los permisos sobre investigación, come
 Goldman Sachs registró ingresos netos de 58.283 millones de dólares en 2025 frente a 53.512 millones en 2024. El beneficio neto de 2025 fue de unos 17.180 millones. Las cifras consolidadas incluyen mercados, banca y gestión de activos y patrimonio. La cuenta refleja actividad de clientes, condiciones de mercado y costes de muchas funciones. No identifica el retorno de los agentes de ingeniería ni de Marquee AI. [Informe anual](https://www.goldmansachs.com/investor-relations/financials/current/annual-reports/2025/annual-report.pdf) · [Resultados FY2025](https://www.goldmansachs.com/pressroom/press-releases/2026/2026-01-15-q4-results)
 
 En Q3 2026 los ingresos netos fueron 18.679 millones de dólares y el beneficio neto 5.294 millones. La rentabilidad anualizada sobre fondos propios ordinarios fue del 18,7 %. El vídeo utiliza la cifra exacta de ingresos netos del 8-K. Estas cifras trimestrales permiten situar el tamaño de la firma. El ROE usa fondos propios como denominador y carece de relación directa con el coste de revisar código. [Resultados Q3](https://www.goldmansachs.com/investor-relations/financials/8k/2026/8k-10-13-26.pdf)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/goldman-sachs/capital-publicado.html", anim_shell="on") }}
 
 Una cuenta de tecnología debe distinguir gasto fijo, coste por tarea y trabajo de revisión. Las licencias y la infraestructura pueden compartirse entre equipos. Para valorar una ampliación importa qué gasto adicional se produciría y qué capacidad existe. El coste imputado de un servicio compartido puede diferir del gasto evitable. La evaluación debe indicar si mide coste económico de trabajo o salida de caja.
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # China Yangtze Power · The robot that went down at Xiluodu
 
+{{ include_html("snippets/analisis-de-empresas/apac/china-yangtze-power/laboratorio.html", anim_shell="on") }}
+
 Before the robot arrived, six divers used to take turns over forty days to inspect the plunge pool at Xiluodu hydropower station. [China Yangtze Power](https://www.cypc.com.cn/cypc/zxgg99/xwzx29/ssxw/2025121210405556948/index.html) reports that the new equipment completed the inspection in under twenty days. Water in the pool reached a depth of 46 metres.
 
 The most tempting figure to use for AI is also the easiest to misattribute. The vehicle changed, as did the imaging method and the location of the crew. Isolating a detection algorithm’s contribution would require keeping those improvements in place and comparing two readings of the same pool floor.
@@ -39,6 +41,8 @@ A second research figure changes the reading of the accounts considerably. In [t
 Someone comparing companies on the expense line could conclude that the bigger research effort belongs to the one recognising the entire project cost in year one. At the other company, some of the work may have been recorded in an asset whose cost will reach earnings over several years. To compare programmes I would request the expense and newly capitalised amounts for each year, keeping amortisation of earlier projects separate.
 
 In [the consolidated cash flow statement](https://www.cypc.com.cn/cypc/attachDir/2026/05/2026051815345898336.pdf#page=88), payments to acquire or construct fixed, intangible and other long-term assets were RMB18,488 million in 2025 and RMB14,634 million in 2024, rounded to the nearest million. Adding the RMB2,455 million of R&D to those RMB18,488 million would be risky. Some capitalised work could already be reflected in the payments and recognising an investment and paying for it can fall on different dates.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-yangtze-power/capital-publicado.html", anim_shell="on") }}
 
 [The research staffing note](https://www.cypc.com.cn/cypc/attachDir/2026/05/2026051815345898336.pdf#page=15) identifies 191 full-time staff and 1,761 working part-time on research. To budget a second inspection campaign I would ask for the days contributed by civil engineering specialists, operators and the image interpretation team. Counting every contributor as though they worked on the robot throughout the year would produce another hard-to-defend figure. These accounts leave the vehicle’s specific AI spending unidentified.
 

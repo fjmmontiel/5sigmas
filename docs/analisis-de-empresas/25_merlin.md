@@ -34,6 +34,8 @@ video_takeaways:
 
 # MERLIN Properties: qué convierte la potencia reservada en renta
 
+{{ include_html("snippets/analisis-de-empresas/merlin/laboratorio.html", anim_shell="on") }}
+
 *Corte documental · 21 de diciembre de 2026*
 
 En Bilbao-Arasur hay dos edificios que pueden parecer iguales en una presentación y que exigen mirar calendarios distintos. Imaginemos la reunión semanal en la que el responsable de activos repasa el centro ya operativo y los dos edificios de la siguiente fase. En la primera carpeta aparecen equipos instalados y rentas que MERLIN dice que ya generan caja. En la segunda figuran dos edificios de 48 MW cada uno, alquilados, con entregas previstas en fechas diferentes. La conversación no termina al sumar los megavatios. Hay que preguntar cuándo puede aceptar cada edificio el cliente y desde qué día se devenga la renta.
@@ -86,6 +88,8 @@ El contrato firmado reduce incertidumbre comercial sobre el espacio comprometido
 Los 160 MW IT alquilados que comunicó MERLIN se reconcilian con los 64 MW de fase I y los 96 MW de los dos edificios de Bilbao. La actualización distingue además 206 MW en negociación avanzada y 68 MW reservados. Cada categoría expresa un grado diferente de compromiso. En una negociación pueden cambiar el precio, la configuración o las fechas. Una reserva tampoco equivale por sí sola a una entrega aceptada. [MERLIN, resumen 9M26, pp. 1 y 6–7][M7]
 
 El plan completo presenta 704 MW IT repartidos entre tres fases, con una inversión total prevista de 7.671 millones de euros. La fase I comprende 64 MW y 614 millones. La segunda, 254 MW y 2.756 millones. La tercera, 386 MW y 4.302 millones. Las cifras de inversión están redondeadas en la presentación. Los años de estabilización previstos son 2027, 2030 y 2031 respectivamente. Son estimaciones de desarrollo cuya realización depende de obras, permisos, financiación y contratación. [MERLIN, actualización 9M26, p. 7][M7]
+
+{{ include_html("snippets/analisis-de-empresas/merlin/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/merlin/renta-y-capacidad.html", anim_shell="on") }}
 

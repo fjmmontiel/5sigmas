@@ -16,6 +16,8 @@ video_takeaways:
 
 # Palo Alto Networks · An agent needs to close a case that remains open
 
+{{ include_html("snippets/analisis-de-empresas/sp500/palo-alto-networks/laboratorio.html", anim_shell="on") }}
+
 ## An agent needs to close a case that remains open
 
 A company reports that several connections have become unstable after a configuration change. The support agent receives a case containing messages, screenshots and an incomplete timeline. The agent must establish what information is missing and what response can be sent without committing to an uncertain diagnosis. They could consult product history and request another check from the customer. They could also use an internal assistant to find relevant precedents. This hypothetical scene distinguishes the time it takes to produce an answer from the time the team needs to resolve the problem to an acceptable standard.
@@ -112,6 +114,8 @@ A hundred closed reports might represent a hundred interruptions or ten. If grou
 ## Where costs and revenue appear
 
 In fiscal first quarter 2027, ended 31 October 2026, Palo Alto Networks recorded $3,445 million in revenue. Products accounted for $595 million and subscriptions and support for $2,850 million. The second category represents approximately 82.7% of the total. These are consolidated quarterly revenue figures. Subscriptions and support covers different activities and does not equal revenue earned by the team using the assistant. The company also does not publish a sales line attributable to that internal tool. [Q1 FY2027 results, statement of operations](https://investors.paloaltonetworks.com/node/21041/pdf#page=1)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/palo-alto-networks/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/palo-alto-networks/escala.html", anim_shell="on") }}
 

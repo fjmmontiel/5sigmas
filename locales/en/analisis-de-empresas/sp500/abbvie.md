@@ -16,6 +16,8 @@ video_takeaways:
 
 # AbbVie · An operator encounters an assembly discrepancy
 
+{{ include_html("snippets/analisis-de-empresas/sp500/abbvie/laboratorio.html", anim_shell="on") }}
+
 ## An operator encounters an assembly discrepancy
 
 A worker assembles a device using a visual guide projected onto the table. The system compares progress with a reference and flags a difference. The worker needs to decide whether it is an unfinished step, acceptable variation or an error requiring review. The station may stop while the signal is clarified. This scene is hypothetical. It follows work from alert to accepted unit and identifies who bears the cost of an unnecessary alert.
@@ -132,6 +134,8 @@ An owner can request costs per thousand accepted units and hours per equipment-m
 ## Group accounts and clinical boundaries
 
 AbbVie recorded worldwide net revenue of &#36;17,404 million in Q3 2026, versus &#36;15,776 million in the same quarter of 2025. Reported growth was 10.3%. The immunology portfolio contributed &#36;9,165 million in the quarter. These figures establish commercial scale across products with different markets. They do not isolate maintenance or inspection effects. The 2025 filing describes a single operating segment for group evaluation. [Q3 results](https://investors.abbvie.com/news-releases/news-release-details/abbvie-reports-third-quarter-2026-financial-results) · [FY2025 10-K](https://investors.abbvie.com/static-files/c3b8b9e2-9d03-4d72-ad4b-2ae4ac0dedfc#page=37)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/abbvie/capital-publicado.html", anim_shell="on") }}
 
 Sales of an authorised product depend on factors including demand, price and availability. The 2026 FDA Skyrizi label specifies indications and populations, including moderately to severely active Crohn’s disease in adults. The authorisation concerns those conditions in the United States. The manufacturing cases do not identify a new clinical indication or establish patient outcomes. They also do not establish that the visual assistant manufactures that particular product. Operational comparison should preserve that distinction. [FDA Skyrizi label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761105s053lbl.pdf#page=3)
 

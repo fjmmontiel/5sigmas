@@ -33,6 +33,8 @@ video_takeaways:
 
 # Richemont · Identificar un reloj y preparar una cita en tienda
 
+{{ include_html("snippets/analisis-de-empresas/europa/richemont/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 **Interpretación propia.** Un asesor recibe una foto de un reloj Cartier. El cliente quiere saber qué modelo es y conocer alternativas. Una búsqueda visual puede mostrar candidatos del catálogo para que el asesor compruebe cuál corresponde. El tiempo ganado depende de cuánto tarda la identificación correcta, incluidas las búsquedas que requieren más trabajo. La decisión económica consiste en valorar ese tiempo y el coste del sistema dentro del servicio completo.
@@ -50,6 +52,8 @@ La venta minorista en boutiques propias fue de 15.847 millones de euros, el 71 %
 {{ include_html("snippets/analisis-de-empresas/europa/richemont/escala.html", anim_shell="on") }}
 
 La actualización de noviembre de 2026 cubre los seis meses terminados el 30 de septiembre, primera mitad de FY27. Las ventas fueron de 12.282 millones de euros frente a 10.619 millones. Crecieron un 16 % a tipos corrientes y un 17 % a tipos constantes. El resultado operativo ascendió a 3.129 millones frente a 2.358 millones, con un margen del 25,5 %. El resultado incluyó 229 millones de efectos positivos no recurrentes relacionados con aranceles. Excluyéndolos, el margen comunicado fue del 23,6 %. Estas cifras pertenecen al grupo y abarcan actividades muy distintas de los dos casos de tienda. [Richemont, resultados semestrales FY27](https://www.richemont.com/news-media/press-releases-news/richemont-posts-strong-results-for-the-six-month-period-ended-30-september-2026-driven-by-sustained-double-digit-sales-growth/).
+
+{{ include_html("snippets/analisis-de-empresas/europa/richemont/capital-publicado.html", anim_shell="on") }}
 
 El informe no financiero describe un marco de IA responsable, con política, formación y un consejo liderado por la oficina de datos del grupo. En el consejo participan representantes de funciones jurídicas, tecnológicas y de seguridad. Su revisión abarca implicaciones éticas, de seguridad y legales, además del uso de información personal y propiedad intelectual. El marco aporta contexto sobre gobierno. La publicación no cuantifica el retorno de cada herramienta de tienda ni permite inferir que todos los usos históricos sigan activos con el mismo alcance. [Richemont, informe no financiero FY26](https://www.richemont.com/media/cskglbj3/richemont-non-financial-report-2026.pdf#page=54).
 

@@ -33,6 +33,8 @@ video_takeaways:
 
 # Rio Tinto · Llevar mineral al puerto y detectar desgaste antes de una parada
 
+{{ include_html("snippets/analisis-de-empresas/europa/rio-tinto/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 3 de diciembre de 2026.
 
 **Interpretación propia.** Rio Tinto ha aplicado sistemas distintos a dos cuellos de botella. Automatizar la circulación de trenes puede dar más capacidad al enlace entre la mina y el puerto. Detectar señales de fallo en una trituradora puede recuperar tiempo de planta. El valor depende de cuántas toneladas adicionales completan el recorrido y de lo que cuesta mantener ambos sistemas.
@@ -62,6 +64,8 @@ Los inventarios conectan periodos que la cuenta anual agrupa. Una mina puede acu
 ## Ferrocarril · Acortar el ciclo de transporte
 
 **Declaración de la empresa.** En julio de 2018, el primer tren autónomo cargado de AutoHaul transportó unas 28.000 toneladas de mineral más de 280 kilómetros desde Tom Price hasta Cape Lambert, bajo supervisión remota desde Perth. El sistema entró plenamente en servicio en junio de 2019. La empresa describe AutoHaul como automatización ferroviaria. El informe anual de 2017 indicaba una inversión total aprobada de 940 millones de dólares estadounidenses. Es el presupuesto aprobado del programa y no un coste anual de operación ni una cifra de gasto final verificado. [S11](https://announcements.asx.com.au/asxpdf/20180302/pdf/43s3gt12q9npd5.pdf#page=41) [S03](https://www.riotinto.com/en/news/releases/2018/first-autohaul-delivery) · [S04](https://www.riotinto.com/en/news/stories/how-did-worlds-biggest-robot)
+
+{{ include_html("snippets/analisis-de-empresas/europa/rio-tinto/capital-publicado.html", anim_shell="on") }}
 
 <figure>
   <img src="/assets/images/rio-tinto/brockman.jpg" width="1280" height="960" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Tren de mineral en Brockman 4 en 2012">

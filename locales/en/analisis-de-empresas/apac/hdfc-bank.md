@@ -16,6 +16,8 @@ video_takeaways:
 
 # HDFC Bank · Ten sales and eight credits at closing time
 
+{{ include_html("snippets/analisis-de-empresas/apac/hdfc-bank/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A shop records ten sales of 500 rupees each. At closing time its owner wants to know how much money has reached the account. If only eight transactions have settled, the answer is 4,000 rupees before fees. An assistant that finds ten sales and returns 5,000 has done the maths correctly and answered a different question.
@@ -41,6 +43,8 @@ For the shop the immediate benefit is knowing whether it can pay the distributor
 To test the second outcome I would look at balances left after paying suppliers. One shop may route all sales through HDFC and move the money out every evening. Another sells less but keeps some funds to pay rent at month end. Terminal sales give an indication of trading volume. Funding available to the bank depends on how much stays and on what terms.
 
 The [standalone bank’s segment disclosures](https://www.hdfc.bank.in/telugu/content/dam/hdfcbankpws/in/en/pdf/annual-reports/2025-26/reports/HDFC_Bank_IR26.pdf#page=445) report capital expenditure of 4,972.06 crore rupees in the year ended March 2026. The [previous year’s table](https://www.hdfc.bank.in/telugu/content/dam/hdfcbankpws/in/en/pdf/annual-reports/2025-26/reports/HDFC_Bank_IR26.pdf#page=446) reports 5,704.01 crore. That is down 731.95 crore, about 12.8%. The figure covers assets throughout the bank and Vyapar AI’s public launch came months after year end.
+
+{{ include_html("snippets/analisis-de-empresas/apac/hdfc-bank/capital-publicado.html", anim_shell="on") }}
 
 Even at the till two cost schedules coexist. In its [accounting policies](https://www.hdfc.bank.in/telugu/content/dam/hdfcbankpws/in/en/pdf/annual-reports/2025-26/reports/HDFC_Bank_IR26.pdf#page=371), HDFC assigns four years to point-of-sale terminals, including boxes that announce payments aloud. Software and system development are amortised over up to five years. A recurring bill for handling conversations may sit alongside those assets. The cited accounts leave the assistant’s specific cost undisclosed.
 

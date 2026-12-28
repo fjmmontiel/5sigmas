@@ -16,6 +16,8 @@ video_takeaways:
 
 # Morgan Stanley · A meeting ends with work outstanding
 
+{{ include_html("snippets/analisis-de-empresas/sp500/morgan-stanley/laboratorio.html", anim_shell="on") }}
+
 ## A meeting ends with work outstanding
 
 An adviser finishes a meeting and needs to retain commitments, prepare an email and record tasks. She can reconstruct the conversation manually or review a draft generated with client consent. The follow-up needs to reflect what was actually said. This hypothetical scene locates the cost of each step. A quick note may require later corrections. Useful time runs until the follow-up has been reviewed and recorded. The interval includes checking whether a proposed action belongs to the adviser or the client.
@@ -94,6 +96,8 @@ Wider deployment changes the user mix and support requirements. Training can red
 Morgan Stanley reported net revenues of &#36;70,645 million in 2025 versus &#36;61,761 million in 2024. Wealth Management contributed &#36;31,754 million in 2025 and Institutional Securities &#36;33,080 million. Segment revenues can differ from the consolidated sum because of intersegment eliminations. The account includes activities and market effects unrelated to the assistants. It cannot attribute growth to Debrief or AskResearchGPT. Segment scale provides context for the decision, while operational attribution requires task-level volumes, time and quality measures. [FY2025 results](https://www.morganstanley.com/about-us-ir/shareholder/4q2025.pdf)
 
 In Q3 2026 consolidated net revenues were &#36;20.3 billion versus about &#36;18.2 billion a year earlier. Wealth Management reported &#36;9.1 billion and a 30.4% pre-tax margin. New assets and market levels influence the accounts. The quarter is a different window from the full year. The margin also does not measure the cost of preparing a meeting. Its denominator is segment revenue, and changes can reflect business mix, interest income and spending across the segment. [Q3 results](https://www.morganstanley.com/about-us-ir/shareholder/3q2026.pdf)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/morgan-stanley/capital-publicado.html", anim_shell="on") }}
 
 For management purposes, the value of an hour released depends on its use. It can expand service capacity, reduce overtime or remain available without changing spending. Converting it to money requires an explicit decision about avoided cost or additional work delivered. An hour estimated by an adviser does not automatically equal an hour of paid work removed from the accounts. Capacity and cash savings should be reported separately to avoid counting the same benefit twice.
 

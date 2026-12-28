@@ -16,6 +16,8 @@ video_takeaways:
 
 # CrowdStrike · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/crowdstrike/laboratorio.html", anim_shell="on") }}
+
 ## An alert in the queue
 
 An analyst starts a shift with a queue of alerts. Two appear to concern the same episode and a third arrives without enough context. The clock is running, but closing the third on instinct may mean reopening the case later. This is a hypothetical scene. In a managed service, the job is to decide what deserves attention and record why. The order of the queue has consequences for the people waiting for an answer.
@@ -150,6 +152,8 @@ To isolate the effect of assistance, an organisation could compare groups of cas
 ## CrowdStrike’s accounts
 
 In the third quarter of fiscal 2027, ended 31 October 2026, [CrowdStrike reported revenue](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial/) of &#36;1,583.419 million. Subscriptions contributed &#36;1,502.926 million and professional services &#36;80.493 million. The company reported &#36;6,260.640 million of annual recurring revenue, or ARR, at the closing date. This measure annualises the value of subscription contracts under its definition and has a different basis from revenue recognised in the quarter.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/crowdstrike/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/crowdstrike/escala.html", anim_shell="on") }}
 

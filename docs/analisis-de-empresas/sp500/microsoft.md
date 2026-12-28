@@ -34,6 +34,8 @@ video_takeaways:
 
 # Microsoft · De las plazas de Copilot al trabajo aceptado
 
+{{ include_html("snippets/analisis-de-empresas/sp500/microsoft/laboratorio.html", anim_shell="on") }}
+
 ## Una licencia llega al escritorio
 
 Una responsable de operaciones prepara una respuesta a un cliente que pregunta por las condiciones de renovación de su contrato. Tiene un documento firmado, dos anexos y un correo que modifica la fecha prevista. En su ordenador aparece un asistente capaz de resumir el material. La responsable quiere saber qué plazo puede comunicar y qué documento respalda la respuesta. Esta escena hipotética empieza con una licencia y termina cuando alguien acepta una respuesta comprobada.
@@ -112,6 +114,8 @@ Microsoft comunicó ingresos de 92.300 millones de dólares en el primer trimest
 El crecimiento de Microsoft Cloud reúne servicios que una organización puede contratar por motivos distintos. El gasto en infraestructura puede responder a aplicaciones existentes, migraciones y cargas de IA. La dirección señaló que los modelos de venta por plaza conviven con ofertas basadas en consumo. Una licencia puede generar ingresos durante un periodo contratado aunque el usuario no abra la aplicación. Un servicio medido por consumo puede generar gasto cuando se ejecuta una tarea que finalmente se rechaza.
 
 Las obligaciones comerciales pendientes de reconocer ascendían a 677.000 millones de dólares, un 73 % más. La duración media ponderada era de 2,3 años y Microsoft esperaba reconocer alrededor del 30 % durante los doce meses siguientes. La compañía vinculó parte del movimiento a un gran compromiso de Azure. El importe abarca contratos comerciales y ofrece una perspectiva del reconocimiento futuro. No permite calcular cuánto corresponde a Copilot ni cuántas tareas se aceptarán.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/microsoft/capital-publicado.html", anim_shell="on") }}
 
 ## Contrato, uso y renovación
 

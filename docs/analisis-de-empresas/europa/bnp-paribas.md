@@ -33,6 +33,8 @@ video_chapters:
 
 # BNP Paribas · Cómo ahorrar cinco días en una hipoteca con media hora de trabajo
 
+{{ include_html("snippets/analisis-de-empresas/europa/bnp-paribas/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una persona entrega la nómina de marzo. En la solicitud que tiene abierta el asesor figura el importe de febrero. Hay una diferencia de 300 euros. Si el banco la detecta mientras ambos siguen sentados en la oficina, el cliente puede explicar que ha cobrado una prima extraordinaria y aportar el documento que falta. Si aparece tres días después en una revisión interna, hay que volver a localizarlo.
@@ -60,6 +62,8 @@ Los ingresos del grupo aumentaron en 2.392 millones respecto a 2024. Tras gastos
 ## Acercar el análisis a la oficina
 
 En el tercer trimestre de 2026, la banca comercial y de particulares en Francia comunicó 1.844 millones de euros de ingresos, un 8,2 % más en un año. Los gastos de explotación alcanzaron 1.189 millones y el resultado bruto de explotación, 655 millones. El banco indica que los préstamos hipotecarios se mantuvieron estables en un mercado competitivo. También señala que la reinversión de depósitos sin remunerar ayudó al ingreso por intereses, mientras que los márgenes de los créditos soportaban presión. [BNP Paribas, resultados del tercer trimestre, página 9](https://invest.bnpparibas/en/document/3q26-pr#page=9).
+
+{{ include_html("snippets/analisis-de-empresas/europa/bnp-paribas/capital-publicado.html", anim_shell="on") }}
 
 Estas cifras incluyen la banca privada con el criterio de presentación que detalla el grupo. El banco aplica un reparto posterior de parte del resultado de banca privada al comunicar el beneficio antes de impuestos de la división. Incluso la cifra francesa sigue abarcando mucho más que las hipotecas sencillas. Usaría los 655 millones para entender el tamaño de la operación. Para medir el proyecto pediría el coste de completar una solicitud elegible en las oficinas que la tramitan.
 

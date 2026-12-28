@@ -14,6 +14,8 @@ video_takeaways:
 
 # Enagás: what does an alert add to an established maintenance programme?
 
+{{ include_html("snippets/analisis-de-empresas/enagas/laboratorio.html", anim_shell="on") }}
+
 _Documentary cut-off · 21 December 2026._
 
 ## A signal reaches the technician
@@ -108,6 +110,8 @@ Enagás has carried out the technical management of the gas system since 2000, a
 The CNMC’s Circular 4/2026 establishes the remuneration methodology for transmission facilities and liquefied natural gas plants for the 2027–2032 period. The regulation distinguishes remuneration items and conditions. An estimate of operational value must therefore identify which cost changes and whether any applicable regulatory effect exists. The sources reviewed contain no published link between a Keepler alert and a specific regulated income item. [CNMC, Circular 4/2026][E8]
 
 For the nine months to September 2026, Enagás reported profit after tax of €204.1 million and recurring profit of €195.8 million. EBITDA was €491.5 million. The company attributed a €45.1 million reduction in regulated revenue to the regulatory framework, partly offset by other income. Recurring operating expenses excluding new businesses were €213.4 million, down 0.4%. [Enagás, nine-month 2026 results][E9]
+
+{{ include_html("snippets/analisis-de-empresas/enagas/capital-publicado.html", anim_shell="on") }}
 
 The decline in expenses merits attention, but the aggregate figure does not isolate predictive maintenance. It may include movements in other items. The announcement provides no reconciliation that would allow a specific share to be assigned to Keepler or the methane initiative. It would also be incorrect to multiply a hypothetical number of useful alerts by an assumed cost and present the result as an explanation of reported profit.
 

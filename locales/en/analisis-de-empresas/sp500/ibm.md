@@ -16,6 +16,8 @@ video_takeaways:
 
 # IBM · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/ibm/laboratorio.html", anim_shell="on") }}
+
 ## Two requests before the close
 
 An employee needs a letter confirming her employment. In another office, a finance analyst has a journal entry pending, with data from several systems. Both scenes are hypothetical. The employee wants to know when the letter will arrive. The analyst needs the entry prepared for the appropriate approval. In both cases, time is spent moving between systems, checks and people with different responsibilities.
@@ -126,6 +128,8 @@ If twenty additional adjustments take thirty minutes each, they consume ten hour
 The denominator should include entries that entered the process and those that were ultimately approved. If complex cases are set aside before measurement, average preparation improves without reducing total work. Record returns from the manager and subsequent adjustments by close type. It also matters whether an adjustment reflects new information or an error in initial preparation. Each has a different implication for evaluating the tool.
 
 IBM’s &#36;600,000 offers a hypothesis of value at the scale of the workflow described. Testing it requires the reference period, expected volume and costs included in the estimate. An annual projection based on the first months can be sensitive to seasonal closes and the addition of new systems. The owner should reconcile the projection periodically with actual expenditure and explain differences in volume, price and scope.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/ibm/capital-publicado.html", anim_shell="on") }}
 
 The fifty-adjustment threshold in the example assumes each takes half an hour. If half require extensive review, the count alone is no longer sufficient. Recording minutes and owners allows a more precise cost estimate. Timing matters too. A change before approval may be part of initial review, while a later adjustment may require checks to be repeated. Classification avoids charging the same work twice.
 

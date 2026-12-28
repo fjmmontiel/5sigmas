@@ -16,6 +16,8 @@ video_takeaways:
 
 # Accenture · The bid written on Tuesday and signed on Friday
 
+{{ include_html("snippets/analisis-de-empresas/europa/accenture/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A tender requires every site that will serve the customer to hold a particular certification. On Tuesday morning the sales team receives a polished draft. It says all three sites qualify. The certificate attached to the bid covers two of them. The next approval meeting is on Friday.
@@ -29,6 +31,8 @@ Accenture offers a real case in which to investigate this problem. After bringin
 Accenture helps organisations design changes to their operations and technology. It also runs services for clients over extended periods. A company could hire Accenture to design a new billing system and separately commission it to operate the system for several years. The first contract needs a clear definition of the deliverable. The second also requires agreement on support hours, likely incident volumes and the cost of missing each service level.
 
 In the year ended 31 August 2026, Accenture generated $74.183 billion of revenue, rounded to $74.2 billion in its earnings announcement. Consulting accounted for $36.88 billion and managed services for $37.30 billion in the rounded breakdown by type of work. Accenture says it serves more than 9,000 clients and employed about 815,000 people on 30 November. [Full-year results, page 4](https://newsroom.accenture.com/content/4q-full-fy26-earnings/accenture-reports-fourth-quarter-and-full-year-fiscal-2026-results.pdf#page=4), [income statement, page 10](https://newsroom.accenture.com/content/4q-full-fy26-earnings/accenture-reports-fourth-quarter-and-full-year-fiscal-2026-results.pdf#page=10) and [first-quarter fiscal 2027 fact sheet](https://newsroom.accenture.com/content/1qfy27-earnings/1qfy27-fact-sheet.pdf#page=1).
+
+{{ include_html("snippets/analisis-de-empresas/europa/accenture/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/europa/accenture/contratos.html", anim_shell="on") }}
 

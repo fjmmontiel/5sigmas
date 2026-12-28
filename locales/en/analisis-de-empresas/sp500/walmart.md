@@ -16,6 +16,8 @@ video_takeaways:
 
 # Walmart · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/walmart/laboratorio.html", anim_shell="on") }}
+
 ## From cart to shelf
 
 A shopper photographs a shopping list and reviews the products appearing on her phone. That evening, in a hypothetical store, a manager must decide how to allocate replenishment tasks among colleagues arriving at different times. Both scenes are illustrative. Both decisions involve data on available products, although success is observed in different places.
@@ -126,6 +128,8 @@ An earlier completed task can reduce a shelf gap during a selling period. Value 
 ## The scale of the accounts
 
 Walmart recorded &#36;188,835 million of revenue in the quarter ended 31 October 2026. Global e-commerce grew 17%. Capital expenditure for the first nine months reached &#36;22,621 million. These figures cover activities much broader than Sparky and task planning.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/walmart/capital-publicado.html", anim_shell="on") }}
 
 Capital spending includes remodels, openings, supply chain and technology. Some commercial improvement may come from marketplace range, prices or faster delivery. Consolidated revenue provides context on scale. Attributing a share to AI requires results from comparable groups and the application’s incremental costs. [Q3 FY27 results](https://corporate.walmart.com/content/corporate/en_us/news/2026/11/walmart-releases-q3-fy27-earnings.html) · [10-Q](https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm)
 

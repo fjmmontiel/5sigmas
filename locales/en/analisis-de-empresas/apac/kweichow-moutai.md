@@ -16,6 +16,8 @@ video_takeaways:
 
 # Kweichow Moutai · How 51.53 million yuan became an asset
 
+{{ include_html("snippets/analisis-de-empresas/apac/kweichow-moutai/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 On page 158 of a distiller’s accounts, between a procurement project and a study of materials for drying halls, sits a machine learning system. It began the year with 45.36 million yuan of development costs. At year-end the last column in the row is empty. Where did the money go?
@@ -25,6 +27,8 @@ Kweichow Moutai added 6.17 million yuan of internal development in 2025 and reco
 {{ include_html("snippets/analisis-de-empresas/apac/kweichow-moutai/activo.html", anim_shell="on") }}
 
 Treating the 51.53 million as new investment during the year would count costs already on the books at the start. About 88% of the amount recognised came from the opening balance. The table also leaves open how many hours the system saved and what changed in production quality. Answering those questions takes evidence from the distillery.
+
+{{ include_html("snippets/analisis-de-empresas/apac/kweichow-moutai/capital-publicado.html", anim_shell="on") }}
 
 ## A business with two major sales channels
 

@@ -34,6 +34,8 @@ video_takeaways:
 
 # Cellnex. Cuándo cabe otra antena en la misma torre
 
+{{ include_html("snippets/analisis-de-empresas/cellnex/laboratorio.html", anim_shell="on") }}
+
 _Corte documental · 21 de diciembre de 2026._
 
 ## Una solicitud sobre una torre existente
@@ -66,6 +68,8 @@ Una nueva presencia tampoco equivale siempre a una torre nueva. Cellnex distingu
 El informe integrado de 2023 describió un piloto de gemelo digital con más de 3.000 emplazamientos caracterizados en una plataforma BIM. La empresa citó documentación, planos, capturas de drones y sensores láser entre las fuentes utilizadas. El dato acredita el alcance declarado del piloto. Los emplazamientos caracterizados pueden contener información con distintos niveles de detalle. La cifra no cuenta decisiones de colocación aprobadas. [Cellnex, informe integrado 2023, p. 27][pilot]
 
 En el informe de 2025 Cellnex habla de más de 8.000 emplazamientos modelados en España. Describe una réplica virtual de una torre o instalación en cubierta que permite visualizar, analizar y simular el emplazamiento. Entre los usos propuestos figuran la posición de una antena, la comprobación de carga y el efecto sobre la cobertura. La empresa plantea invertir más de 30 millones de euros para extender inicialmente la solución a Francia, Polonia, Italia y Reino Unido. El importe es una previsión de extensión. No mide el desembolso realizado por emplazamiento. [Cellnex, informe integrado 2025, p. 19][annual]
+
+{{ include_html("snippets/analisis-de-empresas/cellnex/capital-publicado.html", anim_shell="on") }}
 
 La presentación de noviembre de 2026 sitúa el gemelo en unos 10.000 emplazamientos españoles. Describe una representación dinámica que combina datos, conectividad de dispositivos, IA y analítica. La cifra no especifica qué funciones de IA estaban activas en cada sitio. Tampoco establece cuántos clientes consultaron el modelo, cuántas solicitudes se aprobaron mediante él o cuántas visitas se evitaron. La comparación con los más de 8.000 sitios de 2025 indica avance de despliegue. Los umbrales publicados y las fechas no permiten calcular un ritmo exacto de altas. [Cellnex, resultados 9M 2026, diap. 32][results]
 

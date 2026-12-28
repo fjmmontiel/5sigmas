@@ -16,6 +16,8 @@ video_takeaways:
 
 # Hitachi · How a rolling mill learns to iron out a ripple
 
+{{ include_html("snippets/analisis-de-empresas/apac/hitachi/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A strip of steel emerges between two rolls. Its centre looks flat, but one edge ripples. By the time the operator sees the defect, the first few metres have already passed. The value of a correction depends as much on timing as on getting the adjustment right.
@@ -42,6 +44,8 @@ Under the Lumada brand the company groups products and services that draw on equ
 ### Three budgets on the buyer’s desk
 
 Hitachi supplied the first number in June 2024. In [announcing its agreement with Microsoft](https://www.hitachi.com/en/press/articles/2024/06/0604c/), management expressed an intention to invest 300 billion yen in generative AI in fiscal 2024. The timing helps rule out a tempting attribution. Strip shape control had already been in production at JFE for several years. Linking any of that budget to a mill upgrade would require identifying the project and its installation date.
+
+{{ include_html("snippets/analisis-de-empresas/apac/hitachi/capital-publicado.html", anim_shell="on") }}
 
 [The 2025 integrated report](https://www.hitachi.com/content/dam/hitachi/global/en/ir/media/library/integrated/2025/ar2025e.pdf#page=17) contains a second figure, a 1.3 trillion yen R&D plan through fiscal 2027 to develop Lumada and next-generation technology. The period spans different product decisions. Some work that benefits a steel mill may also end up in control systems for other industries. In negotiating a site adaptation fee I would ask how much of the development cost had already been recovered through other buyers.
 

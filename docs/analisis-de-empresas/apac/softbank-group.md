@@ -33,6 +33,8 @@ video_chapters:
 
 # SoftBank Group · ¿Quién volvió a usar los agentes del verano?
 
+{{ include_html("snippets/analisis-de-empresas/apac/softbank-group/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 En junio de 2025, SoftBank Corp. pidió a cada empleado que intentara construir cien agentes de IA durante el verano. Diez semanas después habían creado más de 2,5 millones. El [balance de la iniciativa](https://www.softbank.jp/en/sbnews/entry/20251217_01) describe cómo consiguió que tanta gente se pusiera a experimentar. Queda una pregunta para septiembre. ¿Cuántos de esos agentes volvieron a trabajar el lunes?
@@ -48,6 +50,8 @@ En el ejercicio cerrado en marzo de 2026, las [ventas netas del grupo](https://g
 {{ include_html("snippets/analisis-de-empresas/apac/softbank-group/cuentas.html", anim_shell="on") }}
 
 La relación tiene una tercera dimensión. En [febrero de 2025](https://group.softbank/en/news/press/20250203_0), SoftBank Group anunció que destinaría 3.000 millones de dólares anuales a desplegar soluciones de OpenAI en sus empresas. Es un compromiso de gasto comunicado en dólares. Para saber qué parte se ejecutó en un ejercicio concreto haría falta el detalle de compras de ese periodo.
+
+{{ include_html("snippets/analisis-de-empresas/apac/softbank-group/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/apac/softbank-group/papeles.html", anim_shell="on") }}
 

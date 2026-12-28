@@ -33,6 +33,8 @@ video_chapters:
 
 # Hitachi · Cómo aprende un laminador a corregir una onda
 
+{{ include_html("snippets/analisis-de-empresas/apac/hitachi/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Una tira de acero sale de entre dos rodillos. El centro parece plano, pero uno de los bordes ondula. Cuando el operario ve el defecto, los primeros metros ya han pasado. El valor de una corrección depende tanto de acertar con el ajuste como de hacerlo a tiempo.
@@ -59,6 +61,8 @@ La compañía agrupa bajo la marca Lumada productos y servicios que aprovechan d
 ### Tres presupuestos que llegan a la mesa del comprador
 
 El primer número lo dio Hitachi en junio de 2024. Al [anunciar su acuerdo con Microsoft](https://www.hitachi.com/en/press/articles/2024/06/0604c/), la dirección expresó la intención de invertir 300.000 millones de yenes en IA generativa en el ejercicio fiscal 2024. La fecha ayuda a descartar una atribución tentadora. El control de forma de la chapa llevaba ya varios años en producción en JFE. Para asociar una parte de ese presupuesto con una actualización del laminador haría falta identificar el proyecto y la fecha en que se instaló.
+
+{{ include_html("snippets/analisis-de-empresas/apac/hitachi/capital-publicado.html", anim_shell="on") }}
 
 En [el informe integrado de 2025](https://www.hitachi.com/content/dam/hitachi/global/en/ir/media/library/integrated/2025/ar2025e.pdf#page=17) aparece una segunda cifra, un plan de 1,3 billones de yenes en I+D hasta el ejercicio fiscal 2027 para desarrollar Lumada y tecnologías de próxima generación. El plazo abarca distintas decisiones de producto. Parte del trabajo que beneficia a una acería puede acabar también en sistemas de control para otras industrias. Al negociar el precio de adaptar el servicio a una fábrica preguntaría qué parte del desarrollo ya se ha recuperado con otros compradores.
 

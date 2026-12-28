@@ -33,6 +33,8 @@ video_takeaways:
 
 # Novo Nordisk · Medir la IA después de la revisión
 
+{{ include_html("snippets/analisis-de-empresas/europa/novo-nordisk/laboratorio.html", anim_shell="on") }}
+
 Un responsable de cartera recibe dos documentos antes de una reunión. El primero contiene una respuesta a una pregunta de investigación que hace unos años habría requerido coordinar varios calendarios. El segundo muestra el resultado de una comprobación visual en una caja. En ambos aparece una cifra. En ambos alguien debe decidir si merece confianza. La escena es hipotética, pero resume una decisión empresarial concreta. ¿Cuánto trabajo queda entre recibir la respuesta y poder utilizarla?
 
 Novo Nordisk ofrece dos puntos de observación. Microsoft describe un asistente para explorar preguntas con datos históricos y AWS documenta un proyecto de recuento por imagen. La primera herramienta se presenta como desplegada internamente y en ampliación. La segunda se describe como un prototipo que avanzaba hacia una solución de producción. Las dos historias tienen sentido dentro de una empresa que necesita decidir dónde dedicar recursos escasos y cómo mantener la calidad al crecer. La documentación pública permite identificar el mecanismo. Todavía deja abiertas las preguntas decisivas sobre coste y resultado. [Microsoft y Novo Nordisk][ms] · [AWS y Novo Nordisk][aws]
@@ -44,6 +46,8 @@ Una pregunta de investigación admite varias respuestas útiles. Al contar objet
 ## Una farmacéutica que también tiene que fabricar a escala
 
 En 2025 Novo Nordisk declaró ventas de 309.064 millones de coronas danesas, un resultado operativo de 127.658 millones y gastos de investigación y desarrollo de 52.039 millones. Las ventas de productos para obesidad alcanzaron 82.347 millones. La inversión en inmovilizado material ascendió a 60.100 millones, frente a unos 47.200 millones en 2024. La compañía relaciona esa inversión con la ampliación de capacidad y flexibilidad de su cadena de suministro. [Resultados de 2025][fy]
+
+{{ include_html("snippets/analisis-de-empresas/europa/novo-nordisk/capital-publicado.html", anim_shell="on") }}
 
 <figure>
   <img src="/assets/images/novo-nordisk/bagsvaerd.jpg" width="1280" height="828" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Sede de Novo Nordisk en Bagsværd">

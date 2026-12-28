@@ -33,6 +33,8 @@ video_chapters:
 
 # Spotify · La hora que DJ le quitó a tu lista favorita
 
+{{ include_html("snippets/analisis-de-empresas/europa/spotify/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Imagina que dedicas cuatro horas semanales a Spotify. Este lunes dejas que su DJ elija la música del trayecto al trabajo. El viernes, al hacer cuentas, has escuchado una hora de DJ y tres de tus listas. La nueva función ha conquistado una cuarta parte de tu tiempo. Spotify sigue teniendo las mismas cuatro horas.
@@ -48,6 +50,8 @@ El 10 de noviembre de 2026, Spotify comenzó a ofrecer una opción especialmente
 Spotify vende acceso a música, pódcast y otros contenidos. En la modalidad de pago, el oyente contrata una suscripción. En la oferta con publicidad, la plataforma vende a los anunciantes la posibilidad de llegar a una audiencia. Una hora de escucha adicional tiene mecanismos económicos distintos en cada caso. Y DJ, en los anuncios que examinamos aquí, se ofrece a usuarios de Premium.
 
 En 2025, Spotify ingresó 17.186 millones de euros. Premium aportó 15.350 millones, unos 89 de cada cien. El negocio con publicidad aportó 1.836 millones. El crecimiento del año contiene una pequeña sorpresa. Los ingresos de Premium aumentaron en 1.531 millones y los de la modalidad publicitaria cayeron en 18 millones. El grupo creció en 1.513 millones. Premium explicó por sí solo más que todo el incremento neto. [Spotify, informe anual presentado ante la SEC, apartado de ingresos por segmento](https://www.sec.gov/Archives/edgar/data/1639920/000162828026006874/ck0001639920-20251231.htm).
+
+{{ include_html("snippets/analisis-de-empresas/europa/spotify/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/europa/spotify/negocio.html", anim_shell="on") }}
 

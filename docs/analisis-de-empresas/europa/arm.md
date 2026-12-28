@@ -33,6 +33,8 @@ video_chapters:
 
 # Arm · Cómo una CPU que pierde en MySQL gana al llenar el armario
 
+{{ include_html("snippets/analisis-de-empresas/europa/arm/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Por cada cien transacciones de MySQL que completó un procesador AMD EPYC 9755, el de Arm hizo 88 en la prueba que publicó Signal65. Al pasar del procesador al armario de servidores, el resultado se invirtió. El cálculo de Arm atribuye a su equipo 143 transacciones por cada cien del rival. Entre las dos cifras hay una decisión de ingeniería que también afecta a la cuenta de resultados de Arm. ¿Cuántas máquinas puede conectar un comprador antes de agotar la potencia eléctrica disponible? [Signal65, resultados por carga y modelo de potencia, tablas 2 y 3](https://signal65.com/wp-content/uploads/2026/10/Signal65-Lab-Insight_Scaling-Agentic-AI-with-Arm-AGI-CPU.pdf#page=10).
@@ -52,6 +54,8 @@ En los doce meses terminados el 31 de marzo de 2026, Arm ingresó 4.920 millones
 ### De dónde salieron los 913 millones adicionales
 
 La misma nota contable permite mirar el crecimiento desde el otro lado del contrato. Los ingresos de clientes externos pasaron de 3.184 a 3.421 millones de dólares. Los correspondientes a partes vinculadas pasaron de 823 a 1.499 millones. Por tanto, de cada cien dólares de aumento de la facturación, unos 74 procedieron de partes vinculadas. Es el resultado de dividir 676 entre 913. La clasificación describe la relación entre las partes que contratan. Por sí sola dice poco sobre qué aplicación ejecuta el dispositivo final.
+
+{{ include_html("snippets/analisis-de-empresas/europa/arm/capital-publicado.html", anim_shell="on") }}
 
 En las licencias y otros ingresos se ve mejor la razón de esa cautela. Dentro de esa partida, los clientes externos pasaron de 1.421 a 1.298 millones, una caída de 123 millones. Las partes vinculadas pasaron de 418 a 1.009 millones, un aumento de 591 millones. Un analista que solo hubiera leído el crecimiento agregado habría llegado a una conclusión equivocada sobre la dirección de las ventas de licencias al cliente externo. En regalías sí crecieron ambos grupos. [Nota 4, columnas de clientes externos y partes vinculadas](https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/R13.htm).
 

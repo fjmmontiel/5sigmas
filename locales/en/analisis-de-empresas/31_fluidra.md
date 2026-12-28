@@ -14,6 +14,8 @@ video_takeaways:
 
 # Fluidra: when the pool alerts the lifeguard
 
+{{ include_html("snippets/analisis-de-empresas/fluidra/laboratorio.html", anim_shell="on") }}
+
 _Documentary cut-off · 21 December 2026._
 
 ## The decision happens poolside
@@ -44,6 +46,8 @@ The distinction matters when estimating the market. A large installed base can h
 Fluidra Ventures lists Lynxight as an investment dating from 2025. The March announcement gives neither the amount invested nor the percentage acquired. It also publishes no distribution fee, exclusivity terms or revenue-sharing arrangement. The 2025 integrated report lists the investment among its milestones. Subsequent documentation distinguishes it from a separate transaction, the acquisition of Datapool in May 2026. The €20 million allocated to the venture capital vehicle refers to the fund created in 2024. It does not establish the price of the Lynxight stake. [Fluidra Ventures portfolio][portfolio] · [2025 integrated report][fy25] · [Fluidra, Ventures activity in 2026][ventures]
 
 There was a further development in December 2026. Egis Capital Partners announced a $15 million funding round for Lynxight and lists its initial investment in October. A Lynxight statement reproduced by Recreation Management identifies Fluidra Ventures among the existing investors who participated. The $15 million covers the entire round. Fluidra’s individual contribution and resulting stake remain undisclosed in the sources reviewed. The capital raised may finance the supplier’s expansion. Its economic significance needs to be distinguished from sales of services to pools and from any income earned by Fluidra. [Egis, portfolio][egisportfolio] · [Egis, December announcements][egispress] · [Lynxight statement, 8 December 2026][round]
+
+{{ include_html("snippets/analisis-de-empresas/fluidra/capital-publicado.html", anim_shell="on") }}
 
 ## What Mildenhall saw and what remains to be measured
 

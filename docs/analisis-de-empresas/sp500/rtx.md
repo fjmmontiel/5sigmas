@@ -33,6 +33,8 @@ video_takeaways:
 
 # RTX · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/rtx/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 ## Un informe y un kit verificado
@@ -145,6 +147,8 @@ Si la comprobación baja de cuarenta a diez minutos desde el inicio del turno y 
 ## De los casos a las cuentas de RTX
 
 RTX declaró ventas de 24.965 millones de USD en Q3 2026 frente a 22.478 millones un año antes. Los servicios aportaron 6.707 millones y los productos 18.258 millones. Son categorías consolidadas que abarcan actividades distintas del mantenimiento estudiado. Los datos no desglosan ingresos de Aiir ni de Spot. La mezcla de ventas y el calendario de contratos afectan la comparación. [RTX · Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/101829/000010182926000031/rtx-20260930.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/rtx/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/rtx/escala.html", anim_shell="on") }}
 

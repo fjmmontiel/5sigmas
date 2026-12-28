@@ -16,6 +16,8 @@ video_takeaways:
 
 # Intesa Sanpaolo · The call the bank ought to transfer
 
+{{ include_html("snippets/analisis-de-empresas/europa/intesa-sanpaolo/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A customer calls her branch to ask whether a property valuation has arrived. The assistant finds the document, confirms it is on file and closes the enquiry. Ten minutes later she calls again. What she wanted to know was whether she could keep the date for signing. The valuation had arrived with a discrepancy that a specialist still needed to review.
@@ -37,6 +39,8 @@ In 2025 the group recorded operating income of €27.270 billion. Net interest i
 The €922 million decline in net interest income exceeded the combined improvement in fees and insurance, which contributed an extra €674 million. One important reason total income still grew was the result on financial assets and liabilities at fair value. It went from €256 million to €691 million. Adding up those four changes gives €187 million. Total operating income rose by €163 million. The remaining items reduced the growth calculated from the four main lines by €24 million.
 
 Operating costs fell from €11.570 billion to €11.500 billion. The operating margin in euros consequently increased by €233 million to €15.770 billion. After credit adjustments, taxes and other items, consolidated net income reached €9.321 billion. This is the figure the video rounds to €9.3 billion. [Intesa Sanpaolo, income statement and net income](https://group.intesasanpaolo.com/en/investor-relations/press-releases/2026/02/20260202-ris-fy25-uk).
+
+{{ include_html("snippets/analisis-de-empresas/europa/intesa-sanpaolo/capital-publicado.html", anim_shell="on") }}
 
 In a business this large it is tempting to multiply calls by an average cost and apply the automation percentage to the whole sum. For that calculation to hold we would need to know which tasks disappear, how much new work arises and whether the bank can make use of the hours released. The cost of serving someone for four minutes also depends on whether they need a general relationship manager or a specialist.
 

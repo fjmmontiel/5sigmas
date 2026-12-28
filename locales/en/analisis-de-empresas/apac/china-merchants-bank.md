@@ -16,6 +16,8 @@ video_takeaways:
 
 # China Merchants Bank · The work left after 99.4%
 
+{{ include_html("snippets/analisis-de-empresas/apac/china-merchants-bank/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 Imagine a banking platform that receives ten thousand requests and completes 9,940 on the first attempt. At the end of the day sixty remain. If each needs a minute of attention, one person can clear them in an hour. At twenty minutes each, twenty hours of work have just appeared.
@@ -37,6 +39,8 @@ A service that handles requests on the first attempt can free up hours even in a
 ### The budget behind the transactions
 
 The [2024 report](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0325/2025032500888_c.pdf#page=41) puts company investment in information technology at 13.35 billion yuan, 4.38% of net operating income. In [2025](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042700894.pdf#page=47) the figures were 12.90 billion and 4.31%. Investment fell by 449 million, about 3.4%. Over the same period the group’s research and development workforce rose from 10,900 to 11,051.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-merchants-bank/capital-publicado.html", anim_shell="on") }}
 
 The denominator needs attention. Dividing 12.90 billion by the 337.27 billion in consolidated income above gives 3.83%. The bank calculates its percentage on the company’s own income. Before comparing spending intensity with another bank I would check whether that bank includes financial subsidiaries in both spending and income.
 

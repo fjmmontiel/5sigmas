@@ -1,0 +1,50 @@
+<figure class="pilot-lab" id="lab-79-en" data-anim-fullscreen="on" data-anim-contrast="off" data-nosnippet>
+<style>
+#lab-79-en{display:block;width:100%;margin:0;padding:clamp(14px,3vw,30px);box-sizing:border-box;background:#0d2435;--anim-content-fg:#f1faf9;color:#f1faf9!important;font:normal 16px/1.45 Arial,sans-serif;text-align:left;overflow:hidden}
+#lab-79-en h3{margin:8px 0;color:#f4faf8!important;font:bold clamp(23px,3.8vw,36px)/1.07 Arial,sans-serif;letter-spacing:-.03em}
+#lab-79-en small{font:600 12px/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.07em;color:#71e1cf}
+#lab-79-en svg{display:block;margin:10px auto;width:100%;height:auto;font-family:Arial,sans-serif}
+#lab-79-en figcaption{font:normal clamp(15px,2vw,18px)/1.45 Arial,sans-serif;color:#E5F2F7!important;text-align:left;max-width:none;padding:0;margin:14px 0 0}
+#lab-79-en label{font:600 16px/1.3 Arial,sans-serif;color:#f4faf8!important;display:block}
+#lab-79-en input{width:100%;display:block;cursor:ew-resize;accent-color:#69ded1;min-width:0;height:32px;margin:6px 0;padding:0}
+#lab-79-en button{color:#93e5d7;border:0;background:transparent;font:normal 14px/1.4 Arial,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:8px 0}
+#lab-79-en :focus-visible{outline:2px solid #ffc861;outline-offset:3px}
+#lab-79-en output{color:#ffcb78!important;font:bold 18px/1.35 Arial,sans-serif}
+#lab-79-en .lab-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#lab-79-en .lab-info{font-size:13px;color:#b8cbda;margin-top:8px}
+.md-typeset article:has(#lab-79-en) figure:has(>img),article.md-typeset:has(#lab-79-en) figure:has(>img){display:grid;grid-template-columns:1.55fr 1fr;gap:24px;align-items:center;margin:2.2rem auto;border-block:1px solid #8396a655;padding-block:1.1rem;width:100%;max-width:100%}
+article.md-typeset:has(#lab-79-en) figure:has(>img) figcaption{font:normal 16px/1.45 Arial,sans-serif;text-align:left;border-left:3px solid #159383;padding:0 0 0 16px;margin:0;overflow-wrap:anywhere;max-width:100%}
+article.md-typeset:has(#lab-79-en) table:not([class]) tr:last-child{background-color:#168c7a20}
+@media(max-width:680px){article.md-typeset:has(#lab-79-en) figure:has(>img){display:block}article.md-typeset:has(#lab-79-en) figure:has(>img) figcaption{margin-top:16px}}
+#lab-79-en small,#lab-79-en button{color:#91ecdd!important}
+#lab-79-en .lab-row span,#lab-79-en label{color:#f4faf8!important}
+</style>
+<small>Explore the mechanism</small><h3>What changes when the CPU runs faster?</h3>
+<svg viewBox="0 0 680 350" role="img" aria-label="What changes when the CPU runs faster?"><defs><pattern id="grid-lab-79-en" patternUnits="userSpaceOnUse" width="32" height="32"><path d="M32 0H0V32" stroke="#1b384a" stroke-width="1" fill="none"/></pattern></defs><rect width="680" height="350" fill="url(#grid-lab-79-en)"/><text x="40" y="39" font-size="24" fill="#FFFFFF" text-anchor="start" font-weight="650">Before</text><text data-k="time0" x="546" y="39" font-size="27" fill="#FFFFFF" text-anchor="middle" font-weight="650"></text><g data-k="cpu0"><rect x="40" y="60" width="350" height="44" rx="4" fill="#64D8BC" stroke="none" stroke-width="1"/></g><g data-k="rest0"><rect x="0" y="60" width="250" height="44" rx="4" fill="#AFC5FF" stroke="none" stroke-width="1"/></g><text x="40" y="149" font-size="24" fill="#FFFFFF" text-anchor="start" font-weight="650">After</text><text data-k="time1" x="546" y="149" font-size="27" fill="#FFFFFF" text-anchor="middle" font-weight="650"></text><g data-k="cpu1"><rect x="40" y="170" width="350" height="44" rx="4" fill="#64D8BC" stroke="none" stroke-width="1"/></g><g data-k="rest1"><rect x="0" y="170" width="250" height="44" rx="4" fill="#AFC5FF" stroke="none" stroke-width="1"/></g><text x="40" y="291" font-size="25" fill="#FFFFFF" text-anchor="start" font-weight="650">Time saved</text><text data-k="net" x="517" y="296" font-size="41" fill="#64D8BC" text-anchor="middle" font-weight="650"></text></svg>
+<div class="lab-row"><label for="parameter-lab-79-en">Seconds spent on the CPU</label><output for="parameter-lab-79-en" aria-live="polite"></output></div>
+<input id="parameter-lab-79-en" type="range" min="0" max="20" step="1" value="8">
+<div class="lab-row"><span>0 s</span><button type="button">Reset</button><span>20 s</span></div>
+<figcaption>The task takes twenty seconds. Double the speed of the CPU portion in green and leave the waits in blue unchanged. Adjust the starting mix to see the seconds saved.</figcaption><div class="lab-info">5sigmas simulation · Illustrative example</div>
+<script>
+(()=>{
+ const root=document.currentScript.closest('figure'),range=root.querySelector('input'),output=root.querySelector('output'),get=k=>root.querySelector('[data-k="'+k+'"]');
+ const es=false,tr=(a,b)=>es?a:b,money=v=>new Intl.NumberFormat(es?'es-ES':'en-GB',{maximumFractionDigits:2}).format(v);
+ function show(x){
+  range.value=x; x=Number(range.value);
+  for(let j=0;j<2;j++){let v=x/(1+j);get('cpu'+j).firstElementChild.setAttribute('width',30*v);get('rest'+j).firstElementChild.setAttribute('x',40+30*v);get('rest'+j).firstElementChild.setAttribute('width',30*(20-x));get('time'+j).textContent=money(20-x+v)+' s'}get('net').textContent=money(x/2)+' s';output.textContent=x+' s'
+  range.setAttribute('aria-valuetext',output.textContent)
+ }
+ let frame,engaged=false;
+ function reset(){cancelAnimationFrame(frame);engaged=true;show(8)}
+ range.oninput=()=>{engaged=true;cancelAnimationFrame(frame);show(+range.value)};
+ root.querySelector('button').onclick=reset;
+ show(8);
+ const observer=new IntersectionObserver(([entry])=>{
+  if(!entry.isIntersecting||engaged||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  observer.disconnect();const start=performance.now();
+  function tick(now){if(engaged)return;let p=Math.min(1,(now-start)/3300);show(18+(8-18)*(1-Math.pow(1-p,2)));if(p<1)frame=requestAnimationFrame(tick)}
+  frame=requestAnimationFrame(tick)
+ },{threshold:.45});observer.observe(root.querySelector('svg'))
+})()
+</script>
+</figure>

@@ -34,6 +34,8 @@ video_takeaways:
 
 # Puig: qué compra el cliente después de una recomendación
 
+{{ include_html("snippets/analisis-de-empresas/puig/laboratorio.html", anim_shell="on") }}
+
 _Corte documental · 21 de diciembre de 2026._
 
 Una clienta se hace una foto en el baño, recibe una sugerencia de corrector de Charlotte Tilbury y cierra la página. A la mañana siguiente va a una tienda, prueba dos tonos en la mandíbula y se lleva el segundo. Imaginemos que coincide con el de la pantalla. La recomendación habría acertado, la web habría perdido una venta y la marca quizá habría ganado una clienta. Si elige el otro, la misma visita a tienda puede contar una historia distinta. Desde el navegador las dos se parecen mucho.
@@ -114,6 +116,8 @@ El gráfico fija una tasa hipotética de aceptación del 40 % para la selección
 ## Qué parte del negocio aparece en las cuentas
 
 Puig adquirió una participación mayoritaria en Charlotte Tilbury en 2020 y atribuye a esa marca la mayor parte del maquillaje. En 2025 la facturación de maquillaje fue de 844,8 millones de euros frente a 763,0 millones en 2024. El grupo cita nuevos productos, el lanzamiento en Amazon en Estados Unidos, entrada en México y una comparativa anterior más fácil. Puig estima que lo digital aportó el 27 % de los ingresos netos en 2025 frente al 26 % en 2024. El perímetro incluye e-commerce propio, venta online de distribuidores y minoristas puramente digitales. Un cambio de canal o surtido puede elevar esa proporción aunque una herramienta de recomendación permanezca igual. [Puig, adquisición de Charlotte Tilbury][P8] · [Puig, cuentas consolidadas 2025, evolución del negocio][P9] · [Puig, informe integral 2025, canal digital][P10]
+
+{{ include_html("snippets/analisis-de-empresas/puig/capital-publicado.html", anim_shell="on") }}
 
 A septiembre de 2026 Puig declaró 3.745 millones de euros de ventas netas y crecimiento comparable del 4,8 %. En noviembre anunció un acuerdo para adquirir el 75 % de la matriz de Parfums de Marly e Initio. Sujeto a condiciones y cierre, la propia presentación ante la CNMV aclara que Artessence aún no está consolidada. El lanzamiento de marcas, el acceso a un distribuidor y una posible adquisición cambian el negocio aunque desconozcamos el rendimiento de cada recomendación. [Puig, ventas 9M26][P11] · [Puig ante la CNMV, transacción Artessence, lámina 9][P12]
 

@@ -16,6 +16,8 @@ video_takeaways:
 
 # Commonwealth Bank · The purchase you really made
 
+{{ include_html("snippets/analisis-de-empresas/apac/commonwealth-bank/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 The shopper at the till knows something the bank is still trying to establish. They are in the shop, holding their own card, and want to pay. If an alert interrupts the purchase, their first measure of system quality is how long it takes to finish.
@@ -35,6 +37,8 @@ The neighbouring column shows another figure, A&#36;30.224 billion. This is the 
 ### Where to look for the cost of the next rule
 
 The [group investment table](https://www.commbank.com.au/content/dam/commbank-assets/about-us/us-investors/2026-Full-Year-US-Profit-Announcement.pdf#page=42) gives a third total of interest to the fraud team. CommBank spent 2,428 million Australian dollars on investment initiatives in fiscal 2026, up from 2,297 million in 2025 and 2,010 million in 2024. The figures cover continuing operations. The table breaks the latest 131 million increase down by where money went and how it was accounted for.
+
+{{ include_html("snippets/analisis-de-empresas/apac/commonwealth-bank/capital-publicado.html", anim_shell="on") }}
 
 By purpose, productivity and growth took 1,138 million, risk and compliance 695 million and infrastructure and branch refurbishment 595 million. The first rose by 115 million and the second by fifteen. Even so, risk and compliance went from about 30% to 29% of the total. A falling share of a growing budget can accompany higher absolute investment.
 

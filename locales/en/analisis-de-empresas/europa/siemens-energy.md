@@ -16,6 +16,8 @@ video_takeaways:
 
 # Omterra and Siemens Energy · Which neighbourhood gets the repair crew first?
 
+{{ include_html("snippets/analisis-de-empresas/europa/siemens-energy/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A storm cuts power to two neighbourhoods. In the first, 600 customers are waiting and the repair should take half an hour. In the second, 1,500 customers are waiting and the job should take two hours. One crew is available. If travel times are equal, the faults are independent and both jobs are safe, where should the crew start?
@@ -47,6 +49,8 @@ Orders at Grid Technologies reached €23.979 billion during the year against re
 {{ include_html("snippets/analisis-de-empresas/europa/siemens-energy/cartera.html", anim_shell="on") }}
 
 Across the group, orders for the year came to €68.102 billion and backlog reached €164 billion. Management expects work on that backlog to contribute around €44 billion to revenue in fiscal 2027. That forecast amounts to roughly 27% of the closing balance. The rest has a different delivery schedule. Using €164 billion as next year’s sales forecast would pull years of work into a single period. [Group outlook for 2027](https://assets.omterra.com/dam/291c5ae6-7070-4bb0-ae3b-b51c008ba5dc/2026-12-10_Siemens-Energy-Annual-Report-2026_EN-pdf_Original%20file.pdf#page=34).
+
+{{ include_html("snippets/analisis-de-empresas/europa/siemens-energy/capital-publicado.html", anim_shell="on") }}
 
 Profitability also requires a distinction between two measures. Grid Technologies generated €2.632 billion of segment profit. Before special items the figure was €2.660 billion, equivalent to 18.9% of revenue against 15.8% in 2025. The company points to higher volume, the margins on orders being delivered and operational improvements in explaining the result. [Segment results](https://assets.omterra.com/dam/291c5ae6-7070-4bb0-ae3b-b51c008ba5dc/2026-12-10_Siemens-Energy-Annual-Report-2026_EN-pdf_Original%20file.pdf#page=23) and [explanation of the change](https://assets.omterra.com/dam/291c5ae6-7070-4bb0-ae3b-b51c008ba5dc/2026-12-10_Siemens-Energy-Annual-Report-2026_EN-pdf_Original%20file.pdf#page=24).
 

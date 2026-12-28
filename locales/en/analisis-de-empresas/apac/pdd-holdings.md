@@ -16,6 +16,8 @@ video_takeaways:
 
 # PDD Holdings · What is a second strawberry harvest worth?
 
+{{ include_html("snippets/analisis-de-empresas/apac/pdd-holdings/laboratorio.html", anim_shell="on") }}
+
 When Pinduoduo’s competition ended, the four technology teams had harvested an average of **6.86 kilograms** of strawberries. The three teams of growers averaged **2.32 kilograms**. The next morning a grower faced a harder decision. Was it worth paying for the system to try to repeat that performance in another greenhouse?
 
 [Pinduoduo’s December 2020 release](https://www.globenewswire.com/de/news-release/2020/12/16/2145844/0/en/technology-beats-humans-at-growing-strawberries-in-pinduoduo-smart-agriculture-competition.html) put the technology teams’ advantage at 196% by weight and 75.5% on return on investment. [FAO, the technical adviser](https://www.fao.org/china/news/detail/Smart-Agriculture-Competition-2021-calls-for-international-participants/en), also reports the weight comparison. During that four-month trial the teams differed in how they observed the plants, made decisions and acted on them. A grower could buy those capabilities separately.
@@ -39,6 +41,8 @@ In August 2021 Pinduoduo’s board [approved putting a ten-billion-yuan initiati
 When reporting [fourth-quarter 2021 results](https://investor.pddholdings.com/static-files/5c1b2f96-6bd5-4aad-aa08-7aa808d48a4b#page=5), management said it would again allocate quarterly profit to the initiative as it had in the two preceding quarters. Several steps lie between allocating profit and paying for an installation. I would look for awarded contracts, payments to suppliers and equipment received by cooperatives. The announcement dates the funding without assigning an arbitrary share to each greenhouse.
 
 In the [September 2026 financial disclosure](https://investor.pddholdings.com/static-files/2b3289de-9876-41df-81df-57c9a6d60859#page=12), group R&D expense for the first nine months rose from 11.50 billion to 14.04 billion yuan, up 22.1%. The third quarter accounted for 5.06 billion against 4.33 billion a year earlier. Both figures cover research across PDD. The accounts leave spending on agricultural AI undisclosed.
+
+{{ include_html("snippets/analisis-de-empresas/apac/pdd-holdings/capital-publicado.html", anim_shell="on") }}
 
 There is a way to find out which costs remain affordable after the competition. I would ask the winner who paid to replace the first failed sensor, how long the replacement took and how many neighboring farms bought full-price maintenance. A demonstration that relies on free support from a university team needs a different distribution strategy from one a local service company can install.
 

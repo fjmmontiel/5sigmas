@@ -16,6 +16,8 @@ video_takeaways:
 
 # Goldman Sachs · A software change needs acceptance
 
+{{ include_html("snippets/analisis-de-empresas/sp500/goldman-sachs/laboratorio.html", anim_shell="on") }}
+
 ## A software change needs acceptance
 
 An engineer receives a request to modify an internal application. She defines the expected result, reviews an implementation proposal and checks that tests cover the change. She can delegate part of the writing to an agent. Acceptance still needs evidence. This hypothetical scene makes the complete workload visible, including corrections after the first proposal. The useful unit is a change accepted under the repository’s criteria.
@@ -82,6 +84,8 @@ In markets, scope can vary with rights to research, commentary and vendor data. 
 Goldman Sachs recorded net revenues of &#36;58,283 million in 2025 versus &#36;53,512 million in 2024. Net earnings in 2025 were about &#36;17,180 million. Consolidated figures include markets, banking and asset and wealth management. The account reflects client activity, market conditions and costs of many functions. It does not identify returns from engineering agents or Marquee AI. [Annual report](https://www.goldmansachs.com/investor-relations/financials/current/annual-reports/2025/annual-report.pdf) · [FY2025 results](https://www.goldmansachs.com/pressroom/press-releases/2026/2026-01-15-q4-results)
 
 In Q3 2026 net revenues were &#36;18,679 million and net earnings &#36;5,294 million. Annualised return on common equity was 18.7%. The video uses the exact net-revenue figure from the 8-K. These quarterly figures establish firm scale. ROE uses equity as its denominator and has no direct relationship with the cost of reviewing code. [Q3 results](https://www.goldmansachs.com/investor-relations/financials/8k/2026/8k-10-13-26.pdf)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/goldman-sachs/capital-publicado.html", anim_shell="on") }}
 
 A technology account should distinguish fixed spending, cost per task and review work. Licences and infrastructure may be shared across teams. Expansion depends on incremental spending and available capacity. An allocated shared-service cost can differ from avoidable spending. Evaluation should state whether it measures the economic value of work or cash outflow. A released hour creates capacity and may have no immediate effect on payroll.
 

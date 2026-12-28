@@ -10,6 +10,8 @@ video_date: 2026-12-21
 
 # Endesa and AI: from anomaly to maintenance diagnosis
 
+{{ include_html("snippets/analisis-de-empresas/endesa/laboratorio.html", anim_shell="on") }}
+
 _Documentary cut-off · 21 December 2026._
 
 ## A decision between two explanations
@@ -96,6 +98,8 @@ In February 2026 Endesa presented an investment plan of €10.6 billion for 2026
 {{ include_html("snippets/analisis-de-empresas/endesa/red.html", anim_shell="on") }}
 
 In the first nine months of 2026, Endesa reported gross investment of €1,622 million, up 19.4% year on year. Networks received around €900 million, up 42%. The distribution business recorded EBITDA of €1,747 million, up 24.8%, and gross margin of €2,196 million, up 20.2%. The company attributed margin growth to the new regulatory framework in force since January and adjustments relating to previous years. [Endesa, 9M26 results][results]
+
+{{ include_html("snippets/analisis-de-empresas/endesa/capital-publicado.html", anim_shell="on") }}
 
 Energy distributed rose from 109 to 114 TWh and network losses fell from 9.5% to 9%. These are distribution business indicators. The announcement does not assign those changes to an AI model. Group EBITDA reached €4,577 million, up 8.4%. Regulated businesses contributed around half, against approximately 40% a year earlier. The movement reflects different activities and regulatory effects. It provides no estimate of the return on maintenance research.
 

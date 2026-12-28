@@ -1,42 +1,51 @@
-<div class="reliance-industries-decision" data-demo="reliance-industries-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<figure id="p8-174-3-en" class="p8-plot" data-anim-fullscreen="on" data-anim-contrast="force" data-nosnippet>
 <style>
-@scope (.reliance-industries-decision) {
-
- :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
- h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
- p {margin:.7rem 0;line-height:1.45}
- fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
- legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
- label {cursor:pointer;position:relative;display:flex;max-width:100%}
- label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
- input {position:absolute;width:1px;height:1px;opacity:0}
- input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
- input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
- .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
- .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
-.cross {display:grid;grid-template-columns:1.28fr 1fr 1fr;gap:.32rem;align-items:stretch;text-align:center;margin:1rem 0;font-size:.81rem}
-.cross span,.cross b {display:grid;place-items:center;padding:.5rem .1rem}
-.cross b {font-size:1.3rem;background:var(--bg)}
-.cross b.dual {border:3px solid var(--b)}
-.cross span {line-height:1.3}
-.outside {font-size:.92rem;display:block}
- fieldset:has(input[value="0"]:checked) .case0 {display:block}
- fieldset:has(input[value="1"]:checked) .case1 {display:block}
- fieldset:has(input[value="2"]:checked) .case2 {display:block}
-}
-[data-md-color-scheme="slate"] .reliance-industries-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+#p8-174-3-en{background:#f3f7f6;color:#102c44!important;display:block;margin:0 auto;width:100%;padding:clamp(12px,3vw,30px);box-sizing:border-box;text-align:left;font:normal 16px/1.42 Arial,sans-serif;--anim-content-fg:#102c44;--anim-content-link:#2745a2}
+#p8-174-3-en h3{margin:0 0 12px;color:#102c44!important;font:700 clamp(21px,3.8vw,33px)/1.12 Arial,sans-serif;letter-spacing:-.035em}
+#p8-174-3-en svg{max-width:100%;background:#f3f7f6;overflow:visible}
+#p8-174-3-en .p8-tools{display:flex;align-items:center;gap:12px;margin:12px 0}
+#p8-174-3-en button{font:600 14px/1.3 Arial,sans-serif;color:white!important;background:#203d7b;min-width:94px;padding:10px 12px;border-radius:20px;cursor:pointer}
+#p8-174-3-en input{flex:1;min-width:0;width:100%;accent-color:#007c70;cursor:ew-resize}
+#p8-174-3-en figcaption{font:normal clamp(15px,2.2vw,19px)/1.4 Arial,sans-serif;color:#102c44!important;text-align:left;max-width:none;padding:0;margin:0}
+#p8-174-3-en small{display:block;font:normal 13px/1.4 Arial,sans-serif;color:#40576a!important;margin-top:10px}
+#p8-174-3-en details{border:0;border-top:1px solid #b4c5cd;background:none;color:#20384b!important;box-shadow:none;padding:0;margin:15px 0 0;font:normal 14px/1.55 Arial,sans-serif}
+#p8-174-3-en summary{padding:10px 0;margin:0;background:transparent;color:#20384b!important;font-weight:600;cursor:pointer}
+#p8-174-3-en summary:before,#p8-174-3-en summary:after{display:none}
+#p8-174-3-en :focus-visible{outline:3px solid #b55113;outline-offset:3px}
+#p8-174-3-en details p{font:normal 14px/1.5 Arial,sans-serif;margin:8px 0 12px;color:#102c44!important}
+#p8-174-3-en details a{color:#20449f!important;overflow-wrap:anywhere}
+#p8-174-3-en details[open] summary{font-weight:bold}
+#p8-174-3-en .p8-tools[hidden]{display:none}
+#p8-174-3-en button{border:0}
 </style>
 <h3>Two decisions for a hundred subscribers</h3>
-<p>Eighty keep the line and thirty pay for AI after the offer. Change how many keep both and see who leaves.</p>
-<fieldset><legend>Keep both</legend>
-<label><input type="radio" name="reliance-industries-decision" value="0" checked><span>10</span></label>
-<label><input type="radio" name="reliance-industries-decision" value="1"><span>20</span></label>
-<label><input type="radio" name="reliance-industries-decision" value="2"><span>30</span></label>
-<div class="case case0"><div class="cross"><span></span><span>Pay for AI</span><span>Drop AI</span><span>Stay with Jio</span><b class="dual">10</b><b>70</b><span>Leave Jio</span><b>20</b><b>0</b></div>
-<b class="outside">20 out of 30 paying AI customers leave Jio.</b></div>
-<div class="case case1"><div class="cross"><span></span><span>Pay for AI</span><span>Drop AI</span><span>Stay with Jio</span><b class="dual">20</b><b>60</b><span>Leave Jio</span><b>10</b><b>10</b></div>
-<b class="outside">10 out of 30 paying AI customers leave Jio.</b></div>
-<div class="case case2"><div class="cross"><span></span><span>Pay for AI</span><span>Drop AI</span><span>Stay with Jio</span><b class="dual">30</b><b>50</b><span>Leave Jio</span><b>0</b><b>20</b></div>
-<b class="outside">0 out of 30 paying AI customers leave Jio.</b></div>
-</fieldset>
-<p class="source">5sigmas simulation. Each person appears once. Customers can buy AI through another channel.</p></div>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two decisions for a hundred subscribers" viewBox="0 0 680 338" style="font-family:Arial,sans-serif;display:block;width:100%;height:auto"><title>Two decisions for a hundred subscribers</title><text x="30" y="33" font-size="23" fill="#304CB5" text-anchor="start" font-weight="650">Both</text><text x="648" y="33" font-size="23" fill="#007C70" text-anchor="end" font-weight="650">AI only</text><text x="340" y="33" font-size="20" fill="#546C7B" text-anchor="middle" font-weight="650"></text><text x="340" y="76" font-size="23" fill="#102C44" text-anchor="middle" font-weight="650">A</text><text x="22" y="76" font-size="24" fill="#304CB5" text-anchor="start" font-weight="650">10</text><text x="658" y="76" font-size="24" fill="#007C70" text-anchor="end" font-weight="650">20</text><g transform="translate(333 93) scale(-1 1)"><g data-m="bar,0.25,2.6,0" opacity="1"><rect x="0" y="0" width="101.66666666666667" height="21" rx="4" fill="#304CB5" stroke="none" stroke-width="1"/></g></g><g transform="translate(347 93) scale(1)" ><g data-m="bar,0.25,2.6,0" opacity="1"><rect x="0" y="0" width="203.33333333333334" height="21" rx="4" fill="#007C70" stroke="none" stroke-width="1"/></g></g><text x="340" y="167" font-size="23" fill="#102C44" text-anchor="middle" font-weight="650">B</text><text x="22" y="167" font-size="24" fill="#304CB5" text-anchor="start" font-weight="650">20</text><text x="658" y="167" font-size="24" fill="#007C70" text-anchor="end" font-weight="650">10</text><g transform="translate(333 184) scale(-1 1)"><g data-m="bar,0.77,3.12,0" opacity="1"><rect x="0" y="0" width="203.33333333333334" height="21" rx="4" fill="#304CB5" stroke="none" stroke-width="1"/></g></g><g transform="translate(347 184) scale(1)" ><g data-m="bar,0.77,3.12,0" opacity="1"><rect x="0" y="0" width="101.66666666666667" height="21" rx="4" fill="#007C70" stroke="none" stroke-width="1"/></g></g><text x="340" y="258" font-size="23" fill="#102C44" text-anchor="middle" font-weight="650">C</text><text x="22" y="258" font-size="24" fill="#304CB5" text-anchor="start" font-weight="650">30</text><text x="658" y="258" font-size="24" fill="#007C70" text-anchor="end" font-weight="650">0</text><g transform="translate(333 275) scale(-1 1)"><g data-m="bar,1.29,3.64,0" opacity="1"><rect x="0" y="0" width="305.0" height="21" rx="4" fill="#304CB5" stroke="none" stroke-width="1"/></g></g><g transform="translate(347 275) scale(1)" ><g data-m="bar,1.29,3.64,0" opacity="1"><rect x="0" y="0" width="0.0" height="21" rx="4" fill="#007C70" stroke="none" stroke-width="1"/></g></g></svg>
+<div class="p8-tools" hidden><button type="button">Play</button><input type="range" min="0" max="6000" value="6000" step="50" aria-label="Animation time"></div>
+<figcaption>Of a hundred subscribers, eighty keep Jio and thirty pay for AI. The number buying both services can range from ten to thirty.<small>5sigmas · Hypothetical example</small></figcaption>
+<details><summary>Data and assumptions</summary>Two decisions for a hundred subscribers Eighty keep the line and thirty pay for AI after the offer. Change how many keep both and see who leaves. Keep both 10 20 30 Pay for AI Drop AI Stay with Jio 10 70 Leave Jio 20 0 20 out of 30 paying AI customers leave Jio. Pay for AI Drop AI Stay with Jio 20 60 Leave Jio 10 10 10 out of 30 paying AI customers leave Jio. Pay for AI Drop AI Stay with Jio 30 50 Leave Jio 0 20 0 out of 30 paying AI customers leave Jio. 5sigmas simulation. Each person appears once. Customers can buy AI through another channel. </details>
+<script>
+(()=>{
+function animateDrawing(root,offset=0){
+ return [...root.querySelectorAll('[data-m]')].map(e=>{
+ let [kind,a,b,n]=e.dataset.m.split(',');a=+a;b=+b;
+ let frames={in:{opacity:[0,1]},out:{opacity:[1,0]},x:{transform:['translateX('+n+'px)','translateX(0px)']},y:{transform:['translateY('+n+'px)','translateY(0px)']},bar:{transform:['scaleX(0)','scaleX(1)']},rise:{transform:['scaleY(0)','scaleY(1)']},trace:{strokeDashoffset:[1.001,0]},pop:{transform:['scale(.02)','scale(1)'],opacity:[0,1]},spin:{transform:['rotate('+n+'deg)','rotate(0deg)']}}[kind];
+ if(kind==='trace')e=e.firstElementChild;
+ if(kind==='pop'||kind==='spin'){e.style.transformBox='fill-box';e.style.transformOrigin='center'}
+ let a1=e.animate(frames,{duration:1000*(b-a),delay:offset+1000*a,easing:kind==='x'||kind==='trace'?'linear':'cubic-bezier(.36,.03,.3,1)',fill:'both'});a1.pause();a1.currentTime=0;return a1
+ })
+}
+
+const root=document.currentScript.closest('figure'),tools=root.querySelector('.p8-tools'),button=tools.querySelector('button'),seek=tools.querySelector('input');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,anim=animateDrawing(root);
+let frame=0,t=0,last=0,used=false;
+function draw(ms){t=Math.min(ms,6000);anim.forEach(a=>a.currentTime=t);seek.value=t;seek.setAttribute('aria-valuetext',(t/1000).toFixed(1)+' s')}
+function stop(){cancelAnimationFrame(frame);frame=0;button.textContent=t>=6000?'Replay':'Play'}
+function tick(now){draw(now-last);if(t>=6000)stop();else frame=requestAnimationFrame(tick)}
+function play(){if(t>=6000)draw(0);last=performance.now()-t;frame=requestAnimationFrame(tick);button.textContent='Pause'}
+button.onclick=()=>{used=true;frame?stop():play()};
+seek.oninput=()=>{used=true;draw(+seek.value);stop()};
+tools.hidden=false;draw(6000);stop();
+new IntersectionObserver(([e])=>{if(e.isIntersecting&&!used&&!reduced){used=true;play()}else if(!e.isIntersecting&&frame){draw(6000);stop()}},{threshold:.25}).observe(root.querySelector('svg'));
+})()
+</script>
+</figure>

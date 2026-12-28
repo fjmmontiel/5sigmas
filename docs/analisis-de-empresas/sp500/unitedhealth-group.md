@@ -33,6 +33,8 @@ video_takeaways:
 
 # UnitedHealth Group · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/laboratorio.html", anim_shell="on") }}
+
 ## Una consulta que necesita respuesta
 
 Un afiliado busca el estado de una reclamación y encuentra varias pantallas con información distinta. En otra oficina, un profesional prepara una visita de HouseCalls y necesita revisar el historial disponible. Son escenas hipotéticas. La primera decisión consiste en orientar una consulta administrativa. La segunda consiste en presentar información para que una persona responsable pueda revisarla antes de la visita.
@@ -147,6 +149,8 @@ Una prueba con documentos de origen iguales puede variar el orden en que se pres
 ## Una segunda cuenta
 
 En otro escenario hipotético, 1.000 expedientes requieren doce minutos de preparación y revisión cada uno. Con resumen y comprobación, el tiempo baja a nueve minutos. Se recuperan 3.000 minutos, cincuenta horas. A 60 dólares por hora el valor bruto sería de 3.000 dólares. Si el coste adicional del sistema asciende a 2.100 y las revisiones adicionales cuestan 600, quedan 300.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/resultado.html", anim_shell="on") }}
 
