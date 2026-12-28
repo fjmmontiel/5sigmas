@@ -14,6 +14,8 @@ video_takeaways:
 
 # Acerinox · Surface inspection and predictive quality
 
+{{ include_html("snippets/analisis-de-empresas/acerinox/laboratorio.html", anim_shell="on") }}
+
 **30 · IBEX 35 and artificial intelligence · Evidence cut-off 21 December 2026.**
 
 A strip of stainless steel passes a camera. A mark appears in the image. If the team interprets it as a defect and stops the line, it may prevent more out-of-specification material from being produced. If it was a reflection inherent in the finish, the stop may cost more than letting the strip pass. The decision requires knowing what was seen, where it is and what happens after the signal.
@@ -104,6 +106,8 @@ For a real investment I would separate the variable cost of each decision from t
 ## What the group accounts show
 
 In 2025 Acerinox reported a €42 million contribution from Beyond Excellence during the year. The programme's accumulated contribution reached €83 million against a target of €100 million in recurring EBITDA improvement over 2024–2026. In the annual breakdown, the Customer pillar totals €17 million. The company mentions improvements in predictive quality through data analytics and the installation of stirring systems in continuous casting among its initiatives. Stirring changes the steel's internal structure through a physical mechanism distinct from detecting a mark. [Acerinox, 2025 management report][A9]
+
+{{ include_html("snippets/analisis-de-empresas/acerinox/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/acerinox/programa.html", anim_shell="on") }}
 

@@ -34,6 +34,8 @@ video_takeaways:
 
 # ACCIONA · ¿Qué puede hacer una desaladora con dos horas de aviso?
 
+{{ include_html("snippets/analisis-de-empresas/acciona/laboratorio.html", anim_shell="on") }}
+
 _Corte documental · 21 de diciembre de 2026._
 
 ## Una decisión durante el turno
@@ -57,6 +59,8 @@ A septiembre de 2026 la cartera de diseño y construcción y operación y manten
 La cartera concesional aumentó un 45,8 % respecto a diciembre de 2025. Entre las incorporaciones figuran los contratos de agua y saneamiento de Pernambuco y Paraíba en Brasil. La empresa cifra sus aportaciones iniciales a la cartera en unos 36.000 y 3.800 millones de euros. El crecimiento refleja nuevos contratos de larga duración. Compararlo directamente con las horas de aviso de una planta confundiría el tamaño comercial de la cartera con la productividad de una herramienta concreta. [Informe de tendencias 9M26, p. 6][trends]
 
 En los nueve meses la inversión neta del grupo rondó los 1.000 millones de euros, con unos 400 millones en Infraestructuras y alrededor de 460 millones en Energía. El informe presenta también 101 millones para Nordex y unos 40 millones para otras actividades. Son cifras redondeadas de inversión en negocios diferentes. Para conocer el coste del piloto haría falta una cuenta específica de integración, datos, soporte y trabajo del turno. La inversión de Infraestructuras incluye mucho más que la digitalización de una desaladora. [Informe de tendencias 9M26, p. 8][trends]
+
+{{ include_html("snippets/analisis-de-empresas/acciona/capital-publicado.html", anim_shell="on") }}
 
 ## El comparador de las dos horas
 

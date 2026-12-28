@@ -34,6 +34,8 @@ video_takeaways:
 
 # Sacyr: del vídeo del colector a la decisión de intervenir
 
+{{ include_html("snippets/analisis-de-empresas/sacyr/laboratorio.html", anim_shell="on") }}
+
 _Corte documental · 21 de diciembre de 2026._
 
 Un técnico recibe un vídeo de un colector y una alerta de posible fisura. Para decidir si hace falta intervenir necesita localizar el hallazgo, comprobar su gravedad y saber si ya existe un registro del mismo daño. El vídeo puede llegar en minutos y el parte seguir pendiente. Si la ubicación es incorrecta, una cuadrilla podría desplazarse al tramo equivocado. Si una fisura importante queda fuera del informe, el coste puede aparecer más tarde, cuando el daño avance.
@@ -160,6 +162,8 @@ Por eso interesa una indicación pequeña de la [guía de inspección de la EPA]
 Una prueba barata consiste en invertir el sentido de una segunda inspección de control. El sistema tendría que vincular las imágenes a un tramo y una orientación, conservar ambos vídeos y proponer una única visita cuando coincidan posición y tipo de daño. Dos grietas próximas obligan a revisar la coincidencia antes de fusionar órdenes. El coste de cerrar la segunda por error puede superar el de repetir el viaje.
 
 ¿Cuánto vale adelantar un parte? La [cartera de Agua](https://sacyr.com/-/sacyr-resultados-9m-2026/prensa) alcanzó los 8.089 millones de euros en los nueve primeros meses de 2026, un 16 % más que en diciembre de 2025. El [informe financiero](https://sacyr.com/documents/121856245/174261937/RESULTS%2BREPORT%2B9M-2026.pdf/2bfa2a79-961e-0a5e-9d1d-452d6b4a947c?download=true&t=1793725344909&version=1.0#page=4) sitúa el 90,5 % del EBITDA del grupo en activos concesionales. Para el gestor de un contrato importa una cláusula mucho más pequeña. Si cobra por kilómetro inspeccionado, ampliar la cobertura puede elevar la facturación. Si recibe una cantidad fija por mantener la red, el incentivo puede estar en evitar una segunda visita.
+
+{{ include_html("snippets/analisis-de-empresas/sacyr/capital-publicado.html", anim_shell="on") }}
 
 La experiencia de Sacyr con predicción de carreteras ofrece comparación sobre mantenimiento, no evidencia directa sobre alcantarillado. Apromac tiene presupuesto de medio millón de euros y busca predecir degradación en carreteras de España, Chile, Colombia y México para planificar reinversiones [ficha de Apromac](https://sacyr.com/-/apromac-1). La memoria de innovación describe Carretera Inteligente, que combina cámaras, tráfico, meteorología y algoritmos predictivos para ordenar riesgos [memoria de innovación de Sacyr](https://sacyr.com/documents/d/sacyr-corp/memoria-innovacion-2024-es-1#page=8). InRoad Evo escaló el prototipo a 11 dispositivos con sensores de inclinación y temperatura [ficha InRoad Evo](https://sacyr.com/-/inroad-evo-inteligencia-artificial-al-servicio-de-la-seguridad-de-las-carreteras). El portal de innovación agrupa proyectos de datos de agua, edificios y carreteras [cartera de innovación de Sacyr](https://sacyr.com/es/innovacion). Son casos que muestran experiencia en sensores y priorización, pero no validan por transferencia la tasa de acierto de VIDIA.
 

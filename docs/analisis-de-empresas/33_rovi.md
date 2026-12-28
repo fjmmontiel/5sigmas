@@ -34,6 +34,8 @@ video_takeaways:
 
 # ROVI: de digitalizar contratos a autorizar el uso de IA
 
+{{ include_html("snippets/analisis-de-empresas/rovi/laboratorio.html", anim_shell="on") }}
+
 _Corte documental · 21 de diciembre de 2026._
 
 ## Una decisión antes de firmar
@@ -124,6 +126,8 @@ En los primeros nueve meses de 2026, ROVI comunicó ingresos operativos de 610,2
 </figure>
 
 El EBITDA comunicado fue de 226,6 millones de euros, frente a 149,5 millones un año antes. La cifra de 2026 incluye 62,4 millones de diferencia negativa de combinación de negocios, un ingreso contable no recurrente asociado a una adquisición. Excluyendo ese efecto, ROVI comunicó EBITDA de 164,3 millones, un 10 % más, con un margen del 26,9 %. La diferencia entre restar las cifras redondeadas y el importe publicado procede del redondeo. La información permite separar un efecto contable importante antes de interpretar el desempeño operativo. No identifica un efecto económico de IA. [ROVI, nota financiera 9M26, pp. 1–3 y cuenta de resultados][R7]
+
+{{ include_html("snippets/analisis-de-empresas/rovi/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/rovi/cuentas.html", anim_shell="on") }}
 

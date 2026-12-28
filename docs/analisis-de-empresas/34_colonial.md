@@ -34,6 +34,8 @@ video_takeaways:
 
 # Colonial SFL · El ahorro al cambiar motores de ventilación
 
+{{ include_html("snippets/analisis-de-empresas/colonial-sfl/laboratorio.html", anim_shell="on") }}
+
 **34 · IBEX 35 e inteligencia artificial · Corte de evidencia: 21 de diciembre de 2026**
 
 Un responsable de instalaciones recibe una propuesta para cambiar los motores que impulsan y extraen aire en un edificio de oficinas. El proveedor promete adaptar el funcionamiento a la demanda. Para decidir si merece la pena, el responsable necesita saber cuánta electricidad consumen hoy los motores, qué caudal suministran y si las personas seguirán recibiendo el servicio previsto. Una reducción del consumo puede deberse a un equipo más eficiente, a menos horas de funcionamiento o a un cambio en el uso del edificio.
@@ -62,6 +64,8 @@ La ficha pública no detalla el intervalo de medida, la ocupación durante el en
 Colonial se fundó en 1946 para gestionar activos inmobiliarios. En los años noventa orientó su actividad hacia el alquiler de oficinas prime y en 2004 adquirió SFL, con presencia en París. La absorción de Société Foncière Lyonnaise se inscribió el 1 de octubre de 2025. La sociedad cotizada pasó a denominarse Colonial SFL, SOCIMI, S.A., y conservó el símbolo COL y el ISIN ES0139140174. [Historia de Colonial][C3] · [BME, denominación][C4] · [CNMV, inscripción de la fusión][C5]
 
 En los nueve meses hasta septiembre de 2026, la empresa registró 310,5 millones de euros de ingresos por rentas frente a 295,7 millones en el mismo periodo de 2025. Comunicó un aumento del 5 % y del 4 % en términos de cartera comparable. En Madrid vinculó parte del crecimiento a la entrada en explotación de Madnum. En Barcelona destacó mayores rentas y ocupación en distintos activos. El dato de Madrid incluye ingresos de la parte residencial española. [Colonial SFL, resultados 9M26][C6]
+
+{{ include_html("snippets/analisis-de-empresas/colonial-sfl/capital-publicado.html", anim_shell="on") }}
 
 Estas cifras ayudan a situar la decisión de invertir en instalaciones. El propietario obtiene ingresos por alquiler y puede afrontar costes de mantenimiento, renovación y gestión. Los ocupantes pueden pagar parte de los suministros mediante gastos repercutidos o contratos propios. El efecto económico de una mejora depende de quién paga la electricidad y de cómo se reparten los costes. Los ingresos por rentas no ofrecen una medida del ahorro eléctrico de los motores ni del retorno de ED-I.
 

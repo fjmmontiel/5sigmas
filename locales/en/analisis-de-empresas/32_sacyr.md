@@ -14,6 +14,8 @@ video_takeaways:
 
 # Sacyr: from sewer footage to an intervention decision
 
+{{ include_html("snippets/analisis-de-empresas/sacyr/laboratorio.html", anim_shell="on") }}
+
 _Documentary cut-off · 21 December 2026._
 
 A technician receives footage of a sewer and an alert for a possible crack. To decide whether intervention is needed, the technician must locate the finding, check its severity and establish whether the same damage is already on record. Video may arrive in minutes while the report remains pending. If the location is wrong, a crew could travel to the wrong section. If a serious crack is left out of the report, the cost may appear later as the damage progresses.
@@ -140,6 +142,8 @@ That is why one small detail in the [EPA inspection guide](https://www.epa.gov/s
 An inexpensive test is to reverse direction on a second inspection. The system should attach both videos to a section and an orientation, preserve both recordings and propose a single visit when defect type and location agree. Two nearby cracks would warrant reviewing the match before merging work orders. The cost of wrongly closing the second order could exceed that of a repeat visit.
 
 What is an earlier report worth? The [Water division’s backlog](https://sacyr.com/-/sacyr-resultados-9m-2026/prensa) reached €8,089 million in the first nine months of 2026, up 16% from December 2025. The [financial report](https://sacyr.com/documents/121856245/174261937/RESULTS%2BREPORT%2B9M-2026.pdf/2bfa2a79-961e-0a5e-9d1d-452d6b4a947c?download=true&t=1793725344909&version=1.0#page=4) attributes 90.5% of group EBITDA to concession assets. A much smaller clause matters to the contract manager. Payment per kilometre inspected could turn greater coverage into additional revenue. Under a fixed fee for maintaining the network, the incentive might lie in avoiding a second visit.
+
+{{ include_html("snippets/analisis-de-empresas/sacyr/capital-publicado.html", anim_shell="on") }}
 
 Sacyr’s road-prediction work offers a maintenance comparison, not direct evidence about sewers. Apromac has a half-million-euro budget and aims to predict road degradation in Spain, Chile, Colombia and Mexico to plan reinvestment [Apromac project profile](https://sacyr.com/-/apromac-1). Its innovation report describes Smart Road, combining cameras, traffic, weather and predictive algorithms to prioritise risks [Sacyr innovation report](https://sacyr.com/documents/d/sacyr-corp/memoria-innovacion-2024-es-1#page=8). InRoad Evo scaled a prototype to 11 devices with inclination and temperature sensors [InRoad Evo project profile](https://sacyr.com/-/inroad-evo-inteligencia-artificial-al-servicio-de-la-seguridad-de-las-carreteras). Sacyr’s innovation portal also lists data projects in water, buildings and roads [Sacyr innovation portfolio](https://sacyr.com/es/innovacion). These cases show sensor and prioritisation experience, but cannot validate VIDIA’s accuracy by analogy.
 

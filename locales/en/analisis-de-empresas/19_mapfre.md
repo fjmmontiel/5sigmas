@@ -14,6 +14,8 @@ video_takeaways:
 
 # Mapfre: over 60% of requests handled by voice completed without an agent
 
+{{ include_html("snippets/analisis-de-empresas/mapfre/laboratorio.html", anim_shell="on") }}
+
 _Evidence cut-off · 21 December 2026._
 
 ## Where the assistant’s work ends
@@ -98,6 +100,8 @@ Effective oversight also needs to follow what happens after a handoff. If an age
 ## The cost of assistance shows up beyond the call
 
 In the nine months to September 2026, the Iberia motor combined ratio was 96.0%, an improvement of 2.5 percentage points that Mapfre attributed to technical measures. Mapfre adds the claims and expense ratios, both using earned premiums net of reinsurance as the denominator. Iberia includes Spain and Portugal. Brazil’s motor ratio reached 105.0%, up 3.6 points. Pricing, claim frequency, repair costs and policy mix can all move the ratio. The later voice figure measures a subset of a specific workflow. [Mapfre, 9M26 results, Iberia and Brazil sections][M10] · [Mapfre, 9M26 definitions, p. 30][M11]
+
+{{ include_html("snippets/analisis-de-empresas/mapfre/capital-publicado.html", anim_shell="on") }}
 
 Compare equivalent breakdowns, battery problems and punctures by channel and area, retaining access to a human agent. Count valid requests reaching dispatch without re-entering data. Then measure tow trucks assigned, time to assistance, repeat requests and resolved location errors, including any work handed off to an agent. The meaningful cost is the total per successful assistance case, from receipt to service. That distinguishes a request completed sooner from help arriving sooner. [Mapfre, voice assistant][M1] · [Mapfre, app-based assistance][M2]
 

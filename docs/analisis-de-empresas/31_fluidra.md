@@ -34,6 +34,8 @@ video_takeaways:
 
 # Fluidra: cuando la piscina avisa al socorrista
 
+{{ include_html("snippets/analisis-de-empresas/fluidra/laboratorio.html", anim_shell="on") }}
+
 _Corte documental · 21 de diciembre de 2026._
 
 ## La decisión ocurre junto al agua
@@ -64,6 +66,8 @@ La distinción importa al estimar el mercado. Una base instalada amplia puede fa
 Fluidra Ventures figura en su cartera como inversora en Lynxight desde 2025. El anuncio de marzo no detalla el importe invertido ni el porcentaje adquirido. Tampoco publica una tarifa de distribución, exclusividad o reparto de ingresos. El informe integrado de 2025 recoge la inversión entre sus hitos. La documentación posterior permite separar esta operación de otra distinta, la adquisición de Datapool en mayo de 2026. La dotación de 20 millones de euros del vehículo de capital riesgo corresponde al fondo creado en 2024. No ofrece el precio de la participación en Lynxight. [Cartera de Fluidra Ventures][portfolio] · [Informe integrado 2025][fy25] · [Fluidra, actividad de Ventures en 2026][ventures]
 
 Hay una novedad en diciembre de 2026. Egis Capital Partners anunció una ronda de 15 millones de dólares para Lynxight y figura en su cartera con inversión inicial en octubre. El comunicado de Lynxight reproducido por Recreation Management identifica a Fluidra Ventures entre los inversores existentes que participaron. Los 15 millones corresponden al conjunto de la ronda. El importe individual y la participación resultante de Fluidra siguen sin publicarse en las fuentes consultadas. La captación de capital puede financiar expansión del proveedor. Su contabilización económica requiere distinguirla de las ventas de servicios a piscinas y de cualquier ingreso que obtenga Fluidra. [Egis, cartera][egisportfolio] · [Egis, comunicados de diciembre][egispress] · [Comunicado de Lynxight, 8 de diciembre de 2026][round]
+
+{{ include_html("snippets/analisis-de-empresas/fluidra/capital-publicado.html", anim_shell="on") }}
 
 ## Qué vio Mildenhall y qué queda por medir
 

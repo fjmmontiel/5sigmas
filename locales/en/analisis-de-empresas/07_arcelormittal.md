@@ -10,6 +10,8 @@ video_date: 2026-12-21
 
 # ArcelorMittal: measuring steel in time for plant decisions
 
+{{ include_html("snippets/analisis-de-empresas/arcelormittal/laboratorio.html", anim_shell="on") }}
+
 **07 · IBEX 35 and artificial intelligence · Evidence cutoff 21 December 2026**
 
 A billet leaves the casting process and is prepared for rolling. The team needs to know which piece it is and whether its cross-section has the expected geometry. If the measurement arrives late, a deviation may be discovered after time and resources have already been spent on the line. If the identity is wrong, even an accurate measurement can lead to a decision about the wrong block. The production lead needs to connect the reading to the piece before deciding how to proceed.
@@ -82,6 +84,8 @@ The November information expected commissioning of the Gijón electric arc furna
 The announced capacity is 1.1 million tonnes per year to supply the rail and wire rod mills. The first deliveries establish a reported commercial start, with quality checks passed according to the company. Production ramp-up and product qualification were to continue over the following months. Nameplate capacity does not represent December output or stable utilisation. [A10][A10], [A11][A11]
 
 The 2024 financial report put the furnace investment at €213 million and expected the first heat in the first quarter of 2026. The actual date reported in December shows why an investment forecast and an operating milestone need separate tracking. The €213 million relates to the physical industrial project. It is not an AI budget or the cost of ATRACKSYST. [A12]
+
+{{ include_html("snippets/analisis-de-empresas/arcelormittal/capital-publicado.html", anim_shell="on") }}
 
 **Our interpretation.** The new route may change material mix, energy use and operating conditions. Measuring the effect of traceability requires separating ramp-up from stable operations and comparing pieces under equivalent conditions. The announced emissions reductions depend on the route and its planned development. The company indicates a reduction of more than 80% for products versus the previous process after ramp-up and more than 35% for the overall Asturias footprint. Renewable electricity availability conditions the operation described. These figures do not measure the algorithm's environmental impact. [A10][A10], [A11][A11]
 

@@ -34,6 +34,8 @@ video_takeaways:
 
 # Grifols. Qué ahorra la IA cuando controla la climatización de una planta
 
+{{ include_html("snippets/analisis-de-empresas/grifols/laboratorio.html", anim_shell="on") }}
+
 *Corte de evidencia · 21 de diciembre de 2026*
 
 Una factura eléctrica de Parets del Vallès puede bajar por varias razones. El edificio ha necesitado menos frío, los equipos han trabajado menos horas o el precio de la electricidad ha cambiado. También puede haber cambiado la forma de gestionar la climatización. Para el responsable que compara esa factura con la del edificio de Clayton, en Carolina del Norte, la diferencia importa. Una reducción del consumo que se repite bajo condiciones equivalentes ofrece una base para decidir dónde extender una inversión. Una reducción del importe pagado puede desaparecer con la siguiente revisión de precios.
@@ -122,6 +124,8 @@ Supongamos un edificio hipotético cuya climatización consume 1.000.000 kWh en 
 La decisión depende de qué habría ocurrido con el control alternativo. Supongamos que una configuración convencional mejorada habría reducido el consumo a 900.000 kWh. Frente a ella, el sistema adicional evitaría 50.000 kWh, equivalentes a 6.000 euros al mismo precio. Si las licencias, el mantenimiento y la revisión del sistema añaden 4.000 euros en ese periodo, quedarían 2.000 euros antes de recuperar la inversión inicial. La diferencia frente a la situación antigua sigue siendo de 18.000 euros brutos, pero la comparación incremental ofrece una medida más estrecha del valor del sistema adicional.
 
 Si los costes adicionales fueran de 7.000 euros, la cuenta incremental sería negativa en 1.000 euros antes de inversión. También cambiaría si el precio variable fuese de 0,08 euros por kWh. Los 50.000 kWh evitarían entonces 4.000 euros de gasto, suficientes para cubrir los costes del primer supuesto y sin margen para recuperar la inversión. La sensibilidad al precio no altera el ahorro físico. Sí cambia la economía de implantar y mantener la solución.
+
+{{ include_html("snippets/analisis-de-empresas/grifols/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/grifols/coste.html", anim_shell="on") }}
 

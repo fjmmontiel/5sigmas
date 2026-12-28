@@ -14,6 +14,8 @@ video_takeaways:
 
 # Logista: from barcode to delivery route
 
+{{ include_html("snippets/analisis-de-empresas/logista/laboratorio.html", anim_shell="on") }}
+
 *Evidence cut-off · 21 December 2026*
 
 A courier has two shops on the delivery list. Shop A closes at 10. Shop B opens at 11. Both are expecting a parcel and are close to one another. If the vehicle reaches A before closing time, the courier may have to wait for B to open. Starting at B risks finding A closed. The distance between the two doors is short. The hour between A closing and B opening can determine how the delivery fits into the rest of the day.
@@ -112,6 +114,8 @@ In the case of A and B, calling B early may save a second visit if there is an a
 ## From route costs to Logista's accounts
 
 In the financial year from October 2025 to September 2026, Logista reported revenue of €13,837 million and economic sales of €1,840 million. The company defines economic sales as ordinary revenue less procurement costs. Adjusted operating profit was €391 million, up 3.3%, while operating profit was €317 million, down 0.4%. The reconciliation includes restructuring costs and amortisation of assets arising from acquisitions. [Logista, FY26 results, pp. 3 and 6][L7]
+
+{{ include_html("snippets/analisis-de-empresas/logista/capital-publicado.html", anim_shell="on") }}
 
 Economic sales in Iberian transport reached €762 million, 4.2% more than in the previous year. The segment includes activities beyond express courier services. Logista reported high single-digit growth in economic sales for the courier business and attributed it mainly to more shipments in Spain. Higher volume can spread fixed costs over more shipments while also requiring additional capacity in some areas. The published accounts do not separate the planner's effect. [Logista, FY26 results, pp. 5–8][L7]
 
