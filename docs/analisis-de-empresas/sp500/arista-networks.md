@@ -33,6 +33,8 @@ video_takeaways:
 
 # Arista Networks · Verificar una versión y entender una anomalía
 
+{{ include_html("snippets/analisis-de-empresas/sp500/arista-networks/laboratorio.html", anim_shell="on") }}
+
 ## Una versión y una red en servicio
 
 Un ingeniero tiene delante una versión de software pendiente de publicar. Una revisión asistida ha señalado un hallazgo que necesita comprobar antes de dar el visto bueno. En otra empresa, un operador ve una anomalía en su red y quiere saber si comparte origen con avisos anteriores. Son escenas hipotéticas. En la primera se decide qué puede salir al cliente. En la segunda se decide dónde emplear el tiempo de respuesta cuando la red ya está en servicio.
@@ -161,6 +163,8 @@ Los ingresos por servicios pueden reflejar contratos y actividad asociados a dis
 El trimestre anterior comparable ofrece contexto para la escala del negocio. La presentación de Arista separa productos y servicios en ambos periodos. Ese desglose permite seguir la mezcla comercial, aunque no identifica las funciones utilizadas dentro de cada contrato. Una empresa puede comprar una plataforma y activar funciones en momentos distintos. Sin datos de activación y renovación por capacidad, el crecimiento de servicios no establece el efecto de FEED o Ask AVA. Para vincular una mejora operativa a ingresos haría falta conocer qué clientes la experimentaron y qué decisiones comerciales tomaron después.
 
 El peso de los servicios en el trimestre puede calcularse dividiendo 467,6 entre 3.657,6 millones, alrededor del 12,8 %. Es una proporción contable de ingresos. Para estudiar una función concreta harían falta datos de contratación y uso dentro de esa categoría y de los productos asociados. La distribución entre productos y servicios puede variar con las entregas y los contratos. Una variación de esa proporción no permite inferir cuánto ahorró un operador ni cuánto trabajo evitó el equipo de ingeniería. Son preguntas que requieren registros distintos de las cuentas publicadas.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/arista-networks/capital-publicado.html", anim_shell="on") }}
 
 ## Separar asistencia y proceso
 

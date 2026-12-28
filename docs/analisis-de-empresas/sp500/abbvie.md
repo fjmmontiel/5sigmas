@@ -33,6 +33,8 @@ video_takeaways:
 
 # AbbVie · Un operario encuentra una discrepancia en el montaje
 
+{{ include_html("snippets/analisis-de-empresas/sp500/abbvie/laboratorio.html", anim_shell="on") }}
+
 ## Un operario encuentra una discrepancia en el montaje
 
 Una persona monta un dispositivo siguiendo una guía visual proyectada sobre la mesa. El sistema compara el avance con una referencia y señala una diferencia. La persona necesita decidir si se trata de un paso pendiente, una variación aceptable o un error que requiere revisión. La estación puede detenerse mientras se aclara la señal. La escena es hipotética. Permite seguir el trabajo desde el aviso hasta una unidad aceptada y observar quién asume el coste cuando una alerta resulta innecesaria.
@@ -149,6 +151,8 @@ Un responsable puede solicitar una serie de costes por mil unidades aceptadas y 
 ## Cuentas del grupo y límites clínicos
 
 AbbVie registró ingresos netos mundiales de 17.404 millones de dólares en Q3 2026, frente a 15.776 millones en el mismo trimestre de 2025. El crecimiento publicado fue del 10,3 %. El conjunto de inmunología aportó 9.165 millones en el trimestre. Estas cifras sitúan la escala comercial y reúnen productos con mercados diferentes. No separan los efectos de mantenimiento o inspección. El informe de 2025 describe un único segmento operativo para la evaluación del grupo. [Resultados Q3](https://investors.abbvie.com/news-releases/news-release-details/abbvie-reports-third-quarter-2026-financial-results) · [10-K FY2025](https://investors.abbvie.com/static-files/c3b8b9e2-9d03-4d72-ad4b-2ae4ac0dedfc#page=37)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/abbvie/capital-publicado.html", anim_shell="on") }}
 
 Las ventas de un producto autorizado dependen de factores que incluyen demanda, precio y disponibilidad. La ficha FDA de Skyrizi de 2026 especifica indicaciones y poblaciones, entre ellas enfermedad de Crohn moderada a grave en adultos. La autorización se refiere a esas condiciones en Estados Unidos. Los casos de fabricación descritos no identifican una indicación clínica nueva ni prueban resultados de pacientes. Tampoco establecen que el asistente visual se utilice en la fabricación de ese producto concreto. La comparación operativa debe conservar esa separación. [FDA, ficha Skyrizi](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761105s053lbl.pdf#page=3)
 

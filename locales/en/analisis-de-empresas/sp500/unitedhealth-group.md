@@ -16,6 +16,8 @@ video_takeaways:
 
 # UnitedHealth Group · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/laboratorio.html", anim_shell="on") }}
+
 ## A question that needs an answer
 
 A member looks for the status of a claim and finds several screens with different information. Elsewhere, a professional preparing for a HouseCalls visit needs to review the available record. These are hypothetical scenes. The first decision concerns guiding an administrative enquiry. The second concerns presenting information for a responsible professional to review before the visit.
@@ -130,6 +132,8 @@ A test using the same source documents can vary the order of formats to reduce f
 ## A second calculation
 
 In another hypothetical scenario, 1,000 records each require twelve minutes of preparation and review. With a summary and checking, time falls to nine minutes. That releases 3,000 minutes, or fifty hours. At &#36;60 an hour, gross value would be &#36;3,000. If the additional system cost is &#36;2,100 and further reviews cost &#36;600, &#36;300 remains.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/resultado.html", anim_shell="on") }}
 

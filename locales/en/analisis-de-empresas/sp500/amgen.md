@@ -16,6 +16,8 @@ video_takeaways:
 
 # Amgen · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/amgen/laboratorio.html", anim_shell="on") }}
+
 ## Preparing for a meeting
 
 A manager has a long presentation to read before a meeting. She wants to recall the outstanding decisions and check the figures against the original. In Breda, another team considers the cost of introducing a change to its packaging controls. These are hypothetical scenes. In both, the business decision depends on time remaining after review and exceptions are counted.
@@ -80,6 +82,8 @@ A retrospective comparison can establish what information was available when the
 ## A calculation for preparation
 
 Suppose 5,000 documents are prepared each month. Usual preparation takes twelve minutes per document and assisted preparation nine, including the initial check. The difference is 15,000 minutes, or 250 hours. At &#36;40 an hour, gross value is &#36;10,000. If attributable licences and support cost &#36;6,000 and additional corrections &#36;2,000, &#36;2,000 remains. These figures are hypothetical.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/amgen/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/amgen/coste.html", anim_shell="on") }}
 

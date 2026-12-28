@@ -16,6 +16,8 @@ video_takeaways:
 
 # Lam Research · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/lam-research/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 ## A stop and a maintenance decision
@@ -158,6 +160,8 @@ Lam places the next step in a [sensor-driven and automated fab](https://newsroom
 The [VECTOR TEOS 3D advanced-packaging tool](https://newsroom.lamresearch.com/content/dam/newsroom/press_release_pdfs/2025-09-09-Lam-Research-Introduces-VECTOR-R-TEOS-3D-to-Address-Critical-Advanced-Packaging-Challenges-in-Chipmaking.pdf#page=1) shows why repeatability matters as chiplet stacking raises the risk of wafer bow and film voids. Lam links intelligent monitoring to uniform deposition, but outcomes still depend on materials, wafer geometry and the customer’s recipe.
 
 Lam announced [more than $3 billion for expanded labs](https://newsroom.lamresearch.com/content/dam/newsroom/press_release_pdfs/2026-08-13-Lam-Research-Announces-Plans-to-Invest-More-than-3B-to-Expand-Global-Lab-Network-Increase-Innovation-Velocity-in-the-AI-Era.pdf#page=1) and expects experimental capacity to rise by over 50%. This is a capacity decision to shorten tests and work alongside customers, not evidence of savings already achieved in a fab. Its [Equipment Intelligence overview](https://newsroom.lamresearch.com/what-is-equipment-intelligence-semi-101?blog=true) separates sensing, analytics and automation from engineering judgment. The new [panel-level packaging center in Salzburg](https://newsroom.lamresearch.com/Lam-Research-Establishes-Panel-Level-Packaging-CoE) adds a customer-validation route. Without repeatable recipes and measures for uptime, variation and wafer yield, more telemetry alone does not prove higher output.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/lam-research/capital-publicado.html", anim_shell="on") }}
 
 ## Governance and conditions for expansion
 

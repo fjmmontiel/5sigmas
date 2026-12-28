@@ -33,6 +33,8 @@ video_takeaways:
 
 # Applied Materials · Un cliente debe decidir si interviene una cámara
 
+{{ include_html("snippets/analisis-de-empresas/sp500/applied-materials/laboratorio.html", anim_shell="on") }}
+
 ## Un cliente debe decidir si interviene una cámara
 
 Una fábrica observa que una cámara de proceso muestra una desviación respecto a su comportamiento habitual. El ingeniero de servicio dispone de datos recientes y de un historial de intervenciones. Puede recomendar una revisión en la próxima ventana de mantenimiento o esperar a una señal más concluyente. Una intervención prematura consume tiempo de equipo y piezas. Una intervención tardía puede provocar una parada más larga. La escena es hipotética. Permite preguntar qué información cambia la decisión y quién paga por equivocarse en cada dirección.
@@ -55,6 +57,8 @@ La decisión empresarial es cuánto ampliar la inspección y el servicio conecta
 ## Tampines fabrica equipos y revisa su calidad
 
 Applied anunció en junio de 2026 que su nuevo campus de Tampines, Singapur, operaba en producción en volumen. La compañía sitúa la inversión en 500 millones de dólares y afirma que el campus más que duplica su capacidad de sala limpia avanzada en Singapur. Describe robots móviles autónomos, sistemas de ensamblaje y prueba autónomos e inspección de calidad asistida por IA. La inversión cubre el campus y sus instalaciones. No identifica el presupuesto de inspección ni permite calcular su retorno por separado. [Anuncio de Tampines](https://investors.appliedmaterials.com/news-releases/news-release-details/applied-materials-expands-singapore-manufacturing-support-ai)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/applied-materials/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/applied-materials/avisos.html", anim_shell="on") }}
 

@@ -33,6 +33,8 @@ video_takeaways:
 
 # Tesla · De asistir al conductor a operar un viaje
 
+{{ include_html("snippets/analisis-de-empresas/sp500/tesla/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 ## Una suscripción y un viaje
@@ -149,6 +151,8 @@ Las categorías financieras agrupan fuentes de ingresos diferentes. Servicios y 
 La inversión de capital tampoco equivale al gasto del periodo en resultados. Una instalación puede generar depreciación durante años y consumir caja durante su construcción. Para valorar una flota conviene modelar desembolso inicial, vida útil y valor residual. Un margen mensual de contribución puede ser positivo antes de recuperar la inversión. La tasa de descuento y el calendario afectan al valor actual, especialmente cuando una ciudad tarda en alcanzar utilización suficiente.
 
 La previsión de más de 20.000 millones de USD de capex para 2026 es una expectativa de la empresa. Incluye iniciativas de cómputo y expansión industrial junto a activos de flota y redes. Los 13.010 millones ejecutados cubren nueve meses. Restarlos de una previsión anual no ofrece una cifra comprometida de gasto pendiente, porque el objetivo es abierto y los proyectos pueden cambiar de calendario.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/tesla/capital-publicado.html", anim_shell="on") }}
 
 Una valoración de largo plazo necesita separar gastos compartidos y evitables. La infraestructura de cómputo puede servir a varios productos. Asignarla por uso, capacidad reservada o coste incremental produce resultados diferentes. Conviene presentar la regla y probar cómo cambia el saldo con otras asignaciones razonables. Para decidir una expansión, el coste adicional puede ser relevante, aunque recuperar la inversión total exija una visión más amplia.
 

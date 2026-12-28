@@ -33,6 +33,8 @@ video_takeaways:
 
 # Eli Lilly · Un cambio de planta llega a la mesa de decisión
 
+{{ include_html("snippets/analisis-de-empresas/sp500/eli-lilly/laboratorio.html", anim_shell="on") }}
+
 ## Un cambio de planta llega a la mesa de decisión
 
 Una responsable de fabricación recibe dos propuestas para aumentar la capacidad de una línea. Una reorganiza tareas y otra requiere un cambio físico que tendrá que validarse. Puede comparar ambas en una representación virtual antes de reservar tiempo de planta. La simulación ofrece una estimación de colas, utilización y esperas. La responsable todavía necesita saber si la configuración cumple los criterios de calidad y si la mejora persiste en operación real. Esta escena es hipotética. Ilustra por qué una predicción de capacidad y una decisión autorizada tienen costes y evidencias diferentes.
@@ -107,6 +109,8 @@ La capacidad de fabricación y el acceso digital de empleados pueden tener horiz
 ## Qué parte del presupuesto se puede atribuir a la IA
 
 Lilly anunció una planta de [3.500 millones de dólares en Lehigh Valley](https://investor.lilly.com/news-releases/news-release-details/lilly-breaks-ground-pennsylvanias-lehigh-valley-35-billion-site) e identificó el aprendizaje automático y la automatización digital entre las tecnologías previstas. La cifra corresponde al proyecto industrial completo. Para conocer el gasto ejecutado en IA harían falta los pagos realizados y el desglose de equipos, integración, software y servicios asociados a esa función.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/eli-lilly/capital-publicado.html", anim_shell="on") }}
 
 La descripción de [Limerick](https://www.lilly.com/ie/who-we-are/about-lilly-limerick) aporta otro ejemplo de integración de datos y automatización. El [laboratorio anunciado con NVIDIA](https://nvidianews.nvidia.com/news/nvidia-and-lilly-announce-co-innovation-lab-to-reinvent-drug-discovery-in-the-age-of-ai) pertenece a una colaboración de investigación. Sumarlos como si fueran pagos de fabricación del mismo periodo mezclaría proyectos, calendarios y objetivos.
 

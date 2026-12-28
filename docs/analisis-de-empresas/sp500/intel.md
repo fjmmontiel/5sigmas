@@ -33,6 +33,8 @@ video_takeaways:
 
 # Intel · Una oblea todavía puede recuperarse
 
+{{ include_html("snippets/analisis-de-empresas/sp500/intel/laboratorio.html", anim_shell="on") }}
+
 ## Una oblea todavía puede recuperarse
 
 Una oblea pasa por una operación de adelgazamiento. Durante el proceso aparece una marca que puede indicar un problema de superficie o de posición. El responsable de la línea debe decidir si conviene detener la herramienta y revisar la pieza. Esperar a una inspección posterior evita una interrupción inmediata, aunque puede dejar que el defecto avance hasta un punto en que la oblea ya no sea recuperable. La escena es hipotética. El valor de observar antes depende de que el aviso llegue a tiempo, sea correcto y permita una actuación útil.
@@ -183,6 +185,8 @@ La página de manufactura de Intel vincula inspección temprana con menos scrap 
 La política de Foundry describe calidad incorporada, mejora continua y aprendizaje de ciclo cerrado como principios de fabricación. Para un clasificador de defectos, el ciclo cierra cuando el ingeniero confirma una causa, se registra el patrón y se actualiza el método de inspección. Un modelo que solo produce una puntuación no cierra el flujo. La página no publica una reducción cuantificada de defectos por IA, así que cualquier expansión necesita comparar escapes, falsos positivos y tiempo de resolución contra la práctica anterior. [La política de calidad](https://www.intel.com/content/www/us/en/foundry/overview/quality.html) sitúa la inspección dentro de esa disciplina.
 
 La inversión de 5.000 millones de euros anunciada para Leixlip en julio de 2026 busca ampliar producción y modernizar equipos existentes para Xeon 6 y futuras generaciones Intel Xeon en el nodo Intel 3. Intel también describe automatizar el track que conecta módulos del campus. Esa decisión de capacidad pone de relieve el coste de oportunidad de una parada por inspección: una estación lenta puede limitar el uso de herramientas nuevas. El comunicado no mide el efecto de visión artificial sobre rendimiento. [La ampliación de Leixlip](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-invests-5-billion-euro-to-expand-manufacturing-in-europe.html) explica el programa industrial.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/intel/capital-publicado.html", anim_shell="on") }}
 
 El paquete Edge AI de Intel ofrece implementaciones de referencia y guías de benchmark para que los equipos evalúen una configuración antes de llevarla al piso de fábrica. Intel describe integración con sistemas existentes, seguimiento de tasas de defecto y alertas para corregir problemas. Para esta inversión, comparar el rendimiento del pipeline con el hardware disponible puede evitar comprar aceleradores que la tarea no necesita. Las especificaciones de referencia aún requieren validación con cámaras, iluminación y turnos reales. [Las suites Edge AI](https://www.intel.com/content/www/us/en/software/edge-platform-industry.html) muestran esa ruta de evaluación.
 

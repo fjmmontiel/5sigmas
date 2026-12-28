@@ -16,6 +16,8 @@ video_takeaways:
 
 # Applied Materials · A customer must decide whether to service a chamber
 
+{{ include_html("snippets/analisis-de-empresas/sp500/applied-materials/laboratorio.html", anim_shell="on") }}
+
 ## A customer must decide whether to service a chamber
 
 A fab observes that a process chamber is drifting from its usual behaviour. The service engineer has recent data and a history of interventions. They can recommend a review at the next maintenance window or wait for a clearer signal. Premature intervention consumes equipment time and parts. Late intervention can cause a longer stoppage. This hypothetical scene asks what information changes the decision and who pays for an error in each direction.
@@ -38,6 +40,8 @@ The business decision is how far to expand inspection and connected service afte
 ## Tampines manufactures equipment and checks quality
 
 In June 2026 Applied announced that its new Tampines campus in Singapore was in volume production. The company puts investment at $500 million and says the campus more than doubles its advanced cleanroom capacity in Singapore. It describes autonomous mobile robots, autonomous assembly and test systems, and AI-assisted quality inspection. The investment covers the campus and facilities. It does not identify the inspection budget or allow its return to be calculated separately. [Tampines announcement](https://investors.appliedmaterials.com/news-releases/news-release-details/applied-materials-expands-singapore-manufacturing-support-ai)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/applied-materials/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/applied-materials/avisos.html", anim_shell="on") }}
 

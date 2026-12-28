@@ -16,6 +16,8 @@ video_takeaways:
 
 # Arista Networks · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/arista-networks/laboratorio.html", anim_shell="on") }}
+
 ## A release and a network in service
 
 An engineer has a software release awaiting publication. An assisted review has flagged a finding that needs checking before approval. At another company, an operator sees an anomaly in the network and wants to know whether it shares an origin with earlier alerts. These are hypothetical scenes. The first concerns what can be delivered to a customer. The second concerns where to spend response time once the network is in service.
@@ -144,6 +146,8 @@ Service revenue may reflect contracts and activity associated with different par
 The comparable prior quarter provides context for the scale of the business. Arista’s presentation separates products and services in both periods. That breakdown allows the commercial mix to be followed, although it does not identify features used within each contract. A company can buy a platform and activate features at different times. Without activation and renewal data by capability, service growth cannot establish the effect of FEED or Ask AVA. Linking an operational improvement to revenue would require knowing which customers experienced it and what commercial decisions they subsequently made.
 
 The services share of the quarter can be calculated by dividing 467.6 by 3,657.6 million, approximately 12.8%. It is an accounting share of revenue. Studying a particular feature would require purchase and usage data within that category and for associated products. The split between products and services can vary with deliveries and contracts. A change in that share cannot establish how much an operator saved or how much work engineering avoided. Those questions require records different from the published accounts.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/arista-networks/capital-publicado.html", anim_shell="on") }}
 
 ## Separating assistance from process
 

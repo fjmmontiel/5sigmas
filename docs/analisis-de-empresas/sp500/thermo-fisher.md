@@ -33,6 +33,8 @@ video_takeaways:
 
 # Thermo Fisher Scientific · Tramitar facturas y derivar consultas de clientes
 
+{{ include_html("snippets/analisis-de-empresas/sp500/thermo-fisher/laboratorio.html", anim_shell="on") }}
+
 ## Una factura y una consulta
 
 Una factura de proveedor llega con un número de pedido que no aparece en el campo habitual. En paralelo, un cliente escribe una consulta que atraviesa varias áreas antes de encontrar responsable. Son escenas hipotéticas. Ambas muestran trabajo que existe incluso cuando la información ya es digital. La primera exige registrar correctamente una obligación. La segunda exige llevar una necesidad al equipo capaz de resolverla.
@@ -55,6 +57,8 @@ Una factura puede contener todos los campos legibles y seguir pendiente por una 
 La compañía vende productos, instrumentos y servicios a organizaciones que necesitan equipamiento y suministros especializados. Esa actividad produce facturas de proveedores y solicitudes de clientes con características muy distintas. Un coste administrativo menor puede mejorar el margen de un contrato o liberar capacidad del equipo. Para saber cuál de esos efectos ocurrió, hay que vincular el trabajo medido con los gastos que cambian.
 
 En 2025 Thermo Fisher declaró 44.556 millones de dólares de ingresos y 7.746 millones de resultado operativo US GAAP. [En el tercer trimestre de 2026 comunicó](https://ir.thermofisher.com/investors/news-events/news/news-details/2026/Thermo-Fisher-Scientific-Reports-Third-Quarter-2026-Results/) unos 12.140 millones de ingresos, frente a 11.120 millones un año antes. El margen operativo GAAP fue del 18,6 %, frente al 17,4 %. Son cifras consolidadas. No identifican la contribución de automatizar facturas o de clasificar consultas.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/thermo-fisher/capital-publicado.html", anim_shell="on") }}
 
 El tamaño del grupo da contexto a la oportunidad, aunque el volumen de facturas publicado pertenece al equipo descrito por UiPath. La distribución geográfica del negocio puede introducir distintos formatos y condiciones de compra. Una evaluación del coste debería mantener separados los documentos con características diferentes. Si la proporción de facturas sencillas aumenta, el coste medio puede bajar aunque la extracción siga funcionando igual en cada categoría. La comparación necesita conservar la mezcla anterior y la actual para explicar el cambio total.
 
