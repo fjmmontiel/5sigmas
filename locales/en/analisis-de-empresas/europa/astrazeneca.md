@@ -16,6 +16,8 @@ video_takeaways:
 
 # AstraZeneca · Which part of a trial can Evinova make cheaper
 
+{{ include_html("snippets/analisis-de-empresas/europa/astrazeneca/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **Our interpretation.** Before committing a budget to a trial, a drugmaker must estimate the work it will undertake during delivery. A tool can help compare costs and make site workload visible. Its value depends on whether estimates improve a decision and whether the cost of reviewing and implementing the design leaves a favorable balance. AstraZeneca created Evinova to offer other sponsors some of its digital technology. An agreement with Bristol Myers Squibb gives a concrete example of assisted design. An earlier case, DAPA-MI, shows how combining registries and digital tools can change study operations. Reading these together requires separating software design, trial delivery and commercial value capture. [Evinova, Bristol Myers Squibb agreement](https://evinova.com/press-releases/evinova-bristol-myers-squibb-partnership) · [DAPA-MI, design](https://discovery.ucl.ac.uk/id/eprint/10182383/1/1-s2.0-S0002870323002077-main.pdf)
@@ -25,6 +27,8 @@ Public evidence identifies products, agreements and a case with projected costs.
 ## The economics of making decisions earlier
 
 In 2025 AstraZeneca reported &#36;58.739 billion in revenue. Product sales were &#36;55.573 billion. Reported R&D expense was &#36;14.232 billion, or 24.2% of revenue by our calculation. Core R&D was &#36;13.822 billion. The difference between the measures reflects adjustments defined in the annual report. The amounts cover group research and development. Their scale explains why decisions about development capacity deserve attention, but the accounts do not provide a separate income statement for Evinova. [AstraZeneca, 2025 annual report](https://www.astrazeneca.com/content/dam/az/Investor_Relations/annual-report-2025/pdf/AstraZeneca_AR_2025.pdf)
+
+{{ include_html("snippets/analisis-de-empresas/europa/astrazeneca/capital-publicado.html", anim_shell="on") }}
 
 <figure>
   <img src="/assets/images/astrazeneca/cambridge.jpg" width="1280" height="853" style="width:100%;height:auto" loading="lazy" decoding="async" alt="AstraZeneca headquarters in Cambridge">

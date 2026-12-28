@@ -16,6 +16,8 @@ video_takeaways:
 
 # Rio Tinto · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/europa/rio-tinto/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 3, 2026.
 
 **Editorial interpretation.** Rio Tinto has applied different systems to two bottlenecks. Automating train operations can add capacity to the mine-to-port link. Detecting signs of a crusher failure can recover plant time. The value depends on how many additional tonnes complete the journey and how much it costs to maintain both systems.
@@ -45,6 +47,8 @@ Inventories connect periods that annual accounts group together. A mine may accu
 ## Rail · Shortening the transport cycle
 
 **Company disclosure.** In July 2018, AutoHaul’s first loaded autonomous train moved around 28,000 tonnes of ore more than 280 kilometres from Tom Price to Cape Lambert, monitored remotely from Perth. The system became fully operational in June 2019. The company describes AutoHaul as rail automation. The 2017 annual report put total approved project spending at US$940 million. This is the approved programme budget, not an annual operating cost or verified final expenditure. [S11](https://announcements.asx.com.au/asxpdf/20180302/pdf/43s3gt12q9npd5.pdf#page=41) [S03](https://www.riotinto.com/en/news/releases/2018/first-autohaul-delivery) · [S04](https://www.riotinto.com/en/news/stories/how-did-worlds-biggest-robot)
+
+{{ include_html("snippets/analisis-de-empresas/europa/rio-tinto/capital-publicado.html", anim_shell="on") }}
 
 <figure>
   <img src="/assets/images/rio-tinto/brockman.jpg" width="1280" height="960" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Ore train at Brockman 4 in 2012">

@@ -16,6 +16,8 @@ video_takeaways:
 
 # Roche · From digitizing a slide to changing how it is read
 
+{{ include_html("snippets/analisis-de-empresas/europa/roche/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **Our interpretation.** A digital slide can reach a specialist at another center. That possibility changes how work is organized even when the specialist performs the entire reading. An assisted-analysis capability may then change the time needed to review the image. These are two investments with different economic baselines. To assess the second, start with a laboratory that already has digital images and measure the cost through to the validated report, including cases requiring additional review. Clearance of an imaging system provides evidence about the reading modality. An algorithm's economic effect needs its own comparison. [FDA, Roche Digital Pathology Dx](https://www.accessdata.fda.gov/cdrh_docs/reviews/K232879.pdf)
@@ -86,6 +88,8 @@ The 7,562 pairs are adjudicated readings included in the analysis. They do not r
 ## PathAI · A bet on the complete workflow
 
 Roche and PathAI began collaborating in 2021 and expanded the relationship in 2024 to developing algorithms for companion diagnostics. On May 7, 2026 Roche announced a definitive agreement to acquire PathAI. Terms included $750 million upfront and up to $300 million more contingent on milestones. The half-year report classified the transaction as a future business combination and expected closing in the third quarter, subject to conditions. In November Roche described a joint offering around the AISight image management system, with integrated contracting, implementation and support. [Roche, agreement](https://www.roche.com/media/releases/med-cor-2026-05-07) · [Half-year report](https://assets.roche.com/f/176343/x/8a0b362d66/hy26e.pdf#page=62) · [Roche Diagnostics, joint offering](https://diagnostics.roche.com/global/en/diagnostics-insights/pathai-roche-digital-pathology.html)
+
+{{ include_html("snippets/analisis-de-empresas/europa/roche/capital-publicado.html", anim_shell="on") }}
 
 The announced price covers the company and its capabilities. The contingent amount is a conditional maximum and may differ from the final payment. The cited documentation provides a reference for capital committed under the announced terms. It assigns no price to each model and cannot establish the return per laboratory. The joint offering makes the commercial proposition visible, while revenue and costs attributable to each component would require more information.
 

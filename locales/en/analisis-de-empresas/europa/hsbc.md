@@ -16,6 +16,8 @@ video_takeaways:
 
 # HSBC · Which alerts should an analyst review
 
+{{ include_html("snippets/analisis-de-empresas/europa/hsbc/laboratorio.html", anim_shell="on") }}
+
 At the start of the day, an analyst finds a list of outstanding cases. Some will require information to be checked, while others may be closed after a brief review. Her manager wants to know whether the team is spending enough time on the important cases. This scene is hypothetical. The question has real consequences for an international bank. What does it cost to reach a well-founded decision, and what happens to cases that never enter the queue?
 
 HSBC has described changes to transaction monitoring and, more recently, an AI programme that also covers the work of relationship managers. In 2023 a bank executive reported a fall in the volume of alerts and an increase in the suspicious activity identified. In 2026 the group announced a broader partnership with Google Cloud. These two moments offer a way to examine how productivity is measured when a tool helps select work that people then review. [HSBC on Google Cloud, 2023][aml] · [HSBC and Google Cloud, 2026][deal]
@@ -64,6 +66,8 @@ On its technology page, HSBC describes functions including customer due diligenc
 ## Preparing a meeting while retaining the banking decision
 
 The joint announcement of 17 June 2026 broadens the focus to wealth management, financial crime and frontline staff support. HSBC said an assistant already in use had cut meeting preparation and administrative work from hours to minutes for thousands of users. The programme expected to enable more than 200 new use cases over two years. In the body of the announcement, the bank estimated that each of the highest-value initiatives could deliver more than $100 million in revenue or efficiency benefits. [June announcement][deal]
+
+{{ include_html("snippets/analisis-de-empresas/europa/hsbc/capital-publicado.html", anim_shell="on") }}
 
 The three figures answer different questions. Thousands of users describes the assistant’s reported reach. More than 200 cases represents a programme expectation. The $100 million is an estimate of future value for priority initiatives. None provides the saving realised by the monitoring system described in 2023. The announcement also mentions more than 600 existing applications on Google Cloud, a different population from AI use cases.
 

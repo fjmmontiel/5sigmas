@@ -16,6 +16,8 @@ video_takeaways:
 
 # ABB · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/europa/abb/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 **Editorial interpretation.** A camera observes a circuit breaker moving along an ABB production line in Frosinone. If the system detects an anomaly, it sends a signal that allows the unit to be removed for review. At another factory, a sensor can warn the maintenance manager that a machine should be inspected before its next scheduled stop. The first decision affects the cost of delivering conforming units. The second affects the availability of an asset already operating for the customer. Both can benefit from machine learning and both need a reference against which to judge the intervention. [ABB, Frosinone inspection](https://www.abb.com/global/en/company/innovation/news/solving-real-world-problems-fast) · [ABB Review, pumps](https://new.abb.com/news/detail/25556/transforming-condition-monitoring-of-rotating-machines)
@@ -27,6 +29,8 @@ The public evidence operates at different levels. ABB reports a reduction in man
 ## ABB’s revenue and the value to the customer
 
 ABB recorded $33.220 billion in revenue and $6.314 billion in operational EBITA in 2025. The operational EBITA margin was 19.0%. The figures cover continuing operations. Electrification, Motion and Automation were the three business areas. The company reported Robotics as discontinued operations from the fourth quarter of 2025 and integrated Machine Automation into Automation. Operational EBITA is an alternative performance measure defined and reconciled in ABB's accounts. Its margin uses operational revenues as defined by ABB. [2025 key figures](https://www.abb.com/global/en/company/annual-reporting-suite/key-figures) · [2025 financial report](https://library.e.abb.com/public/b32991481e8b4418a5c5261c5ff25440/ABB%20Financial%20Report%202025.pdf) · [Chairman’s letter](https://www.abb.com/global/en/company/annual-reporting-suite/chairmans-letter)
+
+{{ include_html("snippets/analisis-de-empresas/europa/abb/capital-publicado.html", anim_shell="on") }}
 
 The distinction between activities matters when interpreting news about robots. In October 2025 ABB announced an agreement to sell Robotics to SoftBank at an enterprise value of $5.375 billion. On November 5, 2026, it said SoftBank had informed it that the Chinese authority prohibited acquisition of the Robotics business in China. The parties were still in dialogue. That communication had no confirmation of closing at the research cutoff. Classification as discontinued operations and the actual transfer of ownership are separate events. [Announced agreement](https://www.abb.com/global/en/news/129685/abb-to-divest-robotics-division-to-softbank-group) · [November update](https://www.abb.com/global/en/news/140154/update-on-divestment-of-abb-robotics)
 
