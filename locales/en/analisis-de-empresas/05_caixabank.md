@@ -14,6 +14,8 @@ video_takeaways:
 
 # CaixaBank: from connected branches to assisted contracting
 
+{{ include_html("snippets/analisis-de-empresas/caixabank/laboratorio.html", anim_shell="on") }}
+
 **05 · IBEX 35 and artificial intelligence · Evidence cutoff 21 December 2026**
 
 A customer starts applying for a pre-approved loan on her phone. She wants to change the term and understand how that affects the monthly payment. If she abandons the process, the bank may lose the transaction. If she continues without understanding the terms, the sale could lead to a complaint or another branch visit. When she asks for help, someone needs to explain the available options and recognise when a person is needed.
@@ -74,6 +76,8 @@ Quality also goes beyond fluency. An answer can sound confident while omitting a
 {{ include_html("snippets/analisis-de-empresas/caixabank/gasto.html", anim_shell="on") }}
 
 The same report records a disbursement of more than €5,000 million in technology and digitalisation for 2025–2027, including investment and operating expenses. The Cosmos announcement placed the plan within the 2025–2027 strategy and described goals for commercial agility, new services, efficiency and resilience. The management report gives Cosmos a 2025–2030 horizon. The periods overlap and the plan amount should not be added to the annual figures. [C4]
+
+{{ include_html("snippets/analisis-de-empresas/caixabank/capital-publicado.html", anim_shell="on") }}
 
 **Documented fact.** Between January and September 2026 CaixaBank reported €8,186 million in net interest income, €4,182 million in service income and €7,653 million in operating margin, up 4.6% from the comparable period. Service income equals net fees and commissions of €3,120 million plus the insurance service result of €1,062 million. The presentation by type of service distinguishes wealth management, protection insurance and banking fees. [C5]
 

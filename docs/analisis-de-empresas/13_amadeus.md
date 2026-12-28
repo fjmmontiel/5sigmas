@@ -30,6 +30,8 @@ video_chapters:
 
 # Amadeus. ¿Quién ejecuta la reserva cuando el viaje empieza en un chat?
 
+{{ include_html("snippets/analisis-de-empresas/amadeus/laboratorio.html", anim_shell="on") }}
+
 **13 · IBEX 35 e inteligencia artificial · Corte de evidencia: 21 de diciembre de 2026**
 
 Una empleada tiene un vuelo reservado para mañana. La reunión termina más tarde de lo previsto y pide en el chat de trabajo salir por la noche. El asistente encuentra dos alternativas. Una parece más barata, pero la tarifa original puede exigir un suplemento. Antes de confirmar, alguien debe consultar las reglas del billete, comprobar plazas y comunicar el importe final. Después hay que actualizar la reserva y comprobar que el cambio quedó emitido. Si algo falla, la empleada necesita saber quién puede resolverlo.
@@ -113,6 +115,8 @@ Max for Travelers separa la interfaz del viajero, la coordinación entre agentes
 {{ include_html("snippets/analisis-de-empresas/amadeus/reserva.html", anim_shell="on") }}
 
 La decisión de producto tiene costes. Integrar reglas y datos de cada aerolínea requiere pruebas y mantenimiento. Una consulta adicional puede consumir recursos aunque no termine en cambio. Las excepciones pueden exigir tiempo de una agencia o del centro de atención. La inversión bruta en I+D de Amadeus fue de 1.453 M€ en 2025, aproximadamente el 22 % de ingresos. Incluye evolución de producto, implantaciones, nube y sistemas internos. No permite estimar el coste marginal de un cambio ni el retorno del asistente. [A10]
+
+{{ include_html("snippets/analisis-de-empresas/amadeus/capital-publicado.html", anim_shell="on") }}
 
 Los incentivos de los participantes también importan. La guía de Lufthansa Group establece cargos de distribución para determinados billetes y contempla excepciones según canal y acuerdos NDC. El cargo pertenece a la política comercial de la aerolínea. Puede modificar el coste de la ruta para un comprador, pero no equivale automáticamente a ingreso de Amadeus. La comparación debe considerar las condiciones vigentes del billete y del acuerdo. [A11]
 

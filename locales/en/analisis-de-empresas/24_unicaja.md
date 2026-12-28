@@ -14,6 +14,8 @@ video_takeaways:
 
 # Unicaja. From a NICA enquiry to a resolved banking task
 
+{{ include_html("snippets/analisis-de-empresas/unicaja/laboratorio.html", anim_shell="on") }}
+
 *Evidence cut-off · 21 December 2026*
 
 A company prepares a batch payment to its suppliers. The employee who prepared it finds the instruction in digital banking, but one of the two signatories asks where to check the outstanding authorisations. The second signatory will not be available until the afternoon. From the screen, the employee asks the assistant how to proceed. Imagine that she receives a clear explanation and finds the relevant option. It remains to be seen whether the instruction has been prepared correctly, whether both signatories give the authorisations required of them and whether the bank ultimately processes it.
@@ -132,6 +134,8 @@ Follow-up would distinguish guidance received, enquiry completed, instruction pr
 I would publish results by task type and difficulty, with case counts and uncertainty around the differences. Cases without follow-up would be identified as such. If the improvement disappears when repeat contacts are included, the savings hypothesis would be weakened. If resolution improves without costs falling, the bank could assess the benefit to customers and the additional effort required to provide it. An increase in errors in sensitive operations would require a review of expansion even if the overall average were favourable.
 
 The 2025–2027 plan envisages close to €250 million in additional investment in technology and AI. Public information groups infrastructure, modernisation and data together. Unicaja describes a combination of its own infrastructure and third-party capabilities, and collaborations with Deloitte and NVIDIA in conversational banking. The budget covers a broader transformation. The reports reviewed give no separate cost for NICA or revenue attributed to its sessions. [Unicaja, 2024 results and strategic plan][U13] · [Unicaja, technology and data centre][U14] · [Unicaja, technology collaboration][U15]
+
+{{ include_html("snippets/analisis-de-empresas/unicaja/capital-publicado.html", anim_shell="on") }}
 
 In the first nine months of 2026 the group reported €543 million in consolidated profit and an efficiency ratio of 45.8%, rounded to 46% in its highlights. Net interest income rose 3% and impairment losses on financial assets fell 21.6% year on year. These movements help explain the financial result. The efficiency ratio aggregates the group's income and expenses. Measuring NICA's performance would require separating attributable costs and observing which tasks changed thanks to the help. [Unicaja, 3Q26 report, pp. 4–5 and 14][U12]
 

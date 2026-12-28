@@ -34,6 +34,8 @@ video_takeaways:
 
 # CaixaBank: de la oficina conectada a la contratación asistida
 
+{{ include_html("snippets/analisis-de-empresas/caixabank/laboratorio.html", anim_shell="on") }}
+
 **05 · IBEX 35 e inteligencia artificial · Corte de evidencia: 21 de diciembre de 2026**
 
 Una clienta empieza a contratar un préstamo preconcedido desde el móvil. Quiere cambiar el plazo y entender cómo varía la cuota. Si abandona el proceso, el banco puede perder la operación. Si continúa sin comprender las condiciones, la venta puede dar lugar a una reclamación o a una nueva visita a la oficina. Cuando pide ayuda, alguien debe explicar las opciones disponibles y reconocer el momento en que hace falta una persona.
@@ -94,6 +96,8 @@ La calidad tampoco se agota en la fluidez. Una respuesta puede sonar segura y om
 {{ include_html("snippets/analisis-de-empresas/caixabank/gasto.html", anim_shell="on") }}
 
 El mismo informe recoge un desembolso superior a 5.000 millones de euros en tecnología y digitalización para 2025–2027, con inversión y gasto operativo. El anuncio de Cosmos situó el plan en la estrategia 2025–2027 y describió objetivos de agilidad comercial, nuevos servicios, eficiencia y resiliencia. El informe de gestión da al programa Cosmos un horizonte 2025–2030. Los periodos se solapan y el importe del plan no se suma a las cifras anuales. [C4]
+
+{{ include_html("snippets/analisis-de-empresas/caixabank/capital-publicado.html", anim_shell="on") }}
 
 **Hecho documentado.** Entre enero y septiembre de 2026 CaixaBank comunicó 8.186 millones de euros de margen de intereses, 4.182 millones de ingresos por servicios y 7.653 millones de margen de explotación, un 4,6 % más que en el periodo comparable. Los ingresos por servicios equivalen a la suma de comisiones netas, 3.120 millones, y resultado del servicio de seguros, 1.062 millones. En la presentación por naturaleza de servicio se distinguen gestión patrimonial, seguros de protección y comisiones bancarias. [C5]
 

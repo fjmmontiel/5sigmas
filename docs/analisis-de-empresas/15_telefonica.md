@@ -30,6 +30,8 @@ video_chapters:
 
 # Telefónica: acelerar el diseño de red deja abierta la fecha de activación
 
+{{ include_html("snippets/analisis-de-empresas/telefonica/laboratorio.html", anim_shell="on") }}
+
 **15 · IBEX 35 e inteligencia artificial · Corte de evidencia: 21 de diciembre de 2026**
 
 Un equipo de Vivo prepara la conexión de un nodo móvil nuevo en Brasil. Puede llevar la fibra por una ruta corta que comparte parte del trazado con otra conexión o estudiar una ruta más larga que reduzca el riesgo de un corte común. Antes de decidir, necesita saber qué infraestructura existe, cuánta capacidad queda libre y qué obra exigiría cada opción. El proyecto técnico debe llegar a quien autoriza el presupuesto y al equipo que comprobará el trazado en campo.
@@ -141,6 +143,8 @@ La unidad de ese servicio es una consulta de atención al cliente. El porcentaje
 En el tercer trimestre de 2026 Telefónica declaró ingresos de 8.433 M€. El negocio residencial aportó 4.985 M€, el de empresas 1.996 M€ y el mayorista 1.453 M€. Las cifras redondeadas de los segmentos suman 8.434 M€. El B2B representa aproximadamente el 24 % del total trimestral. En los nueve primeros meses, el grupo registró 24.825 M€ de ingresos y el B2B 5.950 M€. [T9]
 
 La presentación de resultados sitúa CapEx sobre ingresos en 12,0 % en 9M26, prácticamente estable frente al mismo periodo de 2025. Es una ratio de inversión del grupo. Incluye decisiones de numerosos negocios y geografías. El denominador son ingresos, de modo que el porcentaje puede variar aunque el coste de un proyecto de red permanezca igual. No ofrece el importe invertido en Fractal ni el ahorro conseguido por Vivo. [T9]
+
+{{ include_html("snippets/analisis-de-empresas/telefonica/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/telefonica/planes.html", anim_shell="on") }}
 

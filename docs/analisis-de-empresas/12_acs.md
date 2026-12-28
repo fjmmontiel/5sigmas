@@ -30,6 +30,8 @@ video_chapters:
 
 # ACS: construir para la IA y usarla en obra
 
+{{ include_html("snippets/analisis-de-empresas/acs/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 11 de diciembre de 2026 · actualización de Luisiana, 21 de diciembre de 2026**
 
 ## El contrato de Texas abre dos negocios
@@ -47,6 +49,8 @@ Para valorar la posición de ACS en Coravel separaría el derecho a ampliar de l
 ## Lo que ACS ya vende y lo que espera vender
 
 **Hecho documentado.** En los primeros nueve meses de 2026, ACS declaró €41.262 millones de ventas y €56.228 millones de nuevas adjudicaciones en el conjunto del grupo. Al 30 de septiembre, la cartera de centros de datos era de unos €26.000 millones, un 94 % más interanual, dentro de los €110.994 millones de cartera total. Las adjudicaciones registran entradas de trabajo durante el periodo. La cartera es trabajo pendiente a una fecha y las ventas son ingresos reconocidos durante el periodo. La dirección cifró en unos €27.000 millones las nuevas adjudicaciones de centros de datos del periodo. ACS contabilizó además €644 millones de inversiones financieras en proyectos de centros de datos en esos nueve meses. [A1] · [A2]
+
+{{ include_html("snippets/analisis-de-empresas/acs/capital-publicado.html", anim_shell="on") }}
 
 **Declaración de la empresa.** ACS situó las ventas de centros de datos en €4.000 millones en 2024 y €9.000 millones en 2025 en su presentación de noviembre de 2026. A cierre de septiembre de 2026, la empresa separó €26.000 millones de cartera de otros €36.000 millones de proyectos que considera probables. La cifra combinada del gráfico incluye esos proyectos aún fuera de cartera. Los hiperescaladores eran clientes directos del 67 % de la cartera. [A10]
 

@@ -1,30 +1,51 @@
-<div class="iag-punctuality" data-demo="iag-punctuality" data-anim-fullscreen="on" data-anim-contrast="force">
+<figure id="p8-14-7-es" class="p8-plot" data-anim-fullscreen="on" data-anim-contrast="force" data-nosnippet>
 <style>
-[data-demo="iag-punctuality"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
-[data-md-color-scheme="slate"] [data-demo="iag-punctuality"] { --focus:#97c8ff; --alt:#63dec8; }
-[data-demo="iag-punctuality"] * { box-sizing:border-box; }
-[data-demo="iag-punctuality"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
-[data-demo="iag-punctuality"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
-[data-demo="iag-punctuality"] p { margin:10px 0; }
-[data-demo="iag-punctuality"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
-[data-demo="iag-punctuality"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
-[data-demo="iag-punctuality"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
-[data-demo="iag-punctuality"] details[data-proof] > summary::before, [data-demo="iag-punctuality"] details[data-proof] > summary::after { display:none; }
-[data-demo="iag-punctuality"] details[data-proof] a { color:var(--focus); text-decoration:underline; }[data-demo="iag-punctuality"] .bar { background:var(--axis); height:16px; margin:4px 0 15px; }
-[data-demo="iag-punctuality"] .bar i { display:block; height:100%; background:var(--focus); transform-origin:left; }
-[data-demo="iag-punctuality"] .bar i + i { background:var(--alt); }
-[data-demo="iag-punctuality"] .values { display:flex; justify-content:space-between; gap:8px; font-variant-numeric:tabular-nums; }
-[data-demo="iag-punctuality"] .bar { display:flex; }
-[data-demo="iag-punctuality"] .values span { white-space:nowrap; }
-[data-demo="iag-punctuality"] .dates { font-size:15px; }
+#p8-14-7-es{background:#f3f7f6;color:#102c44!important;display:block;margin:0 auto;width:100%;padding:clamp(12px,3vw,30px);box-sizing:border-box;text-align:left;font:normal 16px/1.42 Arial,sans-serif;--anim-content-fg:#102c44;--anim-content-link:#2745a2}
+#p8-14-7-es h3{margin:0 0 12px;color:#102c44!important;font:700 clamp(21px,3.8vw,33px)/1.12 Arial,sans-serif;letter-spacing:-.035em}
+#p8-14-7-es svg{max-width:100%;background:#f3f7f6;overflow:visible}
+#p8-14-7-es .p8-tools{display:flex;align-items:center;gap:12px;margin:12px 0}
+#p8-14-7-es button{font:600 14px/1.3 Arial,sans-serif;color:white!important;background:#203d7b;min-width:94px;padding:10px 12px;border-radius:20px;cursor:pointer}
+#p8-14-7-es input{flex:1;min-width:0;width:100%;accent-color:#007c70;cursor:ew-resize}
+#p8-14-7-es figcaption{font:normal clamp(15px,2.2vw,19px)/1.4 Arial,sans-serif;color:#102c44!important;text-align:left;max-width:none;padding:0;margin:0}
+#p8-14-7-es small{display:block;font:normal 13px/1.4 Arial,sans-serif;color:#40576a!important;margin-top:10px}
+#p8-14-7-es details{border:0;border-top:1px solid #b4c5cd;background:none;color:#20384b!important;box-shadow:none;padding:0;margin:15px 0 0;font:normal 14px/1.55 Arial,sans-serif}
+#p8-14-7-es summary{padding:10px 0;margin:0;background:transparent;color:#20384b!important;font-weight:600;cursor:pointer}
+#p8-14-7-es summary:before,#p8-14-7-es summary:after{display:none}
+#p8-14-7-es :focus-visible{outline:3px solid #b55113;outline-offset:3px}
+#p8-14-7-es details p{font:normal 14px/1.5 Arial,sans-serif;margin:8px 0 12px;color:#102c44!important}
+#p8-14-7-es details a{color:#20449f!important;overflow-wrap:anywhere}
+#p8-14-7-es details[open] summary{font-weight:bold}
+#p8-14-7-es .p8-tools[hidden]{display:none}
+#p8-14-7-es button{border:0}
 </style>
-<div class="kicker">Salidas puntuales · 0–100 %</div>
-<h3>Tres formas de medir la puntualidad</h3>
-<div class="values"><b>BA · cuentas de IAG</b><span>+7 pp</span></div><div class="dates">2024 · 73 % → 2025 · 80 %</div><div class="bar" aria-hidden="true"><i style="width:73%"></i><i style="width:7%"></i></div><div class="values"><b>BA · red principal</b><span>+9 pp</span></div><div class="dates">2024 · 73 % → 2025 · 82 %</div><div class="bar" aria-hidden="true"><i style="width:73%"></i><i style="width:9%"></i></div><div class="values"><b>Heathrow · todo el aeropuerto</b><span>+9 pp</span></div><div class="dates">2024 · 70 % → 2025 · 79 %</div><div class="bar" aria-hidden="true"><i style="width:70%"></i><i style="width:9%"></i></div>
-<p class="note">La franja verde muestra la mejora en puntos porcentuales. Heathrow incluye vuelos de BA. Estas series no aíslan el efecto de la aplicación.</p>
-<details data-proof>
-<summary>Qué significa el 86 % de BA y fuentes</summary>
-<p>El 86 % de BA en Heathrow corresponde al primer trimestre de 2025. El aeropuerto no es un control independiente y las salidas puntuales no miden cuántos pasajeros consiguen enlazar.</p>
-<p><a href="https://www.iairgroup.com/media/vdghgv15/iag-annual-report-and-accounts-2025.pdf#page=48">IAG · cuentas 2025</a> · <a href="https://mediacentre.britishairways.com/factsheet/details/86/25/43">BA · red principal</a> · <a href="https://mediacentre.britishairways.com/pressrelease/details/22785">BA · T1</a> · <a href="https://www.eurocontrol.int/sites/default/files/2026-05/eurocontrol-annual-network-operations-report-2025.pdf#page=16">EUROCONTROL · figura 8</a></p>
-</details>
-</div>
+<h3>Tres medidas de puntualidad</h3>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tres medidas de puntualidad" viewBox="0 0 680 338" style="font-family:Arial,sans-serif;display:block;width:100%;height:auto"><title>Tres medidas de puntualidad</title><text x="30" y="33" font-size="23" fill="#304CB5" text-anchor="start" font-weight="650">2024</text><text x="648" y="33" font-size="23" fill="#007C70" text-anchor="end" font-weight="650">2025</text><text x="340" y="33" font-size="20" fill="#546C7B" text-anchor="middle" font-weight="650">Puntualidad · %</text><text x="340" y="76" font-size="23" fill="#102C44" text-anchor="middle" font-weight="650">BA · IAG</text><text x="22" y="76" font-size="24" fill="#304CB5" text-anchor="start" font-weight="650">73</text><text x="658" y="76" font-size="24" fill="#007C70" text-anchor="end" font-weight="650">80</text><g transform="translate(333 93) scale(-1 1)"><g data-m="bar,0.25,2.6,0" opacity="1"><rect x="0" y="0" width="278.3125" height="21" rx="4" fill="#304CB5" stroke="none" stroke-width="1"/></g></g><g transform="translate(347 93) scale(1)" ><g data-m="bar,0.25,2.6,0" opacity="1"><rect x="0" y="0" width="305.0" height="21" rx="4" fill="#007C70" stroke="none" stroke-width="1"/></g></g><text x="340" y="167" font-size="23" fill="#102C44" text-anchor="middle" font-weight="650">BA · Red principal</text><text x="22" y="167" font-size="24" fill="#304CB5" text-anchor="start" font-weight="650">73</text><text x="658" y="167" font-size="24" fill="#007C70" text-anchor="end" font-weight="650">82</text><g transform="translate(333 184) scale(-1 1)"><g data-m="bar,0.77,3.12,0" opacity="1"><rect x="0" y="0" width="271.5243902439024" height="21" rx="4" fill="#304CB5" stroke="none" stroke-width="1"/></g></g><g transform="translate(347 184) scale(1)" ><g data-m="bar,0.77,3.12,0" opacity="1"><rect x="0" y="0" width="305.0" height="21" rx="4" fill="#007C70" stroke="none" stroke-width="1"/></g></g><text x="340" y="258" font-size="23" fill="#102C44" text-anchor="middle" font-weight="650">Heathrow</text><text x="22" y="258" font-size="24" fill="#304CB5" text-anchor="start" font-weight="650">70</text><text x="658" y="258" font-size="24" fill="#007C70" text-anchor="end" font-weight="650">79</text><g transform="translate(333 275) scale(-1 1)"><g data-m="bar,1.29,3.64,0" opacity="1"><rect x="0" y="0" width="270.253164556962" height="21" rx="4" fill="#304CB5" stroke="none" stroke-width="1"/></g></g><g transform="translate(347 275) scale(1)" ><g data-m="bar,1.29,3.64,0" opacity="1"><rect x="0" y="0" width="305.0" height="21" rx="4" fill="#007C70" stroke="none" stroke-width="1"/></g></g></svg>
+<div class="p8-tools" hidden><button type="button">Reproducir</button><input type="range" min="0" max="6000" value="6000" step="50" aria-label="Tiempo de la animación"></div>
+<figcaption>La red principal y la cifra publicada para BA tienen alcances distintos. El indicador de Heathrow incluye otras compañías y también vuelos de BA.<small>IAG · BA · Heathrow · 2025</small></figcaption>
+<details><summary>Datos y supuestos</summary>Salidas puntuales · 0–100 % Tres formas de medir la puntualidad BA · cuentas de IAG +7 pp 2024 · 73 % → 2025 · 80 % BA · red principal +9 pp 2024 · 73 % → 2025 · 82 % Heathrow · todo el aeropuerto +9 pp 2024 · 70 % → 2025 · 79 % La franja verde muestra la mejora en puntos porcentuales. Heathrow incluye vuelos de BA. Estas series no aíslan el efecto de la aplicación. Qué significa el 86 % de BA y fuentes El 86 % de BA en Heathrow corresponde al primer trimestre de 2025. El aeropuerto no es un control independiente y las salidas puntuales no miden cuántos pasajeros consiguen enlazar. IAG · cuentas 2025 · BA · red principal · BA · T1 · EUROCONTROL · figura 8 <br><a href="https://www.iairgroup.com/media/vdghgv15/iag-annual-report-and-accounts-2025.pdf#page=48">IAG · cuentas 2025</a><br><a href="https://mediacentre.britishairways.com/factsheet/details/86/25/43">BA · red principal</a><br><a href="https://mediacentre.britishairways.com/pressrelease/details/22785">BA · T1</a><br><a href="https://www.eurocontrol.int/sites/default/files/2026-05/eurocontrol-annual-network-operations-report-2025.pdf#page=16">EUROCONTROL · figura 8</a></details>
+<script>
+(()=>{
+function animateDrawing(root,offset=0){
+ return [...root.querySelectorAll('[data-m]')].map(e=>{
+ let [kind,a,b,n]=e.dataset.m.split(',');a=+a;b=+b;
+ let frames={in:{opacity:[0,1]},out:{opacity:[1,0]},x:{transform:['translateX('+n+'px)','translateX(0px)']},y:{transform:['translateY('+n+'px)','translateY(0px)']},bar:{transform:['scaleX(0)','scaleX(1)']},rise:{transform:['scaleY(0)','scaleY(1)']},trace:{strokeDashoffset:[1.001,0]},pop:{transform:['scale(.02)','scale(1)'],opacity:[0,1]},spin:{transform:['rotate('+n+'deg)','rotate(0deg)']}}[kind];
+ if(kind==='trace')e=e.firstElementChild;
+ if(kind==='pop'||kind==='spin'){e.style.transformBox='fill-box';e.style.transformOrigin='center'}
+ let a1=e.animate(frames,{duration:1000*(b-a),delay:offset+1000*a,easing:kind==='x'||kind==='trace'?'linear':'cubic-bezier(.36,.03,.3,1)',fill:'both'});a1.pause();a1.currentTime=0;return a1
+ })
+}
+
+const root=document.currentScript.closest('figure'),tools=root.querySelector('.p8-tools'),button=tools.querySelector('button'),seek=tools.querySelector('input');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,anim=animateDrawing(root);
+let frame=0,t=0,last=0,used=false;
+function draw(ms){t=Math.min(ms,6000);anim.forEach(a=>a.currentTime=t);seek.value=t;seek.setAttribute('aria-valuetext',(t/1000).toFixed(1)+' s')}
+function stop(){cancelAnimationFrame(frame);frame=0;button.textContent=t>=6000?'Repetir':'Reproducir'}
+function tick(now){draw(now-last);if(t>=6000)stop();else frame=requestAnimationFrame(tick)}
+function play(){if(t>=6000)draw(0);last=performance.now()-t;frame=requestAnimationFrame(tick);button.textContent='Pausa'}
+button.onclick=()=>{used=true;frame?stop():play()};
+seek.oninput=()=>{used=true;draw(+seek.value);stop()};
+tools.hidden=false;draw(6000);stop();
+new IntersectionObserver(([e])=>{if(e.isIntersecting&&!used&&!reduced){used=true;play()}else if(!e.isIntersecting&&frame){draw(6000);stop()}},{threshold:.25}).observe(root.querySelector('svg'));
+})()
+</script>
+</figure>

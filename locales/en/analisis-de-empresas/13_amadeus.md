@@ -10,6 +10,8 @@ video_date: 2026-12-21
 
 # Amadeus. Who executes the booking when the trip starts in a chat?
 
+{{ include_html("snippets/analisis-de-empresas/amadeus/laboratorio.html", anim_shell="on") }}
+
 **13 · IBEX 35 and artificial intelligence · Evidence cutoff: 21 December 2026**
 
 An employee has a flight booked for tomorrow. The meeting will finish later than expected, so she asks the work chat to move her departure to the evening. The assistant finds two alternatives. One looks cheaper, but the original fare may require an additional payment. Before confirming, someone must check the ticket rules, verify availability and communicate the final amount. The booking must then be updated and the exchange correctly issued. If something fails, the employee needs to know who can resolve it.
@@ -93,6 +95,8 @@ Max for Travelers separates the traveler interface, coordination between agents,
 {{ include_html("snippets/analisis-de-empresas/amadeus/reserva.html", anim_shell="on") }}
 
 The product decision has costs. Integrating each airline's rules and data requires testing and maintenance. An additional query can consume resources even if it does not end in a change. Exceptions can require agency or contact-center time. Amadeus gross R&D investment was €1,453m in 2025, approximately 22% of revenue. It includes product development, implementations, cloud and internal systems. It cannot establish the marginal cost of a change or the assistant's return. [A10]
+
+{{ include_html("snippets/analisis-de-empresas/amadeus/capital-publicado.html", anim_shell="on") }}
 
 Participant incentives also matter. Lufthansa Group's guide sets distribution charges for certain tickets and provides exceptions by channel and NDC agreements. The charge belongs to the airline's commercial policy. It can change the buyer's route cost, while its receipt by Amadeus cannot be assumed. The comparison must consider the applicable ticket and agreement conditions. [A11]
 
