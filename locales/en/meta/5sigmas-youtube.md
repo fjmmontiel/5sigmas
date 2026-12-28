@@ -1,5 +1,5 @@
 ---
-title: 5Sigmas YouTube
+title: How 5sigmas manages its YouTube channel
 description: How 5sigmas manages videos in English and Spanish and measures visits to articles from YouTube.
 hide: [navigation, toc, footer]
 ---

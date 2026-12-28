@@ -29,6 +29,7 @@ hide:
 
     <h2>Formats</h2>
     <p>Videos introduce an idea. Interactive visuals let you explore it. Series build the complete mental model. Technical notes turn that knowledge into architecture and operational decisions.</p>
+    <a class="s5-text-link" href="../5sigmas-youtube/">How we manage our YouTube channel →</a>
 
     <h2>Contact</h2>
     <p>To discuss an idea, apply a pattern to a real system or propose a talk:</p>
