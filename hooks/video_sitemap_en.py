@@ -32,6 +32,7 @@ if str(HOOKS_DIR) not in sys.path:
 from company_video_urls import company_video_url
 from video_publication_policy import is_video_source_published
 from video_covers import illustrated_cover
+from catalogue_neighbors import related_videos
 
 
 LOGGER = logging.getLogger("mkdocs.hooks.video_sitemap_en")
@@ -192,8 +193,9 @@ def on_files(files: Files, config, **kwargs) -> Files:
     _append_generated_file(files, config, HUB_SRC_URI, hub_markdown, "hooks/video_sitemap_en.py")
     _generated_markdown[HUB_SRC_URI] = hub_markdown
 
+    neighbors = related_videos(files, _video_entries)
     for entry in _video_entries:
-        markdown = _render_watch_page(entry, _related_entries(entry, _video_entries), site_url)
+        markdown = _render_watch_page(entry, neighbors[entry["source_src_uri"]], site_url)
         _append_generated_file(files, config, entry["watch_src_uri"], markdown, entry["source_src_uri"])
         _watch_by_src[entry["watch_src_uri"]] = entry
         _generated_markdown[entry["watch_src_uri"]] = markdown
@@ -634,7 +636,7 @@ def _render_watch_page(entry: dict[str, Any], related: list[dict[str, Any]], sit
     return _yaml_frontmatter(meta) + f"""
 <div class="s5-video-watch" data-s5-video-watch data-video-id="{html_escape(entry['id'], quote=True)}">
   <div class="s5-video-watch__player">
-    <video controls crossorigin="anonymous" preload="metadata" poster="{illustrated_cover(entry['thumb_playback_url'])}" playsinline width="1280" height="720" aria-label="{html_escape(entry['title'], quote=True)}" data-s5-watch-player><source src="{entry['video_playback_url']}" type="video/mp4">{track}Your browser does not support the video element.</video>
+    <video controls crossorigin="anonymous" preload="metadata" poster="{entry['thumb_playback_url']}" playsinline width="1280" height="720" aria-label="{html_escape(entry['title'], quote=True)}" data-s5-watch-player><source src="{entry['video_playback_url']}" type="video/mp4">{track}Your browser does not support the video element.</video>
     <p>Links containing <code>?t=</code> open the video at a specific second.</p>
   </div>
   <header class="s5-video-watch__header">
@@ -656,12 +658,6 @@ def _render_watch_page(entry: dict[str, Any], related: list[dict[str, Any]], sit
 
 def _render_related_card(entry: dict[str, Any]) -> str:
     return f'<article><a href="{entry["watch_url"]}"><img src="{illustrated_cover(entry["thumb_url"])}" alt="" loading="lazy" width="1280" height="720"><span>{html_escape(entry["topic_label"])} · {html_escape(entry["duration_label"])}</span><strong>{html_escape(entry["title"])}</strong></a></article>'
-
-
-def _related_entries(current: dict[str, Any], entries: list[dict[str, Any]], limit: int = 3) -> list[dict[str, Any]]:
-    same_topic = [entry for entry in entries if entry["watch_url"] != current["watch_url"] and entry["topic"] == current["topic"]]
-    others = [entry for entry in entries if entry["watch_url"] != current["watch_url"] and entry["topic"] != current["topic"]]
-    return (same_topic + others)[:limit]
 
 
 def _inject_jsonld(output: str, schema: dict[str, Any]) -> str:

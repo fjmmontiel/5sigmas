@@ -1,9 +1,9 @@
 ---
-seo_title: "Voice AI architectures: cascade, speech-to-speech and duplex"
+seo_title: "Voice AI architectures compared, from cascades to full duplex"
 title: "Voice-agent architectures: cascades, speech-to-speech and full-duplex"
-description: "How full cascade, half cascade, speech-to-speech and full-duplex work. Models, papers, latency, interruptions, tools and GPT-Live evidence."
+description: "A caller changes a booking mid-sentence. Compare how cascaded and speech-to-speech agents handle latency, interruptions and tool calls."
 date: 2026-08-04
-date_modified: 2026-12-21
+date_modified: 2026-12-30
 keywords: "voice agents, full cascade, half cascade, speech-to-speech, full duplex, half duplex, Moshi, GPT-Live, audio LLM, latency, tool calling"
 article_state: published
 tags:
@@ -43,6 +43,8 @@ There are also three distinct meanings of “duplex”: bidirectional transport 
 Here, **half cascade** specifically means **audio-in / text-out plus external TTS**. It is useful architectural shorthand, not a universal scientific nomenclature. “Half” does not mean half-duplex or half the latency.
 
 {{ include_html("snippets/articulos-tecnicos/voice-arch-map.html") }}
+
+**What if the caller changes the date?** In a cascade, find the correction in the transcript. In a speech-to-speech system, check when the model receives the corrected audio. In both designs, verify [which result the agent can safely announce](/en/articulos-tecnicos/reactive-proactive-voice-agents/) before confirming the booking.
 
 ## 1. Full cascade: audio → STT → LLM → TTS → audio
 

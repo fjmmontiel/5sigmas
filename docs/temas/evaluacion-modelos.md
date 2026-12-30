@@ -1,10 +1,10 @@
 ---
 title: "Evaluación de modelos de IA"
-seo_title: "Cómo evaluar modelos de IA: benchmarks, calidad y producción"
-description: "Cómo evaluar un modelo y un sistema de IA con benchmarks, conjuntos propios, jueces, pruebas humanas y métricas de producto sin confundir una puntuación con valor real."
+seo_title: "Cómo medir la calidad de las respuestas de una IA"
+description: "Evalúa respuestas con ejemplos reales, criterios de aceptación y revisión humana. Calcula qué errores oculta la nota media de un modelo."
 keywords: "evaluación modelos IA, benchmark LLM, evals, evaluación humana, LLM as a judge, contaminación benchmarks, calidad IA"
 date: 2026-04-07
-date_modified: 2026-12-21
+date_modified: 2026-12-30
 ---
 
 # Evaluación de modelos de IA
@@ -14,6 +14,8 @@ Evaluar IA significa medir si un **modelo, sistema o producto** cumple un objeti
 La primera decisión de una evaluación no es qué métrica usar. Es **qué objeto se está evaluando**.
 
 {{ include_html("snippets/temas/evaluation-object.html") }}
+
+**Ejemplo de evaluación.** De 100 respuestas, 95 son correctas. Si las cinco erróneas se concentran en las diez solicitudes de cancelación, el acierto en esa tarea es del 50 %. Antes de aprobar el modelo, [contrasta el criterio del juez con la revisión humana](/series/evaluating-ai-systems-production/03-llm-as-judge-evaluacion-humana-calibracion-sesgo-varianza-acuerdo/).
 
 Cada nivel introduce fallos y criterios distintos.
 

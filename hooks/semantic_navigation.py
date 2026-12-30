@@ -23,6 +23,8 @@ from urllib.parse import urljoin
 
 import yaml
 
+from catalogue_neighbors import company_sectors
+
 
 _RECORDS: dict[str, dict[str, Any]] = {}
 _PATHS: dict[str, dict[str, Any]] = {}
@@ -427,22 +429,8 @@ def _build_path(current: dict[str, Any]) -> dict[str, Any]:
 
 
 def _company_peers(files):
-    """Reuse the localized catalogue order and sectors for two adjacent comparisons."""
-    catalogue = files.get_file_from_path("analisis-de-empresas/index.md")
-    if catalogue is None:
-        return {}
-    sectors = {}
-    for sector, body in re.findall(r'data-sector="([^"]+)"(.*?)</section>', catalogue.content_string, re.S):
-        # Enterprise software has a single report in the catalogue. Give it
-        # reciprocal comparisons in the wider technology group.
-        if sector == "enterprise":
-            sector = "technology"
-        for target in re.findall(r"\]\(([^)]+\.md)\)", body):
-            src = "analisis-de-empresas/" + target
-            if src in _RECORDS:
-                sectors.setdefault(sector, {})[src] = _RECORDS[src]
     peers = {}
-    for group in sectors.values():
+    for group in company_sectors(files, _RECORDS).values():
         members = list(group.values())
         if len(members) < 2:
             continue

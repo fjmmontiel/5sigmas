@@ -1,10 +1,10 @@
 ---
 title: Applied Materials · Calidad en fábrica y diagnóstico de equipos
-seo_title: Applied Materials · Calidad en fábrica y diagnóstico de equipos
-description: Inspección en la fábrica de Tampines · Diagnóstico de la base instalada con AIx
+seo_title: "Cómo usa Applied Materials la IA para detectar fallos"
+description: "Compara la inspección de piezas en Tampines con el diagnóstico de cámaras mediante AIx. Calcula cuándo compensa parar un equipo para revisarlo."
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-27'
+date_modified: 2026-12-30
 hide:
 - navigation
 video: applied-materials-video.mp4
@@ -61,6 +61,8 @@ video_takeaways:
 # Applied Materials · Un cliente debe decidir si interviene una cámara
 
 {{ include_html("snippets/analisis-de-empresas/sp500/applied-materials/laboratorio.html", anim_shell="on") }}
+
+En la [fabricación de semiconductores](/temas/ia-en-semiconductores/), detectar un defecto en una pieza y decidir cuándo parar una cámara son decisiones distintas. Para la segunda, compara las horas de producción que salvaría la intervención con las que cuesta ejecutarla.
 
 ## Un cliente debe decidir si interviene una cámara
 

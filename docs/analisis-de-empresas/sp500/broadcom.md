@@ -1,10 +1,10 @@
 ---
 title: "Broadcom · Del silicio al coste por tarea"
-seo_title: "Broadcom · Del silicio al coste por tarea"
-description: "Cómo influyen los aceleradores de Broadcom y la infraestructura de inferencia privada en el coste por tarea completada."
+seo_title: "Aceleradores de IA de Broadcom y coste por tarea útil"
+description: "Cómo evaluar los chips de Broadcom para inferencia. Compara el consumo, la latencia y el coste por tarea aceptada con un caso de nube privada."
 lang: es
 date: 2026-12-03
-date_modified: '2026-12-27'
+date_modified: 2026-12-30
 hide:
   - navigation
 video: broadcom-video.mp4
@@ -62,6 +62,8 @@ video_takeaways:
 # Broadcom · Del silicio al coste por tarea
 
 {{ include_html("snippets/analisis-de-empresas/sp500/broadcom/laboratorio.html", anim_shell="on") }}
+
+Para [comparar los aceleradores de Broadcom y NVIDIA](/temas/broadcom-vs-nvidia/), fija la misma tarea, el mismo umbral de calidad y el mismo plazo. Divide el coste total entre las respuestas que cumplen ambos requisitos.
 
 ## Una decisión antes de llenar el rack
 

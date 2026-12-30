@@ -1,11 +1,11 @@
 ---
 title: Applied Materials · How it uses AI
-seo_title: "Applied Materials AI use cases in factory inspection and AIx diagnostics"
-description: Inspection at the Tampines factory · Installed-base diagnostics with AIx
+seo_title: "How Applied Materials uses AI for equipment diagnostics"
+description: "Compare factory inspection in Tampines with AIx chamber diagnostics. Work out when preventive maintenance is worth the downtime."
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-27'
+date_modified: 2026-12-30
 hide:
 - navigation
 video_takeaways:
@@ -17,6 +17,8 @@ video_takeaways:
 # Applied Materials · A customer must decide whether to service a chamber
 
 {{ include_html("snippets/analisis-de-empresas/sp500/applied-materials/laboratorio.html", anim_shell="on") }}
+
+In [semiconductor manufacturing](/en/temas/ia-en-semiconductores/), spotting a faulty part and deciding when to stop a chamber are different decisions. For the latter, compare the production hours a service visit could save with the hours it takes.
 
 ## A customer must decide whether to service a chamber
 

@@ -52,6 +52,7 @@ if str(HOOKS_DIR) not in sys.path:
 from company_video_urls import company_video_url
 from video_publication_policy import is_video_source_published
 from video_covers import illustrated_cover
+from catalogue_neighbors import related_videos
 
 
 LOGGER = logging.getLogger("mkdocs.hooks.video_sitemap")
@@ -202,8 +203,9 @@ def on_files(files: Files, config, **kwargs) -> Files:
     _append_generated_file(files, config, HUB_SRC_URI, hub_markdown, "hooks/video_sitemap.py")
     _generated_markdown[HUB_SRC_URI] = hub_markdown
 
+    neighbors = related_videos(files, _video_entries)
     for entry in _video_entries:
-        related = _related_entries(entry, _video_entries)
+        related = neighbors[entry["source_src_uri"]]
         markdown = _render_watch_page(entry, related)
         _append_generated_file(
             files,
@@ -780,7 +782,7 @@ def _render_watch_page(
     return _yaml_frontmatter(meta) + f"""
 <div class="s5-video-watch" data-s5-video-watch data-video-id="{html_escape(entry['id'], quote=True)}">
   <div class="s5-video-watch__player">
-    <video controls crossorigin="anonymous" preload="metadata" poster="{illustrated_cover(entry['thumb_playback_url'])}" playsinline width="1280" height="720" aria-label="{html_escape(entry['title'], quote=True)}" data-s5-watch-player>
+    <video controls crossorigin="anonymous" preload="metadata" poster="{entry['thumb_playback_url']}" playsinline width="1280" height="720" aria-label="{html_escape(entry['title'], quote=True)}" data-s5-watch-player>
       <source src="{entry['video_playback_url']}" type="video/mp4">
       {track}
       Tu navegador no soporta el elemento de vídeo.
@@ -842,24 +844,6 @@ def _render_related_card(entry: dict[str, Any]) -> str:
   </a>
 </article>
 """
-
-
-def _related_entries(
-    current: dict[str, Any],
-    entries: list[dict[str, Any]],
-    limit: int = 3,
-) -> list[dict[str, Any]]:
-    same_topic = [
-        entry
-        for entry in entries
-        if entry["watch_url"] != current["watch_url"] and entry["topic"] == current["topic"]
-    ]
-    others = [
-        entry
-        for entry in entries
-        if entry["watch_url"] != current["watch_url"] and entry["topic"] != current["topic"]
-    ]
-    return (same_topic + others)[:limit]
 
 
 def _inject_jsonld(output: str, schema: dict[str, Any]) -> str:

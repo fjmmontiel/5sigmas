@@ -1,10 +1,10 @@
 ---
 title: "Evaluating AI models"
-seo_title: "How to evaluate AI models: benchmarks, quality and production"
-description: "How to evaluate an AI model and system with benchmarks, reference sets, judges, human review and product metrics without confusing a score with real value."
+seo_title: "How to measure AI output quality with real test cases"
+description: "Use a scoring rubric, human review and a calibrated LLM judge to measure AI output quality. See how a high average can hide costly mistakes."
 keywords: "AI model evaluation, LLM benchmark, evals, human evaluation, LLM as a judge, benchmark contamination, AI quality"
 date: 2026-04-07
-date_modified: 2026-12-21
+date_modified: 2026-12-30
 ---
 
 # Evaluating AI models
@@ -14,6 +14,8 @@ Evaluating AI means measuring whether a **model, system or product** meets an ob
 The first decision in an evaluation is not which metric to use. It is **what object is being evaluated**.
 
 {{ include_html("snippets/temas/evaluation-object.html") }}
+
+**Worked example.** A model answers 95 of 100 requests correctly. If all five errors occur among the ten cancellation requests, accuracy on cancellations is only 50%. Before approving the model, [compare the judge’s scores with human review](/en/series/evaluating-ai-systems-production/03-llm-as-judge-evaluacion-humana-calibracion-sesgo-varianza-acuerdo/).
 
 Each layer introduces different failures and criteria.
 
