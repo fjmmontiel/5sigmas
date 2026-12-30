@@ -1,10 +1,10 @@
 ---
 title: "How the Transformer works"
-seo_title: "Transformer architecture explained: self-attention, Q, K and V"
-description: "Technical explanation of the Transformer: embeddings, self-attention, residual blocks, encoder, decoder, cost and architectural limits."
+seo_title: "How a Transformer works with a Q, K and V example"
+description: "Trace a token through self-attention, residual connections and causal masking. See how a longer context changes computation and response time."
 keywords: "Transformer, self-attention, Transformer architecture, Query Key Value, encoder decoder, LLM"
 date: 2026-04-07
-date_modified: 2026-12-21
+date_modified: 2026-12-30
 ---
 
 # How the Transformer works
@@ -108,6 +108,8 @@ For a sequence of length `n`, the `QKᵀ` matrix contains `n × n` elements. Its
 That does not mean total model cost is always `O(n²)`. Projections and feed-forward networks also matter, and optimized implementations avoid materializing some intermediates. But the growth of all-to-all interaction remains a structural limit for very long contexts.
 
 {{ include_html("snippets/temas/transformer-attention-cost.html") }}
+
+Increasing the context from 1,024 to 2,048 tokens takes the full matrix from about 1.05 million to 4.19 million entries per head. To see the effect in an application, [measure time to first token and time per output token separately](/en/series/llm-inference-engineering-economics/01-prefill-vs-decode-ttft-tpot-throughput-latency-budget/).
 
 Research directions include:
 
