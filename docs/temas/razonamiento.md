@@ -1,10 +1,10 @@
 ---
 title: "Razonamiento en LLMs"
-seo_title: "Razonamiento en LLMs: chain of thought y test-time compute"
-description: "Qué significa razonar en un LLM, cómo funcionan chain of thought, búsqueda y verificadores, y qué se paga en latencia, coste y fiabilidad."
+seo_title: "¿Qué es razonar en IA y cómo se comprueba en un LLM?"
+description: "Cambia un dato del problema y comprueba si el modelo adapta la solución. Explora cadenas de pensamiento, búsqueda y verificadores."
 keywords: "razonamiento LLM, chain of thought, test-time compute, inference-time compute, self-consistency, verificadores, modelos razonadores"
 date: 2026-04-14
-date_modified: 2026-12-21
+date_modified: 2026-12-30
 ---
 
 # Razonamiento en LLMs
@@ -22,6 +22,8 @@ Por eso conviene separar tres preguntas:
 ## La idea central
 
 {{ include_html("snippets/temas/reasoning-loop.html") }}
+
+**Una prueba sencilla.** Si un tren sale a las 23:50 y tarda 20 minutos, llega a las 00:10 del día siguiente. Cambia la duración a 5 minutos. Ahora debe llegar a las 23:55 del mismo día. Este par de casos ayuda a [comprobar si la solución se adapta al problema](/series/modelos-razonadores/01-que-es-razonar/), aunque por sí solo no revela cómo la obtuvo el modelo.
 
 Los modelos razonadores modernos dedican más cómputo durante la inferencia. Esa estrategia se conoce como **test-time compute** o **inference-time compute**. En lugar de fijar todo el rendimiento durante el entrenamiento, el sistema puede gastar más pasos en consultas difíciles.
 

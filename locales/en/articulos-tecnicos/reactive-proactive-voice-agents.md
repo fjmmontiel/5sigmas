@@ -1,8 +1,9 @@
 ---
 title: Reactive and proactive agents in voice
-description: "How to separate conversation, asynchronous tools, and result delivery so a voice agent does not block the turn, interrupt badly, or repeat messages."
+seo_title: "Voice agent tool calls and interruptions explained"
+description: "Learn when a voice agent should speak, wait or discard a late tool result after the caller interrupts. Follow a call through the four timing signals."
 date: 2026-08-04
-date_modified: 2026-08-23
+date_modified: 2026-12-30
 keywords: "voice agents, reactive agent, proactive agent, asynchronous tool calls, barge-in, full duplex, conversational runtime, Twilio Media Streams, Pipecat"
 article_state: published
 tags:
@@ -62,6 +63,8 @@ request accepted
 The operation and the conversation progress at different rates. The runtime has to preserve both timelines without mixing them.
 
 {{ include_html("snippets/articulos-tecnicos/voice-rp-safe-window.html") }}
+
+If Friday’s availability arrives while the caller asks for Thursday, **discard the Friday answer for that turn**. The [voice architecture](/en/articulos-tecnicos/voice-agent-architectures/) determines where the correction is detected. The application decides whether the result still applies.
 
 ## The four clocks of a call
 

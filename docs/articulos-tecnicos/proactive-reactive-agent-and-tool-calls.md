@@ -1,8 +1,9 @@
 ---
 title: Agente Reactivo, Proactivo y Tool calls
-description: "Un recorrido técnico por Reactive / Proactive Agent y por el contrato conversacional que encapsula: respuesta inmediata, trabajo asíncrono y cierre diferido."
+seo_title: "Agentes reactivos y proactivos con herramientas asíncronas"
+description: "Qué responder mientras una herramienta trabaja en segundo plano, cómo guardar el estado y cuándo entregar un resultado que sigue siendo válido."
 date: 2026-04-23
-date_modified: 2026-08-23
+date_modified: 2026-12-30
 keywords: "agente reactivo, agente proactivo, tool calls, async tool calls, runtime conversacional, background tasks, pending updates"
 article_state: published
 video: "reactive-proactive-agent-header-demo.mp4"
@@ -37,6 +38,8 @@ Con esta idea correctamente implementada tenemos el *componente reactivo* del ag
 La demo usa provisión de accesos porque es un dominio suficientemente concreto para obligar al agente a tocar un sistema externo.
 
 {{ include_html("snippets/articulos-tecnicos/async-tool-calls-panorama.html") }}
+
+**¿Cuándo debe volver a hablar el agente?** Si el usuario sigue esperando, el resultado puede cerrar la petición. Si cambió de tema, guárdalo hasta que haya una ocasión adecuada. En una llamada también importa [qué parte de la respuesta llegó a oír el usuario](/articulos-tecnicos/reactive-proactive-voice-agents/).
 
 ## El problema no es la tool, es el tiempo
 

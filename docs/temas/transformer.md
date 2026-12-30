@@ -1,10 +1,10 @@
 ---
 title: "Cómo funciona el Transformer"
-seo_title: "Cómo funciona un Transformer con un ejemplo de atención Q, K y V"
-description: "Explicación técnica del Transformer: embeddings, autoatención, bloques residuales, encoder, decoder, coste y límites de la arquitectura."
+seo_title: "Cómo funciona un Transformer paso a paso con Q, K y V"
+description: "Sigue un token por la atención, las capas y la máscara causal. Calcula qué cambia al duplicar el contexto y cómo afecta a la latencia."
 keywords: "Transformer, self-attention, autoatención, arquitectura Transformer, Query Key Value, encoder decoder, LLM"
 date: 2026-04-07
-date_modified: 2026-12-21
+date_modified: 2026-12-30
 ---
 
 # Cómo funciona el Transformer
@@ -108,6 +108,8 @@ Para una secuencia de longitud `n`, la matriz `QKᵀ` tiene `n × n` elementos. 
 Eso no significa que todo el coste del modelo sea siempre `O(n²)`. Las proyecciones y redes feed-forward también pesan, y las implementaciones optimizadas evitan materializar ciertos intermedios. Pero el crecimiento de la interacción entre todos los pares sigue siendo un límite estructural para contextos muy largos.
 
 {{ include_html("snippets/temas/transformer-attention-cost.html") }}
+
+Al pasar de 1.024 a 2.048 tokens, la matriz completa pasa de unos 1,05 a 4,19 millones de posiciones por cabeza. Para comprobar cuánto se nota en una aplicación, [mide por separado el tiempo hasta el primer token y el tiempo entre tokens](/series/llm-inference-engineering-economics/01-prefill-vs-decode-ttft-tpot-throughput-latency-budget/).
 
 Las líneas de trabajo incluyen:
 

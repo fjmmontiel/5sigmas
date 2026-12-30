@@ -1,10 +1,10 @@
 ---
 title: "Reasoning in LLMs"
-seo_title: "Reasoning in LLMs: chain of thought and test-time compute"
-description: "What reasoning means in an LLM, how chain of thought, search and verifiers work, and what they cost in latency, compute and reliability."
+seo_title: "What is reasoning in AI and how do you test an LLM?"
+description: "Change one detail of a problem and check whether the model adapts its answer. Compare chain of thought, search and verifiers."
 keywords: "LLM reasoning, chain of thought, test-time compute, inference-time compute, self-consistency, verifiers, reasoning models"
 date: 2026-04-14
-date_modified: 2026-12-21
+date_modified: 2026-12-30
 ---
 
 # Reasoning in LLMs
@@ -22,6 +22,8 @@ That is why it helps to separate three questions:
 ## The central idea
 
 {{ include_html("snippets/temas/reasoning-loop.html") }}
+
+**A quick test.** A train leaves at 23:50 and takes 20 minutes, arriving at 00:10 the next day. Change the journey to 5 minutes. It should now arrive at 23:55 on the same day. This pair of cases helps [test whether the solution adapts to the problem](/en/series/modelos-razonadores/01-que-es-razonar/) without revealing how the model reached it.
 
 Modern reasoning models spend more compute during inference. This strategy is known as **test-time compute** or **inference-time compute**. Instead of fixing all capability during training, the system can spend additional steps on difficult queries.
 

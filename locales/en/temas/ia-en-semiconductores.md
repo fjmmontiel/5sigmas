@@ -1,10 +1,10 @@
 ---
 title: "AI in semiconductors, from wafers to inference costs"
-seo_title: "AI in semiconductors, from wafers to inference costs"
-description: "AI use cases at ASML, Applied Materials, Broadcom, NVIDIA. Compare decisions, performance measures and the limits of published evidence."
+seo_title: "AI in semiconductors at ASML, Applied Materials and Broadcom"
+description: "Compare wafer inspection, equipment diagnostics and AI accelerators from Broadcom and NVIDIA. Calculate the cost of each usable response."
 keywords: "AI in semiconductors, ASML, Applied Materials, Broadcom, NVIDIA"
 date: 2026-12-24
-date_modified: 2026-12-25
+date_modified: 2026-12-30
 ---
 
 # AI in semiconductors, from wafers to inference costs
@@ -42,6 +42,8 @@ The system combines compute, networking and software. A performance test needs t
 ## What changes when only valid answers count?
 
 {{ include_html("snippets/temas/decisiones/ia-en-semiconductores-sim.html") }}
+
+To estimate the [data center footprint](/en/series/datacenters-espacio/04-huella-real-datacenter/), measure energy use across the whole system. When comparing two accelerators, use the same number of accepted responses and include cooling in both measurements.
 
 In a hypothetical test, a system costs €12 an hour and produces 1,200 answers. Each costs one cent. If only 800 meet both the latency limit and the quality test, the cost per usable answer rises to 1.5 cents.
 

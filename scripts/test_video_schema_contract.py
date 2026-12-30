@@ -423,6 +423,28 @@ def test_company_video_release_urls() -> None:
             assert f'src="https://existing.example/en/{parent}/other-video.mp4"' in article
 
 
+def test_related_videos() -> None:
+    from catalogue_neighbors import related_videos
+
+    catalogue = SimpleNamespace(content_string=(
+        '<section data-sector="finance">[A](eu/a.md) [C](us/c.md)</section>'
+        '<section data-sector="energy">[B](eu/b.md)</section>'
+    ))
+    files = SimpleNamespace(get_file_from_path=lambda path: catalogue)
+    paths = ["series/voice/02.md", "series/voice/01.md", "series/voice/03.md",
+             "analisis-de-empresas/eu/a.md", "analisis-de-empresas/eu/b.md",
+             "analisis-de-empresas/us/c.md"]
+    entries = [{"source_src_uri": path} for path in paths]
+    links = related_videos(files, entries)
+    assert links[paths[0]][:2] == [entries[2], entries[1]]
+    assert links[paths[3]][0] == entries[5]
+    for entry in entries:
+        peers = links[entry["source_src_uri"]]
+        assert len(peers) == 3
+        assert entry not in peers
+        assert len({peer["source_src_uri"] for peer in peers}) == len(peers)
+
+
 def main() -> None:
     assert is_video_source_published("series/seguridad-ia/01-prompt-injection.md")
     assert is_video_source_published("series/agentes-ia/01-agente.md")
@@ -443,7 +465,8 @@ def main() -> None:
     curated_schema = video_schema_es(curated, global_root)
     assert_clip_contract(curated_schema, entry["watch_url"])
 
-    watch_html = render_watch_page_es(entry, [])
+    with patch("hooks.video_sitemap.illustrated_cover", return_value="/drawing.svg"):
+        watch_html = render_watch_page_es(entry, [])
     assert 'src="/series/example/demo.mp4"' in watch_html
     assert 'poster="/series/example/demo.jpg"' in watch_html
     assert (
@@ -481,7 +504,8 @@ def main() -> None:
     en_curated_schema = video_schema_en(en_curated, en_site_url, global_root)
     assert_clip_contract(en_curated_schema, en_entry["watch_url"])
 
-    en_watch_html = render_watch_page_en(en_entry, [], en_site_url)
+    with patch("hooks.video_sitemap_en.illustrated_cover", return_value="/drawing.svg"):
+        en_watch_html = render_watch_page_en(en_entry, [], en_site_url)
     assert 'src="/en/series/example/demo.mp4"' in en_watch_html
     assert 'poster="/en/series/example/demo.jpg"' in en_watch_html
     assert (
@@ -524,6 +548,7 @@ def main() -> None:
         "article video embeds must opt into anonymous CORS for the production media origin"
     )
 
+    test_related_videos()
     test_company_video_release_urls()
     assert_accessibility_fail_closed_contract()
     assert_owner_voice_deferral_contract()

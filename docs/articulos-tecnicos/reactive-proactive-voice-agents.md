@@ -1,8 +1,9 @@
 ---
 title: Agentes reactivos y proactivos en voz
-description: "Cómo separar la conversación, las tools asíncronas y la entrega de resultados para que un agente de voz no bloquee el turno, interrumpa mal o repita mensajes."
+seo_title: "Cómo gestionar llamadas a herramientas en agentes de voz"
+description: "Cuándo hablar, esperar o descartar una respuesta si el usuario interrumpe al agente mientras una herramienta sigue trabajando."
 date: 2026-08-04
-date_modified: 2026-08-23
+date_modified: 2026-12-30
 keywords: "agentes de voz, agente reactivo, agente proactivo, tool calls asíncronas, barge-in, full duplex, runtime conversacional, Twilio Media Streams, Pipecat"
 article_state: published
 tags:
@@ -62,6 +63,8 @@ petición aceptada
 La operación y la conversación avanzan a ritmos distintos. El runtime tiene que conservar ambas líneas temporales sin mezclarlas.
 
 {{ include_html("snippets/articulos-tecnicos/voice-rp-safe-window.html") }}
+
+Si llega la disponibilidad del viernes mientras el cliente pide el jueves, **descarta la respuesta del viernes para ese turno**. La [arquitectura de voz](/articulos-tecnicos/voice-agent-architectures/) determina dónde se detecta la corrección. La aplicación decide si el resultado sigue siendo válido.
 
 ## Los cuatro relojes de una llamada
 

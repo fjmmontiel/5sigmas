@@ -1,11 +1,11 @@
 ---
 title: "Broadcom · From silicon to cost per task"
-seo_title: "Broadcom · From silicon to cost per task"
-description: "How Broadcom accelerators and private inference infrastructure affect the cost of completing a task."
+seo_title: "Broadcom AI chips and the cost of inference per task"
+description: "How much does a useful AI response cost? Evaluate Broadcom accelerators and private cloud inference using power, latency and accepted tasks."
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: '2026-12-27'
+date_modified: 2026-12-30
 hide:
   - navigation
 video_takeaways:
@@ -18,6 +18,8 @@ video_takeaways:
 # Broadcom · From silicon to cost per task
 
 {{ include_html("snippets/analisis-de-empresas/sp500/broadcom/laboratorio.html", anim_shell="on") }}
+
+To [compare Broadcom and NVIDIA accelerators](/en/temas/broadcom-vs-nvidia/), hold the task, quality threshold and deadline constant. Divide the total cost by the number of responses that meet both requirements.
 
 ## A decision before the rack fills
 

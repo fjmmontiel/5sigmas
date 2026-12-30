@@ -1,10 +1,10 @@
 ---
 title: "IA en semiconductores, de la oblea al coste de inferencia"
-seo_title: "IA en semiconductores, de la oblea al coste de inferencia"
-description: "Casos de IA en ASML, Applied Materials, Broadcom, NVIDIA. Decisiones, indicadores y límites de la evidencia publicada."
+seo_title: "IA en semiconductores de ASML, Applied Materials y Broadcom"
+description: "Compara la inspección de obleas, el diagnóstico de equipos y los aceleradores de Broadcom y NVIDIA. Calcula el coste por respuesta útil."
 keywords: "IA en semiconductores, ASML, Applied Materials, Broadcom, NVIDIA"
 date: 2026-12-24
-date_modified: 2026-12-25
+date_modified: 2026-12-30
 ---
 
 # IA en semiconductores, de la oblea al coste de inferencia
@@ -42,6 +42,8 @@ El sistema combina computación, interconexión y software. Una prueba de rendim
 ## ¿Qué cambia al contar solo respuestas válidas?
 
 {{ include_html("snippets/temas/decisiones/ia-en-semiconductores-sim.html") }}
+
+Para estimar la [huella del centro de datos](/series/datacenters-espacio/04-huella-real-datacenter/), mide también la energía del sistema completo. Si comparas dos aceleradores, usa el mismo número de respuestas aceptadas y cuenta la refrigeración en ambos casos.
 
 En una prueba hipotética, un sistema cuesta 12 euros por hora y genera 1.200 respuestas. Cada una cuesta un céntimo. Si solo 800 cumplen a la vez el límite de latencia y la prueba de calidad, cada respuesta útil cuesta 1,5 céntimos.
 
