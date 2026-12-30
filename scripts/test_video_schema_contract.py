@@ -436,10 +436,11 @@ def test_related_videos() -> None:
              "analisis-de-empresas/us/c.md"]
     entries = [{"source_src_uri": path} for path in paths]
     links = related_videos(files, entries)
-    assert links[paths[0]] == [entries[2], entries[1]]
+    assert links[paths[0]][:2] == [entries[2], entries[1]]
     assert links[paths[3]][0] == entries[5]
     for entry in entries:
         peers = links[entry["source_src_uri"]]
+        assert len(peers) == 3
         assert entry not in peers
         assert len({peer["source_src_uri"] for peer in peers}) == len(peers)
 

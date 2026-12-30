@@ -1,8 +1,9 @@
 ---
 title: Reactive and proactive agents and tool calls
-description: "A technical walkthrough of Reactive / Proactive Agent and the conversational contract it encapsulates: immediate response, asynchronous work, and deferred completion."
+seo_title: "Reactive vs proactive AI agents and asynchronous tool calls"
+description: "Follow an asynchronous tool call from the first reply to the final update. Learn when to store a pending result and when to deliver it to the user."
 date: 2026-04-23
-date_modified: 2026-08-23
+date_modified: 2026-12-30
 keywords: "reactive agent, proactive agent, tool calls, async tool calls, conversational runtime, background tasks, pending updates"
 article_state: published
 video: "reactive-proactive-agent-header-demo.mp4"
@@ -37,6 +38,8 @@ The *reactive component* accepts the request without waiting for the external AP
 The demo uses access provisioning because it is concrete enough to force the agent to touch an external system.
 
 {{ include_html("snippets/articulos-tecnicos/async-tool-panorama.html") }}
+
+**When should the agent speak again?** If the user is still waiting, the result can complete the request. If the topic has changed, save the update for a suitable moment. On a call, also check [how much of the response the caller actually heard](/en/articulos-tecnicos/reactive-proactive-voice-agents/).
 
 ## The problem is not the tool, but time
 

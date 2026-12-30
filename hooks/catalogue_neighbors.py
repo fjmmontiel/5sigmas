@@ -30,13 +30,16 @@ def related_videos(files, entries):
     groups = {}
     for src, item in sorted(sources.items()):
         parent = str(PurePosixPath(src).parent)
+        if src == "articulos-tecnicos/proactive-reactive-agent-and-tool-calls.md":
+            # The standalone demo belongs beside the voice series episode on async tools.
+            parent = "series/agentes-voz-tiempo-real"
         groups.setdefault(parent, []).append(item)
 
     related = {src: [] for src in sources}
     # Prefer sector peers, then adjacent episodes or reports in the same market.
     # Wrap at the ends so the last episode also has a route to the beginning.
     sector_groups = (list(sector.values()) for sector in sectors.values())
-    for group in chain(sector_groups, groups.values()):
+    for group in chain(sector_groups, groups.values(), [entries]):
         for index, item in enumerate(group):
             links = related[item["source_src_uri"]]
             for offset in (1, -1, 2):
